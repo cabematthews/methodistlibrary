@@ -1,0 +1,8 @@
+name = ["Richard", "Watson"]
+born = 1781
+dates = "1781–1833"
+
+[[works]]
+title = "Theological Institutes"
+note = "In preparation"
+volumes = []       # added when the base edition is chosen; see README.md
