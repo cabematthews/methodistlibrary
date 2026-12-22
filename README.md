@@ -11,7 +11,12 @@ The site's address is <https://cabematthews.com/methodistlibrary/>.
 - `EDITORIAL.md`: markup and rules for all the texts.
 - `site/`: the website's code.
 
-The front page lists the authors by year of birth. William Burt Pope's edition is still in its own repository, [cabematthews/wbpope](https://github.com/cabematthews/wbpope), and the front page links to it.
+The front page lists the authors by year of birth. 
+## William Burt Pope
+
+Pope is edited in his own repository, [cabematthews/wbpope](https://github.com/cabematthews/wbpope), and `authors/wbpope/` is a copy of it. The publishing workflow brings the copy up to date about once an hour, and whenever anything is merged here. **Do not edit the copy**: changes there are overwritten. Only `author.toml` belongs to this repository. `tools/sync-pope` does the copying.
+
+His pages are built by his own `site/build.py`, so they are the same as at <https://cabematthews.com/wbpope/>, with a link back to the library. New books of his appear on the front page by themselves if their entry in his `EDITIONS` list has a `book` title.
 
 ## Adding a volume
 
@@ -52,9 +57,9 @@ Ids, folder names and file names become part of links that readers cite, so they
 
 ## Website
 
-`python3 site/build.py` builds the site into `site/_site/` (needs pandoc and Python 3.11 or later with beautifulsoup4). To look at it, run `python3 -m http.server -d site/_site`. `.github/workflows/pages.yml` builds every pull request as a check, and publishes the site each time a change is merged into `main`.
+`python3 site/build.py` builds the site into `site/_site/` (needs pandoc and Python 3.11 or later with beautifulsoup4). To look at it, run `python3 -m http.server -d site/_site`. `.github/workflows/pages.yml` builds every pull request as a check, and publishes the site each time a change is merged into `main` or arrives from the Pope repository.
 
-Pope's side-by-side comparison of editions, his Catechism's question links and his linked General Index are not in this build yet. They stay in the Pope repository until his texts move here.
+Pope's side-by-side comparison of editions, Catechism question links and linked General Index are in his own build, and are not available to other authors yet.
 
 ## License
 

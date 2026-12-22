@@ -1,0 +1,212 @@
+# Links from the sections of the Higher Catechism to the matching parts of the
+# Compendium (second edition). They are the editor's, not Pope's.
+# Tab-separated: page and heading in the Catechism, then one or more targets,
+# each the id of a heading on the website. The label and page numbers are taken from
+# that heading; "@201-217" gives the pages by hand, "=..." the label.
+3	§ 1. Theology and Religion	v1-preliminaries-theology	v1-preliminaries-divine-things-made-known-to-man
+5	§ 2. Christian Theology	v1-preliminaries-by-jesus-christ
+7	§ 3. Theology in the Church	v1-preliminaries-theology-in-the-church
+11	§ 4. The Science of Theology	v1-preliminaries-theology-scientific
+17	Preliminary	v1-revelation-the-divine-rule-of-faith@35
+17	§ 1. Revelation	v1-revelation-revelation
+19	§ 2. Revelation in Christ, or the Christian Faith	v1-revelation-the-christian-revelation-as-accepted
+21	§ 3. Revelation and the Bible	v1-revelation-special-revelation
+26	§ 1. Preliminary	v1-revelation-the-credentials-of-the-christian-revelation@46-49
+28	I. The Perfect Response to Human Expectation	v1-revelation-the-response-to-the-religious-expectation-of-mankind
+30	II. The Hand of God in Christian Revelation	v1-revelation-revelation-supernatural
+31	§ 1. Miracle	v1-revelation-the-credential-of-miracles
+33	§ 2. Prophecy	v1-revelation-prophecy
+36	§ 3. The Unity of Revelation	v1-revelation-inspiration-or-the-divine-hand-in-scripture
+37	§ 1. The Credential Itself	v1-revelation-the-character-of-christ-the-revealer
+38	§ 2. The Claim of Jesus	v1-revelation-the-supreme-claim
+39	The Consistency of this Claim	v1-revelation-its-justification
+40	§ 3. The Vindication of this Credential	v1-revelation-hypotheses-explaining-the-manifestation-of-christ
+43	IV. The Influence and Permanence of Christianity	v1-revelation-the-avowed-aim-of-christianity
+45	The Victorious Vindication of Itself by Christianity	v1-revelation-christianity-has-fulfilled-its-mission
+47	V. The Holy Ghost	v1-revelation-the-holy-ghost-the-last-credential
+49	§ 1. Inspiration	v1-inspiration-the-testimony-of-scripture-itself
+50	§ 2. The Inspiring Spirit and the Inspired Writers	v1-inspiration-the-holy-ghost-the-inspirer	v1-inspiration-the-organs-of-inspiration
+53	§ 3. The Scriptures of Inspiration	v1-inspiration-the-scriptures-of-inspiration
+54	§ 4. Historical	v1-inspiration-historical-development	v1-inspiration-the-apology-of-inspiration
+59	Chapter IV. The Canon of Scripture	v1-canon-the-canon
+59	§ 1. The Canon of the Old Testament	v1-canon-the-old-testament-canon
+60	§ 2. The New-Testament Canon	v1-canon-the-new-testament-canon
+61	§ 3. Historical	v1-canon-historical	v1-canon-assaults-and-evidences
+64	§ 1. The Rule of Faith Supreme and Sole	v1-canon-the-rule-of-faith-scriptural
+65	§ 2. Historical	v1-canon-rationalism-and-traditionalism
+69	Preliminary	v1-god-the-essential-names-of-god
+70	Chapter I. The Triune God	v1-god-the-triune-name
+70	§ 1. The Triune God in the Earlier Revelation	v1-god-elohim-and-jehovah	v1-god-the-trinity-of-the-godhead
+72	§ 2. The Triunity of the Baptismal Formula	v1-god-the-divine-unity	v1-god-the-trinity-of-the-godhead
+75	§ 3. The Trinity in the Later Scripture	v1-god-the-trinity-of-the-godhead	v1-god-the-divine-triunity
+76	Chapter II. The Attributes of God	v1-attributes-relation-to-the-divine-essence	v1-attributes-classification
+77	§ 1. The Unrelated Attributes	v1-attributes-attributes-of-the-absolute-essence
+79	§ 2. Attributes Related to the Creature	v1-attributes-attributes-related-to-the-creature
+82	§ 3. Moral Attributes; or, Attributes related to the Moral Creature	v1-attributes-the-moral-attributes-of-god	v1-attributes-holiness-and-love-the-fundamental-attributes
+83	Holiness, and the Protective Attributes	v1-attributes-the-holiness-of-god	v1-attributes-the-righteousness-or-justice-of-god	v1-attributes-the-truth-or-faithfulness-of-god
+84	Love and the Saving Attributes	v1-attributes-the-love-of-god	v1-attributes-grace-and-its-related-attributes
+85	§ 1. The Being of God as a Question	v1-god-the-existence-of-god
+87	§ 2. The Possibility of a Notion of God	v1-god-the-notion-of-god
+89	§ 3. The Trinity	v1-god-historical-development
+95	Preliminary	v1-creation-god-and-the-creature-1@361
+96	§ 1. God as the Creator	v1-creation-the-trinity-in-creation	v1-creation-the-divine-attributes-in-creation	v1-creation-the-motive-and-end-of-the-creation
+97	§ 2. Creation Proper	v1-creation-creation-proper
+97	§ 3. Creation as Formation	v1-creation-secondary-creation-or-cosmogony
+99	Chapter II. The Created Universe	v1-creation-the-created-universe@408
+99	I. The Universe of Spirits	v1-creation-angels-and-spirits
+101	II. The Material Universe	v1-creation-the-material-universe
+102	§ 1. His Creation	v1-creation-the-nature-of-man
+102	§ 2. The Image of God	v1-creation-the-image-of-god-in-man
+103	§ 3. Man’s Relation to the World	v1-creation-the-natural-and-federal-unity-of-the-race
+104	§ 4. His Probation and Federal Headship	v1-creation-the-natural-and-federal-unity-of-the-race	v2-sin-the-original-probation
+104	§ 5. Creation and Redemption	v1-creation-the-natural-and-federal-unity-of-the-race
+105	§ 6. Historical	v1-creation-human-hypotheses
+106	Chapter III. Providence	v1-providence-the-god-of-providence
+106	§ 1. Providential Conservation	v1-providence-providential-conservation
+108	§ 2. Providential Care	v1-providence-providential-care
+109	§ 3. Providential Government	v1-providence-providential-government
+110	Chapter IV. Historical Discussions	v1-creation-theories-contradicting-the-doctrine-of-creation	v1-creation-evolution
+115	§ 1. Sin	v2-sin-self-separation-from-god
+117	§ 2. Guilt	v2-sin-consciousness-of-guilt	v2-sin-the-personal-fault
+118	§ 3. Punishment	v2-sin-the-punishment
+122	Chapter II. Original Sin	v2-sin-original-sin@47
+123	§ 1. The Original Sin	v2-sin-the-fall-of-mankind
+127	§ 2. Original Sin under the Covenant of Grace	v2-sin-sin-and-redemption	v2-sin-original-sin-in-relation-to-the-second-adam
+129	Original Condemnation as under Grace	v2-sin-hereditary-guilt
+131	Original Depravity as under Grace	v2-sin-hereditary-depravity
+133	§ 3. Original and Actual Sin	v2-sin-the-doctrine-of-original-sin-in-its-general-relations
+137	§ 4. Historical	v2-sin-theories-of-the-origin-of-sin	v2-sin-historical
+145	Book V. The Mediatorial Work of the Redeemer	v2-purpose-preliminaryp89-1
+146	Chapter I. The Redeeming Purpose of the Triune God	v2-purpose-the-divine-purpose
+146	§ 1. The Eternal Purpose or Decree	v2-purpose-the-eternal-decree
+147	§ 2. The Trinity of Redemption	v2-purpose-the-redemptional-trinity
+149	§ 3. The Eternal Purpose Accomplished in Time	v2-purpose-its-progressive-unfoldingp92-2	v2-purpose-accomplishment
+153	§ 4. Historical	v2-purpose-historical
+155	§ 1. The Person and Personality	v2-person-the-person-of-christp106-1@106-107	v2-person-the-divine-human-person
+156	§ 2. The Undivided Person and Personality	v2-person-the-divine-human-person	v2-person-scriptural-development-of-the-doctrine
+158	§ 3. The Divine Personality of the Eternal Son	v2-person-the-divine-personalityp107-1
+159	§ 4. The Perfect Manhood	v2-person-the-perfect-manhood
+161	§ 5. Historical	v2-person-ecclesiastical-development-of-the-doctrine
+163	Chapter III. The Historical Christ, or the Process of the Mediatorial Work	v2-work-the-process-of-the-mediatorial-work@140-141
+163	I. The Incarnation of the Son of God	v2-work-the-incarnation
+164	II. The Two Estates	v2-work-the-two-estates@151-152
+164	I. The Estate of Humiliation	v2-work-the-estate-of-humiliation@152-166
+165	§ 1. The Personal Humiliation Historically Viewed	v2-work-humiliation-of-the-incarnate-person	v2-work-limits-of-the-humiliation
+167	§ 2. The Redeeming Humiliation	v2-work-humiliation-of-the-redeeming-workp155-1@155-163
+167	II. The Estate of Exaltation	v2-work-the-descentp167-1@167-184=The Descent, the Resurrection, the Ascension and Session
+169	III. The Three Offices: The Christ as Prophet, Priest and King	v2-work-the-three-offices-of-the-christ@196-207
+170	I. The Christ as Prophet	v2-work-the-prophetic-office@207-216
+171	II. The Christ as Priest	v2-work-the-priestly-office
+171	§ 1. The High Priest	v2-work-the-high-priest-and-christ
+173	§ 2. The Sacrifices	v2-work-the-general-priestly-functions
+174	§ 3. The Seasons of Sacrifice	v2-work-the-sacrificial-seasons
+174	III. The Christ as King	v2-work-the-regal-office
+175	IV. Historical	v2-work-ecclesiastical-development
+178	V. The Names of Jesus	v2-work-the-names-of-the-redeemer
+181	Preliminary	v2-atonement-the-atonement	v2-atonement-theological-modificationsp273-5
+182	I. The Atonement as Presented	v2-atonement-the-vicarious-oblationp264-2
+183	§ 1. God and the Sinner	v2-atonement-the-divine-attributes	v2-atonement-the-divine-government
+184	§ 2. Christ and the Sinner	v2-atonement-the-vicarious-expiation-and-propitiationp269-3
+185	§ 3. God in Christ	v2-atonement-its-virtue-or-merit	v2-atonement-the-triune-name
+186	II. The Atonement Viewed as in its Result	v2-atonement-the-atonement-in-its-result
+186	§ 1. Propitiation	v2-atonement-scriptural-phraseologyp271-1	v2-atonement-theological-modificationsp273-5
+187	§ 2. Reconciliation	v2-atonement-as-to-god-and-man-the-reconciliation
+188	§ 3. Redemption	v2-atonement-as-to-man-redemption	v2-atonement-universality-of-redemption	v2-atonement-special-redemption
+190	III. Historical	v2-atonement-historical-development
+195	Preliminary	v2-holy-spirit-the-administration-of-redemption-1@319-321
+196	§ 1. Temporal Mission	v2-holy-spirit-the-holy-spirit-in-the-preparations-of-redemption
+198	§ 2. The Dispensation of the Spirit	v2-holy-spirit-economy-of-the-spirit
+199	§ 3. The Spirit as Representative of Jesus	v2-holy-spirit-representative-of-the-saviour
+200	§ 4. The Spirit as Person and as Influence	v2-holy-spirit-the-spirit-a-divine-agent
+202	Chapter II. Vocation, or the Calling of the Spirit	v2-vocation-the-gospel-vocation@335-336
+202	§ 1. The Universal and Indirect Call	v2-vocation-vocation-and-universal-redemption	v2-vocation-the-indirect-call
+203	§ 2. The Historical Call before Christ	v2-vocation-the-direct-call
+204	§ 3. The Gospel Call	v2-vocation-the-nature-of-the-gospel-call
+207	Chapter III. Prevenient Grace and the Conditions of Salvation	v2-preliminaries-the-preliminaries-or-conditions-of-the-state-of-salvation@358-359
+207	§ 1. Prevenient Grace	v2-preliminaries-grace-prevenient
+208	§ 2. Grace and Freewill	v2-preliminaries-personal-human-agency-free-will	v2-preliminaries-the-relation-of-grace-to-the-freedom-of-the-will
+209	§ 3. The Conditions of Salvation	v2-preliminaries-repentance-and-faithp371-1
+212	§ 4. Conversion	v2-preliminaries-conversion
+213	§ 5. Repentance	v2-preliminaries-repentance
+215	§ 6. Faith as the Instrument of Salvation	v2-preliminaries-faith
+217	§ 7. Repentance and Faith	v2-preliminaries-the-relations-of-repentance-and-faithp384-1
+218	§ 8. Historical	v2-preliminaries-historicalp386-1	v2-vocation-history-of-controversyp348-1
+222	§ 1. Its Diversity in Unity	v2-salvation-the-unity-of-gospel-privileges
+226	I. Christian Righteousness	v2-salvation-christian-righteousness@402
+226	§ 2. Righteousness	v2-salvation-the-righteousness-of-god
+230	§ 3. Justification by Faith: Imputed Righteousness	v2-salvation-justification-by-faith	v2-salvation-justifying-faith
+232	§ 4. Justification by Faith: Imparted Righteousness	v2-salvation-faith-and-works
+233	§ 5. Faith and Works	v2-salvation-without-works	v2-salvation-faith-and-works
+235	§ 6. Historical	v2-salvation-historicalp418-5
+239	§ 1. Preliminary	v3-sonship-christian-sonship@3-5
+240	§ 2. Adoption and Regeneration	v3-sonship-christian-sonship@3-5
+241	§ 3. Regeneration	v3-sonship-regenerationp5-1
+245	§ 4. Adoption	v3-sonship-adoption	v3-sonship-the-privileges-of-christian-sonship
+247	§ 5. Historical	v3-sonship-historical
+250	§ 1. Sanctification	v3-sanctification-christian-sanctification@28-29	v3-sanctification-sanctification-in-principle-and-process
+253	§ 2. Sanctification as External	v3-sanctification-sanctification-in-principle-and-process
+255	§ 3. Sanctification as Internal	v3-sanctification-progressive-sanctification	v3-sanctification-purification-from-sin-or-entire-sanctification
+258	§ 4. Historical	v3-sanctification-historical
+262	§ 1. Evangelical Perfection in the New Testament	v3-sanctification-entire-consecration-or-perfect-love	v3-sanctification-christian-or-evangelical-perfection
+266	§ 2. Historical	v3-sanctification-historical
+276	Chapter V. The Probation of the Gospel	v3-tenure-the-tenure-of-covenant-blessings@100
+277	§ 1. Probation	v3-tenure-probation@101-107
+279	§ 2. Assurance	v3-tenure-assurance@113-122
+283	§ 3. Perseverance	v3-tenure-the-grace-of-perseverance@131-137
+286	§ 4. Historical	v3-tenure-historical=Probation: Historical	v3-tenure-historical-1=Assurance: Historical	v3-tenure-historical-and-controversial@137-147=Perseverance: Historical and Controversial
+292	Chapter VI. Christian Morals; or the Ethics of Redemption	v3-ethics-christian-ethics@148	v3-ethics-the-gospel-and-ethics
+293	§ 1. Jesus Christ the Lawgiver	v3-ethics-christ-the-lawgiver
+295	§ 2. The Christian Law and Ethical Science	v3-ethics-christian-ethics-and-moral-philosophy
+298	Love and Law	v3-ethics-love-and-law@175-185
+300	Spirituality of Interpretation	v3-ethics-love-the-fulfiller
+302	Liberty and Law	v3-ethics-liberty-and-law
+303	§ 4. The Codification of Christian Ethics	v3-ethics-biblical-method	v3-ethics-the-decalogue
+305	II. Applied Ethics	v3-ethics-systematic-christian-ethics@192-258
+306	§ 1. The Ethics of Righteousness	v3-ethics-ethics-of-christian-service
+308	§ 2. The Ethics of Regeneration	v3-ethics-ethics-of-the-ultimate-intention	v3-ethics-the-internal-struggle
+311	§ 3. The Ethics of Sanctification	v3-ethics-ethics-of-godliness@223-232
+312	§ 4. Ethics of the Probationary Estate	v3-ethics-ethics-of-the-spiritual-conflict@201-217
+314	II. Relative Ethics	v3-ethics-relative-ethics@232-258
+315	§ 1. The Ethics of our Common Humanity	v3-ethics-ethics-of-man-and-man@232-236
+316	§ 2. The Ethics of Family Life	v3-ethics-ethics-of-family-life@237-249
+318	§ 3. Social and Commercial and Political Ethics	v3-ethics-ethics-of-social-and-commercial-relations	v3-ethics-political-ethics
+322	§ 1. Its Foundation	v3-church-the-historical-foundation-of-the-church	v3-church-the-church-and-the-kingdom
+323	§ 2. Its Notes or Attributes	v3-church-attributes-and-notes-of-the-church
+325	§ 3. Historical	v3-church-attributes-and-notes-of-the-church
+329	II. The Church as the Sphere of Worship	v3-church-the-church-as-an-institute-for-worship@287-288
+330	§ 1. Christian Worship	v3-church-the-divine-order
+331	§ 2. Historical	v3-church-the-human-forms
+332	II. The Means of Grace	v3-church-the-supreme-means-the-word-and-prayer@295-299
+333	§ 1. Scriptural	v3-church-the-sacraments-as-the-economical-or-covenant-means-of-grace@299-305
+334	§ 2. Historical	v3-church-additions-to-the-sacraments@305-311=Additions to and Undervaluation of the Sacraments
+337	§ 1. In the New Testament	v3-church-the-doctrine-and-practice-of-baptism-in-scripture
+340	§ 2. Historical	v3-church-baptism-in-historical-theology
+344	§ 1. Scriptural	v3-church-scriptural-doctrine=The Eucharist: Scriptural Doctrine
+345	§ 2. Historical	v3-church-the-eucharist-in-historical-theology
+347	§ 1. The Ministry	v3-church-the-universal-priesthood
+348	§ 2. The Extraordinary or Transitional Ministry	v3-church-offices-extraordinary-and-transitional
+349	§ 3. The Permanent Ministry	v3-church-the-regular-ministry@341-350
+351	§ 4. Historical	v3-church-historical
+354	III. The Church as an Organisation for the World	v3-church-the-church-in-its-relation-to-the-world
+359	Preliminary	v3-eschatology-the-last-things
+360	Chapter I. The Intermediate State	v3-eschatology-death-and-the-kingdom-of-the-dead@371
+361	§ 1. Death	v3-eschatology-death-and-immortality
+362	§ 2. The Kingdom of the Dead	v3-eschatology-old-testament	v3-eschatology-new-testament
+364	§ 3. Its Intermediate Character	v3-eschatology-new-testament
+365	§ 4. Historical	v3-eschatology-historical@380-386
+367	§ 1. Scripture	v3-eschatology-the-second-coming-of-christ@387-395
+368	§ 2. Historical	v3-eschatology-historical-1@395-401
+371	II. The Resurrection	v3-eschatology-the-resurrection
+371	§ 1. Christ and the Resurrection	v3-eschatology-christ-and-the-resurrection
+373	§ 2. The Resurrection of Man	v3-eschatology-the-resurrection-of-the-body
+374	§ 3. Historical	v3-eschatology-historical-2
+376	§ 1. The Judge	v3-eschatology-the-judge
+378	§ 2. The Judged	v3-eschatology-the-judged
+378	§ 3. The Principles by which Judgment will be Conducted	v3-eschatology-principles-of-the-judgment@416-424
+380	§ 4. Historical: Controversy	v3-eschatology-erroneous-hypotheses
+381	Universalism and Annihilationism	v3-eschatology-universalism	v3-eschatology-annihilation
+384	Mitigating Hypotheses	v3-eschatology-intermediate-and-mitigating-hypotheses
+386	Chapter III. The Consummation or End of all Things	v3-eschatology-the-consummation@424-425
+386	§ 1. The Saving Purpose	v3-eschatology-mankind-saved-as-a-race@427-428	v3-eschatology-the-mediatorial-kingdom
+387	§ 2. The New Heaven and Earth	v3-eschatology-new-heavens-and-earth
+388	§ 3. The Perfecting of the Church	v3-eschatology-eternal-life
