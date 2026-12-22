@@ -1,0 +1,12 @@
+# Pope's edition has its own repository and site for now (cabematthews/wbpope).
+# When it moves here, remove `link` and describe its volumes.
+name = ["William Burt", "Pope"]
+born = 1822
+dates = "1822–1903"
+link = "https://cabematthews.com/wbpope/"
+
+[[works]]
+title = "A Compendium of Christian Theology"
+
+[[works]]
+title = "A Higher Catechism of Theology"

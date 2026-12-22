@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{AUTHOR}} · Methodist Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Roboto:wght@300;400;500;700&family=Noto+Serif+Hebrew&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><nav>
+ <span class="brand"><a class="home" href="../"><b>Methodist</b> Library</a><span class="beta" title="This library is a work in progress: texts and features are still being added and checked.">beta</span><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
+ <a class="nav" href="#home">{{SURNAME}}</a>
+ <a class="nav" href="#about">about</a>
+ <a class="nav" href="#search">search</a>
+ <form id="go" aria-label="Go to a cited page"><select id="goed" aria-label="Edition"></select><input id="gopg" inputmode="numeric" placeholder="page" aria-label="Page"><button>Go</button></form>
+</nav></header>
+<div id="fnpop" role="tooltip" hidden></div>
+<main id="main"><p class="loading">Loading the edition…</p></main>
+<footer>Methodist Library, edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>. Page numbers in boxes are those of the printed volumes, for citation.<br>© Copyright 2026 Cabe Matthews. Editorial work licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>; the original texts are public domain.<br><a href="https://www.cabematthews.com/">about</a> · <a href="https://www.cabematthews.com/cv/">curriculum vitae</a> · <a href="https://www.cabematthews.com/writing/">writing</a></footer>
+<script>
+{
+const M=/*MANIFEST*/null;
+const $=i=>document.getElementById(i), main=$('main');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chap={}, pageOf={}, order=[];
+for(const e of M.editions){for(const c of e.chapters){c.ed=e;chap[c.id]=c;order.push(c);for(const p of c.allpages)pageOf[e.id+'-p'+p]=c.id}}
+const cache={};let cur=null;
+const get=async id=>cache[id]??=await fetch('content/'+id+'.html').then(r=>{if(!r.ok)throw r.status;return r.text()});
+const live=e=>e.chapters.length>0;
+$('goed').innerHTML=M.editions.filter(live).map(e=>`<option value="${e.id}">${esc(e.cite)}</option>`).join('');
+
+function home(){
+  const [first,last]=M.author.name;
+  return `<div class="title"><div class="small"><a href="../">Methodist Library</a></div><h1><b>${esc(first)}</b> ${esc(last)}</h1><div class="by">${esc(M.author.dates)}. Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div>
+  <div class="works">${M.works.map(w=>`<div class="work vol"><h2>${esc(w.title)}</h2>${w.note?`<p class="muted">${esc(w.note)}</p>`:''}<ul>${w.volumes.map(id=>M.editions.find(e=>e.id==id)).map(e=>`<li>${live(e)?`<a href="#${e.id}">${esc(e.label)}</a>`:esc(e.label)}<span>${live(e)?`${e.chapters.length} chapter${e.chapters.length>1?'s':''}, pp. ${e.chapters[0].pages[0]}–${e.chapters.at(-1).pages[1]}`:'In preparation'}</span></li>`).join('')}</ul></div>`).join('')}</div>`;
+}
+function contents(e){
+  return `<div class="text"><h1>${esc(e.work)}</h1><p class="lede">${esc(e.title)}${M.scripture?' · <a href="#scripture">Index of Scripture references</a>':''}</p><div class="work vol"><ul>${e.chapters.map((c,i)=>(c.book&&c.book!==e.chapters[i-1]?.book?`</ul><h3 class="bk">${esc(c.book)}</h3><ul>`:'')+`<li><a href="#${c.id}">${c.chapter?esc(c.chapter)+'. ':''}${esc(c.title)}</a><span>pp. ${c.pages.join('–')}</span></li>`).join('')}</ul></div></div>`;
+}
+function wrapChapter(c,html){
+  const i=order.indexOf(c),pv=order[i-1],nx=order[i+1];
+  const same=x=>x&&x.ed===c.ed;
+  const toc=c.secs.filter(s=>s.l>2).map(s=>`<div class="l${s.l}"><a href="#${s.id}"${s.full?` title="${esc(s.full)}"`:''}>${esc(s.t)}</a></div>`).join('');
+  return `<div class="text"><p class="muted" style="text-align:center;margin:0">${esc(c.ed.work)} · <a href="#${c.ed.id}">${esc(c.ed.label)}</a> · pp. ${c.pages.join('–')}</p>
+  ${toc?`<details class="toc"><summary>Sections of this chapter</summary>${toc}</details>`:''}${html}
+  <nav class="chapnav"><span>${same(pv)?`← <a href="#${pv.id}">${esc(pv.title)}</a>`:''}</span><span>${same(nx)?`<a href="#${nx.id}">${esc(nx.title)}</a> →`:''}</span></nav></div>`;
+}
+async function show(id,body,target){
+  if(cur!==id){main.innerHTML=typeof body=='function'?await body():body;cur=id}
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
+  if(chap[id])$('goed').value=chap[id].ed.id;
+  document.documentElement.style.scrollPaddingTop=document.querySelector('header').offsetHeight+16+'px';  // the header is sticky
+  const t=target&&document.getElementById(target);
+  if(t){t.classList.add('hit');t.scrollIntoView({block:'start'})}else if(!target)scrollTo(0,0);
+}
+async function route(){
+  const h=decodeURIComponent(location.hash.slice(1))||'home';
+  document.querySelectorAll('header a.nav').forEach(a=>{const k=a.getAttribute('href').slice(1);const on=h==k||h.startsWith(k+'-');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  try{
+    if(h=='home')return show(h,home());
+    if(h=='search'){await show(h,searchView);if(lastQ)runSearch(lastQ);$('sq')?.focus();return}
+    if(h=='scripture'||h.startsWith('scripture-'))return show('scripture',async()=>await get('scripture'),h=='scripture'?null:h);
+    if(h=='about')return show(h,async()=>`<div class="text">${await get('about')}</div>`);
+    const ed=M.editions.find(e=>e.id==h);if(ed)return show(h,contents(ed));
+    if(pageOf[h]){const c=chap[pageOf[h]];return show(c.id,async()=>wrapChapter(c,await get(c.id)),h)}
+    if(M.editions.some(e=>h.startsWith(e.id+'-p')&&/^\d+$/.test(h.slice(e.id.length+2)))){return show('nf','<p class="lede">That page is not in the edition yet.</p>')}
+    const c=order.filter(x=>h==x.id||h.startsWith(x.id+'-')).sort((a,b)=>b.id.length-a.id.length)[0];  // the longest match
+    if(c)return show(c.id,async()=>wrapChapter(c,await get(c.id)),h==c.id?null:h);
+    const t=document.getElementById(h);if(t)return t.scrollIntoView();
+    show('nf','<p class="lede">Not found. <a href="#home">Return to the start.</a></p>');
+  }catch(err){main.innerHTML='<p class="lede">This part of the edition could not be loaded.</p>';cur=null}
+}
+const pop=$('fnpop');let hideT;
+function showNote(a){
+  const li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+  clearTimeout(hideT);const c=li.cloneNode(true);c.querySelectorAll('.footnote-back').forEach(x=>x.remove());
+  pop.innerHTML='';pop.append(...c.childNodes);pop.hidden=false;
+  const r=a.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  let x=Math.min(Math.max(12,r.left+scrollX-w/2),scrollX+innerWidth-w-12);
+  let y=r.bottom+scrollY+8;if(r.bottom+h+16>innerHeight&&r.top>h+80)y=r.top+scrollY-h-8;
+  pop.style.left=x+'px';pop.style.top=y+'px';
+}
+const hideSoon=()=>{hideT=setTimeout(()=>pop.hidden=true,250)};
+main.addEventListener('mouseover',ev=>{const a=ev.target.closest('a.footnote-ref');if(a)showNote(a)});
+main.addEventListener('mouseout',ev=>{if(ev.target.closest('a.footnote-ref'))hideSoon()});
+main.addEventListener('focusin',ev=>{const a=ev.target.closest('a.footnote-ref');if(a)showNote(a)});
+main.addEventListener('focusout',ev=>{if(ev.target.closest('a.footnote-ref'))hideSoon()});
+pop.addEventListener('mouseenter',()=>clearTimeout(hideT));pop.addEventListener('mouseleave',()=>{if(!pop.querySelector('.cite'))hideSoon()});
+main.addEventListener('click',ev=>{const a=ev.target.closest('a.footnote-ref');if(a&&matchMedia('(hover:none)').matches){ev.preventDefault();showNote(a)}});
+main.addEventListener('click',ev=>{
+  if(ev.defaultPrevented||ev.metaKey||ev.ctrlKey)return;
+  const a=ev.target.closest('a[href^="#"]');if(!a)return;
+  const id=decodeURIComponent(a.getAttribute('href').slice(1)),t=id&&document.getElementById(id);
+  if(!t||t.closest('#fnpop'))return;
+  ev.preventDefault();
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
+  if(t.matches('a.pb'))t.classList.add('hit');
+  t.scrollIntoView({block:'start'});
+  try{history.replaceState(null,'','#'+id)}catch(e){}
+});
+document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('#fnpop,a.footnote-ref,a.pb'))pop.hidden=true});
+addEventListener('hashchange',()=>pop.hidden=true);
+
+const BASE=/cabematthews\.com$|github\.io$/.test(location.hostname)?location.origin+location.pathname:M.url;
+const edOf=id=>M.editions.find(e=>id.startsWith(e.id+'-'));
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/æ/g,'ae').replace(/œ/g,'oe');
+let IDX=null,lastQ='';
+async function searchView(){
+  return `<div class="search"><h1>Search</h1><form id="sf"><input id="sq" type="search" placeholder="A word or phrase" aria-label="Search the edition" value="${esc(lastQ)}"><button>Search</button></form>
+  <p class="hint">Finds every passage that contains all the words. Put a phrase in "quotation marks" to find it exactly. Accents and capitals are ignored. Margin notes and footnotes are searched too.</p><div id="sr"></div></div>`;
+}
+async function runSearch(q){
+  lastQ=q;const out=$('sr');if(!out)return;
+  q=q.trim();if(!q){out.innerHTML='';return}
+  if(!IDX){out.innerHTML='<p class="hint">Loading the search index…</p>';IDX=(await fetch('content/search.json').then(r=>r.json())).map(r=>[...r,fold(r[3])])}
+  const phrases=[...q.matchAll(/"([^"]+)"|(\S+)/g)].map(m=>fold(m[1]||m[2]).replace(/^[^\w\u0370-\u03ff\u0590-\u05ff]+|[^\w\u0370-\u03ff\u0590-\u05ff]+$/g,'')).filter(Boolean);
+  if(!phrases.length){out.innerHTML='';return}
+  const hits=IDX.filter(r=>phrases.every(p=>r[5].includes(p)));
+  const rx=new RegExp('('+phrases.map(p=>p.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
+  const snip=r=>{const f=r[5],i=Math.max(0,f.indexOf(phrases[0])),a=Math.max(0,i-90),b=Math.min(r[3].length,i+phrases[0].length+150);
+    const t=(a?'… ':'')+r[3].slice(a,b)+(b<r[3].length?' …':'');
+    return esc(t).replace(new RegExp('('+phrases.map(p=>esc(p).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi'),'<mark>$1</mark>')};
+  out.innerHTML=`<p class="hint">${hits.length?hits.length+' passage'+(hits.length>1?'s':''):'No passages'} found${hits.length>200?'; showing the first 200':''}.</p><ul class="res">`+
+    hits.slice(0,200).map(r=>{const c=chap[r[0]],e=c.ed;return `<li><div class="where"><a href="#${r[2]}">${esc(e.cite)}, p. ${esc(r[1]||'?')}</a> · ${esc(c.title)}${r[4]=='n'?' · footnote':r[4]=='h'?' · heading':''}</div><div class="snip">${snip(r)}</div></li>`}).join('')+'</ul>';
+}
+main.addEventListener('submit',ev=>{if(ev.target.id=='sf'){ev.preventDefault();runSearch($('sq').value)}});
+function citeFor(pbId){
+  const e=edOf(pbId),n=pbId.slice(e.id.length+2),name=M.author.name.join(' '),sep=e.ref[0]=='('?' ':', ';
+  return {html:`${esc(name)}, <i>${esc(e.book)}</i>${sep}${esc(e.ref)}${esc(n)}.`,txt:`${name}, ${e.book}${sep}${e.ref}${n}.`,
+    link:BASE+'#'+pbId,label:`${e.cite}, p. ${n}`,scan:e.scan?`https://archive.org/details/${e.scan}/page/${n}/mode/1up`:'',lend:e.lend};
+}
+async function copy(text,btn){try{await navigator.clipboard.writeText(text);btn.classList.add('done');btn.textContent='Copied'}catch(e){btn.textContent='Select and copy the text above'}}
+function showCite(a,id){
+  const c=citeFor(id);clearTimeout(hideT);
+  pop.innerHTML=`<div class="cite"><div class="lab">Cite ${esc(c.label)}</div><p>${c.html}</p><p style="font-size:13px;word-break:break-all;color:var(--soft)">${esc(c.link)}</p><div class="btns"><button data-copy="t">Copy citation</button><button data-copy="l">Copy link</button></div>${c.scan?`<p style="margin:.7em 0 0;font:14px var(--ui)"><a href="${c.scan}" target="_blank" rel="noopener">See this page in the original scan ↗</a>${c.lend?' <span style="color:var(--soft)">(archive.org may ask you to borrow the book, free)</span>':''}</p>`:''}</div>`;
+  pop.hidden=false;pop.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy=='t'?c.txt:c.link,b)));
+  const r=a.getBoundingClientRect(),w=pop.offsetWidth;
+  pop.style.left=Math.min(Math.max(12,r.left+scrollX-w/2),scrollX+innerWidth-w-12)+'px';pop.style.top=(r.bottom+scrollY+8)+'px';
+}
+main.addEventListener('click',ev=>{const a=ev.target.closest('a.pb');if(!a)return;ev.preventDefault();
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));const id=a.id||a.getAttribute('href').slice(1);a.classList.add('hit');
+  try{history.replaceState(null,'','#'+id)}catch(e){}showCite(a,id)},true);
+addEventListener('hashchange',route);
+$('go').addEventListener('submit',ev=>{ev.preventDefault();const n=$('gopg').value.trim().replace(/\D/g,'');if(n)location.hash=$('goed').value+'-p'+n});
+if(!M.editions.some(live))$('go').remove();
+route();
+}
+</script>
+</body>
+</html>
