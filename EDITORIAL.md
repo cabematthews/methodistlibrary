@@ -11,12 +11,14 @@ These hold for every author in the library. They were worked out for the edition
 | Smallest run-in heads | `[Wonderful Works of God]{.minor-head}` |
 | Margin topic note | `[Spirituality.]{.side}` at the point where it stands |
 | Margin scripture reference | `[John iv. 24.]{.ref}` after the words it stands beside |
+| Scripture reference printed in the line | `([Rom. vi. 2,]{.iref})`: stays where it is and goes into the Scripture index; works in footnotes too |
 | Small capitals | `[God is Spirit]{.sc}` |
 | Italic | `*...*` as printed |
 | Greek / Hebrew | `[...]{lang=grc}` / `[...]{lang=he}` |
 | Original page break | `[]{.pb n="288"}` at the first word of the page |
 | Paragraph label, for links | `[]{#label}` at the start of the paragraph |
 | Footnote | `[^p288-1]` in the text, `[^p288-1]: ...` at the end of the file |
+| The author's own footnote | footnote with no prefix; shown with a black mark |
 | Editorial note | footnote beginning `Ed.:` |
 | Translation | footnote beginning `Tr.:` |
 

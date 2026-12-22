@@ -1,0 +1,17 @@
+#!/bin/sh
+# Copy the current state of the Pope repository into authors/wbpope.
+#
+#     tools/sync-pope PATH-TO-A-CLONE-OF-WBPOPE
+#
+# Everything in authors/wbpope is replaced except author.toml, which belongs to
+# this repository. authors/wbpope/.synced-from records the commit copied.
+set -eu
+src=$1
+dest=$(cd "$(dirname "$0")/.." && pwd)/authors/wbpope
+commit=$(git -C "$src" rev-parse HEAD)
+find "$dest" -mindepth 1 -maxdepth 1 ! -name author.toml -exec rm -rf {} +
+tmp=$(mktemp)
+git -C "$src" archive -o "$tmp" HEAD . ':!.github'
+tar -xf "$tmp" -C "$dest"
+rm "$tmp"
+echo "$commit" > "$dest/.synced-from"

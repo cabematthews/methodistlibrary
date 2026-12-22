@@ -82,7 +82,7 @@ def index_chapter(soup, cid, ed, records, refs):
                 state["page"] = page
             elif name == "a" and "footnote-ref" in cls:
                 fnpage[el["href"][1:]] = page
-            elif name == "span" and "ref" in cls and page:
+            elif name == "span" and ("ref" in cls or "iref" in cls) and page:
                 for r in parse_refs(el.get_text()):
                     refs.append((*r, ed["cite"], page, b["id"]))
             elif name is None and not el.find_parent(class_=skip):
@@ -94,6 +94,9 @@ def index_chapter(soup, cid, ed, records, refs):
                                           if not x.find_parent(class_=skip))).strip()
         if t and li.get("id"):
             records.append([cid, fnpage.get(li["id"], ""), li["id"], t, "n"])
+            if li["id"] in fnpage:
+                for ref in li.select(".ref, .iref"):
+                    refs.extend((*r, ed["cite"], fnpage[li["id"]], li["id"]) for r in parse_refs(ref.get_text()))
 
 
 def shorten_headings(soup, secs):
@@ -115,6 +118,15 @@ def shorten_headings(soup, secs):
         ht.decompose()
 
 
+def mark_own_notes(soup):
+    """Set the author's own footnotes apart from the editor's (Ed.: and Tr.:)."""
+    for li in soup.select(".footnotes li"):
+        if not re.match(r"\s*(Ed|Tr)\.:", li.get_text()):
+            li["class"] = "own"
+            for a in soup.select(f'a.footnote-ref[href="#{li["id"]}"]'):
+                a["class"] = a["class"] + ["own"]
+
+
 def build_chapter(f, ed, out, records, refs):
     md = f.read_text()
     meta = front(md)
@@ -131,6 +143,7 @@ def build_chapter(f, ed, out, records, refs):
     secs = [{"id": h["id"], "t": h.get_text(), "l": int(h.name[1])}
             for h in soup.find_all(["h2", "h3", "h4"]) if h.get("id")]
     shorten_headings(soup, secs)
+    mark_own_notes(soup)
     index_chapter(soup, cid, ed, records, refs)
     (out / f"{cid}.html").write_text(str(soup))
     return {"id": cid, "title": meta.get("title", slug(f)), "pages": [pages[0], pages[-1]],
@@ -154,6 +167,23 @@ def build_about(author, out):
     md += ["## License", "The original texts are in the public domain. The editorial work and the website are "
            "© 2026 Cabe Matthews, licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)."]
     (out / "about.html").write_text(pandoc("\n".join(md), "about-"))
+
+
+def run_builder(author):
+    """An author whose folder has its own site code: run it, and put a link to
+    the library at the top of its pages. Returns the titles of the books in it."""
+    subprocess.run([sys.executable, author["dir"] / author["builder"]], check=True)
+    out = OUT / author["id"]
+    shutil.copytree((author["dir"] / author["builder"]).parent / "_site", out)
+    page = (out / "index.html").read_text()
+    if page.count("<header><nav>") != 1:
+        fail(f'{author["id"]}: no place in the page for the link to the library')
+    (out / "index.html").write_text(page.replace(
+        "<header><nav>", '<header><nav>\n <a class="library" href="../" style="flex-basis:100%;font-size:14px">← Methodist Library</a>'))
+    found = re.search(r"^const M=(\{.*\});$", page, re.M)
+    if not found:
+        fail(f'{author["id"]}: no list of editions in the page')
+    return [e["book"] for e in json.loads(found[1])["editions"] if e.get("book") and e["chapters"]]
 
 
 def build_author(author):
@@ -284,7 +314,7 @@ def build_library(authors):
     """The front page: every author, in order of birth."""
     cards = []
     for a in authors:
-        href = html.escape(a.get("link") or a["id"] + "/")
+        href = html.escape(a["id"] + "/")
         works = "".join(f'<li><a href="{href}">{html.escape(w["title"])}</a>'
                         + (f'<span>{html.escape(w["note"])}</span>' if w.get("note") else "") + "</li>" for w in a["works"])
         cards.append(f'<div class="work"><h2><a href="{href}">{html.escape(" ".join(a["name"]))}</a></h2>'
@@ -298,10 +328,13 @@ def main():
     OUT.mkdir()
     shutil.copy(SITE / "style.css", OUT)
     authors = read_authors()
-    build_library(authors)
     for a in authors:
-        if "link" not in a:      # an author with a link has a site elsewhere
+        if "builder" in a:
+            listed = [w["title"] for w in a["works"]]
+            a["works"] += [{"title": t} for t in dict.fromkeys(run_builder(a)) if t not in listed]
+        else:
             print(a["id"] + ":", build_author(a), "chapters")
+    build_library(authors)
 
 
 if __name__ == "__main__":

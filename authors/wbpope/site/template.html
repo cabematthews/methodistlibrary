@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>William Burt Pope: a digital edition</title>
+<meta name="claude:search" content="A reading edition of William Burt Pope's Compendium of Christian Theology and Higher Catechism of Theology, set as a book page with the original page numbers, margin notes and footnotes. Readers open chapters, jump to a cited page, and compare the 1875 first edition with the second edition side by side with changed words highlighted. A scholarly digital text edition, like a critical edition reader.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Roboto:wght@300;400;500;700&family=Noto+Serif+Hebrew&display=swap">
+<style>
+:root{color-scheme:light;--bg:light-dark(#fff,#1c1c1d);--ink:light-dark(#000,#e8e8e8);--soft:light-dark(#828282,#9a9a9a);--acc:light-dark(#cc5500,#2698ba);--rule:light-dark(rgba(0,0,0,.1),#424246);--ins:light-dark(#e2f5ec,#215d42);--del:light-dark(#ffe0e0,#600);--ui:Roboto,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--bg);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--rule);font-family:var(--ui)}
+header nav{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding:10px 16px}
+header a{color:var(--ink);text-decoration:none;font:400 16px var(--ui)}
+header a:hover,header a[aria-current]{color:var(--acc)}
+header .brand{margin-right:auto;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+header a.home{font:300 21px var(--ui)}header a.home b{font-weight:700}
+header .beta{font:500 11px/1 var(--ui);letter-spacing:.03em;color:#fff;background:#cc5500;border-radius:4px;padding:4px 6px;align-self:center;cursor:help}
+header a.me{font-size:14px;color:var(--soft)}
+header form{display:flex;gap:6px;align-items:center}
+header select,header input,header button{font:15px var(--ui);height:36px;border-radius:4px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);padding:0 8px}
+header input{width:5.5em}
+header button{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:500;cursor:pointer}
+main{max-width:1240px;margin:auto;padding:24px 16px 80px}
+.text{max-width:36rem;margin:auto}
+h1,h2,h3,h4,h5,h6{font-weight:600;line-height:1.15;text-align:center}
+h1{font-size:44px;margin:.4em 0}h2{font-size:34px}h3{font-size:26px}h4{font-size:22px;font-style:italic;font-weight:400}h5,h6{font-size:19px;font-style:italic;font-weight:400}
+p{margin:0 0 .9em;text-align:justify;hyphens:auto}
+.thesis{font-size:1.1em;line-height:1.55;margin:1.2em 0;padding:0 1em}
+.sc{font-variant:small-caps;letter-spacing:.02em}
+[lang=he]{font-family:"Noto Serif Hebrew",serif;unicode-bidi:isolate;direction:rtl}
+.side{display:block;font-size:15px;font-style:italic;color:var(--acc);line-height:1.3;margin:.2em 0}
+.ref{font-size:15px;color:var(--soft)}
+.ref::before{content:" ["}.ref::after{content:"] "}
+.minor-head{font-style:italic}
+a.pb{font:500 12px/1 var(--ui);color:var(--acc);text-decoration:none;border:1px solid var(--acc);border-radius:3px;padding:1px 4px;margin:0 3px;vertical-align:2px}
+.gindex p{padding-left:1.5em;text-indent:-1.5em;margin:.2em 0;text-align:left}.gindex a.ixp{text-decoration:none;color:var(--acc)}.gindex a.ixp:hover{text-decoration:underline}.gindex .footnotes p{padding-left:0;text-indent:0}
+a.pb:target,a.pb.hit{background:var(--acc);color:var(--bg)}
+@media(min-width:760px) and (max-width:1099.98px){
+ .text{margin:0 0 0 10rem;max-width:38rem}
+ .side,.ref{float:left;clear:left;width:9rem;margin:.25em 0 .4em -10rem;text-align:right;font-size:14px;line-height:1.3}
+ .ref::before,.ref::after{content:none}
+ .thesis .side,.thesis .ref{margin-left:-11rem}
+ .text .cmp-link{float:left;clear:left;margin:.3em 0 .35em -10rem;transform:translateX(calc(9rem - 100%))}
+ .thesis .cmp-link{margin-left:-11rem}
+}
+@media(min-width:1100px){
+ .text .cmp-link{float:right;margin:.35em -7rem 0 0}
+ .text{max-width:38rem}
+ .side,.ref{float:left;clear:left;width:11rem;margin:.25em 0 .4em -12.5rem;text-align:right;line-height:1.3}
+ .ref{margin-top:0}
+ .ref::before,.ref::after{content:none}
+ .thesis .side,.thesis .ref{margin-left:-13.5rem}
+}
+.footnotes{font-size:16px;border-top:1px solid var(--rule);margin-top:3em}
+.footnotes hr{display:none}
+.footnotes p{text-align:left}
+.footnote-ref{font-size:12px;text-decoration:none}
+.lede{font-size:21px;text-align:center;max-width:40rem;margin:0 auto 1.5em;text-align:center}
+.muted{color:var(--soft)}
+.chapnav{display:flex;justify-content:space-between;gap:12px;font-size:17px;border-top:1px solid var(--rule);margin-top:2em;padding-top:1em}
+details.toc{font-size:17px;border:1px solid var(--rule);border-radius:6px;padding:8px 14px;margin:0 0 2em}
+details.toc summary{cursor:pointer;min-height:32px}
+details.toc a{text-decoration:none}
+.toc .l3{padding-left:1.2em}.toc .l4{padding-left:2.4em}
+/* home */
+.title{padding:40px 0 8px;text-align:left;font-family:var(--ui);border-bottom:1px solid var(--rule)}
+.title .small{font-size:16px;color:var(--soft)}
+.title h1{font:300 clamp(36px,6vw,48px)/1.1 var(--ui);text-align:left;margin:.2em 0}.title h1 b{font-weight:700}
+.title .by{font:300 18px/1.5 var(--ui);margin-bottom:1.5em}
+.title{display:flex;align-items:center;gap:28px}.title .tx{flex:1}
+.portrait{margin:0 0 12px;width:150px;flex:none;text-align:center}.portrait img{width:100%;height:auto;display:block}.portrait figcaption{font:300 12px/1.35 var(--ui);color:var(--soft);margin-top:4px}
+@media(max-width:560px){.title{flex-direction:column-reverse;align-items:stretch;gap:0}.portrait{width:130px;margin:0 auto 4px}}
+
+.works{font:300 17px/1.5 var(--ui);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:40px}
+.work h2{text-align:left;font:500 22px/1.2 var(--ui);margin:0 0 .3em;padding-bottom:.3em;border-bottom:1px solid var(--rule)}
+.work ul{list-style:none;padding:0;margin:0}
+.works p{text-align:left}.work li a{font-weight:400}
+.work li{padding:6px 0;border-bottom:1px solid var(--rule)}
+.work li span{color:var(--soft);font:300 14px var(--ui);display:block}
+.vol li a{font-size:18px}
+/* compare */
+.cmpbar{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:center;align-items:center;font:16px var(--ui);margin-bottom:1.5em;position:sticky;top:57px;background:var(--bg);padding:8px;z-index:2}
+.cmpbar input{width:20px;height:20px;vertical-align:-4px}
+ins{background:var(--ins);text-decoration:none}
+del{background:var(--del);text-decoration:line-through;text-decoration-color:var(--acc)}
+.cmphead{display:grid;grid-template-columns:1fr 1fr;gap:28px;font:500 15px var(--ui);color:var(--soft)}
+.row{border-top:1px solid var(--rule);padding:14px 0 6px}
+.rowhead{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font:14px/1.4 var(--ui);margin-bottom:10px}
+.rowhead .lab{font-weight:600;text-decoration:none}
+.rowhead .grow{color:var(--soft)}
+.bar{width:90px;height:8px;background:var(--ins);border-radius:4px;overflow:hidden;display:inline-block}
+.bar i{display:block;height:100%;background:var(--soft)}
+.rowhead .note{flex-basis:100%;color:var(--ink)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;font-size:17px}
+.pair p{text-align:left;hyphens:manual}
+.pair .side,.pair .ref{float:none;width:auto;margin:0;display:inline;text-align:left}
+.pair .side::before{content:"‹"}.pair .side::after{content:"› "}
+.pair .ref::before{content:"["}.pair .ref::after{content:"]"}
+.dh{display:block;text-align:center;font-weight:600;font-size:19px}
+.diff .side ins,.diff .side del,.diff .ref ins,.diff .ref del{font-style:inherit}
+.pair h1,.pair h2,.pair h3,.pair h4{font-size:19px;text-align:left;margin:.4em 0}
+.cmp .diff{display:none}.cmp.on .diff{display:block}.cmp.on .printed{display:none}
+.none{color:var(--soft);font-style:italic}
+@media(max-width:700px){html{scroll-padding-top:120px}.pair{grid-template-columns:1fr;gap:6px}.col.old{border-left:3px solid var(--del);padding-left:10px}.col.new{border-left:3px solid var(--ins);padding-left:10px}.cmphead{display:none}.cmpbar{top:110px}}
+footer{font:300 14px/1.6 var(--ui);color:var(--soft);text-align:center;padding:24px 16px;border-top:1px solid var(--rule)}
+footer a{color:var(--acc);text-decoration:none}
+#fnpop{position:absolute;z-index:9;max-width:min(26rem,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-top:3px solid var(--acc);border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 14px;font-size:16px;line-height:1.45}
+#fnpop p{text-align:left;margin:0 0 .4em}#fnpop p:last-child{margin:0}
+#fnpop[hidden]{display:none}
+.cmp-link{font:500 11px/1 var(--ui);color:var(--acc);border:1px solid var(--acc);border-radius:10px;padding:2px 7px;margin-right:6px;vertical-align:2px;text-decoration:none!important;white-space:nowrap}
+.rowhead .ctx{color:var(--soft)}
+.text p.hit,.text li.hit,.text h2.hit,.text h3.hit,.text h4.hit,.text h5.hit{background:light-dark(#fdf1e8,#26323a);border-radius:4px;box-shadow:0 0 0 6px light-dark(#fdf1e8,#26323a)}
+.search{max-width:46rem;margin:auto;font-family:var(--ui)}
+.search h1{font:300 36px/1.1 var(--ui);text-align:left}
+.search form{display:flex;gap:8px;margin:12px 0}
+.search input{flex:1;font:16px var(--ui);height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
+.search button{font:500 16px var(--ui);height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--acc);color:#fff;cursor:pointer}
+.search .hint{font:300 14px/1.5 var(--ui);color:var(--soft)}
+.res{list-style:none;padding:0;margin:0}
+.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.res .where{font:400 14px var(--ui);color:var(--soft)}
+.res .where a{font-weight:500}
+.res .snip{font:17px/1.5 "EB Garamond",Georgia,serif;margin-top:2px}
+mark{background:light-dark(#fde3cf,#24505d);color:inherit;padding:0 1px;border-radius:2px}
+.cite p{font-size:16px;margin:0 0 .5em;text-align:left}
+.cite .btns{display:flex;gap:8px;flex-wrap:wrap}
+.cite button{font:500 14px var(--ui);min-height:36px;padding:0 12px;border-radius:4px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);cursor:pointer}
+.cite button.done{background:var(--acc);color:#fff}
+.cite .lab{font:500 12px var(--ui);color:var(--soft);margin-bottom:4px}
+.ny{margin-top:10px;border-left:3px solid var(--acc);padding:6px 10px;font:14px/1.45 var(--ui);background:light-dark(#fdf6f0,#22282c);border-radius:0 4px 4px 0}
+.ny .nyh{font-weight:500;color:var(--acc)}
+.ny ul{margin:4px 0 0;padding-left:1.1em}.ny li{margin:2px 0}
+.cmp.nony .ny{display:none}
+.sidx ul{list-style:none;padding:0;margin:0 0 1em}
+.sidx li{padding:3px 0;font-size:17px;border-bottom:1px solid var(--rule)}
+.sidx .sref{display:inline-block;min-width:6.5em;font-weight:600}
+.sidx h3{text-align:left;font:500 22px var(--ui);margin:1.4em 0 .3em}
+.sidx .jump{font:14px/1.9 var(--ui);text-align:left}
+.half-title{text-align:center;margin:1.5em 0}.half-title p{text-align:center;hyphens:none}
+.question{font-weight:600;text-align:left;hyphens:manual;margin:1.5em 0 .35em;padding-left:1.7em;text-indent:-1.7em}
+.question+p{margin-top:0}
+.question .ref,.question .side{font-weight:400;text-indent:0}
+a.qn{color:var(--acc);display:inline-block;min-width:1.7em;text-indent:0}
+.question.hit,.question:has(.hit){background:light-dark(#fdf1e8,#26323a);border-radius:4px;box-shadow:0 0 0 6px light-dark(#fdf1e8,#26323a)}
+.text p.complink{font:300 14px/1.5 var(--ui);color:var(--soft);text-align:center;margin:-.6em auto 1.6em;max-width:32rem;hyphens:none}
+.vol h3.bk{font:500 17px/1.3 var(--ui);text-align:left;margin:1.6em 0 .2em}
+.loading{text-align:center;color:var(--soft)}
+</style>
+</head>
+<body>
+<header><nav>
+ <span class="brand"><a class="home" href="#home"><b>William Burt</b> Pope</a><span class="beta" title="This edition is a work in progress: texts and features are still being added and checked.">beta</span><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
+ <a class="nav" href="#v1">compendium</a>
+ <a class="nav" href="#e75">1875 edition</a>
+ <a class="nav" href="#hc">catechism</a>
+ <a class="nav" href="#compare">compare</a>
+ <a class="nav" href="#about">about</a>
+ <a class="nav" href="#search">search</a>
+ <form id="go" aria-label="Go to a cited page"><select id="goed" aria-label="Edition"></select><input id="gopg" inputmode="numeric" placeholder="page" aria-label="Page"><button>Go</button></form>
+</nav></header>
+<div id="fnpop" role="tooltip" hidden></div>
+<main id="main"><p class="loading">Loading the edition…</p></main>
+<footer>A digital edition of the writings of William Burt Pope (1822–1903), edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>. Page numbers in boxes are those of the printed volumes, for citation.<br>© Copyright 2026 Cabe Matthews. Editorial work licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>; Pope's text is public domain.<br><a href="https://www.cabematthews.com/">about</a> · <a href="https://www.cabematthews.com/cv/">curriculum vitae</a> · <a href="https://www.cabematthews.com/writing/">writing</a></footer>
+<script>
+{
+const M=/*MANIFEST*/null;
+const $=i=>document.getElementById(i), main=$('main');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chap={}, pageOf={}, order=[];
+for(const e of M.editions){for(const c of e.chapters){c.ed=e;chap[c.id]=c;order.push(c);for(const p of c.allpages)pageOf[e.id+'-p'+p]=c.id}}
+// a question of the Higher Catechism, such as hc-p72-q2: when two chapters share its page, find the right one
+const questionChapter=h=>{const pg=h.match(/^(hc-p\d+)-q\d+[a-z]?$/)?.[1],c=pg&&chap[pageOf[pg]];if(!c)return null;
+  const i=order.indexOf(c),pv=order[i-1];
+  return pg=='hc-p'+c.pages[0]&&!c.qfirst.includes(h)&&pv?.ed===c.ed&&pv.allpages.includes(c.pages[0])?pv:c};
+const cache={};let cur=null;
+const get=async id=>cache[id]??=await fetch('content/'+id+'.html').then(r=>{if(!r.ok)throw r.status;return r.text()});
+const live=e=>e.chapters.length>0;
+$('goed').innerHTML=M.editions.filter(live).map(e=>`<option value="${e.id}">${esc(e.cite)}</option>`).join('');
+
+function home(){
+  const vols=M.editions.filter(e=>e.id[0]=='v');
+  return `<div class="title"><div class="tx"><div class="small">A digital edition of the writings of</div><h1><b>William Burt</b> Pope</h1><div class="by">Theologian of the Wesleyan Methodist Church, 1822–1903. Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div><figure class="portrait"><img src="img/pope-1877.jpg" alt="Engraved portrait of William Burt Pope, 1877" width="720" height="800"><figcaption>Pope in 1877, from <a href="https://archive.org/details/sim_illustrated-london-news_1877-08-04_71_1986/page/n14/mode/1up"><i>The Illustrated London News</i></a></figcaption></figure></div>
+  <div class="works">
+   <div class="work vol"><h2>A Compendium of Christian Theology</h2><p class="muted">Second edition, revised and enlarged, 1877–79. The main text of this edition. <a href="#scripture">Index of Scripture references</a>.</p><ul>${vols.map(e=>`<li>${live(e)?`<a href="#${e.id}">${esc(e.label)}</a>`:esc(e.label)}<span>${live(e)?e.chapters.length+' chapters, pp. '+e.chapters[0].pages[0]+'–'+e.chapters.at(-1).pages[1]:'In preparation'}</span></li>`).join('')}</ul></div>
+   <div class="work"><h2>The First Edition, 1875</h2><p class="muted">One volume, kept to show how Pope's thought developed.</p><ul><li><a href="#e75">Read the first edition</a><span>The complete text, ${M.editions.find(e=>e.id=='e75').chapters.length} chapters, pp. 1–752</span></li><li><a href="#compare">Compare the editions side by side</a><span>1875 beside 1879, chapter by chapter, changed words highlighted</span></li></ul></div>
+   <div class="work"><h2>A Higher Catechism of Theology</h2><p class="muted">London, 1883. Theology in 1,749 questions and answers.</p><ul><li><a href="#hc">Read the Higher Catechism</a><span>The complete text, ${M.editions.find(e=>e.id=='hc').chapters.length-1} chapters and an introduction, pp. 1–389</span></li></ul></div>
+   <div class="work"><h2>Other Works</h2><p class="muted">To follow, from library scans.</p><ul><li>The Person of Christ (1875)<span>In preparation</span></li><li>The Prayers of St. Paul (1876)<span>In preparation</span></li><li>Sermons and articles<span>Later</span></li></ul></div>
+  </div>`;
+}
+function compareIndex(){
+  return `<div class="text"><h1>Compare the editions</h1><p class="lede">The first edition (1875, one volume) beside the second edition (1877–79), chapter by chapter. Each row pairs passages that carry the same paragraph label; changed words are highlighted.</p><div class="work vol"><ul>${M.compare.map(c=>`<li><a href="#${c.id}">${esc(c.title)}</a><span>1875 ${esc(c.old_pages)} · ${esc(c.new_pages)}</span></li>`).join('')}</ul></div></div>`;
+}
+function contents(e){
+  return `<div class="text"><h1>${esc(e.work)}</h1><p class="lede">${esc(e.title)} · <a href="#scripture">Index of Scripture references</a></p><div class="work vol"><ul>${e.chapters.map((c,i)=>(c.book&&c.book!==e.chapters[i-1]?.book?`</ul><h3 class="bk">${esc(c.book)}</h3><ul>`:'')+`<li><a href="#${c.id}">${c.chapter?esc(c.chapter)+'. ':''}${esc(c.title)}</a><span>pp. ${c.pages.join('–')}</span></li>`).join('')}</ul></div></div>`;
+}
+function wrapChapter(c,html){
+  const i=order.indexOf(c),pv=order[i-1],nx=order[i+1];
+  const same=x=>x&&x.ed===c.ed;
+  const toc=c.secs.filter(s=>s.l>2).map(s=>`<div class="l${s.l}"><a href="#${s.id}"${s.full?` title="${esc(s.full)}"`:''}>${esc(s.t)}</a></div>`).join('');
+  return `<div class="text"><p class="muted" style="text-align:center;margin:0">${esc(c.ed.work)} · <a href="#${c.ed.id}">${esc(c.ed.label)}</a> · pp. ${c.pages.join('–')}</p>
+  ${toc?`<details class="toc"><summary>Sections of this chapter</summary>${toc}</details>`:''}${html}
+  <nav class="chapnav"><span>${same(pv)?`← <a href="#${pv.id}">${esc(pv.title)}</a>`:''}</span><span>${same(nx)?`<a href="#${nx.id}">${esc(nx.title)}</a> →`:''}</span></nav></div>`;
+}
+async function show(id,body,target){
+  if(cur!==id){main.innerHTML=typeof body=='function'?await body():body;cur=id}
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
+  if(chap[id])document.getElementById('goed').value=chap[id].ed.id;
+  document.documentElement.style.scrollPaddingTop=document.querySelector('header').offsetHeight+16+'px';  // the header is sticky
+  const t=target&&document.getElementById(target);
+  if(t){t.classList.add('hit');t.scrollIntoView({block:'start'})}else if(!target)scrollTo(0,0);
+}
+async function route(){
+  const h=decodeURIComponent(location.hash.slice(1))||'home';
+  document.querySelectorAll('header a.nav').forEach(a=>{const k=a.getAttribute('href').slice(1);const on=h==k||h.startsWith(k+'-')||(k=='v1'&&/^v\d/.test(h));on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  try{
+    if(h=='home')return show(h,home());
+    if(h=='search'){await show(h,searchView);if(lastQ)runSearch(lastQ);$('sq')?.focus();return}
+    if(h=='scripture'||h.startsWith('scripture-'))return show('scripture',async()=>await get('scripture'),h=='scripture'?null:h);
+    if(h=='about')return show(h,async()=>`<div class="text"><h1>About this edition</h1>${await get('about')}</div>`);
+    const ed=M.editions.find(e=>e.id==h);if(ed)return show(h,contents(ed));
+    if(pageOf[h]){const c=chap[pageOf[h]];return show(c.id,async()=>wrapChapter(c,await get(c.id)),h)}
+    const qc=questionChapter(h);if(qc)return show(qc.id,async()=>wrapChapter(qc,await get(qc.id)),h);
+    if(/^(v\d|e75|hc)-p\d+$/.test(h)){return show('nf','<p class="lede">That page is not in the edition yet.</p>')}
+    if(h=='compare')return show(h,compareIndex());
+    const cm=M.compare.find(x=>h==x.id||h.startsWith(x.id+'-'));
+    if(cm)return show(cm.id,async()=>`<div>${await get(cm.id)}</div>`,h==cm.id?null:h);
+    const c=order.find(x=>h==x.id||h.startsWith(x.id+'-'));
+    if(c)return show(c.id,async()=>wrapChapter(c,await get(c.id)),h==c.id?null:h);
+    const t=document.getElementById(h);if(t)return t.scrollIntoView();
+    show('nf','<p class="lede">Not found. <a href="#home">Return to the start.</a></p>');
+  }catch(err){main.innerHTML='<p class="lede">This part of the edition could not be loaded.</p>';cur=null}
+}
+const pop=$('fnpop');let hideT;
+function showNote(a){
+  const li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+  clearTimeout(hideT);const c=li.cloneNode(true);c.querySelectorAll('.footnote-back').forEach(x=>x.remove());
+  pop.innerHTML='';pop.append(...c.childNodes);pop.hidden=false;
+  const r=a.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  let x=Math.min(Math.max(12,r.left+scrollX-w/2),scrollX+innerWidth-w-12);
+  let y=r.bottom+scrollY+8;if(r.bottom+h+16>innerHeight&&r.top>h+80)y=r.top+scrollY-h-8;
+  pop.style.left=x+'px';pop.style.top=y+'px';
+}
+const hideSoon=()=>{hideT=setTimeout(()=>pop.hidden=true,250)};
+main.addEventListener('mouseover',ev=>{const a=ev.target.closest('a.footnote-ref');if(a)showNote(a)});
+main.addEventListener('mouseout',ev=>{if(ev.target.closest('a.footnote-ref'))hideSoon()});
+main.addEventListener('focusin',ev=>{const a=ev.target.closest('a.footnote-ref');if(a)showNote(a)});
+main.addEventListener('focusout',ev=>{if(ev.target.closest('a.footnote-ref'))hideSoon()});
+pop.addEventListener('mouseenter',()=>clearTimeout(hideT));pop.addEventListener('mouseleave',()=>{if(!pop.querySelector('.cite'))hideSoon()});
+main.addEventListener('click',ev=>{const a=ev.target.closest('a.footnote-ref');if(a&&matchMedia('(hover:none)').matches){ev.preventDefault();showNote(a)}});
+main.addEventListener('click',ev=>{
+  if(ev.defaultPrevented||ev.metaKey||ev.ctrlKey)return;
+  const a=ev.target.closest('a[href^="#"]');if(!a)return;
+  const id=decodeURIComponent(a.getAttribute('href').slice(1)),t=id&&document.getElementById(id);
+  if(!t||t.closest('#fnpop'))return;
+  ev.preventDefault();
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
+  if(t.matches('a.pb'))t.classList.add('hit');
+  t.scrollIntoView({block:'start'});
+  try{history.replaceState(null,'','#'+id)}catch(e){}
+});
+document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('#fnpop,a.footnote-ref,a.pb,a.qn'))pop.hidden=true});
+addEventListener('hashchange',()=>pop.hidden=true);
+
+const ART='https://claude.ai/artifact/BJTA7TpDzK2zy8nqZyUfWT';
+const BASE=/cabematthews\.com$|github\.io$/.test(location.hostname)?location.origin+location.pathname:ART;
+const edOf=id=>M.editions.find(e=>id.startsWith(e.id+'-'));
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/æ/g,'ae').replace(/œ/g,'oe');
+let IDX=null,lastQ='';
+async function searchView(){
+  return `<div class="search"><h1>Search</h1><form id="sf"><input id="sq" type="search" placeholder="A word or phrase" aria-label="Search the edition" value="${esc(lastQ)}"><button>Search</button></form>
+  <p class="hint">Finds every passage that contains all the words. Put a phrase in "quotation marks" to find it exactly. Accents and capitals are ignored. Margin notes and footnotes are searched too.</p><div id="sr"></div></div>`;
+}
+async function runSearch(q){
+  lastQ=q;const out=$('sr');if(!out)return;
+  q=q.trim();if(!q){out.innerHTML='';return}
+  if(!IDX){out.innerHTML='<p class="hint">Loading the search index…</p>';IDX=(await fetch('content/search.json').then(r=>r.json())).map(r=>[...r,fold(r[3])])}
+  const phrases=[...q.matchAll(/"([^"]+)"|(\S+)/g)].map(m=>fold(m[1]||m[2]).replace(/^[^\w\u0370-\u03ff\u0590-\u05ff]+|[^\w\u0370-\u03ff\u0590-\u05ff]+$/g,'')).filter(Boolean);
+  if(!phrases.length){out.innerHTML='';return}
+  const hits=IDX.filter(r=>phrases.every(p=>r[5].includes(p)));
+  const rx=new RegExp('('+phrases.map(p=>p.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
+  const snip=r=>{const f=r[5],i=Math.max(0,f.indexOf(phrases[0])),a=Math.max(0,i-90),b=Math.min(r[3].length,i+phrases[0].length+150);
+    const t=(a?'… ':'')+r[3].slice(a,b)+(b<r[3].length?' …':'');
+    return esc(t).replace(new RegExp('('+phrases.map(p=>esc(p).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi'),'<mark>$1</mark>')};
+  out.innerHTML=`<p class="hint">${hits.length?hits.length+' passage'+(hits.length>1?'s':''):'No passages'} found${hits.length>200?'; showing the first 200':''}.</p><ul class="res">`+
+    hits.slice(0,200).map(r=>{const c=chap[r[0]],e=c.ed;return `<li><div class="where"><a href="#${r[2]}">${esc(e.cite)}, p. ${esc(r[1]||'?')}</a> · ${esc(c.title)}${r[4]=='n'?' · footnote':r[4]=='h'?' · heading':''}</div><div class="snip">${snip(r)}</div></li>`}).join('')+'</ul>';
+}
+main.addEventListener('submit',ev=>{if(ev.target.id=='sf'){ev.preventDefault();runSearch($('sq').value)}});
+function citeFor(pbId){
+  const e=edOf(pbId),[,n,q]=pbId.slice(e.id.length).match(/^-p(\w+?)(?:-q(\d+)[a-z]?)?$/);
+  const book=e.book||'A Compendium of Christian Theology',sep=e.book?' ':', ',at=n+(q?`, q. ${q}`:'');
+  const txt=`William Burt Pope, ${book}${sep}${e.ref}${at}.`;
+  return {html:`William Burt Pope, <i>${esc(book)}</i>${sep}${esc(e.ref)}${esc(at)}.`,txt,link:BASE+'#'+pbId,label:`${e.cite}, p. ${at}`,scan:`https://archive.org/details/${e.scan}/page/${n}/mode/1up`,lend:e.id=='e75'};
+}
+async function copy(text,btn){try{await navigator.clipboard.writeText(text);btn.classList.add('done');btn.textContent='Copied'}catch(e){btn.textContent='Select and copy the text above'}}
+function showCite(a,id){
+  const c=citeFor(id);clearTimeout(hideT);
+  pop.innerHTML=`<div class="cite"><div class="lab">Cite ${esc(c.label)}</div><p>${c.html}</p><p style="font-size:13px;word-break:break-all;color:var(--soft)">${esc(c.link)}</p><div class="btns"><button data-copy="t">Copy citation</button><button data-copy="l">Copy link</button></div><p style="margin:.7em 0 0;font:14px var(--ui)"><a href="${c.scan}" target="_blank" rel="noopener">See this page in the original scan ↗</a>${c.lend?' <span style="color:var(--soft)">(archive.org may ask you to borrow the book, free)</span>':''}</p></div>`;
+  pop.hidden=false;pop.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy=='t'?c.txt:c.link,b)));
+  const r=a.getBoundingClientRect(),w=pop.offsetWidth;
+  pop.style.left=Math.min(Math.max(12,r.left+scrollX-w/2),scrollX+innerWidth-w-12)+'px';pop.style.top=(r.bottom+scrollY+8)+'px';
+}
+main.addEventListener('click',ev=>{const a=ev.target.closest('a.pb,a.qn');if(!a)return;ev.preventDefault();
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));const id=a.id||a.getAttribute('href').slice(1);a.classList.add('hit');
+  try{history.replaceState(null,'','#'+id)}catch(e){}showCite(a,id)},true);
+addEventListener('hashchange',route);
+$('go').addEventListener('submit',ev=>{ev.preventDefault();const n=$('gopg').value.trim().replace(/\D/g,'');if(n)location.hash=$('goed').value+'-p'+n});
+main.addEventListener('change',ev=>{const c=main.querySelector('.cmp');if(!c)return;if(ev.target.id=='showdiff')c.classList.toggle('on',ev.target.checked);if(ev.target.id=='showny')c.classList.toggle('nony',!ev.target.checked)});
+const obs=new MutationObserver(()=>{const b=$('showdiff'),c=main.querySelector('.cmp');if(b&&c)c.classList.toggle('on',b.checked)});obs.observe(main,{childList:true});
+route();
+}
+</script>
+</body>
+</html>
