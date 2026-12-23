@@ -8,3 +8,4 @@
 6. The printed footnotes, Summers's and Tigert's, have no prefix. A supplied reference, translation or correction that belongs to one of them stands inside it in square brackets, beginning `Ed.:` or `Tr.:`.
 7. Greek, Hebrew and Latin have a `Tr.:` footnote only where the text does not translate or explain them itself.
 8. Every change to a word, spelling or stop of the printing has a footnote where it is made. The only things changed without one are matters of layout: running heads and sheet signatures are left out, words divided at the end of a line are joined, and broken or worn type is read as the letter that was meant.
+9. Tigert's glossary, at the end of the second volume, has its own page numbers in the printing, from 1 to 52. They are given here with a G before them. The letters that head its divisions are the present editor's; the printing has none.
