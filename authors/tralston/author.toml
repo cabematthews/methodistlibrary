@@ -14,3 +14,30 @@ title = "Part I. Doctrines of Christianity"
 ref = "ed. T. O. Summers (Nashville: Cokesbury Press, 1924), "
 scan = "elementsofdivini00rals_0"
 folder = "elements/part1"
+
+[[works.volumes]]
+id = "elem2"
+label = "Part II"
+cite = "Elements, Part II"
+title = "Part II. Evidences of Christianity"
+ref = "ed. T. O. Summers (Nashville: Cokesbury Press, 1924), "
+scan = "elementsofdivini00rals_0"
+folder = "elements/part2"
+
+[[works.volumes]]
+id = "elem3"
+label = "Part III"
+cite = "Elements, Part III"
+title = "Part III. Morals of Christianity"
+ref = "ed. T. O. Summers (Nashville: Cokesbury Press, 1924), "
+scan = "elementsofdivini00rals_0"
+folder = "elements/part3"
+
+[[works.volumes]]
+id = "elem4"
+label = "Part IV"
+cite = "Elements, Part IV"
+title = "Part IV. Institutions of Christianity"
+ref = "ed. T. O. Summers (Nashville: Cokesbury Press, 1924), "
+scan = "elementsofdivini00rals_0"
+folder = "elements/part4"
