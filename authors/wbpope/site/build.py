@@ -49,6 +49,11 @@ EDITIONS = [
      "title": "Manchester, 1869", "glob": "discourses/*.md",
      "book": "Discourses on the Kingdom and Reign of Christ", "ref": "(Manchester: Palmer & Howe, 1869), ",
      "scan": "791oAAAAcAAJ", "scan_site": "google"},   # a Google Books id; the book is not on archive.org
+    {"id": "sac", "work": "Sermons, Addresses, and Charges", "label": "London, 1878", "cite": "Sermons, Addresses, and Charges",
+     "title": "London, 1878", "glob": "sermons-addresses/*.md",
+     "book": "Sermons, Addresses, and Charges", "ref": "(London: Wesleyan Conference Office, 1878), ",
+     "scan": "https://fredfredfred.com/wp-content/uploads/2021/06/WBPope-1878-Sermons-Addresses-Charges.pdf",
+     "scan_site": "pdf", "scan_leaf": 7},   # a PDF on Fred Sanders's site: p. 1 is PDF page 8
 ]
 
 # Side-by-side comparisons, chapter by chapter: 1875 file beside 2nd-ed. file.
@@ -462,13 +467,13 @@ BOOKS = [  # (name, abbreviations Pope uses)
     ("1 Chronicles", "1 Chron"), ("2 Chronicles", "2 Chron"), ("Ezra", "Ezra"), ("Nehemiah", "Neh Nehem Nehemiah"),
     ("Esther", "Esth"), ("Job", "Job"), ("Psalms", "Ps Psalm Psalms Psa"), ("Proverbs", "Prov"),
     ("Ecclesiastes", "Eccles Eccl"), ("Song of Solomon", "Cant Song"), ("Isaiah", "Isa Is Isaiah"),
-    ("Jeremiah", "Jer"), ("Lamentations", "Lam"), ("Ezekiel", "Ezek Eze Ezekiel"), ("Daniel", "Dan"),
+    ("Jeremiah", "Jer"), ("Lamentations", "Lam Lamentations"), ("Ezekiel", "Ezek Eze Ezekiel"), ("Daniel", "Dan"),
     ("Hosea", "Hos"), ("Joel", "Joel"), ("Amos", "Amos"), ("Obadiah", "Obad"), ("Jonah", "Jonah"),
     ("Micah", "Mic Micah"), ("Nahum", "Nah"), ("Habakkuk", "Hab"), ("Zephaniah", "Zeph"), ("Haggai", "Hagg Hag"),
     ("Zechariah", "Zech"), ("Malachi", "Mal"),
     ("Matthew", "Matt Mat"), ("Mark", "Mark"), ("Luke", "Luke Lu"), ("John", "John Jn Jno"), ("Acts", "Acts"),
-    ("Romans", "Rom Ro"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal"),
-    ("Ephesians", "Eph Ephes Ephesians"), ("Philippians", "Phil"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
+    ("Romans", "Rom Ro Romans"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal Galatians"),
+    ("Ephesians", "Eph Ephes Ephesians"), ("Philippians", "Phil Philippians"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
     ("2 Thessalonians", "2 Thess"), ("1 Timothy", "1 Tim"), ("2 Timothy", "2 Tim"), ("Titus", "Tit Titus"),
     ("Philemon", "Philem"), ("Hebrews", "Heb Hebrews"), ("James", "Jas James"), ("1 Peter", "1 Pet 1 Peter"),
     ("2 Peter", "2 Pet 2 Peter"), ("1 John", "1 John 1 Jno"), ("2 John", "2 John"), ("3 John", "3 John"),
@@ -501,6 +506,7 @@ def parse_refs(text):
     """Scripture references in a margin note, as (book index, chapter, first verse, label 1:1)."""
     out, book = [], None
     text = re.sub(r"^(Compare|Comp\.|See|Cf\.)\s+", "", text.strip())
+    text = re.sub(r"\b(I{1,3})\. (?=[A-Z][a-z])", lambda m: f"{len(m.group(1))} ", text)  # "I. Tim. iv. 7"
     for m in CITE.finditer(text):
         if m.group("book"):
             book = ABBR.get(m.group("book"))

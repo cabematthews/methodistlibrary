@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>William Burt Pope: a digital edition</title>
-<meta name="claude:search" content="A reading edition of William Burt Pope's Compendium of Christian Theology, Higher Catechism of Theology, The Prayers of St. Paul, The Person of Christ, The Inward Witness and Other Discourses, and Discourses on the Kingdom and Reign of Christ, set as a book page with the original page numbers, margin notes and footnotes. Readers open chapters, jump to a cited page, and compare the 1875 first edition with the second edition side by side with changed words highlighted. A scholarly digital text edition, like a critical edition reader.">
+<meta name="claude:search" content="A reading edition of William Burt Pope's Compendium of Christian Theology, Higher Catechism of Theology, The Prayers of St. Paul, The Person of Christ, The Inward Witness and Other Discourses, Discourses on the Kingdom and Reign of Christ, and Sermons, Addresses, and Charges, set as a book page with the original page numbers, margin notes and footnotes. Readers open chapters, jump to a cited page, and compare the 1875 first edition with the second edition side by side with changed words highlighted. A scholarly digital text edition, like a critical edition reader.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Roboto:wght@300;400;500;700&family=Noto+Serif+Hebrew&display=swap">
 <style>
@@ -198,6 +198,7 @@ function home(){
    <div class="work"><h2>The Prayers of St. Paul</h2><p class="muted">London, 1876. An analysis and exposition of the devotional portion of the Apostle's writings.</p><ul><li><a href="#pr">Read The Prayers of St. Paul</a><span>The complete text: introductory chapters and fifteen prayers, pp. 3–282</span></li></ul></div>
    <div class="work"><h2>The Inward Witness and Other Discourses</h2><p class="muted">London, 1885. Seventeen sermons and charges.</p><ul><li><a href="#iw">Read The Inward Witness</a><span>The complete text, ${M.editions.find(e=>e.id=='iw').chapters.length-1} discourses and a preface, pp. 1–296</span></li></ul></div>
    <div class="work"><h2>Discourses on the Kingdom and Reign of Christ</h2><p class="muted">Manchester, 1869. Twenty-one sermons preached in the college chapel at Didsbury.</p><ul><li><a href="#dk">Read the Discourses</a><span>The complete text, ${M.editions.find(e=>e.id=='dk').chapters.length-1} discourses, pp. 1–395</span></li></ul></div>
+   <div class="work"><h2>Sermons, Addresses, and Charges</h2><p class="muted">London, 1878. From Pope’s year as President of the Wesleyan Methodist Conference.</p><ul><li><a href="#sac">Read the Sermons, Addresses, and Charges</a><span>The complete text, ${M.editions.find(e=>e.id=='sac').chapters.length-1} pieces, pp. 1–407</span></li></ul></div>
    <div class="work"><h2>Other Works</h2><p class="muted">To follow, from library scans.</p><ul><li>Sermons and articles<span>Later</span></li></ul></div>
   </div>`;
 }
@@ -234,7 +235,7 @@ async function route(){
     const ed=M.editions.find(e=>e.id==h);if(ed)return show(h,contents(ed));
     if(pageOf[h]){const c=chap[pageOf[h]];return show(c.id,async()=>wrapChapter(c,await get(c.id)),h)}
     const qc=questionChapter(h);if(qc)return show(qc.id,async()=>wrapChapter(qc,await get(qc.id)),h);
-    if(/^(v\d|e75|hc|poc|pr|iw|dk)-p\d+$/.test(h)){return show('nf','<p class="lede">That page is not in the edition yet.</p>')}
+    if(/^(v\d|e75|hc|poc|pr|iw|dk|sac)-p\d+$/.test(h)){return show('nf','<p class="lede">That page is not in the edition yet.</p>')}
     if(h=='compare')return show(h,compareIndex());
     const cm=M.compare.find(x=>h==x.id||h.startsWith(x.id+'-'));
     if(cm)return show(cm.id,async()=>`<div>${await get(cm.id)}</div>`,h==cm.id?null:h);
@@ -303,7 +304,7 @@ function citeFor(pbId){
   const e=edOf(pbId),[,n,q]=pbId.slice(e.id.length).match(/^-p(\w+?)(?:-q(\d+)[a-z]?)?$/);
   const book=e.book||'A Compendium of Christian Theology',sep=e.book?' ':', ',at=n+(q?`, q. ${q}`:'');
   const txt=`William Burt Pope, ${book}${sep}${e.ref}${at}.`;
-  return {html:`William Burt Pope, <i>${esc(book)}</i>${sep}${esc(e.ref)}${esc(at)}.`,txt,link:BASE+'#'+pbId,label:`${e.cite}, p. ${at}`,scan:e.scan_site=='google'?`https://books.google.com/books?id=${e.scan}&${/^\d/.test(n)?'pg=PA'+n:'printsec=titlepage'}`:`https://archive.org/details/${e.scan}/page/${e.scan_leaf==null?n:'n'+(e.scan_leaf+(+n||{iii:-5,v:-3}[n]))}/mode/1up`,lend:e.id=='e75'};
+  return {html:`William Burt Pope, <i>${esc(book)}</i>${sep}${esc(e.ref)}${esc(at)}.`,txt,link:BASE+'#'+pbId,label:`${e.cite}, p. ${at}`,scan:e.scan_site=='google'?`https://books.google.com/books?id=${e.scan}&${/^\d/.test(n)?'pg=PA'+n:'printsec=titlepage'}`:e.scan_site=='pdf'?`${e.scan}#page=${/^\d/.test(n)?e.scan_leaf+(+n):2}`:`https://archive.org/details/${e.scan}/page/${e.scan_leaf==null?n:'n'+(e.scan_leaf+(+n||{iii:-5,v:-3}[n]))}/mode/1up`,lend:e.id=='e75'};
 }
 async function copy(text,btn){try{await navigator.clipboard.writeText(text);btn.classList.add('done');btn.textContent='Copied'}catch(e){btn.textContent='Select and copy the text above'}}
 function showCite(a,id){

@@ -82,5 +82,17 @@ Only one printing (Manchester, 1869) and one scan of it are known to the editor,
 - Pope quotes Scripture freely, in italics and without references. This is not footnoted, except where the wording looks like a slip.
 - Letters that are worn or broken in this copy but not in doubt are restored without a note.
 
+## Sermons, Addresses, and Charges
+Only one printing (London, 1878) and one scan of it are known to the editor, so there is no second printing to collate. The text was read three times by machine, every page was then read against its page image, and the finished text was compared again with all three machine readings. The rules above apply. A few things are particular to this book:
+
+- The book has no margin notes. The text of each sermon stands at its head, with its reference marked `[...]{.epi}` so that it enters the index of Scripture references.
+- The bracketed line under a title, saying where the piece was delivered and who asked for it, is given as a footnote to the title, without `Ed.:`.
+- The address at the funeral of John Lomas (pp. 56-63) follows the third sermon, as in the book, and has no number of its own.
+- Pope's numbered divisions run on in the paragraph and are not made into headings.
+- On pp. 209-212 the running head changes to "The Love of the Trinity in the Atonement". Running heads are not reproduced.
+- The printer is not consistent with hyphens ("turningpoint", "neverceasing"). The words stand as printed, without a note.
+- Pope quotes Scripture freely, mostly without references. This is not footnoted, except where the wording looks like a slip.
+- Letters that are worn or broken in this copy but not in doubt are restored without a note.
+
 ## Work in progress
 While a chapter is being transcribed, its footnotes are collected in a `.notes` file beside it and moved to the end of the chapter when the chapter is finished.
