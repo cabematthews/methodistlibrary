@@ -33,6 +33,22 @@ EDITIONS = [
      "title": "London, 1883", "glob": "catechism/*.md",
      "book": "A Higher Catechism of Theology", "ref": "(London: T. Woolmer, 1883), ",
      "scan": "highercatechismo00pope_0"},
+    {"id": "pr", "work": "The Prayers of St. Paul", "label": "London, 1876", "cite": "Prayers of St. Paul",
+     "title": "London, 1876", "glob": "prayers/*.md",
+     "book": "The Prayers of St. Paul", "ref": "(London: Wesleyan Conference Office, 1876), ",
+     "scan": "prayersofstpaulb00pope"},
+    {"id": "poc", "work": "The Person of Christ", "label": "London, 1875", "cite": "Person of Christ",
+     "title": "Second edition (London, 1875)", "glob": "person-of-christ/*.md",
+     "book": "The Person of Christ", "ref": "2nd ed. (London: Wesleyan Conference Office, 1875), ",
+     "scan": "personofchristdo00pope"},
+    {"id": "iw", "work": "The Inward Witness and Other Discourses", "label": "London, 1885", "cite": "Inward Witness",
+     "title": "London, 1885", "glob": "inward-witness/*.md",
+     "book": "The Inward Witness and Other Discourses", "ref": "(London: T. Woolmer, 1885), ",
+     "scan": "inwardwitnessan00popegoog", "scan_leaf": 11},   # this scan has no page numbers: p. 1 is image n12
+    {"id": "dk", "work": "Discourses on the Kingdom and Reign of Christ", "label": "Manchester, 1869", "cite": "Kingdom and Reign",
+     "title": "Manchester, 1869", "glob": "discourses/*.md",
+     "book": "Discourses on the Kingdom and Reign of Christ", "ref": "(Manchester: Palmer & Howe, 1869), ",
+     "scan": "791oAAAAcAAJ", "scan_site": "google"},   # a Google Books id; the book is not on archive.org
 ]
 
 # Side-by-side comparisons, chapter by chapter: 1875 file beside 2nd-ed. file.
@@ -181,7 +197,7 @@ def index_chapter(soup, cid, ed, records):
                 state["page"] = page
             elif name == "a" and "footnote-ref" in cls:
                 fnpage[el["href"][1:]] = page
-            elif name == "span" and "ref" in cls and page:
+            elif name == "span" and ("ref" in cls or "epi" in cls) and page:
                 for r in parse_refs(el.get_text()):
                     SCRIPTURE.append((*r, ed["cite"], page, b["id"]))
             elif name is None and not el.find_parent(class_=skip):
@@ -243,7 +259,8 @@ def link_index(soup):
 
 # ---- the Higher Catechism -------------------------------------------------------
 
-COMPENDIUM_LINKS = ROOT / "catechism" / "compendium-links.tsv"
+COMPENDIUM_LINKS = {"hc": ROOT / "catechism" / "compendium-links.tsv",
+                    "poc": ROOT / "person-of-christ" / "compendium-links.tsv"}
 
 
 def mark_questions(soup, ed):
@@ -261,12 +278,12 @@ def mark_questions(soup, ed):
     return ids
 
 
-def compendium_links():
-    """The editor's table of links from Catechism sections to the Compendium:
+def compendium_links(path):
+    """The editor's table of links from the sections of another work to the Compendium:
     {(page, heading): [target, ...]}."""
     table = {}
-    if COMPENDIUM_LINKS.exists():
-        for line in COMPENDIUM_LINKS.read_text().splitlines():
+    if path.exists():
+        for line in path.read_text().splitlines():
             if line.strip() and not line.startswith("#"):
                 page, heading, *targets = line.split("\t")
                 table[page, heading] = targets
@@ -330,9 +347,48 @@ def add_compendium_links(soup, table, spans):
             node.insert_after(p)
 
 
+# ---- The Person of Christ -------------------------------------------------------
+
+POC_NOTES = {}   # number of an illustrative note: the page it begins on
+
+
+def link_person_of_christ(soup, cid):
+    """Link the page numbers of Pope's Analysis, his references to the Notes
+    ("[15.]" in the text), and the pages named in the headings of the Notes."""
+    def link(node, pattern, target):
+        parts, at = [], 0
+        for m in re.finditer(pattern, node):
+            page = target(m)
+            if page:
+                a = soup.new_tag("a", href=f"#poc-p{page}", attrs={"class": "ixp"})
+                a.string = m.group("t")
+                parts += [node[at:m.start("t")], a]
+                at = m.end("t")
+        if parts:
+            node.replace_with(*[x for x in parts + [node[at:]] if x])
+
+    texts = [t for t in soup.find_all(string=True) if not t.find_parent(["a", "section"])]
+    for t in texts:
+        if cid == "poc-front":
+            m = re.search(r" \. \. \. (?P<t>\d+)$", t)
+            if m:
+                note = re.match(r"([IVX]+)\.(?: and XIX\.)? ", t.strip())
+                if note and int(m["t"]) > 230:
+                    POC_NOTES[roman(note[1].lower())] = m["t"]
+                link(t, r" \. \. \. (?P<t>\d+)$", lambda m: m["t"])
+        elif cid == "poc-notes":
+            if t.find_parent("h3") and re.match(r"Note [IVX]+", t):
+                link(t, r"(?<=[\s.])(?P<t>\d+)(?=[.,])", lambda m: m["t"])
+        else:
+            # two references are numbered 19: the one on p. 79 is to the note on p. 261
+            page = t.find_previous("a", class_="pb")
+            link(t, r"\[(?P<t>\d+)\.\]", lambda m: POC_NOTES.get(
+                15 if (m["t"], page.text) == ("19", "79") else int(m["t"])))
+
+
 def build_editions(records):
     links = compare_links()
-    comp_links, spans = compendium_links(), {}
+    comp_links, spans = {k: compendium_links(p) for k, p in COMPENDIUM_LINKS.items()}, {}
     manifest = []
     for ed in EDITIONS:
         files = sorted(ROOT.glob(ed["glob"]))
@@ -373,9 +429,11 @@ def build_editions(records):
                         a.string = "compare"
                         sp.insert_after(a)
             index_chapter(soup, cid, ed, records)
-            if ed["id"] == "hc":
-                add_compendium_links(soup, comp_links, spans)
-            elif ed["id"] != "e75":
+            if ed["id"] == "poc":
+                link_person_of_christ(soup, cid)
+            if ed["id"] in comp_links:
+                add_compendium_links(soup, comp_links[ed["id"]], spans)
+            elif ed["id"].startswith("v"):
                 heading_pages(soup, ed, spans)
             if cid == "v3-index":
                 link_index(soup)
@@ -388,9 +446,10 @@ def build_editions(records):
                             # a page shared by two chapters: which questions on it belong to this one
                             | ({"qfirst": [q for q in questions if q.split("-")[1] == f"p{pages[0]}"]} if questions else {})
                             | {k: meta[k] for k in ("book", "chapter") if k in meta})
-        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "book") if k in ed} | {"chapters": chapters})
-    for page, heading in comp_links:
-        print("Compendium links: no such heading in the Catechism:", page, heading)
+        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "scan_leaf", "scan_site", "book") if k in ed} | {"chapters": chapters})
+    for work, table in comp_links.items():
+        for page, heading in table:
+            print("Compendium links: no such heading in", work, page, heading)
     return manifest
 
 
@@ -403,15 +462,15 @@ BOOKS = [  # (name, abbreviations Pope uses)
     ("1 Chronicles", "1 Chron"), ("2 Chronicles", "2 Chron"), ("Ezra", "Ezra"), ("Nehemiah", "Neh Nehem Nehemiah"),
     ("Esther", "Esth"), ("Job", "Job"), ("Psalms", "Ps Psalm Psalms Psa"), ("Proverbs", "Prov"),
     ("Ecclesiastes", "Eccles Eccl"), ("Song of Solomon", "Cant Song"), ("Isaiah", "Isa Is Isaiah"),
-    ("Jeremiah", "Jer"), ("Lamentations", "Lam"), ("Ezekiel", "Ezek Ezekiel"), ("Daniel", "Dan"),
+    ("Jeremiah", "Jer"), ("Lamentations", "Lam"), ("Ezekiel", "Ezek Eze Ezekiel"), ("Daniel", "Dan"),
     ("Hosea", "Hos"), ("Joel", "Joel"), ("Amos", "Amos"), ("Obadiah", "Obad"), ("Jonah", "Jonah"),
     ("Micah", "Mic Micah"), ("Nahum", "Nah"), ("Habakkuk", "Hab"), ("Zephaniah", "Zeph"), ("Haggai", "Hagg Hag"),
     ("Zechariah", "Zech"), ("Malachi", "Mal"),
     ("Matthew", "Matt Mat"), ("Mark", "Mark"), ("Luke", "Luke Lu"), ("John", "John Jn Jno"), ("Acts", "Acts"),
-    ("Romans", "Rom"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal"),
-    ("Ephesians", "Eph Ephes"), ("Philippians", "Phil"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
+    ("Romans", "Rom Ro"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal"),
+    ("Ephesians", "Eph Ephes Ephesians"), ("Philippians", "Phil"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
     ("2 Thessalonians", "2 Thess"), ("1 Timothy", "1 Tim"), ("2 Timothy", "2 Tim"), ("Titus", "Tit Titus"),
-    ("Philemon", "Philem"), ("Hebrews", "Heb"), ("James", "Jas James"), ("1 Peter", "1 Pet 1 Peter"),
+    ("Philemon", "Philem"), ("Hebrews", "Heb Hebrews"), ("James", "Jas James"), ("1 Peter", "1 Pet 1 Peter"),
     ("2 Peter", "2 Pet 2 Peter"), ("1 John", "1 John 1 Jno"), ("2 John", "2 John"), ("3 John", "3 John"),
     ("Jude", "Jude"), ("Revelation", "Rev"),
     ("Tobit", "Tob"), ("Wisdom of Solomon", "Wisd Wis"), ("Ecclesiasticus (Sirach)", "Ecclus"),
@@ -463,7 +522,7 @@ def build_scripture(refs, manifest):
         by[b][(ch, v, printed)].append((cite, page, anchor))
     books = sorted(by)
     out = ['<div class="text sidx"><h1>Index of Scripture references</h1>'
-           f'<p class="lede">Every Scripture reference in Pope\'s margins, in the order of the books of the Bible, '
+           f'<p class="lede">Every Scripture reference in Pope\'s margins, with the texts of his discourses and of the prayers he expounds, in the order of the books of the Bible, '
            f'with the pages where he cites it. Chapters and verses are given here in Arabic numerals; the text keeps Pope\'s own form. {len(refs)} references so far; the index grows as each volume is added.</p>',
            '<p class="jump">' + " · ".join(f'<a href="#scripture-{i}">{html.escape(BOOKS[i][0])}</a>' for i in books) + '</p>']
     for i in books:
