@@ -64,7 +64,7 @@ Such are the principal objections which have been made to Scripture Prophecy, as
 
 [^e212-1]: Ed.: [2 Pet. iii. 8]{.iref}.
 
-[^p214-9]: A weak attempt has been made by some infidel writers to fasten a charge of falsehood on Jeremiah, in the case of his confidential interview with King Zedekiah. A satisfactory refutation is given by Bishop [Watson]{.sc} in his Answer to Paine.
+[^p214-9]: A weak attempt has been made by some infidel writers to fasten a charge of falsehood on Jeremiah, in the case of his confidential interview with King Zedekiah. A satisfactory refutation is given by Bishop [Watson]{.sc} in his Answer to Paine, Letter vi.
 
 [^e214-1]: Ed.: [2 Pet. i. 21]{.iref}. “*Smooth things*,” just below, is Isai. xxx. 10.
 

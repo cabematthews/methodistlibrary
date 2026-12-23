@@ -5,3 +5,4 @@
 3. The 1829 printing gives no reference for many quotations of Scripture. Those that could be identified are supplied in `Ed.:` footnotes.
 4. Watson's own footnotes are numbered in his text; they have no prefix here. The lettered notes stand at the end of their chapter, as printed.
 5. A supplied reference or translation that belongs to one of Watson's own footnotes stands inside it in square brackets.
+6. Every change to a word, spelling or stop of the 1829 printing, and every editorial judgment, has a footnote where it is made. The only things changed without one are matters of layout: running heads and sheet signatures are left out, words divided at the end of a line are joined, the full stop after a heading is dropped, and the quotation marks that the printer repeated at the start of each line of a long quotation are not repeated.
