@@ -241,6 +241,7 @@ BOOKS = [  # (name, abbreviations the printed books use)
 ]
 ABBR = {}
 for i, (name, ab) in enumerate(BOOKS):
+    ABBR[name] = i
     toks = ab.split()
     j = 0
     while j < len(toks):
@@ -264,6 +265,7 @@ def parse_refs(text):
     """Scripture references in a margin note, as (book index, chapter, first verse, label 1:1)."""
     out, book = [], None
     text = re.sub(r"^(Compare|Comp\.|See|Cf\.)\s+", "", text.strip())
+    text = re.sub(r"\b(Obad|Philem|[23] John|Jude)\.? (?=\d)", r"\1 i. ", text)   # books of one chapter
     for m in CITE.finditer(text):
         if m.group("book"):
             book = ABBR.get(m.group("book"))
