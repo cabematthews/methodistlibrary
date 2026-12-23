@@ -102,3 +102,4 @@ mark{background:light-dark(#fde3cf,#24505d);color:inherit;padding:0 1px;border-r
 .half-title{text-align:center;margin:1.5em 0}.half-title p{text-align:center;hyphens:none}
 .vol h3.bk{font:500 17px/1.3 var(--ui);text-align:left;margin:1.6em 0 .2em}
 .loading{text-align:center;color:var(--soft)}
+.questions{margin:2.2em 0 1em;font-size:.94em}.questions h3{text-align:center}.questions p{margin:0 0 .4em;padding-left:1.9em;text-indent:-1.9em;text-align:left}
