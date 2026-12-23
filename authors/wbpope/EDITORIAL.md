@@ -94,5 +94,20 @@ Only one printing (London, 1878) and one scan of it are known to the editor, so 
 - Pope quotes Scripture freely, mostly without references. This is not footnoted, except where the wording looks like a slip.
 - Letters that are worn or broken in this copy but not in doubt are restored without a note.
 
+## Essays and Addresses; Short Sermons and Magazine Pieces
+Pieces that were printed apart, in pamphlets, in the *Wesleyan-Methodist Magazine* and in volumes by several hands, are gathered in `essays/` and `short-sermons/` in order of date. Only one printing of each is used. Each was read twice by machine, then every page was read against its page image, and the finished text was compared again with the machine readings. The rules above apply. A few things are particular to these pieces:
+
+- Page numbers repeat from piece to piece, so a page is linked and cited by piece ("The Dawn", p. 14; `#ss-dawn-p14`). The citation and the scan of each piece are in its front matter (`cite`, `scan`, `scan_leaf`).
+- What the title page or the magazine's heading adds to the title is given in a footnote to the title. Matter on the same pages that is not Pope's is left out, and the note says so.
+- *The Abiding Word* has no printed date; the note to its title gives the evidence.
+- *Methodist Doctrine* was printed in New York and keeps its American spelling.
+- The printer's house style of setting the first words of a piece in small capitals is not reproduced.
+- Pope's own footnotes have no `Ed.:`, as elsewhere.
+- Pope quotes Scripture freely, mostly without references. This is not footnoted, except where the wording looks like a slip.
+- Letters that are worn or broken in the copy used but not in doubt are restored without a note.
+
+## The Lordship of the Incarnate Redeemer
+The third edition of the Discourses (1880) has this new title and adds two chapters, XX and XXI. Only these two are given, in `discourses-1880/`, with the page numbers of 1880. The rest of that edition has not been found in a scan, so it is not known here how far Pope changed the discourses of 1869. The printer's "selfrenouncing" beside "self-denial" stands without a note.
+
 ## Work in progress
 While a chapter is being transcribed, its footnotes are collected in a `.notes` file beside it and moved to the end of the chapter when the chapter is finished.

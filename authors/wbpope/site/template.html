@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>William Burt Pope: a digital edition</title>
-<meta name="claude:search" content="A reading edition of William Burt Pope's Compendium of Christian Theology, Higher Catechism of Theology, The Prayers of St. Paul, The Person of Christ, The Inward Witness and Other Discourses, Discourses on the Kingdom and Reign of Christ, and Sermons, Addresses, and Charges, set as a book page with the original page numbers, margin notes and footnotes. Readers open chapters, jump to a cited page, and compare the 1875 first edition with the second edition side by side with changed words highlighted. A scholarly digital text edition, like a critical edition reader.">
+<meta name="claude:search" content="A reading edition of William Burt Pope's Compendium of Christian Theology, Higher Catechism of Theology, The Prayers of St. Paul, The Person of Christ, The Inward Witness and Other Discourses, Discourses on the Kingdom and Reign of Christ, Sermons, Addresses, and Charges, and his shorter essays, addresses and sermons, set as a book page with the original page numbers, margin notes and footnotes. Readers open chapters, jump to a cited page, and compare the 1875 first edition with the second edition side by side with changed words highlighted. A scholarly digital text edition, like a critical edition reader.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Roboto:wght@300;400;500;700&family=Noto+Serif+Hebrew&display=swap">
 <style>
@@ -166,7 +166,7 @@ a.qn{color:var(--acc);display:inline-block;min-width:1.7em;text-indent:0}
  <a class="nav" href="#compare">compare</a>
  <a class="nav" href="#about">about</a>
  <a class="nav" href="#search">search</a>
- <form id="go" aria-label="Go to a cited page"><select id="goed" aria-label="Edition"></select><input id="gopg" inputmode="numeric" placeholder="page" aria-label="Page"><button>Go</button></form>
+ <form id="go" aria-label="Go to a cited page"><select id="goed" style="max-width:15em" aria-label="Edition"></select><input id="gopg" inputmode="numeric" placeholder="page" aria-label="Page"><button>Go</button></form>
 </nav></header>
 <div id="fnpop" role="tooltip" hidden></div>
 <main id="main"><p class="loading">Loading the edition…</p></main>
@@ -177,7 +177,7 @@ const M=/*MANIFEST*/null;
 const $=i=>document.getElementById(i), main=$('main');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const chap={}, pageOf={}, order=[];
-for(const e of M.editions){for(const c of e.chapters){c.ed=e;chap[c.id]=c;order.push(c);for(const p of c.allpages)pageOf[e.id+'-p'+p]=c.id}}
+for(const e of M.editions){for(const c of e.chapters){c.ed=e;chap[c.id]=c;order.push(c);for(const p of c.allpages)pageOf[(e.pieces?c.id:e.id)+'-p'+p]=c.id}}
 // a question of the Higher Catechism, such as hc-p72-q2: when two chapters share its page, find the right one
 const questionChapter=h=>{const pg=h.match(/^(hc-p\d+)-q\d+[a-z]?$/)?.[1],c=pg&&chap[pageOf[pg]];if(!c)return null;
   const i=order.indexOf(c),pv=order[i-1];
@@ -185,7 +185,7 @@ const questionChapter=h=>{const pg=h.match(/^(hc-p\d+)-q\d+[a-z]?$/)?.[1],c=pg&&
 const cache={};let cur=null;
 const get=async id=>cache[id]??=await fetch('content/'+id+'.html').then(r=>{if(!r.ok)throw r.status;return r.text()});
 const live=e=>e.chapters.length>0;
-$('goed').innerHTML=M.editions.filter(live).map(e=>`<option value="${e.id}">${esc(e.cite)}</option>`).join('');
+$('goed').innerHTML=M.editions.filter(live).map(e=>e.pieces?`<optgroup label="${esc(e.cite)}">${e.chapters.map(c=>`<option value="${c.id}">${esc(c.title)}</option>`).join('')}</optgroup>`:`<option value="${e.id}">${esc(e.cite)}</option>`).join('');
 
 function home(){
   const vols=M.editions.filter(e=>e.id[0]=='v');
@@ -199,27 +199,30 @@ function home(){
    <div class="work"><h2>The Inward Witness and Other Discourses</h2><p class="muted">London, 1885. Seventeen sermons and charges.</p><ul><li><a href="#iw">Read The Inward Witness</a><span>The complete text, ${M.editions.find(e=>e.id=='iw').chapters.length-1} discourses and a preface, pp. 1–296</span></li></ul></div>
    <div class="work"><h2>Discourses on the Kingdom and Reign of Christ</h2><p class="muted">Manchester, 1869. Twenty-one sermons preached in the college chapel at Didsbury.</p><ul><li><a href="#dk">Read the Discourses</a><span>The complete text, ${M.editions.find(e=>e.id=='dk').chapters.length-1} discourses, pp. 1–395</span></li></ul></div>
    <div class="work"><h2>Sermons, Addresses, and Charges</h2><p class="muted">London, 1878. From Pope’s year as President of the Wesleyan Methodist Conference.</p><ul><li><a href="#sac">Read the Sermons, Addresses, and Charges</a><span>The complete text, ${M.editions.find(e=>e.id=='sac').chapters.length-1} pieces, pp. 1–407</span></li></ul></div>
-   <div class="work"><h2>Other Works</h2><p class="muted">To follow, from library scans.</p><ul><li>Sermons and articles<span>Later</span></li></ul></div>
+   <div class="work"><h2>The Lordship of the Incarnate Redeemer</h2><p class="muted">London, 1880. The third edition of the Discourses, with two chapters added.</p><ul><li><a href="#lir">Read the two added chapters</a><span>Chapters XX and XXI, pp. 343–375</span></li></ul></div>
+   <div class="work"><h2>Essays and Addresses</h2><p class="muted">Five pieces printed apart, 1867–1882.</p><ul><li><a href="#ess">Read the Essays and Addresses</a><span>The complete texts</span></li></ul></div>
+   <div class="work"><h2>Short Sermons and Magazine Pieces</h2><p class="muted">Seven pieces printed apart, 1852–1869.</p><ul><li><a href="#ss">Read the Short Sermons</a><span>The complete texts</span></li></ul></div>
+   <div class="work"><h2>Other Works</h2><p class="muted">To follow, from library scans.</p><ul><li>Articles<span>Later</span></li></ul></div>
   </div>`;
 }
 function compareIndex(){
   return `<div class="text"><h1>Compare the editions</h1><p class="lede">The first edition (1875, one volume) beside the second edition (1877–79), chapter by chapter. Each row pairs passages that carry the same paragraph label; changed words are highlighted.</p><div class="work vol"><ul>${M.compare.map(c=>`<li><a href="#${c.id}">${esc(c.title)}</a><span>1875 ${esc(c.old_pages)} · ${esc(c.new_pages)}</span></li>`).join('')}</ul></div></div>`;
 }
 function contents(e){
-  return `<div class="text"><h1>${esc(e.work)}</h1><p class="lede">${esc(e.title)} · <a href="#scripture">Index of Scripture references</a></p><div class="work vol"><ul>${e.chapters.map((c,i)=>(c.book&&c.book!==e.chapters[i-1]?.book?`</ul><h3 class="bk">${esc(c.book)}</h3><ul>`:'')+`<li><a href="#${c.id}">${c.chapter?esc(c.chapter)+'. ':''}${esc(c.title)}</a><span>pp. ${c.pages.join('–')}</span></li>`).join('')}</ul></div></div>`;
+  return `<div class="text"><h1>${esc(e.work)}</h1><p class="lede">${esc(e.title)} · <a href="#scripture">Index of Scripture references</a></p><div class="work vol"><ul>${e.chapters.map((c,i)=>(c.book&&c.book!==e.chapters[i-1]?.book?`</ul><h3 class="bk">${esc(c.book)}</h3><ul>`:'')+`<li><a href="#${c.id}">${c.chapter?esc(c.chapter)+'. ':''}${esc(c.title)}</a><span>${e.pieces?`${c.cite.match(/1[89]\d\d/)?.[0]||'undated'}, `:''}${c.pages[0]==c.pages[1]?'p. '+c.pages[0]:'pp. '+c.pages.join('–')}</span></li>`).join('')}</ul></div></div>`;
 }
 function wrapChapter(c,html){
   const i=order.indexOf(c),pv=order[i-1],nx=order[i+1];
   const same=x=>x&&x.ed===c.ed;
   const toc=c.secs.filter(s=>s.l>2).map(s=>`<div class="l${s.l}"><a href="#${s.id}"${s.full?` title="${esc(s.full)}"`:''}>${esc(s.t)}</a></div>`).join('');
-  return `<div class="text"><p class="muted" style="text-align:center;margin:0">${esc(c.ed.work)} · <a href="#${c.ed.id}">${esc(c.ed.label)}</a> · pp. ${c.pages.join('–')}</p>
+  return `<div class="text"><p class="muted" style="text-align:center;margin:0">${esc(c.ed.work)} · <a href="#${c.ed.id}">${esc(c.ed.label)}</a> · ${c.pages[0]==c.pages[1]?'p. '+c.pages[0]:'pp. '+c.pages.join('–')}</p>
   ${toc?`<details class="toc"><summary>Sections of this chapter</summary>${toc}</details>`:''}${html}
   <nav class="chapnav"><span>${same(pv)?`← <a href="#${pv.id}">${esc(pv.title)}</a>`:''}</span><span>${same(nx)?`<a href="#${nx.id}">${esc(nx.title)}</a> →`:''}</span></nav></div>`;
 }
 async function show(id,body,target){
   if(cur!==id){main.innerHTML=typeof body=='function'?await body():body;cur=id}
   document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
-  if(chap[id])document.getElementById('goed').value=chap[id].ed.id;
+  if(chap[id])document.getElementById('goed').value=chap[id].ed.pieces?id:chap[id].ed.id;
   document.documentElement.style.scrollPaddingTop=document.querySelector('header').offsetHeight+16+'px';  // the header is sticky
   const t=target&&document.getElementById(target);
   if(t){t.classList.add('hit');t.scrollIntoView({block:'start'})}else if(!target)scrollTo(0,0);
@@ -235,7 +238,7 @@ async function route(){
     const ed=M.editions.find(e=>e.id==h);if(ed)return show(h,contents(ed));
     if(pageOf[h]){const c=chap[pageOf[h]];return show(c.id,async()=>wrapChapter(c,await get(c.id)),h)}
     const qc=questionChapter(h);if(qc)return show(qc.id,async()=>wrapChapter(qc,await get(qc.id)),h);
-    if(/^(v\d|e75|hc|poc|pr|iw|dk|sac)-p\d+$/.test(h)){return show('nf','<p class="lede">That page is not in the edition yet.</p>')}
+    if(/^(v\d|e75|hc|poc|pr|iw|dk|sac|lir)-p\d+$/.test(h)){return show('nf','<p class="lede">That page is not in the edition yet.</p>')}
     if(h=='compare')return show(h,compareIndex());
     const cm=M.compare.find(x=>h==x.id||h.startsWith(x.id+'-'));
     if(cm)return show(cm.id,async()=>`<div>${await get(cm.id)}</div>`,h==cm.id?null:h);
@@ -300,7 +303,14 @@ async function runSearch(q){
     hits.slice(0,200).map(r=>{const c=chap[r[0]],e=c.ed;return `<li><div class="where"><a href="#${r[2]}">${esc(e.cite)}, p. ${esc(r[1]||'?')}</a> · ${esc(c.title)}${r[4]=='n'?' · footnote':r[4]=='h'?' · heading':''}</div><div class="snip">${snip(r)}</div></li>`}).join('')+'</ul>';
 }
 main.addEventListener('submit',ev=>{if(ev.target.id=='sf'){ev.preventDefault();runSearch($('sq').value)}});
+// a page of a PDF: scan_leaf is what to add to the page number, or "spread" for two pages to a PDF page;
+// scan_repeat is a page that the PDF holds twice
+const pdfPage=(c,n)=>`${c.scan}#page=${c.scan_leaf=='spread'?Math.floor(n/2)+1:+n+(+c.scan_leaf)+(+n>=+(c.scan_repeat||1e9))}`;
 function citeFor(pbId){
+  const pc=chap[pageOf[pbId]];
+  if(pc?.scan){const e=pc.ed,n=pbId.match(/-p(\w+)$/)[1];
+    const [txt,ital]=e.pieces?[pc.cite.replaceAll('*',''),esc(pc.cite).replace(/\*(.+?)\*/g,'<i>$1</i>')]:[`${e.book}, ${e.ref}`,`<i>${esc(e.book)}</i>, ${esc(e.ref)}`];
+    return {html:`William Burt Pope, ${ital}${esc(n)}.`,txt:`William Burt Pope, ${txt}${n}.`,link:BASE+'#'+pbId,label:`${e.pieces?pc.title:e.cite}, p. ${n}`,scan:pdfPage(pc,n)};}
   const e=edOf(pbId),[,n,q]=pbId.slice(e.id.length).match(/^-p(\w+?)(?:-q(\d+)[a-z]?)?$/);
   const book=e.book||'A Compendium of Christian Theology',sep=e.book?' ':', ',at=n+(q?`, q. ${q}`:'');
   const txt=`William Burt Pope, ${book}${sep}${e.ref}${at}.`;
