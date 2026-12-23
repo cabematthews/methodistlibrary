@@ -121,7 +121,7 @@ def shorten_headings(soup, secs):
 def mark_own_notes(soup):
     """Set the author's own footnotes apart from the editor's (Ed.: and Tr.:)."""
     for li in soup.select(".footnotes li"):
-        if not re.match(r"\s*(Ed|Tr)\.:", li.get_text()):
+        if not re.match(r"\s*(Ed|Tr|NY)\.?:", li.get_text()):
             li["class"] = "own"
             for a in soup.select(f'a.footnote-ref[href="#{li["id"]}"]'):
                 a["class"] = a["class"] + ["own"]
