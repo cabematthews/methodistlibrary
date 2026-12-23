@@ -58,10 +58,10 @@ And yet surely, if any man could, *Paul* himself might have attained thereto by 
 
 []{#s12-0-19}[]{.pb n="251"}19. \* Neither does the joy of a Christian arise, thirdly, from any *dulness* or *callousness of conscience.* A kind of joy, it is true, may arise from this, in those whose *foolish hearts are darkened;*[^p251-1] whose heart is callous, unfeeling, dull of sense; and consequently, without spiritual understanding. Because of their senseless, unfeeling hearts, they may rejoice even in committing sin: And this they may probably call *liberty!* which is indeed mere drunkenness of soul: a fatal numbness of spirit, the stupid insensibility of a seared conscience.[^p251-2] On the contrary, a Christian has the most exquisite sensibility; such as he could not have conceived before. He never had such a tenderness of conscience as he has had, since the love of God has reigned in his heart. And this also is his glory and joy; that God hath heard his daily prayer.
 
-"O that my tender soul might fly\\
-The first, abhorr'd approach of ill:\\
-Quick, as the apple of an eye\\
-The slightest touch of sin to feel."[^p251-3]
+| "O that my tender soul might fly
+| The first, abhorr'd approach of ill:
+| Quick, as the apple of an eye
+| The slightest touch of sin to feel."[^p251-3]
 
 []{#s12-0-20}20. To conclude. Christian joy, is joy in obedience: joy in loving God and keeping his commandments. And yet not in keeping them, as if we were thereby to fulfil the terms of the *covenant of works;* as if by any works or righteousness of ours, we were to *procure* pardon and acceptance with God. Not so: we are already []{.pb n="252"}pardoned and accepted, through the mercy of God in Christ Jesus—Not as if we were by our own obedience to *procure* life, life from the death of sin. This also we have already through the grace of God. *Us hath he quickened, who were dead in sin.*[^p252-1] And now we are *alive to God, through Jesus Christ our Lord.*[^p252-2] But we rejoice in walking, according to the *covenant* of *grace,* in holy love and happy obedience. We rejoice in knowing, That *being justified, through his grace,*[^p252-3] we have *not received that grace of God in vain;*[^p252-4] That God having freely (not for the sake of our willing or running,[^p252-5] but through the blood of the Lamb) reconciled us to himself, we run in the strength which he hath given us, the way of his commandments.[^p252-6] He hath *girded us with strength unto the war,*[^p252-7] and we gladly *fight the good fight of faith.* We rejoice, through him who liveth in our hearts by faith, to *lay hold of eternal life.*[^p252-8] This is our rejoicing: that as our *father worketh hitherto,*[^p252-9] so (not by our own might or wisdom, but through the power of his Spirit[^p252-10] freely given in Christ Jesus) we also work the works of God. And may he work in us, whatsoever is well-pleasing in his sight![^p252-11] To whom be the praise for ever and ever!
 

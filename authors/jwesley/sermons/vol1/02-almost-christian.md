@@ -34,8 +34,8 @@ II.) 4. A second thing implied in the being *almost a Christian,* is the having 
 
 []{.pb n="37"}III.) 9. By sincerity I mean, a real, inward principle of religion, from whence these outward actions flow. And indeed, if we have not this, we have not Heathen honesty; no, not so much of it as will answer the demand of a *Heathen, Epicurean poet.* Even this poor wretch, in his sober intervals, is able to testify
 
-*Oderunt peccare boni, virtutis amore;*[^p37-1]\\
-*Oderunt peccare mali, formidine pœnæ.*[^p37-2]
+| *Oderunt peccare boni, virtutis amore;*[^p37-1]
+| *Oderunt peccare mali, formidine pœnæ.*[^p37-2]
 
 So that if a man only abstains from doing evil, in order to avoid punishment,
 

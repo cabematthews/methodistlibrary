@@ -64,10 +64,10 @@ And, first, To believers in Christ, walking thus, *there is no condemnation* on 
 
 []{#s8-3-4}4. Thirdly, Is there no condemnation to them which *walk after the Spirit,* by reason of *inward sin* still remaining, so long as they do not give way thereto; nor by reason of *sin cleaving* to all they do? Then fret not thyself because of ungodliness,[^p168-8] tho' it still remain in thy heart. Repine not, because thou still comest short of the glorious image of God: nor yet, because pride, self-will, or unbelief, cleave to all thy words and works. And be not afraid to know all the evil of thy heart, to know thyself as also thou art known.[^p168-9] Yea, desire of God, that thou mayst not think of thyself more highly than thou oughtest to think.[^p168-10] Let thy continual prayer be,
 
-[]{.pb n="169"}"Shew me, as my soul can bear,\\
-The depth of inbred sin:\\
-All the unbelief declare,\\
-The pride that lurks within!"[^p169-1]
+| []{.pb n="169"}"Shew me, as my soul can bear,
+| The depth of inbred sin:
+| All the unbelief declare,
+| The pride that lurks within!"[^p169-1]
 
 But when he heareth thy prayer, and unveils thy heart, when he shews thee throughly what spirit thou art of:[^p169-2] then beware that thy faith fail thee not,[^p169-3] that thou suffer not thy shield to be torn from thee. Be abased. Be humbled in the dust. See thyself nothing, less than nothing and vanity.[^p169-4] But still, *let not* thy *heart be troubled, neither let it be afraid.*[^p169-5] Still hold fast, "*I,* even I, *have an advocate with the Father, Jesus Christ the righteous.*[^p169-6] And as the heavens are higher than the earth,[^p169-7] so is his love higher than even my sins."—Therefore God is merciful to thee a sinner![^p169-8] Such a sinner as thou art! God is love;[^p169-9] and Christ hath died. Therefore the Father himself loveth thee.[^p169-10] Thou art his child. Therefore he will with-hold from thee no manner of thing that is good.[^p169-11] Is it good, that the whole body of sin,[^p169-12] which is now crucified in thee, should be destroyed? It shall be done. Thou shalt be *cleansed from all filthiness both of flesh and spirit.*[^p169-13] Is it good that nothing should remain in thy heart, but the pure love of God alone? Be of good chear! *Thou shalt love the Lord thy God, with all thy heart and mind and soul and strength. Faithful is he that hath promised, who also will do it.*[^p169-14] It is thy part, patiently []{.pb n="170"}to continue in the work of faith, and in the labour of love:[^p170-1] and in chearful peace, in humble confidence, with calm and resigned, and yet earnest expectation, to wait till *the zeal of the Lord of Hosts shall perform this.*[^p170-2]
 

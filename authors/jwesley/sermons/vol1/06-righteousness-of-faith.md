@@ -78,8 +78,8 @@ The folly of those who still trust,[^p125-5] in the *righteousness which is of t
 
 []{#s6-3-3}3. Do not say, "But I am not *contrite enough:* I am not *sensible enough* of my sins." I know it. I would to God, thou wert more *sensible* of them, more *contrite* a thousand fold than thou art. But do not stay for this. It may be God will make thee so, not before thou believest, but by believing. It may be, thou wilt not weep much, till thou lovest much, because thou hast had much forgiven.[^p132-8] In the mean time, look unto Jesus. Behold how he loveth thee![^p132-9] What []{.pb n="133"}could he have done more for thee which he hath not done?
 
-"O Lamb of God, was ever pain,\\
-Was ever love like thine!"[^p133-1]
+| "O Lamb of God, was ever pain,
+| Was ever love like thine!"[^p133-1]
 
 Look steddily upon him, till he looks on thee, and breaks thy hard heart. Then shall thy *head* be[^p133-2] *waters, and* thy *eyes fountains of tears.*[^p133-3]
 

@@ -36,17 +36,17 @@ These words naturally lead us to consider, first, The nature of true religion, h
 
 []{#s7-1-12}12. This holiness and happiness joined in one, are sometimes stiled in the inspired writings, *the kingdom of God,* (as by our Lord in the text) and sometimes, *the kingdom of heaven.* It is termed *the kingdom of God,* because it is the immediate fruit of God's reigning in the soul. So soon as ever he takes unto himself his mighty power,[^p142-5] and sets up his throne in our hearts, they are instantly filled with this *righteousness and peace and joy in the Holy Ghost.*[^p142-6] It is called *the kingdom of heaven,* because it is (in a degree) heaven opened in the soul. For whosoever they are that experience this, they can aver, before angels and men,
 
-"Everlasting life is won:\\
-Glory is on earth begun:"[^p142-7]
+| "Everlasting life is won:
+| Glory is on earth begun:"[^p142-7]
 
 According to the constant tenor of scripture, which every where bears record, *God hath given []{.pb n="143"}unto us eternal, life and this life is in his Son. He that hath the Son*[^p143-1] (reigning in his heart) *hath life,* (even life everlasting) 1 *John* v. 11, 12. *For this is life eternal, to know thee, the only true God, and Jesus Christ whom thou hast sent,* John xvii. 3. And they to whom this is given, may confidently address God, tho' they were in the midst of a fiery furnace,
 
-"Thee—Lord, safe shielded by thy pow'r,\\
-Thee, Son of God, *Jehovah,* we adore;\\
-In form of man descending to appear:\\
-To thee be ceaseless hallelujah's given.\\
-Praise, as in heaven thy throne, we offer here;\\
-For where thy presence is display'd, is heaven."[^p143-2]
+| "Thee—Lord, safe shielded by thy pow'r,
+| Thee, Son of God, *Jehovah,* we adore;
+| In form of man descending to appear:
+| To thee be ceaseless hallelujah's given.
+| Praise, as in heaven thy throne, we offer here;
+| For where thy presence is display'd, is heaven."[^p143-2]
 
 []{#s7-1-13}13. And this *kingdom of God* or of heaven *is at hand.* As these words were originally spoken, they implied, that *the time* was then *fulfilled,* God being *made manifest in the flesh,*[^p143-3] when he would set-up his kingdom among men, and reign in the hearts of his people. And is not the time now fulfilled? For *lo!* saith he, *I am with you always,* you who preach remission of sins in my name, *even unto the end of the world.* (Matt. xxviii. 20.) Wheresoever therefore the gospel of Christ is preached, this his *kingdom is nigh at hand.* It is not far from every one of you.[^p143-4] Ye may this hour enter thereinto, if so be ye hearken to his voice, *repent ye, and believe the gospel.*[^p143-5]
 
