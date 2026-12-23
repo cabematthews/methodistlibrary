@@ -14,7 +14,7 @@ I\. We will *first explain this “new divinity,” as it pertains to the essent
 
 We choose to do this by a few citations from some reputable authors.
 
-The Rev. Albert Barnes, an accredited exponent of the doctrine in question, in his sermon entitled[^p249-1] “The Way of Salvation,” expresses himself thus: “This atonement was for all men. It was an offering made for the race. It had not respect so much to *individuals,* as to the *law* and *perfections* of God. It was an opening of the way for pardon—a making forgiveness consistent—a preserving of truth—a magnifying of the law; and had no particular reference to any class of men. We judge that he died for all. He tasted death for every man. He []{.pb n="250"}is the propitiation for the sins of the world. He came, that whosoever would believe on him should not perish, but have eternal life. The full benefit of this atonement is offered to all men. In perfect sincerity God makes the offer. He has commissioned his servants to go and preach the gospel—that is, the good news that salvation is provided for them—to every creature. He that does not this—that goes to offer the gospel to a part only, to elect persons only, or that supposes that God offers the gospel only to a portion of mankind—violates his commission, practically charges God with insincerity, makes himself ‘wise above what is written,’ and brings great reproach on the holy cause of redemption. The offer of salvation is not made by *man,* but by *God.* It is his commission; and it is his solemn charge that the sincere offer of heaven should be made to every creature. I stand as the messenger of God, with the assurance that all that *will* may be saved; that the atonement was full and free; and that, if any perish, it will be because they choose to die, and not because they are straitened in God. I have no fellow-feeling for any other gospel: I have no right-hand of fellowship to extend to any scheme that does not say that God sincerely offers all the bliss of heaven to every guilty, wandering child of Adam.”
+The Rev. Albert Barnes, an accredited exponent of the doctrine in question, in his sermon entitled[^p249-1] “The Way of Salvation,” expresses himself thus: “This atonement was for all men. It was an offering made for the race. It had not respect so much to *individuals,* as to the *law* and *perfections* of God. It was an opening of the way for pardon—a making forgiveness consistent—a preserving of truth—a magnifying of the law; and had no particular reference to any class of men.[^p249-2] We judge that he died for all. He tasted death for every man. He []{.pb n="250"}is the propitiation for the sins of the world. He came, that whosoever would believe on him should not perish, but have eternal life. The full benefit of this atonement is offered to all men. In perfect sincerity God makes the offer. He has commissioned his servants to go and preach the gospel—that is, the good news that salvation is provided for them—to every creature. He that does not this—that goes to offer the gospel to a part only, to elect persons only, or that supposes that God offers the gospel only to a portion of mankind—violates his commission, practically charges God with insincerity, makes himself ‘wise above what is written,’ and brings great reproach on the holy cause of redemption. The offer of salvation is not made by *man,* but by *God.* It is his commission; and it is his solemn charge that the sincere offer of heaven should be made to every creature. I stand as the messenger of God, with the assurance that all that *will* may be saved; that the atonement was full and free; and that, if any perish, it will be because they choose to die, and not because they are straitened in God. I have no fellow-feeling for any other gospel: I have no right-hand of fellowship to extend to any scheme that does not say that God sincerely offers all the bliss of heaven to every guilty, wandering child of Adam.”
 
 From this extract, who would suppose that its author was not an Arminian of the boldest type? Here is exhibited a general, a *universal,* atonement for every child of Adam—a provision, rich, full, and free, to be sincerely tendered to *all mankind.* Is not this real Wesleyan Arminianism? Such, truly, it seems! But, strange to think! the author is still a Calvinist. Subscribing to the “Westminster Confession of Faith,” he still holds to predestination, the eternal decrees, fore-ordination, effectual calling, in the strict, unconditional sense. When he exclaimed, “I stand as the messenger of God, with the assurance that all that *will* may be saved,” he inserted the little emphatic word “*will,*” which still enables him to moor his bark in the Calvinistic harbor.
 
@@ -42,7 +42,7 @@ The following propositions, which we quote from the *Bibliotheca Sacra,* were su
 
 2\. “While repentance for sin and faith in Christ are indispensable to salvation, *all who are saved are indebted from first to last to the grace and Spirit of God.* And the reason that God does not save all, is not that he lacks the power to do it, but that *in his wisdom he does not see fit to exert that power farther than he actually does.*” (July No., 1863, page 585.)
 
-3\. “While the liberty of the will is not impaired, nor the established connection between means and end broken by any action of God on the mind, he can influence it according to his pleasure, and *does effectually determine it to good in all cases of true conversion.*” (July No., 1863, page 586.)
+3\.[^p252-1] “While the liberty of the will is not impaired, nor the established connection between means and end broken by any action of God on the mind, he can influence it according to his pleasure, and *does effectually determine it to good in all cases of true conversion.*” (July No., 1863, page 586.)
 
 []{.pb n="253"}4\. “While all such as reject the gospel of Christ, do it not by coercion, but freely, and all who embrace it, do it not by coercion, but freely, *the reason why some differ from others is, that God has made them to differ.*” (July No., 1863, page 586.)
 
@@ -68,7 +68,7 @@ Hence it is easy to understand these terms in their proper literal import. To ha
 
 The distinction made by Calvinistic divines between *natural* and *moral* ability, is not only at war with the philosophy of language, but with the nature of things. Agreeably to Webster, or any good lexicographer, the *moral* powers (so called) are as *natural* as the *physical.* Is not the intellect, the will, or the moral sense, as *natural*—as much an []{.pb n="255"}element of our constitution—as our physical powers? Are not the *moral* powers really only one phase or species of the *natural?* In a word, is not the *moral ability* of these divines as much *natural* as their *natural ability?* And if so, is not the dividing of ability into *natural* and *moral,* manifestly inaccurate?
 
-“The will,” says Dr. Whedon, (see Whedon on the “Freedom of the Will,”) “is as natural a power as the intellect or the corporeal strength. The volitions are as truly natural as any bodily act. The will is a natural part of the human soul. The ability or inability of the will is a natural ability or inability. There is no faculty more natural than the will, or that stands above it, or antithetical to it, as more eminently natural. On the other hand, to make moral volitional is absurd; for many acts of the *will* belong not to the sphere of morals. They are not moral or ethical acts, and therefore they exert no moral ability; and so, again, the power to will is not a moral, but a natural, ability.”
+“The will,” says Dr. Whedon, (see Whedon on the “Freedom of the Will,”) “is as natural a power as the intellect or the corporeal strength.[^p255-1] The volitions are as truly natural as any bodily act. The will is a natural part of the human soul. The ability or inability of the will is a natural ability or inability. There is no faculty more natural than the will, or that stands above it, or antithetical to it, as more eminently natural. On the other hand, to make moral volitional is absurd; for many acts of the *will* belong not to the sphere of morals. They are not moral or ethical acts, and therefore they exert no moral ability; and so, again, the power to will is not a moral, but a natural, ability.”
 
 The same author continues: “This misuse of terms infringes upon and tends to supplant their legitimate application to their proper significates. There is a proper natural ability, moral ability, and *gracious ability,* to which these terms should be exclusively applied.
 
@@ -124,7 +124,7 @@ It is only necessary for us particularly to inquire for the sense in which they 
 
 3\. How do Calvinists attempt to reconcile the universal offer of salvation with their theory?
 
-4\. How do they explain *natural* and *moral* ability?
+4\.[^p261-1] How do they explain *natural* and *moral* ability?
 
 5\. How may it be shown that their definitions on the subject are erroneous?
 
@@ -147,3 +147,11 @@ It is only necessary for us particularly to inquire for the sense in which they 
 [^p249-1]: Ed.: The text prints “entiled.”
 
 [^p257-1]: Ed.: See [John iii. 19]{.iref}.
+
+[^p249-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p252-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p255-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p261-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.

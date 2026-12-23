@@ -44,11 +44,11 @@ These have become deranged and contaminated by the Fall, but not annihilated. Th
 
 But we now inquire, *positively, what does regeneration imply?*
 
-1\. Regeneration may be defined to be *a radical change in the moral character from the love, practice, and dominion of sin, to the love of God, and the internal exercise, and external practice, of holiness.* Or, as Mr. Watson expresses it, it is “deliverance from the bondage of sin, and the power and the will to do all things which are pleasing to God, both as to inward habits and outward acts.”
+1\. Regeneration may be defined to be *a radical change in the moral character from the love, practice, and dominion of sin, to the love of God, and to the internal exercise, and external practice, of holiness.* Or, as Mr. Watson expresses it, it is “deliverance from the bondage of sin, and the power and the will to do all things which are pleasing to God, both as to inward habits and outward acts.”
 
 The above definition, it will readily appear, is sustained by the following passages:—[1 John iii. 9]{.iref}: “Whosoever is born of God doth not commit sin; for his seed remaineth in him; and he cannot sin, because he is born of God.” [Rom. vi. 14]{.iref}: “For sin shall not have dominion over you; for ye are not under the law, but under grace.” Verse 18: “Being then made free from sin, ye became the servants of righteousness.” Verse 22: “But now being made free from sin, and become servants to God, ye have your fruit unto holiness; and the end everlasting life.”
 
-The native state of the heart is hatred to God. “The carnal mind”—that is, the unrenewed sinful nature—“is enmity against God; for it is not subject to the law of God, neither indeed can be. So, then, they that are in the flesh cannot please God.”[^p420-1] It is only divine grace, regenerating the soul, that can slay this enmity, “turn back our nature’s rapid tide,” and cause the affections of the soul to flow out after God and heavenly objects. The Apostle John says: “Every one that loveth is born of God, and knoweth God;”[^p420-2] and, “He that loveth not knoweth not God.”[^p420-3] And again: “We know that we have passed from death unto life, because we love the brethren;”[^p420-4] and farther: “This is the love of God, that we keep his commandments;”[^p420-5] and, “Every one which doeth righteousness is born of him.”[^p420-6]
+The native state of the heart is hatred to God. “The carnal mind”—that is, the unrenewed sinful nature—“is enmity against God; for it is not subject to the law of God, neither indeed can be. So, then, they that are in the flesh cannot please God.”[^p420-1] It is only divine grace, regenerating the soul, that can slay this enmity, “turn back our nature’s rapid tide,” and cause the affections of the soul to flow out after God and heavenly objects. The Apostle John says: “Every one that loveth is born of God, and knoweth God;”[^p420-2] and, “He that loveth not knoweth not God.”[^p420-3] And again: “We know that we have passed from death unto life, because we love the brethren;”[^p420-4] and farther: “This is the love of God,[^p420-7] that we keep his commandments;”[^p420-5] and, “Every one which doeth righteousness is born of him.”[^p420-6]
 
 From the scriptures adduced we may learn, 1. An unregenerate soul can neither love nor obey God while in that state. 2. Every regenerated soul loves God supremely, loves the people of God sincerely and affectionately, and engages willingly and heartily in the service of God, by obeying his commandments.
 
@@ -131,7 +131,7 @@ According to this theory, for a sinner to be petitioning the throne of God for �
 
 Such a view of the subject seems more congenial to infidelity than religion; but, we confess, to our mind it appears perfectly consistent with the theory before us. Would a man act consistently to pray to God for the Scriptures, while he has them already in possession? Surely not; and why? Simply because God has already conferred the blessing. No more could he, according to this theory, ask God for the regeneration of his soul; for, so far as the exertion of the divine influence is concerned, that work is already as completely accomplished as it ever will be. God will do nothing more.
 
-\(4) This theory of regeneration, by the mere exercise of our native powers, *contradicts those scriptures that attribute this work directly to God.*
+\(4) This theory of regeneration, by the mere exercise of our native powers, *contradicts those scriptures that attribute this work directly to God.*[^p431-2]
 
 []{.pb n="432"}These passages are numerous and explicit. It is said: “But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name; which were born, not *of blood,* nor *of the will of the flesh,* nor *of the will of man,* but *of God.*” [John i. 12, 13]{.iref}. Here “the power to become the sons of God,” or being “born,” is not represented to be by mental or physical influence—it is attributed directly to “God.”
 
@@ -270,3 +270,7 @@ From all that has been said, we conclude that regeneration is neither a work of 
 [^p431-1]: Ed.: [Rom. viii. 14]{.iref}.
 
 [^p432-1]: Ed.: See [Eph. iii. 20]{.iref}.
+
+[^p420-7]: Ed.: No comma can be seen here in the printed page. It is supplied.
+
+[^p431-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.

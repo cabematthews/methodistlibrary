@@ -58,7 +58,7 @@ The Antinomian notion, therefore, of “eternal justification,” is manifestly 
 
 Justification changes our relation to law—it removes condemnation, but does not change our nature, or make us holy. “This is sanctification, (or, in its incipient state, regeneration,) which is, indeed, the immediate fruit of justification; but, nevertheless, is a distinct gift of God, and of a totally different nature. The one implies what God does for us through his Son; the other, what God works in us by his Spirit. So that, although some rare instances may be found wherein the terms justified and justification are used in so wide a sense as to include sanctification also, yet in general use they are sufficiently distinguished from each other both by St. Paul and the other inspired writers.” (Wesley’s Sermons.)
 
-6\. Keeping in view the definition given—that justification means the pardon of sin—it will be easy to distinguish between this blessing and *regeneration,* which is properly sanctification begun. The one []{.pb n="372"}removes the guilt of past sin by pardon, the other “creates us anew in Christ Jesus,” that we “may go in peace, and sin no more.” But we are not to understand, from the fact of our pardon, that God views our past sins in a more favorable light than he did previously to our justification. Pardon cannot change their real nature. Still they are sins; and as such, are an abomination to the Lord. Nor can his immaculate nature view them in any other than their true character. The crime of a culprit is none the less from the fact that he has been pardoned.
+6\. Keeping in view the definition given—that justification means the pardon of sin—it will be easy to distinguish between this blessing and *regeneration,* which is properly sanctification begun.[^p371-1] The one []{.pb n="372"}removes the guilt of past sin by pardon, the other “creates us anew in Christ Jesus,” that we “may go in peace, and sin no more.” But we are not to understand, from the fact of our pardon, that God views our past sins in a more favorable light than he did previously to our justification. Pardon cannot change their real nature. Still they are sins; and as such, are an abomination to the Lord. Nor can his immaculate nature view them in any other than their true character. The crime of a culprit is none the less from the fact that he has been pardoned.
 
 Pardon releases from punishment, but does not change either the character of the crime or of the criminal. A pardoned sinner is still viewed as having sinned, though saved by grace. His sins, considered in themselves, still deserve the wrath of God; but for Christ’s sake that punishment is remitted. Hence, when we use the word *acquittal* in connection with justification, we understand thereby, *merely release or exemption from punishment,* without changing in the least the nature of past sin, or the light in which it is contemplated in the abstract by the Divine Mind.
 
@@ -78,13 +78,13 @@ By no fiction of law can we suppose that God ever looks upon sin as not being si
 
 5\. Give the etymology of justification.
 
-6\. In what three different ways may a man be justified in a civil sense?
+6\. In what three different ways may a man be justified in a civil sense?[^p373-1]
 
 7\. Why can no one, in a Scripture sense, be justified on either the first or second plan?
 
-8\. What does justification mean, as defined by Watson?
+8\.[^p373-2] What does justification mean, as defined by Watson?
 
-9\. What is the definition given in the Methodist Discipline?
+9\.[^p373-3] What is the definition given in the Methodist Discipline?
 
 10\. What is implied in justification, according to the Scriptures?
 
@@ -109,3 +109,11 @@ By no fiction of law can we suppose that God ever looks upon sin as not being si
 [^p368-1]: Ed.: See [Rom. iii. 26]{.iref}.
 
 [^p370-1]: Ed.: [Gal. v. 6]{.iref}.
+
+[^p371-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p373-1]: Ed.: A full stop is printed here.
+
+[^p373-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p373-3]: Ed.: No full stop can be seen here in the printed page. It is supplied.

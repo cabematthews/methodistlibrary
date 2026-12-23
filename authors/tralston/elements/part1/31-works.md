@@ -10,7 +10,7 @@ title: "Chapter XXXI. Justification—False Theories Refuted—Justification by 
 
 Justification by *works alone* may be understood in several different senses.
 
-1\. It may mean justification by perfect obedience to the original law of God. This, as we have already shown, is absolutely impossible to a fallen sinner. The condition of the first covenant being “Do this, (in your own person,) and live,” and “Cursed is every one that continueth not in all things which are written in the book of the law to do them,”[^p392-1] it will hence follow that, as the apostle declares that “all have sinned,” and “all the world are guilty before God,” to be justified by works of perfect obedience to the first covenant, or original law of God, is absolutely impossible.
+1\. It may mean justification by perfect obedience to the original law of God. This, as we have already shown, is absolutely impossible to a fallen sinner. The condition of the first covenant being “Do this, (in your own person,) and live,” and “Cursed is every one that continueth not in all things which are written in the book of the law to do them,”[^p392-4][^p392-1] it will hence follow that, as the apostle declares that “all have sinned,” and “all the world are guilty before God,” to be justified by works of perfect obedience to the first covenant, or original law of God, is absolutely impossible.
 
 2\. Justification by *works alone* may mean a perfect conformity to that moral code or law given to the Jews in their own Scriptures, and to the Gentiles by the influence of the Holy Spirit given unto them, to “show the work of the law written in their hearts.”[^p392-2]
 
@@ -95,3 +95,5 @@ The proofs on this point already presented we think are very conclusive, but as 
 [^p395-2]: Ed.: See [Acts xiii. 39]{.iref}.
 
 [^p395-3]: Ed.: [Rom. xiv. 23]{.iref}.
+
+[^p392-4]: Ed.: The closing quotation mark is not printed.

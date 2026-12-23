@@ -28,7 +28,7 @@ In reference to the repentance of Judas, spoken of in [Matt. xxvii. 3]{.iref}, a
 
 Substantially the same, but perhaps better expressed, is the definition of repentance given by Mr. Watson in his Biblical Dictionary, thus: “Evangelical repentance is a godly sorrow wrought in the heart of a sinful person by the word and Spirit of God, whereby, from a sense of his sin, as offensive to God and defiling and endangering to his own soul, and from an apprehension of the mercy of God in Christ, he, with grief and hatred of all his known sins, turns from them to God as his Saviour and Lord.”
 
-By attention to the above definitions, as well as from the etymology of the word as already given, it will appear that all that is implied by evangelical repentance is properly embraced under one or the other of the two general heads presented—that is, *contrition* and *reformation.* There may be both contrition and reformation, but if they are not of the right kind—if either of them be spurious—the repentance is not genuine. We may suppose the contrition to be genuine, yet if the genuine reformation does not ensue, the repentance is not evangelical. []{.pb n="345"}Or we may suppose a thorough reformation to take place, at least so far as externals are concerned, yet, if it does not proceed from a right source—if it does not flow from a “godly sorrow, wrought by the Spirit of God”—the repentance cannot be genuine.
+By attention to the above definitions, as well as from the etymology of the word as already given, it will appear that all that is implied by evangelical repentance is properly embraced under one or the other of the two general heads presented—that is, *contrition* and *reformation.*[^p344-2] There may be both contrition and reformation, but if they are not of the right kind—if either of them be spurious—the repentance is not genuine. We may suppose the contrition to be genuine, yet if the genuine reformation does not ensue, the repentance is not evangelical. []{.pb n="345"}Or we may suppose a thorough reformation to take place, at least so far as externals are concerned, yet, if it does not proceed from a right source—if it does not flow from a “godly sorrow, wrought by the Spirit of God”—the repentance cannot be genuine.
 
 It may, however, be necessary to enlarge somewhat upon the definitions given.
 
@@ -48,7 +48,7 @@ This may be seen from the words of the apostle, in [2 Cor. vii. 10]{.iref}: “F
 
 \(3) Repentance presupposes *the sinful condition of man.*
 
-“A just person needeth no repentance.” As none can repent of their sins till they are first convicted, so none can be convicted of sin but such as have sinned. The general position here assumed—that sinners, and such only, are proper subjects for repentance—is clear from the Scriptures. One or two quotations may be allowed. In [Matt. ix. 13]{.iref}, the Saviour says: “I am not come to call the righteous, but *sinners,* to repentance.” In [Luke xiii. 2, 3]{.iref}: “Jesus answering, said unto them, Suppose ye that these Galileans were *sinners* above all the Galileans, because they suffered such things? I tell you, Nay; but except ye *repent,* ye shall all likewise perish.” Here the argument is, that as *all* are sinners, therefore they must repent, or perish.
+“A just person needeth no repentance.” As none can repent of their sins till they are first convicted, so none can be convicted of sin but such as have sinned. The general position here assumed—that sinners, and such only,[^p346-1] are proper subjects for repentance—is clear from the Scriptures. One or two quotations may be allowed. In [Matt. ix. 13]{.iref}, the Saviour says: “I am not come to call the righteous, but *sinners,* to repentance.” In [Luke xiii. 2, 3]{.iref}: “Jesus answering, said unto them, Suppose ye that these Galileans were *sinners* above all the Galileans, because they suffered such things? I tell you, Nay; but except ye *repent,* ye shall all likewise perish.” Here the argument is, that as *all* are sinners, therefore they must repent, or perish.
 
 \(4) The last question we shall discuss concerning the nature of repentance, *relates to its connection with faith and regeneration.*
 
@@ -88,7 +88,7 @@ II\. Our second proposition is, to consider *the means of repentance.*
 
 In contemplating this subject, we would here endeavor to guard against presumption on the one hand, and despair on the other. By the former, we may be led to look upon repentance as a work of our own, that we may fully accomplish by the unassisted exercise of our own powers; and thus we may be led to despise the proffered grace of the gospel, and by scornfully rejecting the aid of Heaven, be left to perish []{.pb n="350"}in our sins. By the latter, we may be led to look upon repentance as a work of God alone, in reference to which the efforts of man are perfectly useless; and thus we may be led to repose our consciences upon the downy pillow of careless indifference, and yield ourselves up to the seducing slumbers of sin, till the door of repentance shall be closed against us forever. A correct understanding of this subject will tend to preserve us from danger from either extreme; and while it will ascribe all “the excellency of the power,”[^p350-1] in repentance to God, it will place before man, in its proper light, his appropriate duty. To suppose that the carnal mind can turn itself to God, and by its own innate, underived energy, work out “repentance unto salvation,” is to set aside the doctrine of human depravity, and contradict those scriptures which refer to God as the author of repentance. To suppose that man can have no agency whatever in the work of repentance, is to deny his responsibility for his actions, and discard those scriptures which call upon “all men, everywhere, to repent.”
 
-It is very true, God is the author of all evangelical repentance. He is said “to give” and “to grant repentance;” but, in the same sense, he is the author of all good; for every good gift, and every perfect gift, is from above, and cometh down from the “Father of lights.” God gives or grants repentance in the same sense in which he gives us health in our bodies, or the rich harvest in our fields. None, however, are so foolish as to expect these blessings in the neglect of the means. Do men refuse medicine when they are sick, because God is the author of health? or refuse to sow or to plow, because the harvest is the gift of God? In reference to these things, men do not reason with such folly. Why, then, should any excuse themselves from the duty of repentance because it is said to be a gift or grant from the Lord? The truth is, that although God is the author of repentance, yet he confers that blessing according to a certain plan; and such as use the prescribed means have the promise that they shall attain unto the proposed end. What are those means?
+It is very true, God is the author of all evangelical repentance. He is said “to give” and “to grant repentance;” but, in the same sense, he is the author of all good; for every good gift, and every perfect gift, is from above, and cometh down from the “Father of lights.” God gives or grants repentance in the same sense in which he gives us health in our bodies, or the rich harvest in our fields. None, however, are so foolish as to expect these blessings in the neglect of the means. Do men refuse medicine when they are sick, because God is the author of health? or refuse to sow or to plow, because the harvest is the gift of God? In reference to these things, men do not reason with such folly.[^p350-3] Why, then, should any excuse themselves from the duty of repentance because it is said to be a gift or grant from the Lord? The truth is,[^p350-4] that although God is the author of repentance, yet he confers that blessing according to a certain plan; and such as use the prescribed means have the promise that they shall attain unto the proposed end. What are those means?
 
 1\. The first that we shall notice is *serious reflection.*
 
@@ -147,9 +147,9 @@ Thus have we considered the *nature,* the *means,* and the *necessity* of repent
 
 5\. What two Greek words of the New Testament are rendered *repent?*
 
-6\. What is the meaning of each?
+6\.[^p354-3] What is the meaning of each?
 
-7\. Which word is generally used for evangelical repentance in the New Testament?
+7\.[^p354-4] Which word is generally used for evangelical repentance in the New Testament?
 
 8\. In what two things does evangelical repentance consist?
 
@@ -236,3 +236,15 @@ Thus have we considered the *nature,* the *means,* and the *necessity* of repent
 [^p354-1]: Ed.: [2 Thess. i. 7, 8]{.iref}.
 
 [^p354-2]: Ed.: See [2 Thess. i. 8]{.iref}.
+
+[^p344-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p346-1]: Ed.: No comma can be seen here in the printed page. It is supplied.
+
+[^p350-3]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p350-4]: Ed.: No comma can be seen here in the printed page. It is supplied.
+
+[^p354-3]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p354-4]: Ed.: No full stop can be seen here in the printed page. It is supplied.

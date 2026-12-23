@@ -208,7 +208,7 @@ According to this, we may talk as we may about free agency, the liberty of the w
 
 20\. What kind of free agency is consistent with the doctrine of necessity?
 
-21\. What has been attempted in this chapter?
+21\.[^p177-1] What has been attempted in this chapter?
 
 :::
 
@@ -219,3 +219,5 @@ According to this, we may talk as we may about free agency, the liberty of the w
 [^p173-2]: Ed.: [Matt. xxiii. 38]{.iref}; [Luke xiii. 35]{.iref}.
 
 [^p176-1]: Ed.: The text prints “admited.”
+
+[^p177-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.

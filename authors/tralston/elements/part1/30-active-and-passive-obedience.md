@@ -30,7 +30,7 @@ In reference to this sermon, Mr. Watson very justly remarks, that it []{.pb n="3
 
 The sense in which Arminians view this subject is very clearly expressed by Goodwin thus: “If we take the phrase of imputing Christ’s righteousness improperly, viz., for the bestowing, as it were, of the righteousness of Christ, including his obedience, as well passive as active, in the return of it—that is, in the privileges, blessings, and benefits purchased by it—so a believer may be said to be justified by the righteousness of Christ imputed. But then the meaning can be no more than this. God justifies a believer for the sake of Christ’s righteousness, and not for any righteousness of his own. Such an imputation of the righteousness of Christ as this, is no way denied or questioned.” (On Justification.)
 
-“Between these opinions as to the imputation of the righteousness of Christ, (as Mr. Watson observes,) it will be seen that there is a manifest difference, which difference arises from the different senses in which the term imputation is taken. The latter takes it in the sense of accounting or allowing to the believer the benefit of the righteousness of Christ, the other in the sense of reckoning or accounting the righteousness of Christ as ours—that is, what he did and suffered is regarded as done and suffered by us.”
+“Between these opinions as to the imputation of the righteousness of Christ, (as Mr. Watson observes,) it will be seen that there is a manifest difference, which difference arises from the different senses in which the term imputation is taken. The latter takes it in the sense of accounting or allowing to the believer the benefit of the righteousness of Christ, the other in the sense of reckoning or accounting the righteousness of Christ as ours—that is, what he did and suffered is regarded as done and suffered by us.”[^p385-1]
 
 II\. As we think the Calvinistic notion on this subject is now sufficiently clear and distinct from the Arminian view, we will endeavor briefly to examine *its claims in the light of Scripture and reason.*
 
@@ -97,3 +97,5 @@ So in the same manner, the righteousness or obedience of Christ is imputed to us
 [^p388-1]: Ed.: See [Rom. iv. 5]{.iref}.
 
 [^p388-2]: Ed.: See [Rom. v. 13]{.iref}.
+
+[^p385-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.

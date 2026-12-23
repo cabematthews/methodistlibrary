@@ -16,7 +16,7 @@ The Hebrew word in the first chapter of Genesis, translated God, is *Elohim,* a 
 
 In the Scriptures, numerous expressive terms are used designating the being of God. He is called—
 
-*Jehovah—*the Self-existent God; *Shaddai—*the Almighty; *Adon—*Supporter, Lord, Judge; *Rachum—*the Merciful Being; *El*—the Strong, or Mighty; *Elohim—*Gods, or Adorable Persons; *Elion—*the Most High; *El-Sabaoth*—God of hosts; *Ehieh—*I am, I will be, Independent; *Chanun*—the Gracious One; *Rab—*the Great or Mighty One; *Chesed—*the Bountiful Being; *Erech-Apayim—*the Long-suffering Being; *Emeth*—the True One.
+*Jehovah—*the Self-existent God; *Shaddai—*the Almighty; *Adon—*Supporter, Lord, Judge; *Rachum—*the Merciful Being; *El*—the Strong, or Mighty; *Elohim—*Gods, or Adorable Persons; *Elion—*the Most High; *El-Sabaoth*—God of hosts; *Ehieh—*I am, I will be, Independent; *Chanun*—the Gracious One; *Rab—*the Great or Mighty One; *Chesed—*the Bountiful Being; *Erech-Apayim—*the Long-suffering Being;[^p9-1] *Emeth*—the True One.
 
 []{.pb n="10"}As a brief explanation of our general idea of God, we quote from Bishop Pearson, as follows: “The notion of a Deity doth expressly signify a being or nature of infinite perfection; and the infinite perfection of a nature or being consisteth in this, that it be absolutely and essentially necessary, an actual being of itself; and potential or causative of all beings besides itself, independent from any other, upon which all things else depend, and by which all things else are governed.”
 
@@ -68,7 +68,7 @@ The poet has said:
 | “Of God above, or man below,
 | What can we reason, but from what we know?”
 
-1\. We know that we exist, and that the universe around us exists. From this we conclude that something must be *eternal.* “Had there e’er been nought, nought still had been.” If there be nothing supposed to be eternal, then every thing in existence must once have commenced that existence. And if so, the cause of its existence must either be itself or something extrinsic to itself. If it caused itself to begin to exist, then it must have existed before it was, and been prior to itself, []{.pb n="15"}which is absurd. But if it was caused to exist by something extrinsic to itself, then that extrinsic something must have existed before it did exist, and in such sense as to exert a power sufficient to produce other things, which is also absurd. Hence, as something now exists, it irresistibly follows that something did *eternally* exist.
+1\. We know that we exist, and that the universe around us exists. From this we conclude that something must be *eternal.* “Had there e’er been nought, nought still had been.” If there be nothing supposed to be eternal, then every thing in existence must once have commenced that existence. And if so, the cause of its existence must either be itself or something extrinsic to itself. If it caused itself to begin to exist, then it must have existed before it was,[^p14-2] and been prior to itself, []{.pb n="15"}which is absurd. But if it was caused to exist by something extrinsic to itself, then that extrinsic something must have existed before it did exist, and in such sense as to exert a power sufficient to produce other things, which is also absurd. Hence, as something now exists, it irresistibly follows that something did *eternally* exist.
 
 2\. That which eternally existed must be a *self-existent* being—that is, no other being could have caused it to begin to exist; for, as yet, no other being could have been in existence; and to suppose that one being could cause another to begin to exist before it had any existence itself, as already shown, is absurd.
 
@@ -166,3 +166,7 @@ How can “the heavens declare the glory of God,”[^p17-4] and not at the same 
 [^p17-3]: Ed.: [Matt. viii. 27]{.iref}.
 
 [^p17-4]: Ed.: [Ps. xix. 1]{.iref}.
+
+[^p9-1]: Ed.: No semicolon can be seen here in the printed page. It is supplied.
+
+[^p14-2]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.

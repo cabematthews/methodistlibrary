@@ -66,7 +66,7 @@ II\. Our second argument is founded upon *those passages which contrast the deat
 
 [1 Cor. xv. 22]{.iref}: “For as in Adam *all die,* even so in Christ shall *all be made alive.*” It is admitted that in this passage the resurrection of the body is the principal topic of discussion; nevertheless, there is here a clear inferential proof that Christ died for all men, so as to make salvation attainable by them. For if, by virtue of his death and resurrection, all men are to be redeemed from the grave, then it will follow that all men were represented by Christ in the covenant of redemption; and if so, he must have died as an expiation for their sins; and how he could do this without intending to make salvation attainable by them, will be difficult to reconcile with reason and Scripture.
 
-[Rom. v. 15]{.iref}, etc.: “But not as the offense, so also is the free gift. For []{.pb n="267"}if through the offense of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many. Therefore, as by the offense of one judgment came upon all men to condemnation, even so by the righteousness of one the free gift came upon all men unto justification of life.” Here the “free gift” is represented as transcending, or going beyond, the “offense,” which it could not do if it were only designed to make salvation possible to a part of those who fell by the “offense.” Again: as “all men” are here represented as being brought into condemnation by “the offense of one,” even so the “free gift” is said to come upon all men “unto ([εἰς]{lang=grc}, *in order to*) justification of life.” This implies a possibility of salvation; and, from this passage, it is just as plain that all may be saved through Christ, as that all are condemned in Adam.
+[Rom. v. 15]{.iref}, etc.: “But not as the offense, so also is the free gift. For []{.pb n="267"}if through the offense of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many. Therefore, as by the offense of one judgment came upon all men to condemnation, even so by the righteousness of one the free gift came upon all men unto justification of life.” Here the “free gift” is represented as transcending, or going beyond, the “offense,” which it could not do if it were only designed to make salvation possible to a part of those who fell by the “offense.” Again: as “all men” are here represented as being brought into condemnation by “the offense of one,” even so the “free gift” is said to come upon all men[^p267-1] “unto ([εἰς]{lang=grc}, *in order to*) justification of life.” This implies a possibility of salvation; and, from this passage, it is just as plain that all may be saved through Christ, as that all are condemned in Adam.
 
 III\. Our third argument is founded upon *those passages which teach that Christ died for such as do or may perish.*
 
@@ -98,7 +98,7 @@ Now if all men are required to believe, this is reasonable and consistent; but i
 
 \(3) *Repentance and faith* are required of *all men.*
 
-If this be denied, the whole tenor of the gospel is flatly contradicted, and such as can be driven to so fearful a position we may justly apprehend are beyond the reach of reason or Scripture. But if it be []{.pb n="270"}admitted that all men are required to repent and believe, then we ask, according to Calvinism, for what purpose is this requirement made? If the salvation of the non-elect is absolutely impossible, how could they be saved, even if we were to suppose them to believe? Could their faith effect that which God has decreed never shall be effected? Surely not. And how, we ask, can salvation be promised on the condition of faith, and damnation be threatened as the consequence of unbelief, if neither the one nor the other depends in the least upon the agency of man?
+If this be denied, the whole tenor of the gospel is flatly contradicted, and such as can be driven to so fearful a position we may justly apprehend are beyond the reach of reason or Scripture. But if it be []{.pb n="270"}admitted that all men are required to repent and believe, then we ask,[^p270-1] according to Calvinism, for what purpose is this requirement made? If the salvation of the non-elect is absolutely impossible, how could they be saved, even if we were to suppose them to believe? Could their faith effect that which God has decreed never shall be effected? Surely not. And how, we ask, can salvation be promised on the condition of faith, and damnation be threatened as the consequence of unbelief, if neither the one nor the other depends in the least upon the agency of man?
 
 We are driven to the conclusion that, according to Calvinism, both *salvation (the end*) and *faith* (the means) are absolutely impossible to the non-elect; and that therefore we must either deny that the gospel commission addresses them, and makes it their duty to repent and believe, or admit that they are to be eternally punished, by a just and merciful Creator, for not attaining an impossible end by the use of impossible means. The latter alternative involves horrible absurdities; the former contradicts the Bible: for Calvinists there is no middle ground; and they may be left to choose their position for themselves.
 
@@ -126,7 +126,7 @@ Farther: as we have shown from the Scriptures that those who *fail* to obtain sa
 
 Calvinists sometimes, in order to evade the consequences resulting from their position, (that the reprobate are justly punishable for their unbelief, notwithstanding God has decreed to withhold from them that ability without which it is impossible for them to believe,) endeavor to elude the question, by asserting that the reprobate continue in unbelief willingly, and in rejecting the gospel act according to their own choice. But this, instead of removing the difficulty, only shifts it one step farther; for if, as the Calvinists say, they have *no power to will, or to choose differently from what they do in this case,* they can no more be punishable for their perverse will and wicked choice than if they were as destitute of all mental and moral powers as a stock or a stone. To pursue this argument farther is needless. It is impossible, by any evasion or philosophical distinction, to avoid the conclusion that, according to those passages of Scripture which we have adduced to show that men’s failure to obtain salvation is attributable to their own fault, the atonement of Christ has made salvation attainable to all mankind.
 
-VI\. Our next argument is founded upon *those passages which teach the possibility of final apostasy from the faith, and warn Christians against it.*
+VI\. Our next argument is founded upon *those passages which teach the possibility of final apostasy from the faith,[^p274-1] and warn Christians against it.*
 
 As the subject of apostasy will be particularly considered in its proper place, our remarks here shall be brief, and principally designed to show the necessary connection between those two great Bible doctrines—*the possibility of final apostasy,* and *the possibility of salvation to all.* These two doctrines mutually strengthen and support each other, insomuch that, if we admit the one, we cannot deny the other, without manifest []{.pb n="275"}inconsistency. As the Calvinistic scheme denies any possibility of salvation to the reprobate, so it secures absolutely and infallibly the salvation of the elect.
 
@@ -146,7 +146,7 @@ The sum of what has been said is briefly this: The Scriptures prove the proposit
 
 2\. By those which contrast the death of Christ with the fall of our first parents.
 
-3\. By those which teach that Christ died for such as do, or may perish.
+3\. By those which teach that Christ died for such as do, or may[^p276-1] perish.
 
 4\. By those which authorize the preaching of the gospel to all men, and require all men to repent and believe.
 
@@ -239,3 +239,11 @@ It remains yet to consider those passages from which Calvinists deduce inferenti
 [^p275-1]: Ed.: [2 Thess. ii. 11, 12]{.iref}.
 
 [^p275-2]: Ed.: See [Heb. vi. 6]{.iref}.
+
+[^p267-1]: Ed.: The opening quotation mark is not printed.
+
+[^p270-1]: Ed.: No comma can be seen here in the printed page. It is supplied.
+
+[^p274-1]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.
+
+[^p276-1]: Ed.: A mark like a full stop is printed here. It is left out.

@@ -72,7 +72,7 @@ In view, then, of all these circumstances, can we complain that the penalty of d
 
 Thus have we contemplated the history and circumstances of perhaps the most solemn and deeply important event connected with the history of our race, except that greater work of redemption, providing for our recovery from the miseries of the Fall. The full import of the penalty of death, together with the relation sustained in the transaction of the Fall by Adam to his posterity, will be considered when we investigate the doctrine of human depravity, or the effects of the Fall.
 
-We now close this chapter by one observation in reference to the date of this melancholy event. It seems that sacred chronology has not been careful to gratify curiosity in this particular. How long the first pair maintained their integrity, and drank at the fountain of unmixed happiness, we know not; but it is probable that the time was short. The “fine gold” soon became “dim,” and the desolating curse soon fell, with its withering influence, upon the fair, and, till then, the smiling, face of nature. But while we cast a mournful retrospect upon the wide-spread ruin entailed upon his race by the first Adam, we may, through the second Adam, hope to gain a habitation in “the new heavens and the new earth, wherein dwelleth righteousness.”[^p112-1]
+We now close this chapter by one observation in reference to the date of this melancholy event. It seems that sacred chronology has not been careful to gratify curiosity in this particular. How long the first pair maintained their integrity, and drank at the fountain of unmixed happiness, we know not; but it is probable that the time was short. The “fine gold” soon became “dim,” and the desolating curse soon fell, with its withering influence, upon the fair, and, till then, the smiling, face of nature. But while we cast a mournful retrospect upon the wide-spread ruin entailed upon his race by the first Adam, we may, through the second Adam, hope to gain a habitation in “the new heavens and the new earth, wherein dwelleth righteousness.”[^p112-2][^p112-1]
 
 ::: questions
 
@@ -139,3 +139,5 @@ We now close this chapter by one observation in reference to the date of this me
 [^p112-1]: Ed.: See [2 Pet. iii. 13]{.iref}.
 
 [^p113-1]: Ed.: The text prints “apppear.”
+
+[^p112-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.

@@ -6,7 +6,7 @@ title: "Chapter XXXVII. Christian Perfection"
 
 ## Chapter XXXVII. Christian Perfection
 
-Beneath that cloud of error and superstition which, during the dark ages, had settled upon the Christian Church, many of the vital doctrines of evangelical religion had become almost, or entirely, forgotten. In the sixteenth century, Martin Luther was the honored instrument, in the divine hand, by whom the great Pauline doctrine of “justification by faith” was once more resuscitated, and held up before the Church in the clear light of gospel day.
+Beneath that cloud of error and superstition which, during the dark ages, had settled upon the Christian Church, many of the vital doctrines of evangelical religion had become almost, or entirely, forgotten.[^p457-1] In the sixteenth century, Martin Luther was the honored instrument, in the divine hand, by whom the great Pauline doctrine of “justification by faith” was once more resuscitated, and held up before the Church in the clear light of gospel day.
 
 Two centuries had scarcely elapsed since the development of the Lutheran Reformation, till the Protestant Churches were slumbering in the cold embrace of dead formality, while the muddy waters of infidelity, with a destructive influence, were sweeping over Protestant Christendom. Such was the state of religion in Europe about a hundred and thirty years ago, when God raised up John Wesley in England, not only to stem the torrent of infidelity throughout the United Kingdom, but to promote a revival of “Scripture holiness” in the Churches. As Luther, two centuries before, had stood forth as a mighty champion for “justification by faith,” so Wesley now appeared, not only as the *defender* of that doctrine, but also as an instrument under God to revive and set clearly before the Church the apostolic doctrine of “Christian perfection.” For his advocacy of this doctrine he was greatly persecuted and abused, as a setter forth of new and strange things. But he triumphantly maintained that the doctrine of Christian perfection was not only taught by Christ and his apostles, but was to be found in the standards of most of the Reformed Churches, especially in those of the Church of England.
 
@@ -226,3 +226,5 @@ Indeed, we have no authority to fix any limit to the advancement of redeemed and
 [^p471-3]: Ed.: [Rom. vi. 4]{.iref}.
 
 [^p472-1]: Ed.: [2 Pet. iii. 18]{.iref}.
+
+[^p457-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.

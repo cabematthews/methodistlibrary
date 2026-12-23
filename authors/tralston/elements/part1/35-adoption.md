@@ -20,7 +20,7 @@ Adoption may be defined, “that act of God’s free grace by which, upon our be
 
 4\. Adoption *follows immediately upon justification.* The Spirit of adoption is “sent forth,” and that “into our hearts,” the very moment we are pardoned and born of God. Justification, regeneration, and adoption, though distinct from each other in nature, are always simultaneous in occurrence. Justification removes our *guilt,* which is a barrier in the way of our admission into God’s family; regeneration changes our *hearts,* imparting a fitness for admission into that family; and adoption *actually receives* us therein, recognizing us as God’s children []{.pb n="436"}redeemed by Christ, washed and sanctified by his blood and Spirit, and admitted into covenant relation with God as our Father.
 
-5\. This state *entitles us to all the immunities of God’s Church on earth;* to the comforting influence of his Holy Spirit; to the guidance of his counsel; and to the protection of his grace; and seals us heirs of the eternal inheritance of the saints in glory. How exalted the relation thus conferred! How precious the privileges and consolations it imparts! How enrapturing the hope it inspires! Well might St. John exclaim: “Beloved, now are we the *sons of God,* and it doth not yet appear what we shall be; but we know that, when he shall appear, we shall be like him; for we shall see him as he is.” [1 John iii. 2]{.iref}.
+5\. This state *entitles us to all the immunities of God’s Church on earth;* to the comforting influence of his Holy Spirit; to the guidance of his counsel; and to the protection of his grace; and seals us heirs of the eternal inheritance of the saints in glory. How exalted the relation thus conferred! How precious the privileges and consolations it imparts! How enrapturing the hope it inspires! Well might St.[^p436-2] John exclaim: “Beloved, now are we the *sons of God,* and it doth not yet appear what we shall be; but we know that, when he shall appear, we shall be like him; for we shall see him as he is.” [1 John iii. 2]{.iref}.
 
 II\. *We now consider* [the evidence of adoption.]{.sc}
 
@@ -120,3 +120,5 @@ In reference to the *latter* branch of the objection, we reply, that it cannot b
 [^p440-1]: Ed.: [Rom. v. 1]{.iref}.
 
 [^p441-1]: Ed.: [John iii. 8]{.iref}.
+
+[^p436-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.

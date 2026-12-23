@@ -60,7 +60,7 @@ We think, from what we have now presented, it will be manifest to the unprejudic
 
 III\. We conclude the present chapter by presenting a few of the *difficulties* which are necessarily involved in the notion that baptism, or even baptism in connection with faith, is the condition of justification.
 
-1\. If baptism be the prescribed and only means of justification, or pardon, then it will follow, either that the ordinance must be repeated in order to forgiveness, every time the baptized person subsequently commits sin, or that there are two different methods of justification. The former is contrary to the practice of the apostolic, as well as all modern, Churches; the latter is contrary to the whole tenor of Scripture, which recognizes but one “sacrifice for sin,” and but one mode of access to that sacrifice.
+1\.[^p412-2] If baptism be the prescribed and only means of justification, or pardon, then it will follow, either that the ordinance must be repeated in order to forgiveness, every time the baptized person subsequently commits sin, or that there are two different methods of justification. The former is contrary to the practice of the apostolic, as well as all modern, Churches; the latter is contrary to the whole tenor of Scripture, which recognizes but one “sacrifice for sin,” and but one mode of access to that sacrifice.
 
 []{.pb n="413"}2\. This scheme of justification leaves us without any evidence that the apostles themselves were ever justified; for, although they were commissioned to preach the gospel, and to baptize the nations, there is no proof that they themselves ever were baptized under the gospel economy. If it be said that they baptized each other, we reply, this is assertion without proof; but were we to admit the fact, some one of them must have been the first, and consequently he must have administered the ordinance while he himself was under condemnation.
 
@@ -149,3 +149,5 @@ We therefore close, by repeating, as the conclusion of this investigation, the f
 [^p415-2]: Ed.: [Mark xvi. 16]{.iref}.
 
 [^p415-3]: Ed.: [John iii. 18]{.iref}.
+
+[^p412-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.

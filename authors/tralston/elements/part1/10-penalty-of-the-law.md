@@ -12,7 +12,7 @@ This is one of the most important subjects in theology. It presents the basis on
 
 In divinity, as in all science, to start right is of vast importance; therefore peculiar care should be exercised in endeavoring to ascertain correctly the consequences of the first apostasy of man, from which evidently springs the necessity of redemption.
 
-In approaching this important subject, that which demands our investigation is,
+In approaching this important subject, that which demands our investigation is:[^p114-1]
 
 I\. *The nature of the penalty attached to the Adamic law.*
 
@@ -46,7 +46,7 @@ The plain, common-sense interpretation of Scripture, where there is nothing in t
 
 3\. In the next place, we appeal to the express declaration of the word of God, in various passages, in confirmation of the view we have taken of the import of the penalty under consideration. To an unprejudiced mind, one would think that the very phraseology of the penalty itself were enough.
 
-Upon this subject we have the following forcible remarks from Dr. John Dick, in his Lectures: “It may be sufficient, in the present case, to repeat the words of God to Adam, without quoting other passages in confirmation of their meaning: ‘In the day thou eatest thereof thou shalt surely die.’ Can any thing be plainer than that if he did not eat he should not die? Can we suppose that God threatened, as a consequence of transgression, what would take place in the course of nature? that Adam was deterred from disobedience by the annunciation of an event which would befall him, although he performed his duty? If men will make themselves ridiculous by venting opinions stamped with folly and absurdity, let them beware of exposing their Maker to contempt.”
+Upon this subject we have the following forcible remarks from Dr.[^p117-1] John Dick, in his Lectures: “It may be sufficient, in the present case, to repeat the words of God to Adam, without quoting other passages in confirmation of their meaning: ‘In the day thou eatest thereof thou shalt surely die.’ Can any thing be plainer than that if he did not eat he should not die? Can we suppose that God threatened, as a consequence of transgression, what would take place in the course of nature? that Adam was deterred from disobedience by the annunciation of an event which would befall him, although he performed his duty? If men will make themselves ridiculous by venting opinions stamped with folly and absurdity, let them beware of exposing their Maker to contempt.”
 
 Upon the same subject, Mr. Watson, in his Institutes, uses the following pertinent observations: “The death threatened to Adam we conclude, therefore, to have extended to the soul of man as well as to his body, though not in the sense of annihilation; but for the confirmation of this, it is necessary to refer more particularly to the language of Scripture, which is its own best interpreter, and it will be seen that the opinion of those divines who include in the penalty attached to the first offense the very ‘fullness of death,’ as it has been justly termed—death, *bodily, spiritual,* and *eternal*—is not to be puffed away by sarcasm, but stands firm on inspired testimony.”
 
@@ -129,3 +129,7 @@ We think it must be obvious, from what has been said, that the only scriptural a
 [^p121-1]: Ed.: [Rom. v. 12]{.iref}.
 
 [^p121-2]: Ed.: [Rom. v. 14]{.iref}.
+
+[^p114-1]: Ed.: The mark here is worn and may be a semicolon.
+
+[^p117-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.

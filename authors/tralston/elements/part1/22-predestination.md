@@ -144,7 +144,7 @@ St. Peter calls the saints, “elect, *through sanctification of the Spirit,*”
 
 The meaning of St. Paul may be explained by the language of St. Peter, when he styles the saints “elect *according to the foreknowledge* of God”—that is, in the purpose of God. So, St. Paul may mean that “God hath from the beginning (according to his foreknowledge, or in his purpose) chosen you,” etc.
 
-But even if we take the phrase “from the beginning” to refer to the commencement of the world, when God first laid the plan of salvation through Christ, it will not follow that the personal election of the Thessalonians was unconditional. The words may merely imply that God, from the very first institution of the covenant of grace, determined, from a foresight that they would believe and embrace the gospel, through that means to save them from their sins, and admit them to the heavenly felicity. So, then, we perceive that, whether we understand the texts in question to refer to the unconditional election of the believing character, according to the settled principles of the gospel, or to the conditional election of individual persons, according to the same divinely established condition of faith, in either case, there can be nothing derived from this source to justify the Calvinistic scheme of eternal, unconditional, and personal election to everlasting life.
+But even if we take the phrase “from the beginning” to refer to the commencement of the world, when God first laid the plan of salvation through Christ, it will not follow that the personal election of the Thessalonians was unconditional. The words may merely imply that God,[^p290-3] from the very first institution of the covenant of grace, determined, from a foresight that they would believe and embrace the gospel, through that means to save them from their sins, and admit them to the heavenly felicity. So, then, we perceive that, whether we understand the texts in question to refer to the unconditional election of the believing character, according to the settled principles of the gospel, or to the conditional election of individual persons, according to the same divinely established condition of faith, in either case, there can be nothing derived from this source to justify the Calvinistic scheme of eternal, unconditional, and personal election to everlasting life.
 
 That the Calvinistic view upon this subject is *self-contradictory and absurd,* may easily be shown by adverting to the true definition of election, and calling to mind the several indispensable requisites for its existence, according to what has already been shown.
 
@@ -249,3 +249,5 @@ We arrive at the conclusion, therefore, that however different the teachings of 
 [^p290-2]: Ed.: [2 Thess. ii. 13]{.iref}; [1 Pet. i. 2]{.iref}.
 
 [^p292-1]: Ed.: See [Gen. xviii. 25]{.iref}.
+
+[^p290-3]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.

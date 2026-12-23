@@ -24,11 +24,11 @@ In reference to a day of judgment, David says: “Our God shall come, and shall 
 
 Our Saviour gives a particular account of the proceedings of the judgment-day in the twenty-fifth chapter of St. Matthew. He commences with these words: “When the Son of man shall come in his glory, and all the holy angels with him, then shall he sit upon the throne of his glory; and before him shall be gathered all nations; and he shall separate them one from another, as a shepherd divideth his sheep from the goats.”[^p509-1]
 
-St. Paul says: “For we shall all stand before the *judgment-seat* of Christ.” [Rom. xiv. 10]{.iref}. Again: “Because he hath appointed a day in the which he will *judge* the world in righteousness, by that man whom he hath ordained; whereof he hath given assurance unto all men, in that he hath raised him from the dead.” [Acts xvii. 31]{.iref}. Again: “And it is appointed unto men once to die, but after this the *judgment.*” [Heb. ix. 27]{.iref}.
+St. Paul says: “For we shall all stand before the *judgment-seat* of Christ.” [Rom. xiv. 10]{.iref}. Again: “Because he hath appointed a day in the which he will *judge* the world in righteousness, by that man whom he hath ordained; whereof he hath given assurance unto all men, in that he hath raised him from the dead.” [Acts xvii. 31]{.iref}. Again: “And it is appointed unto men once to die, but after this the *judgment.*”[^p509-2] [Heb. ix. 27]{.iref}.
 
 []{.pb n="510"}St. John says: “And I saw a great white throne, and him that sat on it, from whose face the earth and the heaven fled away; and there was found no place for them. And I saw the dead, small and great, stand before God; and the books were opened; and another book was opened, which is the book of life; and the dead were *judged* out of those things which were written in the books, according to their works.” [Rev. xx. 11, 12]{.iref}. Again: “And behold I come quickly; and my reward is with me, to give every man according as his work shall be.” [Rev. xxii. 12]{.iref}.
 
-The scriptures here quoted are ample to satisfy all who believe in the inspiration of the Bible, that at the termination of the present dispensation, there will be a general judgment.
+The scriptures here quoted are ample to satisfy all who believe in the inspiration of the Bible, that at the termination of the present dispensation,[^p510-2] there will be a general judgment.
 
 II\. We next inquire concerning the *time* of this judgment—*when* will it take place?
 
@@ -168,3 +168,7 @@ But how far different the award of the righteous! “Come, ye *blessed* of my Fa
 [^p517-1]: Ed.: [Matt. xxv. 41]{.iref}.
 
 [^p517-2]: Ed.: [Matt. xxv. 46]{.iref}.
+
+[^p509-2]: Ed.: The closing quotation mark is printed single.
+
+[^p510-2]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.
