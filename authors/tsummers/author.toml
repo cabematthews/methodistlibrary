@@ -1,0 +1,16 @@
+name = ["Thomas O.", "Summers"]
+born = 1812
+dates = "1812–1882"
+
+[[works]]
+title = "Systematic Theology"
+note = "Edited by John J. Tigert, 1888. Tigert’s additions stand in square brackets, or in notes signed T."
+
+[[works.volumes]]
+id = "st1"
+label = "Vol. I"
+cite = "Systematic Theology, Vol. I"
+title = "Volume I (Nashville, 1888)"
+ref = "ed. John J. Tigert (Nashville: Publishing House of the Methodist Episcopal Church, South, 1888), 1:"
+scan = "systematictheolo01summ"
+folder = "systematic-theology/vol1"
