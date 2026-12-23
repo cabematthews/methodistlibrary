@@ -13,6 +13,7 @@ These hold for every author in the library. They were worked out for the edition
 | Margin scripture reference | `[John iv. 24.]{.ref}` after the words it stands beside |
 | Scripture reference printed in the line | `([Rom. vi. 2,]{.iref})`: stays where it is and goes into the Scripture index; works in footnotes too |
 | Small capitals | `[God is Spirit]{.sc}` |
+| Questions at the end of a chapter | `::: questions` ... `:::`, one paragraph to a question |
 | Italic | `*...*` as printed |
 | Greek / Hebrew | `[...]{lang=grc}` / `[...]{lang=he}` |
 | Original page break | `[]{.pb n="288"}` at the first word of the page |
