@@ -1,0 +1,16 @@
+name = ["John", "Wesley"]
+born = 1703
+dates = "1703–1791"
+
+[[works]]
+title = "The Forty-Four Sermons"
+note = "Wesley's revised text of 1771"
+
+[[works.volumes]]
+id = "serm1"
+label = "Vol. I"
+cite = "Sermons, Vol. I"
+title = "Volume I (Bristol, 1771)"
+ref = "in Works (Bristol: William Pine, 1771), 1:"
+folder = "sermons/vol1"
+scan = "worksofrevjohnwe1wesl"
