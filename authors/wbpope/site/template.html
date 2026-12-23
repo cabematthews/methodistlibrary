@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>William Burt Pope: a digital edition</title>
-<meta name="claude:search" content="A reading edition of William Burt Pope's Compendium of Christian Theology, Higher Catechism of Theology, The Prayers of St. Paul, The Person of Christ, The Inward Witness and Other Discourses, Discourses on the Kingdom and Reign of Christ, Sermons, Addresses, and Charges, and his shorter essays, addresses and sermons, set as a book page with the original page numbers, margin notes and footnotes. Readers open chapters, jump to a cited page, and compare the 1875 first edition with the second edition side by side with changed words highlighted. A scholarly digital text edition, like a critical edition reader.">
+<meta name="claude:search" content="A reading edition of William Burt Pope's Compendium of Christian Theology, Higher Catechism of Theology, The Prayers of St. Paul, The Person of Christ, The Inward Witness and Other Discourses, Discourses on the Kingdom and Reign of Christ, Sermons, Addresses, and Charges, his memoirs of John Fernley, John Hannah and James Heald, his commentaries on Ezra, Nehemiah and the Epistles of John, and his shorter essays, addresses and sermons, set as a book page with the original page numbers, margin notes and footnotes. Readers open chapters, jump to a cited page, and compare the 1875 first edition with the second edition side by side with changed words highlighted. A scholarly digital text edition, like a critical edition reader.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Roboto:wght@300;400;500;700&family=Noto+Serif+Hebrew&display=swap">
 <style>
@@ -202,6 +202,8 @@ function home(){
    <div class="work"><h2>The Lordship of the Incarnate Redeemer</h2><p class="muted">London, 1880. The third edition of the Discourses, with two chapters added.</p><ul><li><a href="#lir">Read the two added chapters</a><span>Chapters XX and XXI, pp. 343–375</span></li></ul></div>
    <div class="work"><h2>Essays and Addresses</h2><p class="muted">Five pieces printed apart, 1867–1882.</p><ul><li><a href="#ess">Read the Essays and Addresses</a><span>The complete texts</span></li></ul></div>
    <div class="work"><h2>Short Sermons and Magazine Pieces</h2><p class="muted">Seven pieces printed apart, 1852–1869.</p><ul><li><a href="#ss">Read the Short Sermons</a><span>The complete texts</span></li></ul></div>
+   <div class="work"><h2>Commentaries on Scripture</h2><p class="muted">Pope’s parts of two commentaries by several writers.</p><ul><li><a href="#en">Ezra and Nehemiah</a><span>From Ellicott’s Old Testament Commentary, London, 1883, pp. 457–508</span></li><li><a href="#jn">The Epistles of John</a><span>With William F. Moulton, from Schaff’s International Illustrated Commentary, New York, 1890, pp. 1–50</span></li></ul></div>
+   <div class="work"><h2>Memoirs</h2><p class="muted">Lives of three Methodists.</p><ul><li><a href="#jf-fernley">John Fernley</a><span>London, 1874, pp. 1–52</span></li><li><a href="#jh-hannah">John Hannah</a><span>Prefixed to Hannah’s Introductory Lectures, London, 1875, pp. 1–69</span></li><li><a href="#he-heald">James Heald</a><span>London, 1876, pp. 1–68</span></li></ul></div>
    <div class="work"><h2>Other Works</h2><p class="muted">To follow, from library scans.</p><ul><li>Articles<span>Later</span></li></ul></div>
   </div>`;
 }
@@ -238,7 +240,8 @@ async function route(){
     const ed=M.editions.find(e=>e.id==h);if(ed)return show(h,contents(ed));
     if(pageOf[h]){const c=chap[pageOf[h]];return show(c.id,async()=>wrapChapter(c,await get(c.id)),h)}
     const qc=questionChapter(h);if(qc)return show(qc.id,async()=>wrapChapter(qc,await get(qc.id)),h);
-    if(/^(v\d|e75|hc|poc|pr|iw|dk|sac|lir)-p\d+$/.test(h)){return show('nf','<p class="lede">That page is not in the edition yet.</p>')}
+    if(/^(en|jn)-p\d+$/.test(h)){return show('nf','<p class="lede">That page holds only the Bible text printed with the commentary, or is outside Pope’s part of the book.</p>')}
+    if(/^(v\d|e75|hc|poc|pr|iw|dk|sac|lir|jf|jh|he)-p\d+$/.test(h)){return show('nf','<p class="lede">That page is not in the edition yet.</p>')}
     if(h=='compare')return show(h,compareIndex());
     const cm=M.compare.find(x=>h==x.id||h.startsWith(x.id+'-'));
     if(cm)return show(cm.id,async()=>`<div>${await get(cm.id)}</div>`,h==cm.id?null:h);
@@ -312,9 +315,9 @@ function citeFor(pbId){
     const [txt,ital]=e.pieces?[pc.cite.replaceAll('*',''),esc(pc.cite).replace(/\*(.+?)\*/g,'<i>$1</i>')]:[`${e.book}, ${e.ref}`,`<i>${esc(e.book)}</i>, ${esc(e.ref)}`];
     return {html:`William Burt Pope, ${ital}${esc(n)}.`,txt:`William Burt Pope, ${txt}${n}.`,link:BASE+'#'+pbId,label:`${e.pieces?pc.title:e.cite}, p. ${n}`,scan:pdfPage(pc,n)};}
   const e=edOf(pbId),[,n,q]=pbId.slice(e.id.length).match(/^-p(\w+?)(?:-q(\d+)[a-z]?)?$/);
-  const book=e.book||'A Compendium of Christian Theology',sep=e.book?' ':', ',at=n+(q?`, q. ${q}`:'');
-  const txt=`William Burt Pope, ${book}${sep}${e.ref}${at}.`;
-  return {html:`William Burt Pope, <i>${esc(book)}</i>${sep}${esc(e.ref)}${esc(at)}.`,txt,link:BASE+'#'+pbId,label:`${e.cite}, p. ${at}`,scan:e.scan_site=='google'?`https://books.google.com/books?id=${e.scan}&${/^\d/.test(n)?'pg=PA'+n:'printsec=titlepage'}`:e.scan_site=='pdf'?`${e.scan}#page=${/^\d/.test(n)?e.scan_leaf+(+n):2}`:`https://archive.org/details/${e.scan}/page/${e.scan_leaf==null?n:'n'+(e.scan_leaf+(+n||{iii:-5,v:-3}[n]))}/mode/1up`,lend:e.id=='e75'};
+  const book=e.book||'A Compendium of Christian Theology',author=e.author||'William Burt Pope',sep=e.book?(e.ref[0]==','?'':' '):', ',at=n+(q?`, q. ${q}`:'');
+  const txt=`${author}, ${book}${sep}${e.ref}${at}.`;
+  return {html:`${esc(author)}, <i>${esc(book)}</i>${sep}${esc(e.ref)}${esc(at)}.`,txt,link:BASE+'#'+pbId,label:`${e.cite}, p. ${at}`,scan:e.scan_site=='google'?`https://books.google.com/books?id=${e.scan}&${/^\d/.test(n)?'pg=PA'+n:'printsec=titlepage'}`:e.scan_site=='pdf'?`${e.scan}#page=${/^\d/.test(n)?e.scan_leaf+(+n):e.scan_title||2}`:`https://archive.org/details/${e.scan}/page/${e.scan_leaf==null?n:'n'+(e.scan_leaf+(+n||{iii:-5,v:-3}[n]))}/mode/1up`,lend:e.id=='e75'};
 }
 async function copy(text,btn){try{await navigator.clipboard.writeText(text);btn.classList.add('done');btn.textContent='Copied'}catch(e){btn.textContent='Select and copy the text above'}}
 function showCite(a,id){

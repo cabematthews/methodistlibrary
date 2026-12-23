@@ -23,5 +23,12 @@
 | *The Abiding Word* | cihm_46302 | From microfilm; the same images as the PDF |
 | "O Spare Me!" (1869) | wesleyanmethodi03unkngoog | A second scan; leaf = page + 12 |
 | "The Education and Special Training of Ministers" (1882) | proceedingsofoec00ecum | Used for the page images; leaf = page + 44 |
+| *A Memoir of John Fernley* (1874) | 29459554.1874.emory.edu | Emory University microform; leaf = page + 8 |
+| *Memoir of the Rev. John Hannah* (1875) | [PDF on Fred Sanders's site](https://fredfredfred.com/wp-content/uploads/2021/06/WBPope-1875-Hannah-Lectures-Memoir.pdf) | PDF page = book page + 7 |
+| *Memoir of the Late James Heald* (1876) | [PDF on Fred Sanders's site](https://fredfredfred.com/wp-content/uploads/2021/06/WBPope-1876-memoir-James-Heald.pdf) | Google scan; PDF page = book page + 3 |
+| Ezra and Nehemiah, in Ellicott, Vol. III (1883) | oldtestamentcomm03elli | Leaf = page + 16 |
+| Ezra and Nehemiah, in Ellicott, Vol. III (1883) | [PDF on Fred Sanders's site](https://fredfredfred.com/wp-content/uploads/2022/01/WB-Pope-1883-Ezra-Nehemiah-Ellicott.pdf) | Bodleian copy, scanned by Google; PDF page = book page - 450 |
+| The Epistles of John, in Schaff, Vol. IV (printing of 1889) | internationalil00unkngoog | Harvard copy, scanned by Google; the copy read page by page; leaf = page + 296 |
+| The Epistles of John, in Schaff, Vol. IV (printing of 1890) | [PDF on Fred Sanders's site](https://fredfredfred.com/wp-content/uploads/2021/06/WBPope-1890-Popular-Comm-123-John.pdf) | Same page breaks; the copy the site links to; PDF page = book page + 7 |
 
 Every page is read against its page image. Where the scans disagree or are unclear, the sharpest scan decides, and any remaining doubt is footnoted.
