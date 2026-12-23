@@ -87,7 +87,7 @@ But Methodism has always exhorted Christians to seek the direct witness, and in 
 
 [^e408-1]: Ed.: [Heb. vi. 11]{.iref}.
 
-[^e409-1]: Ed.: See [Acts xvii. 29]{.iref}.
+[^e409-1]: Ed.: See [Acts xvii. 28, 29]{.iref}.
 
 [^e409-2]: Tr.: Hebrew: “daughter of a voice,” the Jewish name for a voice from heaven.
 
