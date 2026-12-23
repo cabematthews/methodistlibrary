@@ -20,6 +20,7 @@ These hold for every author in the library. They were worked out for the edition
 | Paragraph label, for links | `[]{#label}` at the start of the paragraph |
 | Footnote | `[^p288-1]` in the text, `[^p288-1]: ...` at the end of the file |
 | The author's own footnote | footnote with no prefix; shown with a black mark |
+| Passage added by the original book's editor (Summers) | `::: tigert` ... `:::` |
 | Editorial note | footnote beginning `Ed.:` |
 | Translation | footnote beginning `Tr.:` |
 
