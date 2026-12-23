@@ -4,5 +4,12 @@ dates = "1781–1833"
 
 [[works]]
 title = "Theological Institutes"
-note = "In preparation"
-volumes = []       # added when the base edition is chosen; see README.md
+note = "Third edition, 1829"
+
+[[works.volumes]]
+id = "inst1"
+label = "Vol. I"
+cite = "Institutes, Vol. I"
+title = "Volume I (London, 1829)"
+ref = "3rd ed. (London: John Mason, 1829), 1:"
+folder = "institutes/vol1"
