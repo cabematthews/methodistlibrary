@@ -14,7 +14,7 @@ A digital and print edition of Pope's *Compendium*, prepared for Rev. Matthews.
 - **Also here:** *Sermons, Addresses, and Charges* (London: Wesleyan Conference Office, 1878), complete in `sermons-addresses/`: nineteen pieces from Pope's year as President of the Conference.
 - **Also here:** the two chapters added to the *Discourses* in the third edition, *The Lordship of the Incarnate Redeemer* (London, 1880), in `discourses-1880/`.
 - **Also here:** *Essays and Addresses*, five pieces printed apart from 1867 to 1882, in `essays/`.
-- **Also here:** *Short Sermons and Magazine Pieces*, seven pieces printed apart from 1852 to 1869, in `short-sermons/`.
+- **Also here:** *Short Sermons and Magazine Pieces*, eight pieces printed apart from 1852 to 1869, in `short-sermons/`.
 - **Also here:** Pope's memoirs of John Fernley (1874), John Hannah (1875) and James Heald (1876), complete in `memoirs/`.
 - **Also here:** Pope's commentary on Ezra and Nehemiah, from Ellicott's *Old Testament Commentary for English Readers*, Vol. III (London: Cassell, 1883), in `ezra-nehemiah/`: introductions and notes, without the Bible text.
 - **Also here:** the commentary on the Epistles of John credited to Pope and William F. Moulton, from Schaff's *International Illustrated Commentary on the New Testament*, Vol. IV (New York: Scribner, 1890), in `epistles-of-john/`: introductions and notes, without the Bible text.

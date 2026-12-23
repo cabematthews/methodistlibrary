@@ -201,7 +201,7 @@ function home(){
    <div class="work"><h2>Sermons, Addresses, and Charges</h2><p class="muted">London, 1878. From Pope’s year as President of the Wesleyan Methodist Conference.</p><ul><li><a href="#sac">Read the Sermons, Addresses, and Charges</a><span>The complete text, ${M.editions.find(e=>e.id=='sac').chapters.length-1} pieces, pp. 1–407</span></li></ul></div>
    <div class="work"><h2>The Lordship of the Incarnate Redeemer</h2><p class="muted">London, 1880. The third edition of the Discourses, with two chapters added.</p><ul><li><a href="#lir">Read the two added chapters</a><span>Chapters XX and XXI, pp. 343–375</span></li></ul></div>
    <div class="work"><h2>Essays and Addresses</h2><p class="muted">Five pieces printed apart, 1867–1882.</p><ul><li><a href="#ess">Read the Essays and Addresses</a><span>The complete texts</span></li></ul></div>
-   <div class="work"><h2>Short Sermons and Magazine Pieces</h2><p class="muted">Seven pieces printed apart, 1852–1869.</p><ul><li><a href="#ss">Read the Short Sermons</a><span>The complete texts</span></li></ul></div>
+   <div class="work"><h2>Short Sermons and Magazine Pieces</h2><p class="muted">Eight pieces printed apart, 1852–1869.</p><ul><li><a href="#ss">Read the Short Sermons</a><span>The complete texts</span></li></ul></div>
    <div class="work"><h2>Commentaries on Scripture</h2><p class="muted">Pope’s parts of two commentaries by several writers.</p><ul><li><a href="#en">Ezra and Nehemiah</a><span>From Ellicott’s Old Testament Commentary, London, 1883, pp. 457–508</span></li><li><a href="#jn">The Epistles of John</a><span>With William F. Moulton, from Schaff’s International Illustrated Commentary, New York, 1890, pp. 1–50</span></li></ul></div>
    <div class="work"><h2>Memoirs</h2><p class="muted">Lives of three Methodists.</p><ul><li><a href="#jf-fernley">John Fernley</a><span>London, 1874, pp. 1–52</span></li><li><a href="#jh-hannah">John Hannah</a><span>Prefixed to Hannah’s Introductory Lectures, London, 1875, pp. 1–69</span></li><li><a href="#he-heald">James Heald</a><span>London, 1876, pp. 1–68</span></li></ul></div>
    <div class="work"><h2>Other Works</h2><p class="muted">To follow, from library scans.</p><ul><li>Articles<span>Later</span></li></ul></div>
@@ -306,9 +306,9 @@ async function runSearch(q){
     hits.slice(0,200).map(r=>{const c=chap[r[0]],e=c.ed;return `<li><div class="where"><a href="#${r[2]}">${esc(e.cite)}, p. ${esc(r[1]||'?')}</a> · ${esc(c.title)}${r[4]=='n'?' · footnote':r[4]=='h'?' · heading':''}</div><div class="snip">${snip(r)}</div></li>`}).join('')+'</ul>';
 }
 main.addEventListener('submit',ev=>{if(ev.target.id=='sf'){ev.preventDefault();runSearch($('sq').value)}});
-// a page of a PDF: scan_leaf is what to add to the page number, or "spread" for two pages to a PDF page;
+// a page of a PDF, or of a scan whose address ends in "=" (HathiTrust): scan_leaf is what to add to the page number, or "spread" for two pages to a PDF page;
 // scan_repeat is a page that the PDF holds twice
-const pdfPage=(c,n)=>`${c.scan}#page=${c.scan_leaf=='spread'?Math.floor(n/2)+1:+n+(+c.scan_leaf)+(+n>=+(c.scan_repeat||1e9))}`;
+const pdfPage=(c,n)=>`${c.scan}${/=$/.test(c.scan)?'':'#page='}${c.scan_leaf=='spread'?Math.floor(n/2)+1:+n+(+c.scan_leaf)+(+n>=+(c.scan_repeat||1e9))}`;
 function citeFor(pbId){
   const pc=chap[pageOf[pbId]];
   if(pc?.scan){const e=pc.ed,n=pbId.match(/-p(\w+)$/)[1];

@@ -20,6 +20,7 @@
 | *Sermons, Addresses, and Charges*, London (1878) | [PDF on Fred Sanders's site](https://fredfredfred.com/resource/sermons-addresses-and-charges/) (not found on archive.org) | The only scan found; PDF page = book page + 7 |
 | *The Lordship of the Incarnate Redeemer*, chs. XX and XXI (1880) | none; PDFs of the two chapters on [Fred Sanders's site](https://fredfredfred.com/resource-topic/william-burt-pope/) | In the PDF of "The Last Days", page 9 repeats p. 367 |
 | Essays, addresses, short sermons and magazine pieces | PDFs on [Fred Sanders's site](https://fredfredfred.com/resource-topic/william-burt-pope/) | The PDF of each piece is named in its front matter |
+| "The Rest of Our Time" (1856) | [HathiTrust coo.31924057698031](https://babel.hathitrust.org/cgi/pt?id=coo.31924057698031&seq=11) (not found on archive.org) | Cornell copy, scanned by Google; image = page + 10 |
 | *The Abiding Word* | cihm_46302 | From microfilm; the same images as the PDF |
 | "O Spare Me!" (1869) | wesleyanmethodi03unkngoog | A second scan; leaf = page + 12 |
 | "The Education and Special Training of Ministers" (1882) | proceedingsofoec00ecum | Used for the page images; leaf = page + 44 |
