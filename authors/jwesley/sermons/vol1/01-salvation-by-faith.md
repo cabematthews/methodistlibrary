@@ -214,7 +214,7 @@ Now thanks be to God which giveth us the victory through our Lord Jesus Christ, 
 
 [^p23-4]: Ed.: John iii. 3.
 
-[^p23-5]: Ed.: Col. iii. 3. Col. iii. 3. Here 1738 to 1769 add: "*He is a new Creature: Old Things are past away: All Things in him are become New*" (2 Cor. v. 17).
+[^p23-5]: Ed.: Col. iii. 3. Here 1738 to 1769 add: "*He is a new Creature: Old Things are past away: All Things in him are become New*" (2 Cor. v. 17).
 
 [^p23-6]: Ed.: 1738 adds the Greek for "sincere," "(ἄδολον)."
 
