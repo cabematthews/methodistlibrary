@@ -16,6 +16,8 @@ OUT = ROOT / "site" / "_site"
 ROMAN = {1: "I", 2: "II", 3: "III"}
 
 # Editions shown on the site. Each chapter file becomes one page.
+SANDERS = "https://fredfredfred.com/wp-content/uploads/"   # scans published by Fred Sanders
+
 EDITIONS = [
     {"id": "v1", "work": "Compendium, 2nd ed.", "label": "Vol. I", "cite": "Vol. I",
      "title": "Second edition, Volume I (London, 1879)", "glob": "vol1/*.md",
@@ -49,6 +51,51 @@ EDITIONS = [
      "title": "Manchester, 1869", "glob": "discourses/*.md",
      "book": "Discourses on the Kingdom and Reign of Christ", "ref": "(Manchester: Palmer & Howe, 1869), ",
      "scan": "791oAAAAcAAJ", "scan_site": "google"},   # a Google Books id; the book is not on archive.org
+    {"id": "sac", "work": "Sermons, Addresses, and Charges", "label": "London, 1878", "cite": "Sermons, Addresses, and Charges",
+     "title": "London, 1878", "glob": "sermons-addresses/*.md",
+     "book": "Sermons, Addresses, and Charges", "ref": "(London: Wesleyan Conference Office, 1878), ",
+     "scan": "https://fredfredfred.com/wp-content/uploads/2021/06/WBPope-1878-Sermons-Addresses-Charges.pdf",
+     "scan_site": "pdf", "scan_leaf": 7},   # a PDF on Fred Sanders's site: p. 1 is PDF page 8
+    # The third edition (1880) of the Discourses adds two chapters, and only these are given here.
+    {"id": "lir", "work": "The Lordship of the Incarnate Redeemer", "label": "London, 1880", "cite": "Lordship",
+     "title": "The two chapters added in the third edition of the Discourses (London, 1880)", "glob": "discourses-1880/*.md",
+     "book": "Discourses on the Lordship of the Incarnate Redeemer", "ref": "3rd ed. (London, 1880), "},
+    # Collections of pieces that were printed apart, each with its own page numbers. Every
+    # piece carries its own citation and scan in its front matter ("cite", "scan", "scan_leaf"),
+    # and its pages are linked by piece: #ess-peculiarities-p7.
+    {"id": "ess", "work": "Essays and Addresses", "label": "1867–1882", "cite": "Essays and Addresses",
+     "title": "Pieces printed apart, 1867–1882", "glob": "essays/*.md", "pieces": True},
+    {"id": "ss", "work": "Short Sermons and Magazine Pieces", "label": "1852–1869", "cite": "Short Sermons",
+     "title": "Pieces printed apart, 1852–1869", "glob": "short-sermons/*.md", "pieces": True},
+    # The memoirs and commentaries link to the PDFs on Fred Sanders's site: "scan_leaf" is
+    # the PDF page less the book page, and "scan_title" the PDF page of the title page.
+    {"id": "jf", "work": "Memoir of John Fernley", "label": "London, 1874", "cite": "Memoir of Fernley",
+     "title": "London, 1874", "glob": "memoirs/*-fernley.md",
+     "book": "A Memoir of John Fernley, Esq., J.P.", "ref": "(London: Wesleyan Conference Office, 1874), ",
+     "scan": SANDERS + "2021/06/WBPope-1874-Memoir-John-Fernley.pdf",
+     "scan_site": "pdf", "scan_leaf": 4, "scan_title": 3},
+    {"id": "jh", "work": "Memoir of the Rev. John Hannah, D.D.", "label": "London, 1875", "cite": "Memoir of Hannah",
+     "title": "London, 1875", "glob": "memoirs/*-hannah.md",
+     "book": "Memoir of the Rev. John Hannah, D.D.", "ref": ", in John Hannah, Introductory Lectures on the Study of "
+     "Christian Theology, 2nd ed. (London: Wesleyan Conference Office, 1875), ",
+     "scan": SANDERS + "2021/06/WBPope-1875-Hannah-Lectures-Memoir.pdf",
+     "scan_site": "pdf", "scan_leaf": 7, "scan_title": 2},
+    {"id": "he", "work": "Memoir of James Heald", "label": "London, 1876", "cite": "Memoir of Heald",
+     "title": "London, 1876", "glob": "memoirs/*-heald.md",
+     "book": "Memoir of the Late James Heald", "ref": "(London: Wesleyan Conference Office, 1876), ",
+     "scan": SANDERS + "2021/06/WBPope-1876-memoir-James-Heald.pdf",
+     "scan_site": "pdf", "scan_leaf": 3, "scan_title": 2},
+    {"id": "en", "work": "Commentary on Ezra and Nehemiah", "label": "London, 1883", "cite": "Ezra and Nehemiah",
+     "title": "From Ellicott's Old Testament Commentary, Vol. III (London, 1883)", "glob": "ezra-nehemiah/*.md",
+     "book": "Ezra and Nehemiah", "ref": ", in An Old Testament Commentary for English Readers, ed. Charles John Ellicott, "
+     "vol. 3 (London: Cassell, 1883), ",
+     "scan": SANDERS + "2022/01/WB-Pope-1883-Ezra-Nehemiah-Ellicott.pdf", "scan_site": "pdf", "scan_leaf": -450},
+    {"id": "jn", "work": "Commentary on the Epistles of John", "label": "New York, 1890", "cite": "Epistles of John",
+     "title": "By Pope and William F. Moulton, from Schaff's International Illustrated Commentary, Vol. IV (New York, 1890)",
+     "glob": "epistles-of-john/*.md", "author": "William Burt Pope and William F. Moulton",
+     "book": "The Epistles of John", "ref": ", in The International Illustrated Commentary on the New Testament, "
+     "ed. Philip Schaff, vol. 4 (New York: Charles Scribner's Sons, 1890), ",
+     "scan": SANDERS + "2021/06/WBPope-1890-Popular-Comm-123-John.pdf", "scan_site": "pdf", "scan_leaf": 7},
 ]
 
 # Side-by-side comparisons, chapter by chapter: 1875 file beside 2nd-ed. file.
@@ -146,11 +193,13 @@ def slug(path):
     return re.sub(r"^\d+-", "", path.stem)
 
 
-def page_markers(frag, ed):
+def page_markers(frag, key, cite):
+    """Make each page break a link. `key` begins the page's address: the edition's id,
+    or the piece's in a collection, where page numbers repeat from piece to piece."""
     def rep(m):
         n = m.group(1)
-        return (f'<a class="pb" id="{ed["id"]}-p{n}" href="#{ed["id"]}-p{n}" '
-                f'title="{ed["cite"]}, p. {n}">{n}</a>')
+        return (f'<a class="pb" id="{key}-p{n}" href="#{key}-p{n}" '
+                f'title="{html.escape(cite)}, p. {n}">{n}</a>')
     return re.sub(r'<span class="pb" data-n="(\w+)"></span>', rep, frag)
 
 
@@ -167,7 +216,7 @@ def compare_links():
 SCRIPTURE = []
 
 
-def index_chapter(soup, cid, ed, records):
+def index_chapter(soup, cid, cite, records):
     """Give every paragraph an id and add its text to the search index, split
     at Pope's page breaks so that each hit carries the page it is on."""
     page, fnpage, n = None, {}, 0
@@ -199,7 +248,7 @@ def index_chapter(soup, cid, ed, records):
                 fnpage[el["href"][1:]] = page
             elif name == "span" and ("ref" in cls or "epi" in cls) and page:
                 for r in parse_refs(el.get_text()):
-                    SCRIPTURE.append((*r, ed["cite"], page, b["id"]))
+                    SCRIPTURE.append((*r, cite, page, b["id"]))
             elif name is None and not el.find_parent(class_=skip):
                 margin = el.find_parent(class_=["side", "ref"])
                 seg.append(f" {el} " if margin else str(el))
@@ -397,8 +446,10 @@ def build_editions(records):
             md = f.read_text()
             meta = front(md)
             cid = f'{ed["id"]}-{slug(f)}'
-            frag = page_markers(pandoc(md, cid + "-"), ed)
-            pages = re.findall(r'data-n="(\w+)"|id="' + ed["id"] + r'-p(\w+)"', frag)
+            title = meta.get("title", slug(f))
+            key, cite = (cid, title) if ed.get("pieces") else (ed["id"], ed["cite"])
+            frag = page_markers(pandoc(md, cid + "-"), key, cite)
+            pages = re.findall(r'data-n="(\w+)"|id="' + key + r'-p(\w+)"', frag)
             pages = [a or b for a, b in pages]
             soup = BeautifulSoup(frag, "html.parser")
             questions = mark_questions(soup, ed)
@@ -428,7 +479,7 @@ def build_editions(records):
                               "title": "Compare this passage with the other edition"})
                         a.string = "compare"
                         sp.insert_after(a)
-            index_chapter(soup, cid, ed, records)
+            index_chapter(soup, cid, cite, records)
             if ed["id"] == "poc":
                 link_person_of_christ(soup, cid)
             if ed["id"] in comp_links:
@@ -439,14 +490,13 @@ def build_editions(records):
                 link_index(soup)
                 soup = BeautifulSoup(f'<div class="gindex">{soup}</div>', "html.parser")
             frag = str(soup)
-            title = meta.get("title", slug(f))
             (OUT / "content" / f"{cid}.html").write_text(frag)
             chapters.append({"id": cid, "title": title, "pages": [pages[0], pages[-1]] if pages else [],
                              "allpages": pages, "secs": secs}
                             # a page shared by two chapters: which questions on it belong to this one
                             | ({"qfirst": [q for q in questions if q.split("-")[1] == f"p{pages[0]}"]} if questions else {})
-                            | {k: meta[k] for k in ("book", "chapter") if k in meta})
-        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "scan_leaf", "scan_site", "book") if k in ed} | {"chapters": chapters})
+                            | {k: meta[k] for k in ("book", "chapter", "cite", "scan", "scan_leaf", "scan_repeat") if k in meta})
+        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "scan_leaf", "scan_site", "scan_title", "book", "author", "pieces") if k in ed} | {"chapters": chapters})
     for work, table in comp_links.items():
         for page, heading in table:
             print("Compendium links: no such heading in", work, page, heading)
@@ -462,13 +512,13 @@ BOOKS = [  # (name, abbreviations Pope uses)
     ("1 Chronicles", "1 Chron"), ("2 Chronicles", "2 Chron"), ("Ezra", "Ezra"), ("Nehemiah", "Neh Nehem Nehemiah"),
     ("Esther", "Esth"), ("Job", "Job"), ("Psalms", "Ps Psalm Psalms Psa"), ("Proverbs", "Prov"),
     ("Ecclesiastes", "Eccles Eccl"), ("Song of Solomon", "Cant Song"), ("Isaiah", "Isa Is Isaiah"),
-    ("Jeremiah", "Jer"), ("Lamentations", "Lam"), ("Ezekiel", "Ezek Eze Ezekiel"), ("Daniel", "Dan"),
+    ("Jeremiah", "Jer"), ("Lamentations", "Lam Lamentations"), ("Ezekiel", "Ezek Eze Ezekiel"), ("Daniel", "Dan"),
     ("Hosea", "Hos"), ("Joel", "Joel"), ("Amos", "Amos"), ("Obadiah", "Obad"), ("Jonah", "Jonah"),
     ("Micah", "Mic Micah"), ("Nahum", "Nah"), ("Habakkuk", "Hab"), ("Zephaniah", "Zeph"), ("Haggai", "Hagg Hag"),
     ("Zechariah", "Zech"), ("Malachi", "Mal"),
     ("Matthew", "Matt Mat"), ("Mark", "Mark"), ("Luke", "Luke Lu"), ("John", "John Jn Jno"), ("Acts", "Acts"),
-    ("Romans", "Rom Ro"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal"),
-    ("Ephesians", "Eph Ephes Ephesians"), ("Philippians", "Phil"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
+    ("Romans", "Rom Ro Romans"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal Galatians"),
+    ("Ephesians", "Eph Ephes Ephesians"), ("Philippians", "Phil Philippians"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
     ("2 Thessalonians", "2 Thess"), ("1 Timothy", "1 Tim"), ("2 Timothy", "2 Tim"), ("Titus", "Tit Titus"),
     ("Philemon", "Philem"), ("Hebrews", "Heb Hebrews"), ("James", "Jas James"), ("1 Peter", "1 Pet 1 Peter"),
     ("2 Peter", "2 Pet 2 Peter"), ("1 John", "1 John 1 Jno"), ("2 John", "2 John"), ("3 John", "3 John"),
@@ -501,6 +551,7 @@ def parse_refs(text):
     """Scripture references in a margin note, as (book index, chapter, first verse, label 1:1)."""
     out, book = [], None
     text = re.sub(r"^(Compare|Comp\.|See|Cf\.)\s+", "", text.strip())
+    text = re.sub(r"\b(I{1,3})\. (?=[A-Z][a-z])", lambda m: f"{len(m.group(1))} ", text)  # "I. Tim. iv. 7"
     for m in CITE.finditer(text):
         if m.group("book"):
             book = ABBR.get(m.group("book"))
@@ -729,8 +780,8 @@ def build_compare(c):
     for r in compare_rows(c):
         omd = "\n\n".join(old.get(l, "") for l in r["old"])
         nmd = r["nmd"]
-        ofrag = page_markers(pandoc(omd), EDITIONS[3]) if omd else ""
-        nfrag = page_markers(pandoc(nmd), EDITIONS[0]) if nmd else ""
+        ofrag = page_markers(pandoc(omd), EDITIONS[3]["id"], EDITIONS[3]["cite"]) if omd else ""
+        nfrag = page_markers(pandoc(nmd), EDITIONS[0]["id"], EDITIONS[0]["cite"]) if nmd else ""
         ot, nt = tokens(ofrag), tokens(nfrag)
         ow = [t for t in ot if t[1] == "text"]
         nw = [t for t in nt if t[1] == "text"]

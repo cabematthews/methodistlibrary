@@ -13,3 +13,11 @@ cite = "Institutes, Vol. I"
 title = "Volume I (London, 1829)"
 ref = "3rd ed. (London: John Mason, 1829), 1:"
 folder = "institutes/vol1"
+
+[[works.volumes]]
+id = "inst2"
+label = "Vol. II"
+cite = "Institutes, Vol. II"
+title = "Volume II (London, 1829)"
+ref = "3rd ed. (London: John Mason, 1829), 2:"
+folder = "institutes/vol2"

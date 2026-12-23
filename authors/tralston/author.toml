@@ -1,0 +1,16 @@
+name = ["Thomas N.", "Ralston"]
+born = 1806
+dates = "1806–1891"
+
+[[works]]
+title = "Elements of Divinity"
+note = "Enlarged edition, in four parts"
+
+[[works.volumes]]
+id = "elem1"
+label = "Part I"
+cite = "Elements, Part I"
+title = "Part I. Doctrines of Christianity"
+ref = "ed. T. O. Summers (Nashville: Cokesbury Press, 1924), "
+scan = "elementsofdivini00rals_0"
+folder = "elements/part1"

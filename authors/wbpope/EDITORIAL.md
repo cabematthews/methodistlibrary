@@ -20,6 +20,7 @@
 | Translation | footnote beginning `Tr.:` |
 | New York 1881 difference | footnote beginning `NY:` |
 | Third-edition difference (*The Person of Christ*) | footnote beginning `1885:` |
+| Words commented on (the commentaries) | `**...**` |
 | Section title supplied from Pope's own Analysis (*The Person of Christ*) | `[The Old Testament]{.supplied}`, shown in square brackets |
 
 ## Rules (decided with Rev. Matthews, Dec. 2026)
@@ -81,6 +82,45 @@ Only one printing (Manchester, 1869) and one scan of it are known to the editor,
 - The printer is not consistent with hyphens ("selfsacrifice", "Godman" beside "God-man") or capitals. The words stand as printed, without a note.
 - Pope quotes Scripture freely, in italics and without references. This is not footnoted, except where the wording looks like a slip.
 - Letters that are worn or broken in this copy but not in doubt are restored without a note.
+
+## Sermons, Addresses, and Charges
+Only one printing (London, 1878) and one scan of it are known to the editor, so there is no second printing to collate. The text was read three times by machine, every page was then read against its page image, and the finished text was compared again with all three machine readings. The rules above apply. A few things are particular to this book:
+
+- The book has no margin notes. The text of each sermon stands at its head, with its reference marked `[...]{.epi}` so that it enters the index of Scripture references.
+- The bracketed line under a title, saying where the piece was delivered and who asked for it, is given as a footnote to the title, without `Ed.:`.
+- The address at the funeral of John Lomas (pp. 56-63) follows the third sermon, as in the book, and has no number of its own.
+- Pope's numbered divisions run on in the paragraph and are not made into headings.
+- On pp. 209-212 the running head changes to "The Love of the Trinity in the Atonement". Running heads are not reproduced.
+- The printer is not consistent with hyphens ("turningpoint", "neverceasing"). The words stand as printed, without a note.
+- Pope quotes Scripture freely, mostly without references. This is not footnoted, except where the wording looks like a slip.
+- Letters that are worn or broken in this copy but not in doubt are restored without a note.
+
+## Essays and Addresses; Short Sermons and Magazine Pieces
+Pieces that were printed apart, in pamphlets, in the *Wesleyan-Methodist Magazine* and in volumes by several hands, are gathered in `essays/` and `short-sermons/` in order of date. Only one printing of each is used. Each was read twice by machine, then every page was read against its page image, and the finished text was compared again with the machine readings. The rules above apply. A few things are particular to these pieces:
+
+- Page numbers repeat from piece to piece, so a page is linked and cited by piece ("The Dawn", p. 14; `#ss-dawn-p14`). The citation and the scan of each piece are in its front matter (`cite`, `scan`, `scan_leaf`).
+- What the title page or the magazine's heading adds to the title is given in a footnote to the title. Matter on the same pages that is not Pope's is left out, and the note says so.
+- *The Abiding Word* has no printed date; the note to its title gives the evidence.
+- *Methodist Doctrine* was printed in New York and keeps its American spelling.
+- The printer's house style of setting the first words of a piece in small capitals is not reproduced.
+- Pope's own footnotes have no `Ed.:`, as elsewhere.
+- Pope quotes Scripture freely, mostly without references. This is not footnoted, except where the wording looks like a slip.
+- Letters that are worn or broken in the copy used but not in doubt are restored without a note.
+
+## The Lordship of the Incarnate Redeemer
+The third edition of the Discourses (1880) has this new title and adds two chapters, XX and XXI. Only these two are given, in `discourses-1880/`, with the page numbers of 1880. The rest of that edition has not been found in a scan, so it is not known here how far Pope changed the discourses of 1869. The printer's "selfrenouncing" beside "self-denial" stands without a note.
+
+## The Memoirs
+Each memoir is known to the editor in one printing, so there is nothing to collate. Every page was read against its page image. The rules above apply. The memoir of Hannah stands before the second edition of his *Introductory Lectures*; only the title page and the memoir are given, not Hannah's lectures.
+
+## The Commentaries
+Both are Pope's share of a commentary by several writers. Every page that holds his work was read against its page image. The rules above apply. A few things are particular to them:
+
+- The Bible text printed above the notes, with its marginal readings and references, is not reproduced. Pages that hold nothing else are passed over, so their numbers are missing. Running heads are not reproduced.
+- The words commented on are printed in bold, as in the originals.
+- In the Epistles of John, the headings that stand over the Bible text are kept, as `##`. The subsections of the notes are `###`.
+- Ezra and Nehemiah are credited to Pope alone on the title page and in the contents of Ellicott's volume.
+- **The Epistles of John are credited to Pope and William F. Moulton together**, and the volume does not say who wrote what. Pope's biographer, R. W. Moss, speaks of "his own treatment of the Epistles, incorporated in Schaff's Commentary on the New Testament"; the *Dictionary of National Biography* (1912 supplement) also names the work as Pope's; and the introduction leans on Haupt's book on the First Epistle, which Pope translated. Nothing was found that gives any part to Moulton. The whole is therefore included, and the joint credit is kept in a note and in the citations.
 
 ## Work in progress
 While a chapter is being transcribed, its footnotes are collected in a `.notes` file beside it and moved to the end of the chapter when the chapter is finished.
