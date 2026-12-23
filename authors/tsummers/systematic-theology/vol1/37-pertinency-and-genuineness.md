@@ -103,7 +103,7 @@ In some of the most ancient of these books—*e. g.*, the Pentateuch—there are
 
 [^e419-1]: Tr.: “Things to be believed,” “things to be done,” “things to be asked for.”
 
-[^e420-1]: Ed.: See [Isa. lix. 20]{.iref}.
+[^e420-1]: Ed.: See [Rom. xi. 26]{.iref}, quoting [Isa. lix. 20]{.iref}.
 
 [^e420-2]: Ed.: See [John iv. 22]{.iref}.
 

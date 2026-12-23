@@ -329,6 +329,6 @@ yet a thousand problems now painfully insoluble shall then be as plain as are no
 
 [^e143-1]: Ed.: [Heb. xii. 6]{.iref}.
 
-[^e145-1]: Ed.: [Job xxxiv. 33]{.iref}.
+[^e145-1]: Ed.: [Job xxxiv. 33]{.iref}, where the speaker is Elihu, not Eliphaz.
 
 [^p146-1]: Butler’s “Analogy,” Pt. I., Chap. vii.
