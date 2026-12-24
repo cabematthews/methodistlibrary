@@ -6,7 +6,7 @@ title: "Sermon IX. The Spirit of Bondage and of Adoption"
 
 ## Sermon IX. The Spirit of Bondage and of Adoption
 
-[Romans]{.sc} viii. 15.[^p172-1]
+[[Romans]{.sc} viii. 15.]{.epi}[^p172-1]
 
 *Ye have not received the spirit of bondage again unto fear: but ye have received the Spirit of adoption, whereby we cry, Abba, Father.*[^p172-2]
 

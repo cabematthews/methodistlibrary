@@ -6,7 +6,7 @@ title: "Sermon V. Justification by Faith"
 
 ## Sermon V. Justification by Faith
 
-[Romans]{.sc} iv. 5.[^p94-1]
+[[Romans]{.sc} iv. 5.]{.epi}[^p94-1]
 
 *To him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted to him for righteousness.*
 

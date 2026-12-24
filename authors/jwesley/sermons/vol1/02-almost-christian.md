@@ -6,7 +6,7 @@ title: "Sermon II. The Almost Christian"
 
 ## Sermon II. The Almost Christian
 
-[Acts]{.sc} xxvi. 28.[^p32-1][^p32-2]
+[[Acts]{.sc} xxvi. 28.]{.epi}[^p32-1][^p32-2]
 
 *Almost thou persuadest* me *to be a Christian.*[^p32-3]
 

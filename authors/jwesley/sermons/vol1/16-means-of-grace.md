@@ -6,7 +6,7 @@ title: "Sermon XVI. The Means of Grace"
 
 ## Sermon XVI. The Means of Grace
 
-[Malachi]{.sc} iii. 7.[^p322-1]
+[[Malachi]{.sc} iii. 7.]{.epi}[^p322-1]
 
 *Ye are gone away from mine ordinances, and have not kept them.*[^p322-2]
 

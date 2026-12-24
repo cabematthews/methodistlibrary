@@ -6,7 +6,7 @@ title: "Sermon X. The Witness of the Spirit. Discourse I"
 
 ## Sermon X. The Witness of the Spirit: Discourse I
 
-[Rom.]{.sc} viii. 16.[^p195-1]
+[[Rom.]{.sc} viii. 16.]{.epi}[^p195-1]
 
 *The Spirit itself beareth witness with our spirit, that we are the children of God.*[^p195-2]
 

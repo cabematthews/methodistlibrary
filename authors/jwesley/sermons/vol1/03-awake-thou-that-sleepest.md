@@ -6,7 +6,7 @@ title: "Sermon III. Awake, Thou That Sleepest"
 
 ## Sermon III. Awake, Thou That Sleepest
 
-[Ephes.]{.sc} v. 14.[^p46-1][^p46-2]
+[[Ephes.]{.sc} v. 14.]{.epi}[^p46-1][^p46-2]
 
 *Awake thou that sleepest, and arise from the dead, and Christ shall give thee light.*[^p46-3]
 

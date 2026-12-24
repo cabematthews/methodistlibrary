@@ -6,7 +6,7 @@ title: "Sermon VI. The Righteousness of Faith"
 
 ## Sermon VI. The Righteousness of Faith
 
-[Rom.]{.sc} x. 5, 6, 7, 8.[^p115-1]
+[[Rom.]{.sc} x. 5, 6, 7, 8.]{.epi}[^p115-1]
 
 Moses *describeth the righteousness which is of the law, that the man which doeth those things shall live by them.*[^p115-2]
 

@@ -6,7 +6,7 @@ title: "Sermon XII. The Witness of Our Own Spirit"
 
 ## Sermon XII. The Witness of Our Own Spirit
 
-2 [Cor.]{.sc} i. 12.[^p236-1]
+[2 [Cor.]{.sc} i. 12.]{.epi}[^p236-1]
 
 *This is our rejoicing, the testimony of our conscience, that in simplicity and godly sincerity, not with fleshly wisdom, but by the grace of God, we have had our conversation in the world.*[^p236-2]
 

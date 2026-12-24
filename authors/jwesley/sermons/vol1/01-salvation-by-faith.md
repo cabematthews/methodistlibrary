@@ -6,7 +6,7 @@ title: "Sermon I. Salvation by Faith"
 
 ## Sermon I. Salvation by Faith
 
-[Ephes.]{.sc} ii. 8.[^p15-1][^p15-2]
+[[Ephes.]{.sc} ii. 8.]{.epi}[^p15-1][^p15-2]
 
 *By grace ye are saved through faith.*
 

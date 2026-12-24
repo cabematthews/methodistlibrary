@@ -6,7 +6,7 @@ title: "Sermon IV. Scriptural Christianity"
 
 ## Sermon IV. Scriptural Christianity
 
-[Acts]{.sc} iv. 31.[^p67-1][^p67-2]
+[[Acts]{.sc} iv. 31.]{.epi}[^p67-1][^p67-2]
 
 *And they were all filled with the Holy Ghost.*[^p67-3]
 

@@ -6,7 +6,7 @@ title: "Sermon VIII. The First-Fruits of the Spirit"
 
 ## Sermon VIII. The First-Fruits of the Spirit
 
-[Rom.]{.sc} viii. 1.[^p153-1]
+[[Rom.]{.sc} viii. 1.]{.epi}[^p153-1]
 
 *There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.*[^p153-2]
 

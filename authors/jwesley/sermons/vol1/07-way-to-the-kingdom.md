@@ -6,7 +6,7 @@ title: "Sermon VII. The Way to the Kingdom"
 
 ## Sermon VII. The Way to the Kingdom
 
-[Mark]{.sc} i. 15.[^p135-1]
+[[Mark]{.sc} i. 15.]{.epi}[^p135-1]
 
 *The kingdom of God is at hand: repent ye, and believe the gospel.*[^p135-2]
 
