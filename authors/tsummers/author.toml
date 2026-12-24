@@ -14,3 +14,12 @@ title = "Volume I (Nashville, 1888)"
 ref = "ed. John J. Tigert (Nashville: Publishing House of the Methodist Episcopal Church, South, 1888), 1:"
 scan = "systematictheolo01summ"
 folder = "systematic-theology/vol1"
+
+[[works.volumes]]
+id = "st2"
+label = "Vol. II"
+cite = "Systematic Theology, Vol. II"
+title = "Volume II (Nashville, 1888)"
+ref = "ed. John J. Tigert (Nashville: Publishing House of the Methodist Episcopal Church, South, 1888), 2:"
+scan = "systematictheolo02summ"
+folder = "systematic-theology/vol2"
