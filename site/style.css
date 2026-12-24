@@ -1,5 +1,5 @@
 /* Shared by the library's front page and every author's reader. */
-:root{color-scheme:light;--bg:light-dark(#fff,#1c1c1d);--ink:light-dark(#000,#e8e8e8);--soft:light-dark(#828282,#9a9a9a);--acc:light-dark(#cc5500,#2698ba);--rule:light-dark(rgba(0,0,0,.1),#424246);--ins:light-dark(#e2f5ec,#215d42);--del:light-dark(#ffe0e0,#600);--ui:Roboto,system-ui,sans-serif}
+:root{color-scheme:light;--bg:light-dark(#fff,#1c1c1d);--ink:light-dark(#000,#e8e8e8);--soft:light-dark(#828282,#9a9a9a);--acc:light-dark(#cc5500,#2698ba);--rule:light-dark(rgba(0,0,0,.1),#424246);--ins:light-dark(#e2f5ec,#215d42);--del:light-dark(#ffe0e0,#600);--ui:Roboto,system-ui,sans-serif;--head:Baskervville,"EB Garamond",Baskerville,Georgia,serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
@@ -19,8 +19,9 @@ header input{width:5.5em}
 header button{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:500;cursor:pointer}
 main{max-width:1240px;margin:auto;padding:24px 16px 80px}
 .text{max-width:36rem;margin:auto}
-h1,h2,h3,h4,h5,h6{font-weight:600;line-height:1.15;text-align:center}
-h1{font-size:44px;margin:.4em 0}h2{font-size:34px}h3{font-size:26px}h4{font-size:22px;font-style:italic;font-weight:400}h5,h6{font-size:19px;font-style:italic;font-weight:400}
+h1,h2,h3,h4,h5,h6{font-family:var(--head);font-weight:600;line-height:1.15;text-align:center}
+h1,h2,h3,h4,h5,h6{font-variant-numeric:lining-nums!important} /* !important: the font shorthand below resets it */
+h1{font-size:40px;margin:.4em 0}h2{font-size:30px}h3{font-size:23px}h4{font-size:20px;font-style:italic;font-weight:400}h5,h6{font-size:18px;font-style:italic;font-weight:400}
 p{margin:0 0 .9em;text-align:justify;hyphens:auto}
 .thesis{font-size:1.1em;line-height:1.55;margin:1.2em 0;padding:0 1em}
 .sc{font-variant:small-caps;letter-spacing:.02em}
@@ -64,7 +65,7 @@ details.toc a{text-decoration:none}
 /* home pages */
 .title{padding:40px 0 8px;text-align:left;font-family:var(--ui);border-bottom:1px solid var(--rule)}
 .title .small{font-size:16px;color:var(--soft)}
-.title h1{font:300 clamp(36px,6vw,48px)/1.1 var(--ui);text-align:left;margin:.2em 0}.title h1 b{font-weight:700}
+.title h1{font:400 clamp(33px,6vw,46px)/1.15 var(--head);text-align:left;margin:.2em 0}.title h1 b{font-weight:700}
 .title h1.logo{margin:0 0 .35em}.logo img{display:block;max-width:100%;height:auto}
 .title .by{font:300 18px/1.5 var(--ui);margin-bottom:1.5em}
 
@@ -76,12 +77,12 @@ details.toc a{text-decoration:none}
 .author{color:var(--ink);display:block}.author:hover{text-decoration:none}
 .author img,.author .noimg{width:100%;height:auto;aspect-ratio:9/10;display:block;border:1px solid var(--rule)}
 .author .noimg{display:flex;align-items:center;justify-content:center;font:300 56px var(--ui);color:var(--soft);background:light-dark(#f7f7f7,#26272b)}
-.author h2{text-align:left;font:500 21px/1.2 var(--ui);margin:.7em 0 .15em;color:var(--acc)}.author:hover h2{text-decoration:underline}
+.author h2{text-align:left;font:600 20px/1.25 var(--head);margin:.7em 0 .15em;color:var(--acc)}.author:hover h2{text-decoration:underline}
 .author p{text-align:left;hyphens:none;margin:0 0 .25em}
-@media(max-width:700px){.authors{grid-template-columns:1fr 1fr;gap:28px 16px;font-size:15px}.author h2{font-size:18px}}
+@media(max-width:700px){.authors{grid-template-columns:1fr 1fr;gap:28px 16px;font-size:15px}.author h2{font-size:17px}}
 
 .works{font:300 17px/1.5 var(--ui);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:40px}
-.work h2{text-align:left;font:500 22px/1.2 var(--ui);margin:0 0 .3em;padding-bottom:.3em;border-bottom:1px solid var(--rule)}
+.work h2{text-align:left;font:600 21px/1.25 var(--head);margin:0 0 .3em;padding-bottom:.35em;border-bottom:1px solid var(--rule)}
 .work ul{list-style:none;padding:0;margin:0}
 .works p{text-align:left}.work li a{font-weight:400}
 .work li{padding:6px 0;border-bottom:1px solid var(--rule)}
@@ -89,12 +90,13 @@ details.toc a{text-decoration:none}
 .vol li a{font-size:18px}
 footer{font:300 14px/1.6 var(--ui);color:var(--soft);text-align:center;padding:24px 16px;border-top:1px solid var(--rule)}
 footer a{color:var(--acc);text-decoration:none}
+footer a.logo{display:block;width:fit-content;margin:8px auto 14px}
 #fnpop{position:absolute;z-index:9;max-width:min(26rem,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-top:3px solid var(--acc);border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 14px;font-size:16px;line-height:1.45}
 #fnpop p{text-align:left;margin:0 0 .4em}#fnpop p:last-child{margin:0}
 #fnpop[hidden]{display:none}
 .text p.hit,.text li.hit,.text h2.hit,.text h3.hit,.text h4.hit,.text h5.hit{background:light-dark(#fdf1e8,#26323a);border-radius:4px;box-shadow:0 0 0 6px light-dark(#fdf1e8,#26323a)}
 .search{max-width:46rem;margin:auto;font-family:var(--ui)}
-.search h1{font:300 36px/1.1 var(--ui);text-align:left}
+.search h1{font:400 34px/1.15 var(--head);text-align:left}
 .search form{display:flex;gap:8px;margin:12px 0}
 .search input{flex:1;font:16px var(--ui);height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
 .search button{font:500 16px var(--ui);height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--acc);color:#fff;cursor:pointer}
@@ -110,8 +112,8 @@ mark{background:light-dark(#fde3cf,#24505d);color:inherit;padding:0 1px;border-r
 .cite button{font:500 14px var(--ui);min-height:36px;padding:0 12px;border-radius:4px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);cursor:pointer}
 .cite button.done{background:var(--acc);color:#fff}
 .cite .lab{font:500 12px var(--ui);color:var(--soft);margin-bottom:4px}
-.sidx h1{font:300 36px/1.15 var(--ui)}.sidx .lede{font:300 18px var(--ui)}.sidx .muted,.sidx .wider{font:300 14px/1.6 var(--ui);text-align:center;hyphens:none}.sidx .muted b,.sidx li b{font-weight:600}
-.sidx h2{text-align:left;font:500 22px var(--ui);margin:1.4em 0 .3em}
+.sidx h1{font:400 34px/1.2 var(--head)}.sidx .lede{font:300 18px var(--ui)}.sidx .muted,.sidx .wider{font:300 14px/1.6 var(--ui);text-align:center;hyphens:none}.sidx .muted b,.sidx li b{font-weight:600}
+.sidx h2{text-align:left;font:600 21px var(--head);margin:1.4em 0 .3em}
 .sidx ul{list-style:none;padding:0;margin:0 0 1em}
 .sidx li{display:flex;gap:.7em;padding:4px 0;font-size:17px;line-height:1.45;border-bottom:1px solid var(--rule)}
 .sidx .sref{flex:0 0 5.6em;font-weight:600}.sidx .at{flex:1}
@@ -121,6 +123,6 @@ mark{background:light-dark(#fde3cf,#24505d);color:inherit;padding:0 1px;border-r
 .work.wide{grid-column:1/-1}
 .title+.works:has(.work:only-child){max-width:36rem}
 .half-title{text-align:center;margin:1.5em 0}.half-title p{text-align:center;hyphens:none}
-.vol h3.bk{font:500 17px/1.3 var(--ui);text-align:left;margin:1.6em 0 .2em}
+.vol h3.bk{font:600 17px/1.3 var(--head);text-align:left;margin:1.6em 0 .2em}
 .loading{text-align:center;color:var(--soft)}
 .questions{margin:2.2em 0 1em;font-size:.94em}.questions h3{text-align:center}.questions p{margin:0 0 .4em;padding-left:1.9em;text-indent:-1.9em;text-align:left}
