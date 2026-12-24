@@ -300,7 +300,9 @@ def write_page(folder, root, title, main):
     """A page of the library itself, in the frame of library.html. root leads back to the front page."""
     folder.mkdir(parents=True, exist_ok=True)
     page = template("library.html")
-    for key, value in (("TITLE", html.escape(title)), ("ICONS", icons(root)), ("ROOT", root), ("MAIN", main)):
+    # the front page has no links at the top; the Scripture index's own pages lead back to its list of books
+    nav = f' <a class="nav" href="{root}scripture/">scripture</a>\n' if root else ""
+    for key, value in (("TITLE", html.escape(title)), ("ICONS", icons(root)), ("NAV", nav), ("ROOT", root), ("MAIN", main)):
         page = page.replace("{{" + key + "}}", value)
     (folder / "index.html").write_text(page)
 
