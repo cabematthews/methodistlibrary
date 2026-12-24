@@ -10,7 +10,7 @@ title: "Sermon XVI. The Means of Grace"
 
 *Ye are gone away from mine ordinances, and have not kept them.*[^p322-2]
 
-[]{#s16-1-1}I. 1. But are there any *ordinances* now, since life and immortality were brought to light by the gospel?[^p322-3] Are there under the Christian dispensation, any *means* ordained of God, as the usual channels of his grace? This question could never have been proposed, in the apostolical church, unless by one who openly avowed himself to be a Heathen; the whole body of Christians being agreed, that Christ had ordained certain outward means, for conveying his grace into the souls of men. Their constant practice set this beyond all dispute; for so long as *all that believed were together, and had all things common,* (Acts ii. 44.) *they continued stedfastly in the teaching of the apostles, and in the breaking of bread and in prayers,* ver. 44.[^p322-4]
+[]{#s16-1-1}I. 1. But are there any *ordinances* now, since life and immortality were brought to light by the gospel?[^p322-3] Are there under the Christian dispensation, any *means* ordained of God, as the usual channels of his grace? This question could never have been proposed, in the apostolical church, unless by one who openly avowed himself to be a[^p322-6] Heathen; the whole body of Christians being agreed, that Christ had ordained certain outward means, for conveying his grace into the souls of men. Their constant practice set this beyond all dispute; for so long as *all that believed were together, and had all things common,* (Acts ii. 44.) *they continued stedfastly in the teaching of the apostles, and in the breaking of bread and in prayers,* ver. 44.[^p322-4]
 
 []{#s16-1-2}2. But in process of time, when *the love of many waxed cold,*[^p322-5] some began to mistake the *means* for the *end,* and to place religion, rather in doing those outward works, than in a heart renewed []{.pb n="323"}after the image of God. They forgot, that *the end of* every *commandment is love, out of a pure heart, with faith unfeigned:*[^p323-1] the loving the Lord their God with all their heart, and their neighbour as themselves; and the being purified from pride, anger, and evil desire, by a *faith of the operation of God.*[^p323-2] Others seemed to imagine, that though religion did not principally consist in these outward means, yet there was something in them wherewith God was well pleased, something that would still make them acceptable in his sight, though they were not exact in the weightier matters of the law,[^p323-3] in justice, mercy, and the love of God.
 
@@ -30,7 +30,7 @@ Nay, it is not impossible, some of these holy men did at length themselves fall 
 
 By *means of grace* I understand, outward signs, words or actions, ordained of God, and appointed for this end, to be the *ordinary* channels whereby he might convey to men, preventing, justifying or sanctifying grace.
 
-I use this expression, "means of grace," because I know none better, and because it has been generally used in the Christian church for many ages: in particular, by our own church, which directs us to bless God, both for the "*means of grace* and hopes of glory;"[^p326-2] and teaches us that a sacrament is "an outward sign of inward *grace,* and a *means* whereby we receive the same."[^p326-3]
+I use this expression, "means of grace," because I know none better, and because it has been generally used in the Christian church for many ages: in particular, by our own church, which directs us to bless God, both for the "*means of grace* and hopes[^p326-4] of glory;"[^p326-2] and teaches us that a sacrament is "an outward sign of inward *grace,* and a *means* whereby we receive the same."[^p326-3]
 
 The chief of these means are prayer, whether in secret, or with the great congregation; []{.pb n="327"}searching the scriptures (which implies reading, hearing and meditating thereon) and receiving the Lord's supper, eating bread and drinking wine in remembrance of him; and these we believe to be ordained of God, as the ordinary channels of conveying his grace to the souls of men.
 
@@ -86,7 +86,7 @@ It is probable, indeed, that in some of those who had *received the word with al
 
 []{#s16-3-11}11. *Thirdly,* All who desire an increase of the grace of God, are to wait for it in partaking of the Lord's Supper. For this also is a direction himself hath given. *The same night in which he was betrayed, he took bread, and brake it, and []{.pb n="338"}said, take, eat: this is my body,*[^p338-1] (that is, the sacred sign of my body) *this do in remembrance of me. Likewise, he took the cup, saying, this cup is the new testament, or covenant, in my blood,*[^p338-2] (the sacred sign of that covenant,) *this do ye—in remembrance of me. For as often as ye eat this bread, and drink this cup, ye do shew forth the Lord's death till he come,* 1 Cor. xi. 23, &c. Ye openly exhibit the same, by these visible signs, before God, and angels, and men. Ye manifest your solemn remembrance of his death, till he cometh in the clouds of heaven.[^p338-3]
 
-Only *let a man* first *examine himself* whether he understand the nature and design of this holy institution, and whether he really desire to be himself made conformable to the death of Christ:[^p338-4] *and so,* nothing doubting, *let him eat of that bread, and drink of that cup,*[^p338-5] ver. 28.
+Only *let a man* first *examine himself* whether he understand[^p338-10] the nature and design of this holy institution, and whether he really desire to be himself made conformable to the death of Christ:[^p338-4] *and so,* nothing doubting, *let him eat of that bread, and drink of that cup,*[^p338-5] ver. 28.
 
 Here then the direction first given by our Lord, is expresly repeated by the apostle. Let him eat; let him drink: ([ἐσθιέτω· πινέτω]{lang=grc}·[^p338-6] both in the imperative mood.) Words not implying a bare permission only, but a clear, explicit command; a command to all those who either already[^p338-7] are filled with peace and joy in believing, or can truly say,[^p338-8] "The remembrance of our sins is grievous unto us, the burden of them is intolerable."[^p338-9]
 
@@ -405,3 +405,9 @@ Lastly, *After* you have used any of these, take care, how you value yourself th
 [^p350-5]: Ed.: 1 Pet. iv. 11.
 
 [^p350-6]: Ed.: Ps. xxxv. 10; lxxxix. 1 (Prayer Book version).
+
+[^p322-6]: Ed.: 1769 reads "an."
+
+[^p326-4]: Ed.: 1769 reads "Hope."
+
+[^p338-10]: Ed.: 1769 reads "understands."

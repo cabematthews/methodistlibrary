@@ -32,7 +32,7 @@ title: "Sermon V. Justification by Faith"
 
 []{#s5-1-3}3. To the entire law of love which was written in his heart (against which perhaps he could not sin directly) it seemed good to the sovereign wisdom of God, to superadd one positive law: *Thou shalt not eat of the fruit of the tree that groweth in the midst of the garden:*[^p96-4] annexing that penalty thereto, *In the day thou eatest thereof, thou shalt surely die.*
 
-[]{#s5-1-4}4. Such then was the state of man in paradise. By the free, unmerited love of God, he was holy and happy; he knew, loved, enjoyed []{.pb n="97"}God, which is (in substance) life everlasting. And in this life of love, he was to continue for ever, if he continued to obey God in all things: but if he disobeyed him in any, he was to forfeit all. *In that day,* said God, *thou shalt surely die.*
+[]{#s5-1-4}4. Such then was the state of man in paradise. By the free, unmerited love of God, he was holy and happy; he knew, loved, enjoyed []{.pb n="97"}God, which is (in substance) life everlasting. And in this life of love, he was to continue for ever, if he continued to obey God in all things: but if he disobeyed him[^p97-5] in any, he was to forfeit all. *In that day,* said God, *thou shalt surely die.*
 
 []{#s5-1-5}5. Man did disobey God. He *ate[^p97-1] of the tree, of which God commanded him, saying, Thou shalt not eat of it.*[^p97-2] And in that day he was condemn'd, by the righteous judgment of God. Then also the sentence whereof he was warned before, began to take place upon him. For the moment he tasted that fruit, he died: his soul died, was separated from God; separate from whom the soul has no more life, than the body has when separate from the soul. His body likewise became corruptible and mortal; so that death then took hold on this also. And being already dead in spirit, dead to God, dead in sin, he hastened on to death everlasting; to the destruction both of body and soul, in the fire never to be quenched.
 
@@ -285,3 +285,5 @@ Now if there ever was one such instance from the beginning of the world, (And ha
 [^p113-7]: Ed.: 2 Pet. ii. 1.
 
 [^p114-1]: Ed.: Compare Mark xi. 3.
+
+[^p97-5]: Ed.: 1769 leaves out "him."
