@@ -39,7 +39,8 @@ def copy_logo():
     (OUT / "logo").mkdir()
     for f, name in (("stained-glass-banner.svg", "banner.svg"), ("stained-glass-header.svg", "header.svg"),
                     ("stained-glass-icon.svg", "icon.svg"), ("stained-glass-icon.png", "icon.png"),
-                    ("stained-glass-touch-icon.png", "touch-icon.png")):
+                    ("stained-glass-touch-icon.png", "touch-icon.png"),
+                    ("plain-portrait.svg", "no-portrait.svg")):
         shutil.copy(LOGO / f, OUT / "logo" / name)
 
 
@@ -236,6 +237,8 @@ def build_author(author):
         p = author["portrait"]
         caption = re.sub(r"\*(.+?)\*", r"<i>\1</i>", html.escape(p["caption"]))
         about["portrait"] = {"src": "../" + portrait_file(author), "alt": p["alt"], "caption": caption, "source": p["source"]}
+    else:
+        about["portrait"] = {"src": "../" + NO_PORTRAIT, "alt": ""}
     data = json.dumps({"author": about, "url": URL + author["id"] + "/",
                        "works": works, "editions": editions, "scripture": len(refs)}, ensure_ascii=False)
     page = template("reader.html").replace("{{ICONS}}", icons("../"))
@@ -251,6 +254,10 @@ def read_authors():
     for f in (ROOT / "authors").glob("*/author.toml"):
         authors.append(tomllib.loads(f.read_text()) | {"id": f.parent.name, "dir": f.parent})
     return sorted(authors, key=lambda a: (a["born"], a["name"][1]))
+
+
+# Shown for an author whose portrait has not been found: the shield in grays.
+NO_PORTRAIT = "logo/no-portrait.svg"
 
 
 def portrait_file(author):
@@ -276,8 +283,8 @@ def build_library(authors):
         name = " ".join(a["name"])
         if "portrait" in a:
             pic = f'<img src="{html.escape(portrait_file(a))}" alt="{html.escape(a["portrait"]["alt"])}" width="720" height="800">'
-        else:   # no portrait found: the author's initials
-            pic = f'<span class="noimg" aria-hidden="true">{html.escape(a["name"][0][0] + a["name"][1][0])}</span>'
+        else:
+            pic = f'<img src="{NO_PORTRAIT}" alt="" width="720" height="800">'
         tagline = f'<p>{html.escape(a["tagline"])}</p>' if a.get("tagline") else ""
         cards.append(f'<a class="author" href="{href}">{pic}<h2>{html.escape(name)}</h2>'
                      f'<p class="muted">{html.escape(a["dates"])}</p>{tagline}</a>')
