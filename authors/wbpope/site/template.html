@@ -4,21 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>William Burt Pope: a digital edition</title>
+<link rel="icon" href="img/icon.png" sizes="96x96" type="image/png">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/touch-icon.png">
 <meta name="claude:search" content="A reading edition of William Burt Pope's Compendium of Christian Theology, Higher Catechism of Theology, The Prayers of St. Paul, The Person of Christ, The Inward Witness and Other Discourses, Discourses on the Kingdom and Reign of Christ, Sermons, Addresses, and Charges, his memoirs of John Fernley, John Hannah and James Heald, his commentaries on Ezra, Nehemiah and the Epistles of John, and his shorter essays, addresses and sermons, set as a book page with the original page numbers, margin notes and footnotes. Readers open chapters, jump to a cited page, and compare the 1875 first edition with the second edition side by side with changed words highlighted. A scholarly digital text edition, like a critical edition reader.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Roboto:wght@300;400;500;700&family=Noto+Serif+Hebrew&display=swap">
 <style>
 :root{color-scheme:light;--bg:light-dark(#fff,#1c1c1d);--ink:light-dark(#000,#e8e8e8);--soft:light-dark(#828282,#9a9a9a);--acc:light-dark(#cc5500,#2698ba);--rule:light-dark(rgba(0,0,0,.1),#424246);--ins:light-dark(#e2f5ec,#215d42);--del:light-dark(#ffe0e0,#600);--ui:Roboto,system-ui,sans-serif;--head:Baskervville,"EB Garamond",Baskerville,Georgia,serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:calc(var(--hh,82px) + 15px)} /* --hh: the height of the header, set by the script */
 body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 header{background:var(--bg);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--rule);font-family:var(--ui)}
 header nav{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding:10px 16px}
 header a{color:var(--ink);text-decoration:none;font:400 16px var(--ui)}
 header a:hover,header a[aria-current]{color:var(--acc)}
-header .brand{margin-right:auto;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-header a.home{font:400 21px var(--head)}header a.home b{font-weight:700}
+header .brand{flex-basis:100%;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header a.home{align-self:center}header a.home img{display:block;height:auto;max-width:100%}
 header .beta{font:500 11px/1 var(--ui);letter-spacing:.03em;color:#fff;background:#cc5500;border-radius:4px;padding:4px 6px;align-self:center;cursor:help}
 header a.me{font-size:14px;color:var(--soft)}
 header form{display:flex;gap:6px;align-items:center}
@@ -88,7 +91,7 @@ details.toc a{text-decoration:none}
 .work li span{color:var(--soft);font:300 14px var(--ui);display:block}
 .vol li a{font-size:18px}
 /* compare */
-.cmpbar{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:center;align-items:center;font:16px var(--ui);margin-bottom:1.5em;position:sticky;top:57px;background:var(--bg);padding:8px;z-index:2}
+.cmpbar{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:center;align-items:center;font:16px var(--ui);margin-bottom:1.5em;position:sticky;top:var(--hh,82px);background:var(--bg);padding:8px;z-index:2}
 .cmpbar input{width:20px;height:20px;vertical-align:-4px}
 ins{background:var(--ins);text-decoration:none}
 del{background:var(--del);text-decoration:line-through;text-decoration-color:var(--acc)}
@@ -110,9 +113,10 @@ del{background:var(--del);text-decoration:line-through;text-decoration-color:var
 .pair h1,.pair h2,.pair h3,.pair h4{font-size:19px;text-align:left;margin:.4em 0}
 .cmp .diff{display:none}.cmp.on .diff{display:block}.cmp.on .printed{display:none}
 .none{color:var(--soft);font-style:italic}
-@media(max-width:700px){html{scroll-padding-top:120px}.pair{grid-template-columns:1fr;gap:6px}.col.old{border-left:3px solid var(--del);padding-left:10px}.col.new{border-left:3px solid var(--ins);padding-left:10px}.cmphead{display:none}.cmpbar{top:110px}}
+@media(max-width:700px){.pair{grid-template-columns:1fr;gap:6px}.col.old{border-left:3px solid var(--del);padding-left:10px}.col.new{border-left:3px solid var(--ins);padding-left:10px}.cmphead{display:none}.cmpbar{position:static}}
 footer{font:300 14px/1.6 var(--ui);color:var(--soft);text-align:center;padding:24px 16px;border-top:1px solid var(--rule)}
 footer a{color:var(--acc);text-decoration:none}
+footer a.logo{display:block;width:fit-content;margin:8px auto 14px}
 #fnpop{position:absolute;z-index:9;max-width:min(26rem,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-top:3px solid var(--acc);border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 14px;font-size:16px;line-height:1.45}
 #fnpop p{text-align:left;margin:0 0 .4em}#fnpop p:last-child{margin:0}
 #fnpop[hidden]{display:none}
@@ -162,7 +166,8 @@ a.qn{color:var(--acc);display:inline-block;min-width:1.7em;text-indent:0}
 </head>
 <body>
 <header><nav>
- <span class="brand"><a class="home" href="#home"><b>William Burt</b> Pope</a><span class="beta" title="This edition is a work in progress: texts and features are still being added and checked.">beta</span><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
+ <span class="brand"><a class="home" href="https://cabematthews.com/methodistlibrary/"><img src="img/header.svg" alt="Methodist Library" width="247" height="38"></a><span class="beta" title="This edition is a work in progress: texts and features are still being added and checked.">beta</span><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
+ <a class="nav" href="#home">pope</a>
  <a class="nav" href="#v1">compendium</a>
  <a class="nav" href="#e75">1875 edition</a>
  <a class="nav" href="#hc">catechism</a>
@@ -176,7 +181,7 @@ a.qn{color:var(--acc);display:inline-block;min-width:1.7em;text-indent:0}
 </nav></header>
 <div id="fnpop" role="tooltip" hidden></div>
 <main id="main"><p class="loading">Loading the edition…</p></main>
-<footer>A digital edition of the writings of William Burt Pope (1822–1903), edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>. Page numbers in boxes are those of the printed volumes, for citation.<br>© Copyright 2026 Cabe Matthews. Editorial work licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>; Pope's text is public domain.<br><a href="https://www.cabematthews.com/">about</a> · <a href="https://www.cabematthews.com/cv/">curriculum vitae</a> · <a href="https://www.cabematthews.com/writing/">writing</a></footer>
+<footer><a class="logo" href="https://cabematthews.com/methodistlibrary/"><img src="img/header.svg" alt="Methodist Library" width="247" height="38" loading="lazy"></a>A digital edition of the writings of William Burt Pope (1822–1903), edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>. Page numbers in boxes are those of the printed volumes, for citation.<br>© Copyright 2026 Cabe Matthews. Editorial work licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>; Pope's text is public domain.<br><a href="https://www.cabematthews.com/">about</a> · <a href="https://www.cabematthews.com/cv/">curriculum vitae</a> · <a href="https://www.cabematthews.com/writing/">writing</a></footer>
 <script>
 {
 const M=/*MANIFEST*/null;
@@ -188,6 +193,7 @@ for(const e of M.editions){for(const c of e.chapters){c.ed=e;chap[c.id]=c;order.
 const questionChapter=h=>{const pg=h.match(/^(hc-p\d+)-q\d+[a-z]?$/)?.[1],c=pg&&chap[pageOf[pg]];if(!c)return null;
   const i=order.indexOf(c),pv=order[i-1];
   return pg=='hc-p'+c.pages[0]&&!c.qfirst.includes(h)&&pv?.ed===c.ed&&pv.allpages.includes(c.pages[0])?pv:c};
+const head=document.querySelector('header'),fit=new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',head.offsetHeight+'px'));fit.observe(head);
 const cache={};let cur=null;
 const get=async id=>cache[id]??=await fetch('content/'+id+'.html').then(r=>{if(!r.ok)throw r.status;return r.text()});
 const live=e=>e.chapters.length>0;
