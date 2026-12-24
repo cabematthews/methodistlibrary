@@ -8,7 +8,7 @@ folder: index.html (the list of authors) and one folder for each author, with
 index.html (the reader) and content/*.html (one fragment per chapter).
 Each author is described in authors/<folder>/author.toml; see README.md.
 """
-import html, json, re, shutil, subprocess, sys, tomllib
+import hashlib, html, json, re, shutil, subprocess, sys, tomllib
 from collections import defaultdict
 from pathlib import Path
 from bs4 import BeautifulSoup
@@ -17,6 +17,13 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 OUT = SITE / "_site"
 URL = "https://cabematthews.com/methodistlibrary/"
+
+
+def template(name):
+    """A page template. The link to the stylesheet carries a mark of its contents,
+    so that browsers never show a new page with an old, saved stylesheet."""
+    mark = hashlib.sha256((SITE / "style.css").read_bytes()).hexdigest()[:8]
+    return (SITE / name).read_text().replace('style.css">', f'style.css?v={mark}">')
 
 
 def fail(message):
@@ -217,7 +224,7 @@ def build_author(author):
         about["portrait"] = {"src": "../" + portrait_file(author), "alt": p["alt"], "caption": caption, "source": p["source"]}
     data = json.dumps({"author": about, "url": URL + author["id"] + "/",
                        "works": works, "editions": editions, "scripture": bool(refs)}, ensure_ascii=False)
-    page = (SITE / "reader.html").read_text()
+    page = template("reader.html")
     page = page.replace("{{AUTHOR}}", html.escape(f"{first} {last}")).replace("{{SURNAME}}", html.escape(last.lower()))
     (OUT / author["id"] / "index.html").write_text(page.replace("/*MANIFEST*/null", data.replace("</", "<\\/")))
     return sum(len(e["chapters"]) for e in editions)
@@ -347,7 +354,7 @@ def build_library(authors):
         tagline = f'<p>{html.escape(a["tagline"])}</p>' if a.get("tagline") else ""
         cards.append(f'<a class="author" href="{href}">{pic}<h2>{html.escape(name)}</h2>'
                      f'<p class="muted">{html.escape(a["dates"])}</p>{tagline}</a>')
-    page = (SITE / "library.html").read_text()
+    page = template("library.html")
     (OUT / "index.html").write_text(page.replace("{{AUTHORS}}", "\n".join(cards)))
 
 
