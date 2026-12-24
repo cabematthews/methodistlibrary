@@ -27,7 +27,9 @@ def pandoc(md, prefix=""):
     args = ["pandoc", "-f", "markdown", "-t", "html5", "--wrap=none"]
     if prefix:
         args += ["--id-prefix=" + prefix]
-    return subprocess.run(args, input=md, capture_output=True, text=True, check=True).stdout
+    frag = subprocess.run(args, input=md, capture_output=True, text=True, check=True).stdout
+    # Links to a printed page (#elem2-p656) go across chapters, so they take no prefix.
+    return re.sub(rf'href="#{re.escape(prefix)}(\w+-p\d+)"', r'href="#\1"', frag) if prefix else frag
 
 
 def front(md):
