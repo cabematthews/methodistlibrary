@@ -1,6 +1,13 @@
 name = ["Thomas O.", "Summers"]
 born = 1812
 dates = "1812–1882"
+tagline = "Theologian and editor of the Methodist Episcopal Church, South"
+
+[portrait]
+file = "portrait.jpg"
+alt = "Engraved portrait of Thomas O. Summers"
+caption = "From Matthew Simpson’s *Cyclopædia of Methodism* (Philadelphia, 1878)"
+source = "https://archive.org/details/cyclopaediaofmet00simp/page/839/mode/1up"
 
 [[works]]
 title = "Systematic Theology"
