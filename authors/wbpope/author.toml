@@ -3,7 +3,12 @@
 name = ["William Burt", "Pope"]
 born = 1822
 dates = "1822–1903"
+tagline = "Theologian of the Wesleyan Methodist Church"
 builder = "site/build.py"      # his edition builds its own pages
+
+[portrait]                     # his own pages have their own caption for it
+file = "site/img/pope-1877.jpg"
+alt = "Engraved portrait of William Burt Pope, 1877"
 
 [[works]]
 title = "A Compendium of Christian Theology"

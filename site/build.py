@@ -210,7 +210,12 @@ def build_author(author):
         build_scripture(refs, out)
     build_about(author, out)
     first, last = author["name"]
-    data = json.dumps({"author": {"name": author["name"], "dates": author["dates"]}, "url": URL + author["id"] + "/",
+    about = {k: author[k] for k in ("name", "dates", "tagline") if k in author}
+    if "portrait" in author:
+        p = author["portrait"]
+        caption = re.sub(r"\*(.+?)\*", r"<i>\1</i>", html.escape(p["caption"]))
+        about["portrait"] = {"src": "../" + portrait_file(author), "alt": p["alt"], "caption": caption, "source": p["source"]}
+    data = json.dumps({"author": about, "url": URL + author["id"] + "/",
                        "works": works, "editions": editions, "scripture": bool(refs)}, ensure_ascii=False)
     page = (SITE / "reader.html").read_text()
     page = page.replace("{{AUTHOR}}", html.escape(f"{first} {last}")).replace("{{SURNAME}}", html.escape(last.lower()))
@@ -314,15 +319,34 @@ def read_authors():
     return sorted(authors, key=lambda a: (a["born"], a["name"][1]))
 
 
+def portrait_file(author):
+    """Where the site keeps an author's portrait, from the site's top folder."""
+    return f'portraits/{author["id"]}{Path(author["portrait"]["file"]).suffix}'
+
+
+def copy_portraits(authors):
+    (OUT / "portraits").mkdir()
+    for a in authors:
+        if "portrait" in a:
+            f = a["dir"] / a["portrait"]["file"]
+            if not f.exists():
+                fail(f'{a["id"]}: no portrait at {f.relative_to(ROOT)}')
+            shutil.copy(f, OUT / portrait_file(a))
+
+
 def build_library(authors):
-    """The front page: every author, in order of birth."""
+    """The front page: every author, in order of birth, with portrait and tagline."""
     cards = []
     for a in authors:
         href = html.escape(a["id"] + "/")
-        works = "".join(f'<li><a href="{href}">{html.escape(w["title"])}</a>'
-                        + (f'<span>{html.escape(w["note"])}</span>' if w.get("note") else "") + "</li>" for w in a["works"])
-        cards.append(f'<div class="work"><h2><a href="{href}">{html.escape(" ".join(a["name"]))}</a></h2>'
-                     f'<p class="muted">{html.escape(a["dates"])}</p><ul>{works}</ul></div>')
+        name = " ".join(a["name"])
+        if "portrait" in a:
+            pic = f'<img src="{html.escape(portrait_file(a))}" alt="{html.escape(a["portrait"]["alt"])}" width="720" height="800">'
+        else:   # no portrait found: the author's initials
+            pic = f'<span class="noimg" aria-hidden="true">{html.escape(a["name"][0][0] + a["name"][1][0])}</span>'
+        tagline = f'<p>{html.escape(a["tagline"])}</p>' if a.get("tagline") else ""
+        cards.append(f'<a class="author" href="{href}">{pic}<h2>{html.escape(name)}</h2>'
+                     f'<p class="muted">{html.escape(a["dates"])}</p>{tagline}</a>')
     page = (SITE / "library.html").read_text()
     (OUT / "index.html").write_text(page.replace("{{AUTHORS}}", "\n".join(cards)))
 
@@ -332,6 +356,7 @@ def main():
     OUT.mkdir()
     shutil.copy(SITE / "style.css", OUT)
     authors = read_authors()
+    copy_portraits(authors)
     for a in authors:
         if "builder" in a:
             listed = [w["title"] for w in a["works"]]

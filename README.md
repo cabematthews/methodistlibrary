@@ -11,7 +11,7 @@ The site's address is <https://cabematthews.com/methodistlibrary/>.
 - `EDITORIAL.md`: markup and rules for all the texts.
 - `site/`: the website's code.
 
-The front page lists the authors by year of birth. 
+The front page lists the authors by year of birth, each with a portrait, dates and a tagline.
 ## William Burt Pope
 
 Pope is edited in his own repository, [cabematthews/wbpope](https://github.com/cabematthews/wbpope), and `authors/wbpope/` is a copy of it. The publishing workflow brings the copy up to date about once an hour, and whenever anything is merged here. **Do not edit the copy**: changes there are overwritten. Only `author.toml` belongs to this repository. `tools/sync-pope` does the copying.
@@ -26,6 +26,13 @@ Put its chapters in a folder and describe it in `author.toml`:
 name = ["First names", "Surname"]
 born = 1700
 dates = "1700–1770"
+tagline = "A few words on who the author was"   # optional; on the front page and the author's page
+
+[portrait]                  # optional; without it the front page shows the initials
+file = "portrait.jpg"       # in the author's folder, 720 × 800 pixels
+alt = "Engraved portrait of the author"
+caption = "From *Title of the Book* (London, 1800)"
+source = "https://archive.org/details/..."      # the page of the scan
 
 [[works]]
 title = "Title of the Work"

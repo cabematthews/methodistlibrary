@@ -1,6 +1,7 @@
 name = ["Thomas N.", "Ralston"]
 born = 1806
 dates = "1806–1891"
+tagline = "Methodist preacher and educator in Kentucky"
 
 [[works]]
 title = "Elements of Divinity"

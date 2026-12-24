@@ -66,6 +66,18 @@ details.toc a{text-decoration:none}
 .title h1{font:300 clamp(36px,6vw,48px)/1.1 var(--ui);text-align:left;margin:.2em 0}.title h1 b{font-weight:700}
 .title .by{font:300 18px/1.5 var(--ui);margin-bottom:1.5em}
 
+.title:has(.portrait){display:flex;align-items:center;gap:28px}.title .tx{flex:1}
+.portrait{margin:0 0 12px;width:150px;flex:none;text-align:center}.portrait img{width:100%;height:auto;display:block}.portrait figcaption{font:300 12px/1.35 var(--ui);color:var(--soft);margin-top:4px}
+@media(max-width:560px){.title:has(.portrait){flex-direction:column-reverse;align-items:stretch;gap:0}.portrait{width:130px;margin:0 auto 4px}}
+/* the library's front page */
+.authors{font:300 16px/1.45 var(--ui);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:36px 28px;margin-top:40px}
+.author{color:var(--ink);display:block}.author:hover{text-decoration:none}
+.author img,.author .noimg{width:100%;height:auto;aspect-ratio:9/10;display:block;border:1px solid var(--rule)}
+.author .noimg{display:flex;align-items:center;justify-content:center;font:300 56px var(--ui);color:var(--soft);background:light-dark(#f7f7f7,#26272b)}
+.author h2{text-align:left;font:500 21px/1.2 var(--ui);margin:.7em 0 .15em;color:var(--acc)}.author:hover h2{text-decoration:underline}
+.author p{text-align:left;hyphens:none;margin:0 0 .25em}
+@media(max-width:560px){.authors{grid-template-columns:1fr 1fr;gap:28px 16px;font-size:15px}.author h2{font-size:18px}}
+
 .works{font:300 17px/1.5 var(--ui);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:40px}
 .work h2{text-align:left;font:500 22px/1.2 var(--ui);margin:0 0 .3em;padding-bottom:.3em;border-bottom:1px solid var(--rule)}
 .work ul{list-style:none;padding:0;margin:0}
