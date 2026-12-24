@@ -4,7 +4,7 @@ dates = "1781–1833"
 
 [[works]]
 title = "Theological Institutes"
-note = "Third edition, 1829"
+note = "Third edition, 1829–1832"
 
 [[works.volumes]]
 id = "inst1"
@@ -21,3 +21,11 @@ cite = "Institutes, Vol. II"
 title = "Volume II (London, 1829)"
 ref = "3rd ed. (London: John Mason, 1829), 2:"
 folder = "institutes/vol2"
+
+[[works.volumes]]
+id = "inst3"
+label = "Vol. III"
+cite = "Institutes, Vol. III"
+title = "Volume III (London, 1832)"
+ref = "3rd ed. (London: John Mason, 1832), 3:"
+folder = "institutes/vol3"
