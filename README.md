@@ -29,7 +29,7 @@ born = 1700
 dates = "1700–1770"
 tagline = "A few words on who the author was"   # optional; on the front page and the author's page
 
-[portrait]                  # optional; without it the front page shows the initials
+[portrait]                  # optional; without it the site shows the library's shield in grays
 file = "portrait.jpg"       # in the author's folder, 720 × 800 pixels
 alt = "Engraved portrait of the author"
 caption = "From *Title of the Book* (London, 1800)"
