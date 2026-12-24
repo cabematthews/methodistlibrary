@@ -56,7 +56,7 @@ Hence we conclude that, in this ordinance,
 
 []{.pb n="998"}[Question]{.sc} 1\. In what scriptures is the origin of the Lord’s-supper set forth?
 
-2\. How do the Romanists understand the terms, “This is my body,” and “This my blood”?
+2\. How do the Romanists understand the terms, “This is my body,” and “This is[^p998-1] my blood”?
 
 3\. What is the correct interpretation of them?
 
@@ -75,3 +75,5 @@ Hence we conclude that, in this ordinance,
 [^p997-1]: Ed.: See [Luke xxii. 20]{.iref}.
 
 [^p997-2]: Ed.: See [Heb. ix. 28]{.iref}.
+
+[^p998-1]: Ed.: The word “is” is not printed. It is supplied.

@@ -60,7 +60,7 @@ The apostles of Christ were equally exultant in their expressions upon this subj
 
 [Question]{.sc} 1\. By what method do we prove the divinity of the Bible from its contents?
 
-2\. What three different class of men are those from whom the Bible *must* have emanated?
+2\. What three different classes[^p718-2] of men are those from whom the Bible *must* have emanated?
 
 3\. How is it shown that *bad* men *would* not and *could* not have written it?
 
@@ -137,3 +137,5 @@ The apostles of Christ were equally exultant in their expressions upon this subj
 [^p714-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 
 [^p717-7]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p718-2]: Ed.: Printed “class.”

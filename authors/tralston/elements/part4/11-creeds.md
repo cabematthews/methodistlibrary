@@ -102,7 +102,7 @@ This has often been asserted, but never has been and never can be proved. That c
 
 Creeds were first called symbols, because they were viewed as signs, marks, or notes, of profession at baptism. The oldest of these is styled “The Apostles’ Creed,” because it was supposed to have originated at, or near, the apostles’ day, if not to be in part derived from them. This noble symbol of Christian faith, originating at so early a date, and sounding on through all succeeding ages from the lips of the millions of God’s people, has done more for the prevention and suppression of heresy and schism, and for the promotion of Christian unity and concord, than all that has ever been uttered and written against creeds. Indeed, the legitimate tendency of creeds is directly the reverse of what the objection supposes.
 
-The Nicene Creed, in the fourth century, was framed for the suppression of the Arian heresy. About the close of the same century an addition was made to the creed, condemning the heresy of Macedonius, and affirming the divinity of the Holy Ghost; and at the Councils of Ephesus and Chalcedon, in the middle of the fifth century, by other additions to the creed, the heresies of Nestorius and Eutychius[^p933-1] were condemned. At Nice, the creed was made to assert the proper divinity of Christ; at Constantinople, that of the Holy Ghost; at Ephesus, that the divine and the human natures in Christ are united in *one* person; and at Chalcedon, that both natures remain *distinct,* and that the humanity is not lost or absorbed in the divinity.
+The Nicene Creed, in the fourth century, was framed for the suppression of the Arian heresy. About the close of the same century an addition was made to the creed, condemning the heresy of Macedonius, and affirming the divinity of the Holy Ghost; and at the Councils of Ephesus and Chalcedon, in the middle of the fifth century, by other additions to the creed, the heresies of Nestorius and Eutyches[^p933-1] were condemned. At Nice, the creed was made to assert the proper divinity of Christ; at Constantinople, that of the Holy Ghost; at Ephesus, that the divine and the human natures in Christ are united in *one* person; and at Chalcedon, that both natures remain *distinct,* and that the humanity is not lost or absorbed in the divinity.
 
 The creeds, thus settled at so early a day, have exerted a powerful influence in all subsequent ages in preserving the great body of the []{.pb n="934"}Church from schism and from heresy in relation to those fundamental doctrines.
 
@@ -168,7 +168,7 @@ Those who acknowledge no creed but the Bible must, in the nature of things, adop
 
 [^p927-1]: Ed.: No comma can be seen here in the printed page. It is supplied.
 
-[^p933-1]: Ed.: So printed. Eutyches is meant, whose teaching was condemned at Chalcedon in 451.
+[^p933-1]: Ed.: Printed “Eutychius.” The teaching condemned at Chalcedon in 451 was that of Eutyches.
 
 [^p928-2]: Tr.: “by way of eminence.”
 

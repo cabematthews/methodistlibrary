@@ -62,7 +62,7 @@ And what good reason, we ask, can be offered in opposition to thus teaching the 
 
 4\. *It is the duty of parents to govern their children.*
 
-This parental obligation is necessarily implied in the Scripture injunction: “Children, obey your parents.” Thus it is not only founded, on divine precept, but is necessarily inferable from the relation subsisting between parents and children. The helplessness and dependency of the child render it incapable of governing itself; and both nature and revelation designate the parent as the appropriate person for the performance of this duty.
+This parental obligation is necessarily implied in the Scripture injunction: “Children, obey your parents.” Thus it is not only founded[^p836-1] on divine precept, but is necessarily inferable from the relation subsisting between parents and children. The helplessness and dependency of the child render it incapable of governing itself; and both nature and revelation designate the parent as the appropriate person for the performance of this duty.
 
 []{.pb n="837"}In considering the character of parental government, the following particulars may be noted as matters of importance:
 
@@ -149,3 +149,5 @@ Children should be slow to observe the faults and infirmities of their parents. 
 [^p833-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 
 [^p838-3]: Ed.: No full stop can be seen here in the printed page. It is supplied.
+
+[^p836-1]: Ed.: A comma is printed here. It is left out.

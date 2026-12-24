@@ -118,7 +118,7 @@ How, we ask, may we reasonably suppose the apostles would understand this commis
 
 That the apostles could have understood their mission as not including the *infants* as a part of the “nations,” we believe to be a moral impossibility. If this be so, the Saviour knew it when he gave the commission; then it will follow either that Christ intentionally deceived the apostles, or he gave them authority to “disciple,” or admit into Church relation the *infants* of believing parents. The former supposition is impossible, therefore the latter must be true; and if so, we cannot escape the conclusion that we have here a divine command for the *baptism of* the *infant children of believing parents.*
 
-5\.[^p966-3] We now notice the proceedings of the apostles in the *execution of their commission.*
+4\.[^p966-3] We now notice the proceedings of the apostles in the *execution of their commission.*
 
 In his sermon at Pentecost, St. Peter opened the gospel kingdom to the Jews. After having instructed his convicted hearers to “repent and be baptized in the name of Jesus Christ for the remission of sins,”[^p966-1] promising them “the gift of the Holy Ghost,”[^p966-2] he gives, as a reason for their compliance, the following fact: “For the promise is unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call.” ([Acts ii. 38, 39]{.iref}.)
 
@@ -142,7 +142,7 @@ The promise was, unquestionably, that embraced in the Abrahamic covenant, extend
 
 Therefore we have the most indubitable evidence from the passage under review that infants, under the new economy, are placed in the same relation to baptism as they were to circumcision under the old. The language of Peter is almost precisely the same as that of the promise referred to in Genesis. In the one place the promise is connected with circumcision, and all who shared the promise received the rite. In the other place, the promise is connected with baptism, and all who share the promise *should* receive the rite. But infants are connected with the promise in both instances; and from Abraham up to Christ they shared, with their parents, the rite of circumcision. Hence it is clear that, as infants are still, as much as ever, connected with the same covenant promise, they are entitled to Christian baptism.
 
-6\. The baptism of several *households,* under the apostolic administration, will, when the several instances are closely examined, furnish strong ground for believing that the apostles baptized the children with the []{.pb n="969"}parents, upon the conversion of the latter. In the cases of “household” baptism recorded, we do not claim that there were *certainly* infants in any of those families. There may or may not have been, so far as we have any direct evidence. We think it probable that there were. But what we *do* claim in reference to this subject is, that the apostles seem to have acted upon the principle that parents were to bring their children with them into the Church, according to the long-established Jewish practice.
+5\.[^p968-1] The baptism of several *households,* under the apostolic administration, will, when the several instances are closely examined, furnish strong ground for believing that the apostles baptized the children with the []{.pb n="969"}parents, upon the conversion of the latter. In the cases of “household” baptism recorded, we do not claim that there were *certainly* infants in any of those families. There may or may not have been, so far as we have any direct evidence. We think it probable that there were. But what we *do* claim in reference to this subject is, that the apostles seem to have acted upon the principle that parents were to bring their children with them into the Church, according to the long-established Jewish practice.
 
 The first case of this kind to which we refer, is that of Lydia and her household. “And a certain woman named Lydia, a seller of purple, of the city of Thyatira, which *worshiped God, heard* us; whose heart the *Lord opened,* that *she attended* unto the things which were spoken of Paul. And when she was baptized, and her household, she besought us, saying, If ye have judged *me to be faithful* to the Lord, come into my house, and abide there.” ([Acts xvi. 14, 15]{.iref}.)
 
@@ -180,7 +180,7 @@ Cyprian, a Latin father of the third century, presided over a council of sixty-s
 
 Chrysostom, a Greek father of the fourth century, speaks of infant baptism thus: “But our circumcision—I mean the grace of baptism—has *no determinate time* as that (meaning circumcision) had, but one that is in the *very beginning of his age,* or one that is in the middle of it, or one that is in his old age, may receive this circumcision made without hands.” (Hom. 40, in Genesin.)
 
-[]{.pb n="972"}Augustin, one of the most learned men of his time, who flourished a little more than three centuries after the apostles, had a controversy with Pelagius, a very learned heretic, about original sin. Origen[^p972-1] wrote to Pelagius thus: “Why are infants baptized for the remission of sins if they have no sin?” To which Pelagius replies thus: “Baptism ought to be administered to infants with the same sacramental words which are used in the case of adult persons.” “Men slander me as if I denied the sacrament of baptism to infants.” “I never heard of any, not even the most impious heretic, who denied baptism to infants; for who can be so impious as to hinder infants from being baptized?”
+[]{.pb n="972"}Augustin, one of the most learned men of his time, who flourished a little more than three centuries after the apostles, had a controversy with Pelagius, a very learned heretic, about original sin. Augustin[^p972-1] wrote to Pelagius thus: “Why are infants baptized for the remission of sins if they have no sin?” To which Pelagius replies thus: “Baptism ought to be administered to infants with the same sacramental words which are used in the case of adult persons.” “Men slander me as if I denied the sacrament of baptism to infants.” “I never heard of any, not even the most impious heretic, who denied baptism to infants; for who can be so impious as to hinder infants from being baptized?”
 
 Again, Augustin, referring to the Pelagians, says: “Since they grant that infants must be baptized, as not being able to resist the authority of *the whole Church,* which was doubtless delivered by *our Lord and his apostles,* they must grant that they stand in need of the benefit of the Mediator.” Again, he remarks, “The custom of our mother-Church in baptizing infants must not be disregarded, nor accounted needless, nor believed to be any thing else than an ordinance *delivered to us from the apostles.*”
 
@@ -284,8 +284,10 @@ But infant baptism can well afford to dispense with all this historic testimony,
 
 [^p970-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 
-[^p972-1]: Ed.: So printed. Origen died about the middle of the third century, long before Pelagius. Augustin is probably meant.
+[^p972-1]: Ed.: Printed “Origen.” The controversy with Pelagius just mentioned was Augustin’s, and Origen died about the middle of the third century, long before Pelagius.
 
-[^p966-3]: Ed.: So numbered in the printed page. No paragraph is numbered 4.
+[^p966-3]: Ed.: Printed “5.” No paragraph is numbered 4, so this and the next are renumbered.
 
 [^p955-1]: Tr.: “assembly,” “congregation” (קָהָל).
+
+[^p968-1]: Ed.: Printed “6.” See the note on 4 above.

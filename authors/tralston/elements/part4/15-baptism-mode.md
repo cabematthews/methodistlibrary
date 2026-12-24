@@ -104,7 +104,7 @@ All the circumstances of the case seem rationally to preclude the idea of immers
 
 7\. The baptism of the *Philippian jailer* is the last Scripture instance of the ordinance we shall notice. The account of this is recorded in the sixteenth chapter of The Acts.
 
-1\. It is important to notice that the jail here consisted of two apartments; for the apostles were “thrust into the *inner* prison;”[^p987-1] hence there was an *outer* prison. 2. The jailer’s own residence was connected with the prison so closely that from his sleeping chamber he could see when the doors were open into the “inner prison;” for as soon as he awoke he saw that the prison doors were all open. 3. The jailer, springing in with a light, brought the apostles from the *inner* to the *outer* prison. *Here* the apostles preached, here the jailer was converted, and *here,* it seems, the apostle’s stripes were washed, and the jailer received baptism.
+1\. It is important to notice that the jail here consisted of two apartments; for the apostles were “thrust into the *inner* prison;”[^p987-1] hence there was an *outer* prison. 2. The jailer’s own residence was connected with the prison so closely that from his sleeping chamber he could see when the doors were open into the “inner prison;” for as soon as he awoke he saw that the prison doors were all open. 3. The jailer, springing in with a light, brought the apostles from the *inner* to the *outer* prison. *Here* the apostles preached, here the jailer was converted, and *here,* it seems, the apostles’[^p987-2] stripes were washed, and the jailer received baptism.
 
 But the question is, by what mode was this baptism administered? In the absence of all testimony to that effect, it is certainly unreasonable to suppose that in this pagan prison there was any pool or tank ready prepared for immersion. Hence, if there was any immersion in the case, they must have left the prison and gone out in quest of some []{.pb n="988"}river or pond. Some of the presumptions against this supposition may be briefly stated.
 
@@ -285,3 +285,5 @@ There is but *one* baptism. Ye have not been baptized in the profession of diffe
 [^p991-5]: Ed.: Printed “aeath.”
 
 [^p991-6]: Ed.: The closing quotation mark is not printed.
+
+[^p987-2]: Ed.: Printed “apostle’s.” Both Paul and Silas are meant ([Acts xvi. 33]{.iref}).
