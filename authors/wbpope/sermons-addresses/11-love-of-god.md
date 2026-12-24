@@ -67,10 +67,10 @@ Finally, and there is nothing more suitable for our conclusion, I must impress t
 
 [^p202-1]: Ed.: The printer set a needless quotation mark before "He was".
 
-[^p207-1]: Ed.: Printed "God in Him". Corrected from the text of the discourse (p. 195), 1 John iv. 16.
+[^p207-1]: Ed.: Printed "God in Him". Corrected from the text of the discourse (p. 195), [1 John iv. 16]{.iref}.
 
 [^p208-1]: Ed.: The printer set "our" twice, at the end of one line and the beginning of the next ("not our our own").
 
-[^p210-1]: Ed.: Printed "God in Him", as on p. 207. Corrected from the text of the discourse, 1 John iv. 16.
+[^p210-1]: Ed.: Printed "God in Him", as on p. 207. Corrected from the text of the discourse, [1 John iv. 16]{.iref}.
 
 [^p211-1]: Ed.: So printed. A noun seems to have dropped out, probably "work" or "operation".

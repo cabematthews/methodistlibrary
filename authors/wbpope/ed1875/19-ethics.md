@@ -608,11 +608,11 @@ witnesses: "London (scan compendiumofchri0000wbpo)"
 
 [^p593-1]: Ed.: numbered "I." as printed, though it falls under "II." above; the following "II." (p. 594) continues this inner series. Left as printed.
 
-[^p597-1]: Ed.: the margin prints "Rom. xiv. 7"; the words quoted stand in the next verse, Rom. xiv. 8. Since verse 7 begins the passage, the reference is left as printed.
+[^p597-1]: Ed.: the margin prints "Rom. xiv. 7"; the words quoted stand in the next verse, [Rom. xiv. 8]{.iref}. Since verse 7 begins the passage, the reference is left as printed.
 
 [^p597-2]: Tr.: Latin *imitari quem colis*, "to imitate the one you worship."
 
-[^p597-3]: Ed.: the margin prints "Matt. vi. 23"; the "single eye" is named in Matt. vi. 22, but verses 22--23 form one saying, so the reference is left as printed.
+[^p597-3]: Ed.: the margin prints "Matt. vi. 23"; the "single eye" is named in [Matt. vi. 22]{.iref}, but verses 22--23 form one saying, so the reference is left as printed.
 
 [^p600-1]: Ed.: the text prints "SEFL-DENIAL"; read "Self-Denial."
 
@@ -632,11 +632,11 @@ witnesses: "London (scan compendiumofchri0000wbpo)"
 
 [^p605-1]: Tr.: Greek *philanthrōpia*, "love toward man" (Tit. iii. 4, "the kindness and love of God our Saviour toward man").
 
-[^p607-1]: Ed.: the margin prints "1 Cor. vii. 28"; the words "the present distress" stand in 1 Cor. vii. 26, but verse 28 belongs to the same counsel, so the reference is left as printed.
+[^p607-1]: Ed.: the margin prints "1 Cor. vii. 28"; the words "the present distress" stand in [1 Cor. vii. 26]{.iref}, but verse 28 belongs to the same counsel, so the reference is left as printed.
 
 [^p608-1]: Ed.: the three items are numbered "(1.)", "(3.)", "(3.)"; the second should be "(2.)". Left as printed.
 
-[^p608-2]: Ed.: the margin prints "Mark x. 11, 12"; the exception "except it be for fornication" stands only in Matthew (Matt. xix. 9; compare v. 32). Since Pope may be citing Mark for the general law, the reference is left as printed. Tr.: Greek *porneia*, "fornication"; *moicheia*, "adultery."
+[^p608-2]: Ed.: the margin prints "Mark x. 11, 12"; the exception "except it be for fornication" stands only in Matthew ([Matt. xix. 9; compare v. 32]{.iref}). Since Pope may be citing Mark for the general law, the reference is left as printed. Tr.: Greek *porneia*, "fornication"; *moicheia*, "adultery."
 
 [^p609-1]: Tr.: Latin *a mensa et thoro*, "from table and bed" (legal separation without dissolving the marriage); *ab initio*, "from the beginning" (that is, void from the start).
 
@@ -652,7 +652,7 @@ witnesses: "London (scan compendiumofchri0000wbpo)"
 
 [^p612-1]: Tr.: Greek *theodidaktoi*, "taught of God."
 
-[^p614-1]: Ed.: the margin prints "Rom. xiii. 1"; the words quoted stand in the next verse, Rom. xiii. 2. Since verse 1 begins the passage, the reference is left as printed.
+[^p614-1]: Ed.: the margin prints "Rom. xiii. 1"; the words quoted stand in the next verse, [Rom. xiii. 2]{.iref}. Since verse 1 begins the passage, the reference is left as printed.
 
 [^p615-1]: Tr.: Latin *inter arma leges silent*, "in time of war the laws are silent" (Cicero, *Pro Milone* iv. 11).
 

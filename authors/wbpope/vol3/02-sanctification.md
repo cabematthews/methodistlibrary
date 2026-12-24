@@ -460,9 +460,9 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 
 [^p52-1]: Tr.: "perfected."
 
-[^p53-1]: Ed.: So the margin in both printings; the words "God is love" are in 1 John iv. 8 and 16.
+[^p53-1]: Ed.: So the margin in both printings; the words "God is love" are in [1 John iv. 8 and 16]{.iref}.
 
-[^p53-2]: Ed.: So the margin in both printings; the words are from Acts ii. 3, 4.
+[^p53-2]: Ed.: So the margin in both printings; the words are from [Acts ii. 3, 4]{.iref}.
 
 [^p53-3]: New York has "method" for "theory."
 

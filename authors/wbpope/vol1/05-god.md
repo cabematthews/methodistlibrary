@@ -427,7 +427,7 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 
 [^p267-1]: Tr. *ek tou Theou*, "out of God, from God."
 
-[^p270-1]: Ed. Pope alludes to 1 John v. 7 (the "three heavenly witnesses"), which the critical texts of his day omit; hence "though they may be excluded from the text."
+[^p270-1]: Ed. Pope alludes to [1 John v. 7]{.iref} (the "three heavenly witnesses"), which the critical texts of his day omit; hence "though they may be excluded from the text."
 
 [^p271-1]: Ed. *Martyrdom of Polycarp* 14, in Pope's translation.
 

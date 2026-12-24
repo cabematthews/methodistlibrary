@@ -515,7 +515,7 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 [^p55-1]: Ed.: "the most beautiful, though not always the most beautiful," so in both London and New York. The repetition reads oddly and a different second word may have been intended; left as printed.
 [^p58-1]: Ed.: Pope alludes to Matthew Tindal, *Christianity as Old as the Creation* (1730), a classic of English Deism.
 [^p63-1]: Tr.: *erga*, "works"; *dynameis*, "powers, mighty works"; *sēmeia*, "signs"; *terata*, "wonders." Ed.: London and New York print the accent of *dynameis* on the last syllable (δυναμεῖς); the usual accentuation δυνάμεις is given here.
-[^p64-1]: New York: New York adds margin references "Ex. viii. 19. Luke xi. 20." beside "Finger of God"; London has none. Kept as London, since this is an addition, not a correction.
+[^p64-1]: New York: New York adds margin references "[Ex. viii. 19. Luke xi. 20.]{.iref}" beside "Finger of God"; London has none. Kept as London, since this is an addition, not a correction.
 [^p65-1]: Tr.: *sēmeion* (Greek) and *ʾôth* (Hebrew), "sign."
 [^p67-1]: Ed.: Both London and New York print no stop after "him" (end of the quotation); a full stop is supplied.
 [^p76-1]: Tr.: *nābîʾ*, "prophet"; *rōʾeh*, "seer" (1 Sam. ix. 9). Ed.: Hebrew transcribed from the London page image, with the vowel points as printed there.
@@ -539,7 +539,7 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 [^p127-1]: Tr.: *dikaiosynē te kai hagiasmos*, "both righteousness and sanctification" (1 Cor. i. 30).
 [^p129-1]: Ed.: The square brackets are Pope's, in both London and New York. The words "to heal the brokenhearted" are in the Authorized Version of Luke iv. 18 but are left out by the critical Greek texts of Pope's day.
 [^p132-1]: Ed.: The quotation ends with a full stop, not a question mark, in both London and New York (the Authorized Version has "?"). Left as printed.
-[^p135-1]: Ed.: Pope speaks of "the language of Jesus," but the margin in both London and New York cites 1 John iii. 14. The same words are Jesus's own in John v. 24 ("is passed from death unto life"). Left as printed.
+[^p135-1]: Ed.: Pope speaks of "the language of Jesus," but the margin in both London and New York cites 1 John iii. 14. The same words are Jesus's own in [John v. 24]{.iref} ("is passed from death unto life"). Left as printed.
 [^p136-1]: Tr.: Greek *logos spermatikos*, "the seed-bearing Word," the term of Justin Martyr and the early apologists; Pope gives the sense in what follows.
 [^p136-2]: Tr.: "begging the question," assuming what is to be proved.
 [^p137-1]: Ed.: The London page is damaged on this line and "temptation" is only partly legible; New York prints it clearly.

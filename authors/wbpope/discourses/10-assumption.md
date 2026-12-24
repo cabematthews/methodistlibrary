@@ -86,7 +86,7 @@ To those who reject this authority there is no hope. As great as His mercy is, s
 Brethren, the presence of Christ with His church on the mountain in Galilee was the pledge of His presence with us now. Although we see Him not, and hear not His voice, with the eye and ear of sense, let us dismiss our doubts, and fall down before the majesty of His person and of His grace. Let us unite in paying Him our homage, and receiving from Him the benediction of His Spirit. So shall we, thus evermore renewing our consecration from Him, prepare to ascend that hill of the Lord, where we shall be transfigured together with Him, and know for ever all the secrets of His power.
 
 [^p180-1]: Ed.: printed "cammand", a misprint.
-[^p181-1]: Ed.: so printed. The words that follow come from St Matthew (Matt. xxviii. 9, 10), not St Mark. Left as printed.
+[^p181-1]: Ed.: so printed. The words that follow come from St Matthew ([Matt. xxviii. 9, 10]{.iref}), not St Mark. Left as printed.
 [^p187-1]: Ed.: printed "as cended", without a hyphen, at the turn of the line.
-[^p188-1]: Ed.: printed "is give", a misprint; compare Matt. xxviii. 18.
+[^p188-1]: Ed.: printed "is give", a misprint; compare [Matt. xxviii. 18]{.iref}.
 [^p192-1]: Ed.: the numbers begin again here, and are left as printed.

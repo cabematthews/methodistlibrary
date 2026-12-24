@@ -10,25 +10,27 @@ folder: index.html (the reader, with its contents built in) and content/*.html
 import difflib, html, json, re, shutil, subprocess, sys
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString
+from scripture import references, roman, write_author_index
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "_site"
 ROMAN = {1: "I", 2: "II", 3: "III"}
 
-# Editions shown on the site. Each chapter file becomes one page.
+# Editions shown on the site. Each chapter file becomes one page. "index" is the name of
+# a volume in the Scripture index, where that is not its "cite".
 SANDERS = "https://fredfredfred.com/wp-content/uploads/"   # scans published by Fred Sanders
 
 EDITIONS = [
-    {"id": "v1", "work": "Compendium, 2nd ed.", "label": "Vol. I", "cite": "Vol. I",
+    {"id": "v1", "work": "Compendium, 2nd ed.", "label": "Vol. I", "cite": "Vol. I", "index": "Compendium, Vol. I",
      "title": "Second edition, Volume I (London, 1879)", "glob": "vol1/*.md",
      "ref": "2nd ed. (London: Wesleyan Conference Office, 1879), 1:", "scan": "compendiumofchri01pope"},
-    {"id": "v2", "work": "Compendium, 2nd ed.", "label": "Vol. II", "cite": "Vol. II",
+    {"id": "v2", "work": "Compendium, 2nd ed.", "label": "Vol. II", "cite": "Vol. II", "index": "Compendium, Vol. II",
      "title": "Second edition, Volume II (London, 1877)", "glob": "vol2/*.md",
      "ref": "2nd ed. (London: Wesleyan Conference Office, 1877), 2:", "scan": "compendiumofchri02pope"},
-    {"id": "v3", "work": "Compendium, 2nd ed.", "label": "Vol. III", "cite": "Vol. III",
+    {"id": "v3", "work": "Compendium, 2nd ed.", "label": "Vol. III", "cite": "Vol. III", "index": "Compendium, Vol. III",
      "title": "Second edition, Volume III (London, 1879)", "glob": "vol3/*.md",
      "ref": "2nd ed. (London: Wesleyan Conference Office, 1879), 3:", "scan": "compendiumofchri03pope"},
-    {"id": "e75", "work": "Compendium, 1st ed.", "label": "1875", "cite": "1875",
+    {"id": "e75", "work": "Compendium, 1st ed.", "label": "1875", "cite": "1875", "index": "Compendium (1875)",
      "title": "First edition (London, 1875, one volume)", "glob": "ed1875/*.md",
      "ref": "1st ed. (London: Wesleyan Conference Office, 1875), ", "scan": "compendiumofchri0000wbpo"},
     {"id": "hc", "work": "A Higher Catechism of Theology", "label": "London, 1883", "cite": "Higher Catechism",
@@ -213,9 +215,6 @@ def compare_links():
     return links
 
 
-SCRIPTURE = []
-
-
 def index_chapter(soup, cid, cite, records):
     """Give every paragraph an id and add its text to the search index, split
     at Pope's page breaks so that each hit carries the page it is on."""
@@ -246,9 +245,6 @@ def index_chapter(soup, cid, cite, records):
                 state["page"] = page
             elif name == "a" and "footnote-ref" in cls:
                 fnpage[el["href"][1:]] = page
-            elif name == "span" and ("ref" in cls or "epi" in cls) and page:
-                for r in parse_refs(el.get_text()):
-                    SCRIPTURE.append((*r, cite, page, b["id"]))
             elif name is None and not el.find_parent(class_=skip):
                 margin = el.find_parent(class_=["side", "ref"])
                 seg.append(f" {el} " if margin else str(el))
@@ -435,7 +431,7 @@ def link_person_of_christ(soup, cid):
                 15 if (m["t"], page.text) == ("19", "79") else int(m["t"])))
 
 
-def build_editions(records):
+def build_editions(records, scripture):
     links = compare_links()
     comp_links, spans = {k: compendium_links(p) for k, p in COMPENDIUM_LINKS.items()}, {}
     manifest = []
@@ -480,6 +476,8 @@ def build_editions(records):
                         a.string = "compare"
                         sp.insert_after(a)
             index_chapter(soup, cid, cite, records)
+            if cid != "v3-index":
+                scripture += [(r, ed.get("index", cite)) for r in references(soup)]
             if ed["id"] == "poc":
                 link_person_of_christ(soup, cid)
             if ed["id"] in comp_links:
@@ -501,96 +499,6 @@ def build_editions(records):
         for page, heading in table:
             print("Compendium links: no such heading in", work, page, heading)
     return manifest
-
-
-# ---- Scripture index -----------------------------------------------------------
-
-BOOKS = [  # (name, abbreviations Pope uses)
-    ("Genesis", "Gen"), ("Exodus", "Ex Exod"), ("Leviticus", "Lev"), ("Numbers", "Numb Num"),
-    ("Deuteronomy", "Deut"), ("Joshua", "Josh"), ("Judges", "Judg Judges"), ("Ruth", "Ruth"),
-    ("1 Samuel", "1 Sam"), ("2 Samuel", "2 Sam"), ("1 Kings", "1 Kings 1 Kgs"), ("2 Kings", "2 Kings 2 Kgs"),
-    ("1 Chronicles", "1 Chron"), ("2 Chronicles", "2 Chron"), ("Ezra", "Ezra"), ("Nehemiah", "Neh Nehem Nehemiah"),
-    ("Esther", "Esth"), ("Job", "Job"), ("Psalms", "Ps Psalm Psalms Psa"), ("Proverbs", "Prov"),
-    ("Ecclesiastes", "Eccles Eccl"), ("Song of Solomon", "Cant Song"), ("Isaiah", "Isa Is Isaiah"),
-    ("Jeremiah", "Jer"), ("Lamentations", "Lam Lamentations"), ("Ezekiel", "Ezek Eze Ezekiel"), ("Daniel", "Dan"),
-    ("Hosea", "Hos"), ("Joel", "Joel"), ("Amos", "Amos"), ("Obadiah", "Obad"), ("Jonah", "Jonah"),
-    ("Micah", "Mic Micah"), ("Nahum", "Nah"), ("Habakkuk", "Hab"), ("Zephaniah", "Zeph"), ("Haggai", "Hagg Hag"),
-    ("Zechariah", "Zech"), ("Malachi", "Mal"),
-    ("Matthew", "Matt Mat"), ("Mark", "Mark"), ("Luke", "Luke Lu"), ("John", "John Jn Jno"), ("Acts", "Acts"),
-    ("Romans", "Rom Ro Romans"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal Galatians"),
-    ("Ephesians", "Eph Ephes Ephesians"), ("Philippians", "Phil Philippians"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
-    ("2 Thessalonians", "2 Thess"), ("1 Timothy", "1 Tim"), ("2 Timothy", "2 Tim"), ("Titus", "Tit Titus"),
-    ("Philemon", "Philem"), ("Hebrews", "Heb Hebrews"), ("James", "Jas James"), ("1 Peter", "1 Pet 1 Peter"),
-    ("2 Peter", "2 Pet 2 Peter"), ("1 John", "1 John 1 Jno"), ("2 John", "2 John"), ("3 John", "3 John"),
-    ("Jude", "Jude"), ("Revelation", "Rev"),
-    ("Tobit", "Tob"), ("Wisdom of Solomon", "Wisd Wis"), ("Ecclesiasticus (Sirach)", "Ecclus"),
-    ("Baruch", "Baruch Bar"), ("1 Maccabees", "1 Macc"), ("2 Maccabees", "2 Macc"),
-]
-ABBR = {}
-for i, (name, ab) in enumerate(BOOKS):
-    toks = ab.split()
-    j = 0
-    while j < len(toks):
-        if toks[j] in "123" and j + 1 < len(toks):
-            ABBR[toks[j] + " " + toks[j + 1]] = i; j += 2
-        else:
-            ABBR[toks[j]] = i; j += 1
-ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
-CITE = re.compile(r"(?:(?P<book>(?:[1-3] )?[A-Z][a-z]+)\.?\s+)?(?P<ch>[ivxlc]+)\b\.?(?:\s*(?P<vs>\d+(?:\s*(?:--|–|-|,)\s*\d+)*))?")
-
-
-def roman(r):
-    n = 0
-    for a, b in zip(r, r[1:] + " "):
-        v = ROMAN[a]
-        n += -v if b != " " and ROMAN.get(b, 0) > v else v
-    return n
-
-
-def parse_refs(text):
-    """Scripture references in a margin note, as (book index, chapter, first verse, label 1:1)."""
-    out, book = [], None
-    text = re.sub(r"^(Compare|Comp\.|See|Cf\.)\s+", "", text.strip())
-    text = re.sub(r"\b(I{1,3})\. (?=[A-Z][a-z])", lambda m: f"{len(m.group(1))} ", text)  # "I. Tim. iv. 7"
-    for m in CITE.finditer(text):
-        if m.group("book"):
-            book = ABBR.get(m.group("book"))
-        if book is None:
-            continue
-        vs = m.group("vs")
-        first = int(re.match(r"\d+", vs).group()) if vs else 0
-        ch = roman(m.group("ch"))
-        printed = f'{ch}:{re.sub(r"\s*(--|-)\s*", "–", re.sub(r"\s*,\s*", ", ", vs))}' if vs else str(ch)
-        out.append((book, ch, first, printed))
-    return out
-
-
-def build_scripture(refs, manifest):
-    """refs: (book, chapter, verse, printed, edition label, page, anchor)."""
-    from collections import defaultdict
-    by = defaultdict(lambda: defaultdict(list))
-    for b, ch, v, printed, cite, page, anchor in refs:
-        by[b][(ch, v, printed)].append((cite, page, anchor))
-    books = sorted(by)
-    out = ['<div class="text sidx"><h1>Index of Scripture references</h1>'
-           f'<p class="lede">Every Scripture reference in Pope\'s margins, with the texts of his discourses and of the prayers he expounds, in the order of the books of the Bible, '
-           f'with the pages where he cites it. Chapters and verses are given here in Arabic numerals; the text keeps Pope\'s own form. {len(refs)} references so far; the index grows as each volume is added.</p>',
-           '<p class="jump">' + " · ".join(f'<a href="#scripture-{i}">{html.escape(BOOKS[i][0])}</a>' for i in books) + '</p>']
-    for i in books:
-        out.append(f'<h3 id="scripture-{i}">{html.escape(BOOKS[i][0])}</h3><ul>')
-        for (ch, v, printed), places in sorted(by[i].items()):
-            groups = {}
-            for cite, page, anchor in places:
-                g = groups.setdefault(cite, {})
-                g.setdefault(page, anchor)
-            parts = []
-            for cite, pages in groups.items():
-                ps = ", ".join(f'<a href="#{a}">{html.escape(pg)}</a>' for pg, a in pages.items())
-                parts.append(f'{html.escape(cite)}, {"pp." if len(pages) > 1 else "p."}&#160;{ps}')
-            out.append(f'<li><span class="sref">{html.escape(printed)}</span> {"; ".join(parts)}</li>')
-        out.append("</ul>")
-    out.append("</div>")
-    (OUT / "content" / "scripture.html").write_text("\n".join(out))
 
 
 # ---- comparison -------------------------------------------------------------
@@ -836,13 +744,15 @@ def build_about():
 
 def main():
     (OUT / "content").mkdir(parents=True, exist_ok=True)
-    records = []
-    manifest = build_editions(records)
+    records, scripture = [], []
+    manifest = build_editions(records, scripture)
     (OUT / "content" / "search.json").write_text(json.dumps(records, ensure_ascii=False, separators=(",", ":")))
     comps = [build_compare(c) for c in COMPARE]
-    build_scripture(SCRIPTURE, manifest)
+    write_author_index(scripture, OUT / "content", "All of Pope’s works")
+    # for the general index of the Methodist Library
+    (OUT / "content" / "scripture.json").write_text(json.dumps([[*r, cite] for r, cite in scripture], ensure_ascii=False, separators=(",", ":")))
     build_about()
-    data = json.dumps({"editions": manifest, "compare": comps}, ensure_ascii=False)
+    data = json.dumps({"editions": manifest, "compare": comps, "scripture": len(scripture)}, ensure_ascii=False)
     tpl = (ROOT / "site" / "template.html").read_text()
     (OUT / "index.html").write_text(tpl.replace("/*MANIFEST*/null", data))
     shutil.copytree(ROOT / "site" / "img", OUT / "img", dirs_exist_ok=True)

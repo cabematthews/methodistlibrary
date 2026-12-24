@@ -917,7 +917,7 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 
 [^p213-1]: Tr.: "virtue," "excellence."
 
-[^p213-2]: Tr.: "quit you like men, be strong." New York adds a margin reference here that London lacks: "Sept. Ps. xxi. 34, 2 Sam. x. 12."
+[^p213-2]: Tr.: "quit you like men, be strong." New York adds a margin reference here that London lacks: "[Sept. Ps. xxi. 34, 2 Sam. x. 12.]{.iref to="2 Sam. x. 12"}"
 
 [^p214-1]: New York adds a margin note here that London lacks: "Patience."
 

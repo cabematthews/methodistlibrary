@@ -124,7 +124,7 @@ witnesses: "London (scan compendiumofchri0000wbpo)"
 
 [^p63-2]: Ed.: the 1875 margin prints “Matt. xxiv. 30;” *My words shall not pass away* is Matt. xxiv. 35, and the 2nd edition (Vol. I, p. 160) reads “xxiv. 35.” Corrected.
 
-[^p64-1]: Ed.: the margin prints “Ex. xxvii. 1.”, which does not speak of writing. The command to Moses to write is Ex. xvii. 14 (cited on p. 62) or Ex. xxxiv. 27. Left as printed.
+[^p64-1]: Ed.: the margin prints “Ex. xxvii. 1.”, which does not speak of writing. The command to Moses to write is [Ex. xvii. 14]{.iref} (cited on p. 62) or [Ex. xxxiv. 27]{.iref}. Left as printed.
 
 [^p65-1]: Tr.: Greek, “this scripture must needs have been fulfilled, which the Holy Ghost by the mouth of David spake before.”
 
@@ -140,7 +140,7 @@ witnesses: "London (scan compendiumofchri0000wbpo)"
 
 [^p68-1]: Tr.: Latin, “It is an ancient belief, handed down from heroic times and confirmed by the consent of the Roman people and of all nations, that there is a kind of divination among men” (Cicero, *On Divination* i. 1). Below, Greek manteis, “seers.”
 
-[^p68-2]: Ed.: the margin references are given as printed. The second quotation (Isaiah) is Ecclus. xlviii. 24 and has no reference in the margin; the reference to Jonathan is 1 Macc. xii. 9.
+[^p68-2]: Ed.: the margin references are given as printed. The second quotation (Isaiah) is [Ecclus. xlviii. 24]{.iref} and has no reference in the margin; the reference to Jonathan is 1 Macc. xii. 9.
 
 [^p69-1]: Tr.: Latin, “From Moses to Moses [Maimonides] there arose none like Moses.”
 
