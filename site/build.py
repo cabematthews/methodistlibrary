@@ -191,19 +191,13 @@ def build_about(author, out):
 
 
 def run_builder(author):
-    """An author whose folder has its own site code: run it, and put a link to
-    the library at the top of its pages. Returns the titles of the books in it.
+    """An author whose folder has its own site code: run it. Its header carries
+    the library's logo already. Returns the titles of the books in it.
     Its content/scripture.json holds its references for the general Scripture index."""
     subprocess.run([sys.executable, author["dir"] / author["builder"]], check=True)
     out = OUT / author["id"]
     shutil.copytree((author["dir"] / author["builder"]).parent / "_site", out)
     page = (out / "index.html").read_text()
-    if page.count("<header><nav>") != 1:
-        fail(f'{author["id"]}: no place in the page for the link to the library')
-    if 'rel="icon"' not in page:
-        page = page.replace("</head>", icons("../") + "\n</head>", 1)
-    (out / "index.html").write_text(page.replace(
-        "<header><nav>", '<header><nav>\n <a class="library" href="../" style="flex-basis:100%;font-size:14px">← Methodist Library</a>'))
     listed = out / "content" / "scripture.json"
     if not listed.exists():
         print(f'WARNING: {author["id"]} has no content/scripture.json and is left out of the general Scripture index')
