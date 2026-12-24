@@ -7,3 +7,4 @@
 5. Ralston gives no reference for many quotations of Scripture. Those that could be identified are supplied in `Ed.:` footnotes, once in each chapter. "See" means that he quotes freely.
 6. Ralston's own footnotes have no prefix here.
 7. The questions at the end of each chapter are his.
+8. The General Alphabetical Index (pp. 1017–1023) closes Part IV. Its page numbers are given as printed, and link to the pages of all four parts.

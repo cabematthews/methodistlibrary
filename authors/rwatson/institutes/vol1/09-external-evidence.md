@@ -170,6 +170,6 @@ This metaphysical objection having no foundation in truth, the force of the evid
 
 [^p90-1]: [Boyle]{.sc}’s *Christian Virtuoso.*
 
-[^p90-2]: Vide [Chapman]{.sc}’s *Eusebius,* p. 158; [Cudworth]{.sc}’s *Intellect. Syst.* p. 866; [Vitringa]{.sc} in Isa. chap. 41.
+[^p90-2]: Vide [Chapman]{.sc}’s *Eusebius,* p. 158; [Cudworth]{.sc}’s *Intellect. Syst.* p. 866; [Vitringa]{.sc} in Isa. [chap. 41]{.iref to="Isa. xli."}.
 
 [^e90-1]: Ed.: [James i. 17]{.iref}.

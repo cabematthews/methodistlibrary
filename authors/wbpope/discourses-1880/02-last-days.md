@@ -88,4 +88,4 @@ Then we must regard ourselves as living on the []{.pb n="375"}threshold of time,
 
 [^p368-1]: Ed.: printed "solitary glory." with a full stop.
 [^p368-2]: Ed.: so printed, with no comma after the second "Holy".
-[^p374-1]: Ed.: so printed; "of old" was probably meant. The question is that of Matt. xi. 3.
+[^p374-1]: Ed.: so printed; "of old" was probably meant. The question is that of [Matt. xi. 3]{.iref}.

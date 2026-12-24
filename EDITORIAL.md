@@ -11,7 +11,8 @@ These hold for every author in the library. They were worked out for the edition
 | Smallest run-in heads | `[Wonderful Works of God]{.minor-head}` |
 | Margin topic note | `[Spirituality.]{.side}` at the point where it stands |
 | Margin scripture reference | `[John iv. 24.]{.ref}` after the words it stands beside |
-| Scripture reference printed in the line | `([Rom. vi. 2,]{.iref})`: stays where it is and goes into the Scripture index; works in footnotes too |
+| Scripture reference printed in the line | nothing to mark: it stays where it is and goes into the Scripture index |
+| Scripture reference that does not name its book | `[verse 12]{.iref to="Rom. ix. 12"}`: says what it means, for the Scripture index (see below) |
 | Small capitals | `[God is Spirit]{.sc}` |
 | Questions at the end of a chapter | `::: questions` ... `:::`, one paragraph to a question |
 | Italic | `*...*` as printed |
@@ -23,6 +24,17 @@ These hold for every author in the library. They were worked out for the edition
 | Passage added by the original book's editor (Summers) | `::: tigert` ... `:::` |
 | Editorial note | footnote beginning `Ed.:` |
 | Translation | footnote beginning `Tr.:` |
+
+### The index of Scripture references
+
+`site/scripture.py` finds the references by itself: in the margin, in the running text, in headings and in the author's notes. The same file serves Pope's own site (`site/scripture.py` in cabematthews/wbpope): when one copy is changed, change the other. Only a few things have to be marked in the text:
+
+- A reference that does not name its book: `[verse 12]{.iref to="Rom. ix. 12"}`, `[21.]{.ref to="1 Cor. i. 21"}`. The word printed stays as it is.
+- Something that is not a Scripture reference, or must stay out: `{.iref to=""}`.
+- The text of a sermon and the verses that a commentary explains: `{.epi}`, or `{.iref .main to="1 John i. 1"}`. Their pages are in bold in the index.
+- An editor's note counts only where the reference in it is marked `{.iref}`, where it holds nothing but references, or where it is a translation (`Tr.:`). These pages stand in square brackets in the index.
+
+Quotations that carry no reference, in the text or in a note, are not in the index.
 
 ## Rules
 1. Keep the author's spelling, capitals, punctuation and form of scripture references ("2 Chron. vi. 18.").

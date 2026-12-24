@@ -280,7 +280,7 @@ Revelation. Inspiration. Canon.
 
 [^p27-1]: Tr.: Latin, “the faith which is believed” and “the faith by which it is believed.”
 
-[^p28-1]: Ed.: the margin prints “Heb. xi. 3, 4.” *Framed by the Word of God* is Heb. xi. 3; *that God is* is Heb. xi. 6. Left as printed.
+[^p28-1]: Ed.: the margin prints “Heb. xi. 3, 4.” *Framed by the Word of God* is Heb. xi. 3; *that God is* is [Heb. xi. 6]{.iref}. Left as printed.
 
 [^p29-1]: Tr.: Greek, en apodeixei Pneumatos, “in demonstration of the Spirit.”
 

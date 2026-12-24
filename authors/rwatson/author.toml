@@ -1,10 +1,17 @@
 name = ["Richard", "Watson"]
 born = 1781
 dates = "1781–1833"
+tagline = "Wesleyan Methodist theologian and missionary secretary"
+
+[portrait]
+file = "portrait.jpg"
+alt = "Engraved portrait of Richard Watson"
+caption = "Engraving by E. Mackenzie after John Jackson, R.A., from Thomas Jackson’s *Memoirs* of Watson (New York, 1841)"
+source = "https://archive.org/details/memoirsoflifewri00jack_1/page/n7/mode/1up"
 
 [[works]]
 title = "Theological Institutes"
-note = "Third edition, 1829"
+note = "Third edition, 1829–1832"
 
 [[works.volumes]]
 id = "inst1"
@@ -21,3 +28,11 @@ cite = "Institutes, Vol. II"
 title = "Volume II (London, 1829)"
 ref = "3rd ed. (London: John Mason, 1829), 2:"
 folder = "institutes/vol2"
+
+[[works.volumes]]
+id = "inst3"
+label = "Vol. III"
+cite = "Institutes, Vol. III"
+title = "Volume III (London, 1832)"
+ref = "3rd ed. (London: John Mason, 1832), 3:"
+folder = "institutes/vol3"

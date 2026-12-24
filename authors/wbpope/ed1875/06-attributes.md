@@ -177,4 +177,4 @@ witnesses: "London (scan compendiumofchri0000wbpo)"
 
 [^p153-1]: Tr.: Greek, "love is of God" (1 John iv. 7). Below: *ho ōn*, "who is"; *nomos basilikos*, "royal law."
 
-[^p154-1]: Ed.: the Septuagint renders "the sure mercies of David" (Isa. lv. 3) as *ta hosia Dauid*, "the holy things of David," quoted in Acts xiii. 34.
+[^p154-1]: Ed.: the Septuagint renders "the sure mercies of David" ([Isa. lv. 3]{.iref}) as *ta hosia Dauid*, "the holy things of David," quoted in [Acts xiii. 34]{.iref}.

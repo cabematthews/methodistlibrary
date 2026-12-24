@@ -397,7 +397,7 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 
 [^p299-1]: Tr. "there shall be time no longer" (Rev. x. 6).
 
-[^p299-2]: Ed. The "apocryphal writer" is the author of Wisdom: "God created man to be immortal, and made him to be an image of his own eternity" (Wisd. ii. 23, A.V.).
+[^p299-2]: Ed. The "apocryphal writer" is the author of Wisdom: "God created man to be immortal, and made him to be an image of his own eternity" ([Wisd. ii. 23]{.iref}, A.V.).
 
 [^p299-3]: Ed. London's margin reads "Ecclus. iii. 11."; New York's reads "Eccles. iii. 11." Ecclesiasticus (Sirach) iii. 11 matches neither quotation. Ecclesiastes iii. 11 is the verse Pope quotes in Hebrew, and the apocryphal words are Wisdom ii. 23. New York's reading adopted. Tr. *et ha'olam natan belibbam*, "He hath set eternity (the world) in their heart."
 

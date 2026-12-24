@@ -36,4 +36,4 @@ Let us, brethren, in conclusion, mark the one final end of our Saviour's teachin
 
 [^p149-1]: Ed.: So in the print, for "makes."
 
-[^p151-1]: Ed.: So in the print; 1 Cor. vi. 17 has "one spirit."
+[^p151-1]: Ed.: So in the print; [1 Cor. vi. 17]{.iref} has "one spirit."

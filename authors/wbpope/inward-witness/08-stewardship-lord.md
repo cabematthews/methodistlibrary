@@ -52,6 +52,6 @@ Here an objection may naturally arise. Is it then to be understood that our Teac
 
 [^p133-1]: Ed.: The print has "it," a misprint.
 
-[^p136-1]: Ed.: So in the print; the word refers to the disciple (Luke xiv. 33, "all that he hath").
+[^p136-1]: Ed.: So in the print; the word refers to the disciple ([Luke xiv. 33]{.iref}, "all that he hath").
 
-[^p144-1]: Ed.: So in the print; almost certainly for "despising," the word of the verse just quoted (Luke xvi. 13).
+[^p144-1]: Ed.: So in the print; almost certainly for "despising," the word of the verse just quoted ([Luke xvi. 13]{.iref}).

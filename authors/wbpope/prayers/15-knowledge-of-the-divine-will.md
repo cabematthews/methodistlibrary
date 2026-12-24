@@ -44,10 +44,10 @@ Thanksgiving, however, does not carefully analyse. It does not distinguish preci
 
 When the Apostle reaches this word, we hardly know []{.pb n="211"}whether he is rising to doxology or descending to theological teaching. We must leave him at this point with one sentence lingering in our thoughts, a sentence which gives the reason and at the same time the expression of all Christian thanksgiving: "Thanks be unto God for the gift of His redeeming Son, the Son of His Love."
 
-[^p203-1]: Ed.: so printed. James i. 17 says that every good gift is "from above"; the wisdom that is "from above" is James iii. 17.
+[^p203-1]: Ed.: so printed. James i. 17 says that every good gift is "from above"; the wisdom that is "from above" is [James iii. 17]{.iref}.
 
 [^p203-2]: Ed.: printed "knowlege" in both copies examined; a printer's slip for "knowledge."
 
 [^p206-1]: Ed.: printed "consciousneess" in both copies examined; a printer's slip for "consciousness."
 
-[^p208-1]: Ed.: so printed. The words "count it all joy" are James i. 2. St. Peter writes to the same purpose in 1 Pet. i. 6 and iv. 13.
+[^p208-1]: Ed.: so printed. The words "count it all joy" are [James i. 2]{.iref}. St. Peter writes to the same purpose in [1 Pet. i. 6 and iv. 13]{.iref}.

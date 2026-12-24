@@ -221,7 +221,7 @@ witnesses: "London (scan compendiumofchri0000wbpo)"
 
 [^p100-1]: Tr.: Hebrew *bat qôl*, "daughter of the voice": in rabbinic usage, the heavenly voice that took the place of prophecy.
 
-[^p100-2]: Ed.: the claim that the Lord approved Purim presumably rests on the view that the unnamed "feast of the Jews" of John v. 1 was Purim. Left as printed.
+[^p100-2]: Ed.: the claim that the Lord approved Purim presumably rests on the view that the unnamed "feast of the Jews" of [John v. 1]{.iref} was Purim. Left as printed.
 
 [^p101-1]: Ed.: the margin is printed in shortened form. The Aramaic ("Chaldee") portions are Dan. ii. 4 to the end of vii., Ezra iv. 8 to vi. 18 and vii. 12--26, and Jer. x. 11, as the 2nd edition spells out. Left as printed.
 

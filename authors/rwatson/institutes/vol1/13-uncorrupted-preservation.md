@@ -80,7 +80,7 @@ This, it is true, only proves that the books are *substantially* the same; but t
 
 [^p143-3]: Levit. x. 11.
 
-[^p143-4]: Deut. xi. 18, 19. \[Ed.: The 1829 edition prints “xvii. 18, 19,” repeating the reference given for the King in note 2. The charge to parents to keep the words themselves and “teach them your children” is at [Deut. xi. 18, 19]{.iref} (compare vi. 6, 7).\]
+[^p143-4]: Deut. xi. 18, 19. \[Ed.: The 1829 edition prints “xvii. 18, 19,” repeating the reference given for the King in note 2. The charge to parents to keep the words themselves and “teach them your children” is at [Deut. xi. 18, 19]{.iref} [(compare vi. 6, 7)]{.iref}.\]
 
 [^p143-5]: Deut. iv. 2; xii. 32.
 

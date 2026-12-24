@@ -56,6 +56,6 @@ Since the incarnation, God is in the midst of us in the person of the Son throug
 
 Thus I have endeavoured to explain the wonderful sign which the Old Testament gave to the New, which the prophet gave to the evangelist, and which the Holy Spirit gives to us on this festival. What multitudes are this day considering the sign under what variety of aspects! Most of them, however, regard the Infant alone; and it seems almost treason against the majesty of the day to think of any other than the Babe of Bethlehem. Let us too pay our homage to the Child. But let us pay it as those did who came from the East with their gifts. What was it that made them bring to Bethlehem their gold and frankincense and myrrh? Did they bring them to a mere human babe? Assuredly not. They were taught by the Spirit to see in that New-born One the Eternal Son of God. They indeed said that they were come to []{.pb n="132"}Him "who was born King of the Jews." But we doubt not that they saw in the Child Jesus more than the King of the Jews. At any rate, if they did not, we do; and pay our Christmas homage to the Infant of days who is at the same time Immanuel, God with us: to Whom with the Father and the Holy Ghost be glory for ever!
 
-[^p120-1]: Ed.: The print has "Ahab," here and on p. 124. The sign was given to Ahaz (Isa. vii. 10-14), whom Pope names rightly on p. 116.
+[^p120-1]: Ed.: The print has "Ahab," here and on p. 124. The sign was given to Ahaz ([Isa. vii. 10-14]{.iref}), whom Pope names rightly on p. 116.
 
 [^p124-1]: Ed.: The print has "Ahab." See the note on p. 120.

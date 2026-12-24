@@ -114,7 +114,7 @@ The *actual effect* produced by this new religion upon society, and which it is 
 
     “The eternal, independent, and self-existent Being. The Being whose purposes and actions spring from himself, without foreign motive or influence: He who is absolute in dominion; the most pure, most simple, and most spiritual of all essences: Infinitely benevolent, beneficent, true, and holy: The cause of all being, the upholder of all things; infinitely happy, because infinitely good; and eternally self-sufficient, needing nothing that he has made. Illimitable in his immensity, inconceivable in his mode of existence, and indescribable in his essence; known fully only to himself, because an infinite mind can only be comprehended by itself. In a word, a Being who, from his infinite wisdom, cannot err or be deceived; and who, from his infinite goodness, can do nothing but what is eternally just, right, and kind.”
 
-[^e225-1]: Ed.: Psalm li. 5; [Rom. viii. 8]{.iref} (loosely).
+[^e225-1]: Ed.: [Psalm li. 5]{.iref}; [Rom. viii. 8]{.iref} (loosely).
 
 [^e225-2]: Ed.: Compare [Mark vii. 21]{.iref}.
 
@@ -126,7 +126,7 @@ The *actual effect* produced by this new religion upon society, and which it is 
 
 [^e236-1]: Ed.: [Rom. viii. 4]{.iref} (1); the earlier quotations are [Rom. iii. 25, 26; iv. 5; vii. 13]{.iref}.
 
-[^e237-1]: Ed.: Psalm xi. 7. “*Worthy of all acceptation*” is [1 Tim. i. 15]{.iref}.
+[^e237-1]: Ed.: [Psalm xi. 7]{.iref}. “*Worthy of all acceptation*” is [1 Tim. i. 15]{.iref}.
 
 [^e237-2]: Ed.: Compare [Heb. xii. 11]{.iref}; [1 John v. 3]{.iref}.
 
@@ -142,7 +142,7 @@ The *actual effect* produced by this new religion upon society, and which it is 
 
 [^p246-2]: Mrs. [More]{.sc}’s *Character of St. Paul.*
 
-[^e246-1]: Ed.: Titus iii. 4 (loosely). “*Unknown God*” and “declared” are [Acts xvii. 23]{.iref}.
+[^e246-1]: Ed.: [Titus iii. 4]{.iref} (loosely). “*Unknown God*” and “declared” are [Acts xvii. 23]{.iref}.
 
 [^e247-1]: Ed.: [1 Sam. xiii. 14]{.iref}; [Acts xiii. 22]{.iref}.
 
@@ -154,7 +154,7 @@ The *actual effect* produced by this new religion upon society, and which it is 
 
 [^e249-1]: Ed.: [Rom. vii. 12]{.iref}.
 
-[^e250-1]: Ed.: Titus ii. 12; then [Rom. xiii. 3, 7]{.iref}.
+[^e250-1]: Ed.: [Titus ii. 12]{.iref}; then [Rom. xiii. 3, 7]{.iref}.
 
 [^e250-2]: Ed.: [Prov. xxxi. 26]{.iref}.
 

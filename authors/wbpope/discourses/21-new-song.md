@@ -64,4 +64,4 @@ Finally, there is a new song for which both saints on earth and saints in heaven
 [^p379-1]: Ed.: printed "up on", in two words.
 [^p386-1]: Ed.: so printed. The sense seems to require "break the seal upon the roll". Left as printed.
 [^p387-1]: Ed.: printed "son"; the last letter is missing at the end of the line.
-[^p393-1]: Ed.: printed "to them be glory", a slip; Rev. i. 6 has "to him be glory".
+[^p393-1]: Ed.: printed "to them be glory", a slip; [Rev. i. 6]{.iref} has "to him be glory".
