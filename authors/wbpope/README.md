@@ -23,7 +23,7 @@ Files are Pandoc Markdown. See `EDITORIAL.md` for the conventions and rules, and
 
 ## Website
 
-`python3 site/build.py` builds the reading website into `site/_site/` (needs pandoc and Python's beautifulsoup4). It has one page per chapter with Pope's page numbers, margin notes and footnotes, a go-to-page box for citations (links like `#v1-p306`), and a side-by-side comparison of the editions for passages that carry paragraph labels (`COMPARE` in `site/build.py`). In the Higher Catechism every question can be cited by page and number (links like `#hc-p72-q2`), and its sections link to the matching parts of the Compendium; those links are the editor's and are kept in `catechism/compendium-links.tsv`. The output is a plain static folder that any web host can serve.
+`site/scripture.py` makes the index of Scripture references, which covers every work. `python3 site/build.py` builds the reading website into `site/_site/` (needs pandoc and Python's beautifulsoup4). It has one page per chapter with Pope's page numbers, margin notes and footnotes, a go-to-page box for citations (links like `#v1-p306`), and a side-by-side comparison of the editions for passages that carry paragraph labels (`COMPARE` in `site/build.py`). In the Higher Catechism every question can be cited by page and number (links like `#hc-p72-q2`), and its sections link to the matching parts of the Compendium; those links are the editor's and are kept in `catechism/compendium-links.tsv`. The output is a plain static folder that any web host can serve.
 
 The public site is at <https://cabematthews.com/wbpope/>. `.github/workflows/pages.yml` rebuilds and publishes it with GitHub Pages each time a change is merged into `main`.
 

@@ -1223,7 +1223,7 @@ That of St. Peter: *Sanctify in your hearts Christ as Lord.*[1 Peter iii. 15, 16
 [^p223-2]: Ed.: Both printings have in the margin "2 Cor. v. 7," a misprint; the words are at 2 Cor. v. 17.
 [^p226-1]: Tr.: "Righteousness."
 [^p228-1]: Ed.: Both printings have in the margin "Jer. xxiii. 16," a misprint; the words are at Jer. xxiii. 6.
-[^p229-1]: Ed.: Both printings read "while in circumcision," a misprint; the verse reads "while he was in uncircumcision" (Rom. iv. 11, R.V.).
+[^p229-1]: Ed.: Both printings read "while in circumcision," a misprint; the verse reads "while he was in uncircumcision" ([Rom. iv. 11]{.iref}, R.V.).
 [^p230-1]: Tr.: "He that justifieth."
 [^p230-2]: Tr.: "He that condemneth."
 [^p231-1]: Tr.: "To let go," "to remit," and "remission."

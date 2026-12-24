@@ -70,4 +70,4 @@ But there is a wider application of this. The apostle thinks of the doom of the 
 
 [^p55-1]: Ed.: So in the print, for "hears."
 
-[^p64-1]: Ed.: So in the print. James iv. 8 has "ye sinners."
+[^p64-1]: Ed.: So in the print. [James iv. 8]{.iref} has "ye sinners."

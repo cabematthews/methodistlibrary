@@ -243,7 +243,7 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p112-2]: New York on this page capitalises "the Same," "Whom."
 
-[^p112-3]: New York has the reference "Rev. i. 11; xxi. 6."
+[^p112-3]: New York has the reference "[Rev. i. 11; xxi. 6]{.iref}."
 
 [^p112-4]: New York adds a margin note here that London lacks: "Given to Him."
 

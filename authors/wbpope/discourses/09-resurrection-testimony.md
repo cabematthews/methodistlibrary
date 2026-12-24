@@ -89,5 +89,5 @@ And we have the assurance that the designs of Christ shall be accomplished. The 
 
 Thus, brethren, we have heard the resurrection-testimony of God himself to the world through the church. He gives unto us, in His incarnate Son, the perfected Messiah, the sure mercies promised through all ages, and now fulfilled. This is His gift to the world, which is a gift for all eternity. Let us, in conclusion, bow down before the throne of our incarnate King, adoring Him as the eternal Son made man, while we trust in Him as the man made God, our everlasting Representative in heaven. Let us respond to the blessed testimony we this day hear by pouring out our souls in fervent gratitude: *Thanks be unto God for His unspeakable gift.*
 
-[^p162-1]: Ed.: so printed. The words are from Psalm ii. 7, and the text of this discourse calls it the second psalm (p. 152). Some ancient witnesses to Acts xiii. 33 read "the first psalm", so Pope may have written this deliberately; it is left as printed.
+[^p162-1]: Ed.: so printed. The words are from [Psalm ii. 7]{.iref}, and the text of this discourse calls it the second psalm (p. 152). Some ancient witnesses to [Acts xiii. 33]{.iref} read "the first psalm", so Pope may have written this deliberately; it is left as printed.
 [^p163-1]: Ed.: printed "begottten", a misprint.

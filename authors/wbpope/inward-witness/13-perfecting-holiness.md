@@ -52,6 +52,6 @@ We must not forget, in conclusion, that these last words "in the fear of God" we
 
 [^p213-1]: Ed.: So printed; perhaps for "open to us His own will."
 
-[^p214-1]: Ed.: So in the print; but the words are those of Eliphaz (Job iv. 18; xv. 15).
+[^p214-1]: Ed.: So in the print; but the words are those of Eliphaz ([Job iv. 18; xv. 15]{.iref}).
 
 [^p218-1]: Ed.: So printed; but the contrast that follows ("not consecration, which is external ... but interior purity") suggests that "interior" was meant.

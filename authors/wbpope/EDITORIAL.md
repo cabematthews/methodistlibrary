@@ -10,6 +10,7 @@
 | Margin scripture reference | `[John iv. 24.]{.ref}` after the words it stands beside |
 | Small capitals | `[God is Spirit]{.sc}` |
 | Reference of a discourse's text | `[1 [John]{.sc} v. 10.]{.epi}` after the text |
+| Scripture reference that does not name its book | `[verse 12]{.iref to="Rom. ix. 12"}`: says what it means, for the Scripture index (see below) |
 | Italic (scripture quotations, emphasis) | `*...*` as printed |
 | Greek / Hebrew | `[...]{lang=grc}` / `[...]{lang=he}` |
 | Original page break | `[]{.pb n="288"}` at the first word of the page |
@@ -22,6 +23,17 @@
 | Third-edition difference (*The Person of Christ*) | footnote beginning `1885:` |
 | Words commented on (the commentaries) | `**...**` |
 | Section title supplied from Pope's own Analysis (*The Person of Christ*) | `[The Old Testament]{.supplied}`, shown in square brackets |
+
+### The index of Scripture references
+
+`site/scripture.py` finds the references by itself: in the margin, in the running text, in headings and in the author's notes. The same file serves the Methodist Library (`site/scripture.py` in cabematthews/methodistlibrary): when one copy is changed, change the other. Only a few things have to be marked in the text:
+
+- A reference that does not name its book: `[verse 12]{.iref to="Rom. ix. 12"}`, `[21.]{.ref to="1 Cor. i. 21"}`. The word printed stays as it is.
+- Something that is not a Scripture reference, or must stay out: `{.iref to=""}`.
+- The text of a sermon and the verses that a commentary explains: `{.epi}`, or `{.iref .main to="1 John i. 1"}`. Their pages are in bold in the index.
+- An editor's note counts only where the reference in it is marked `{.iref}`, where it holds nothing but references, or where it is a translation (`Tr.:`). These pages stand in square brackets in the index.
+
+Quotations that carry no reference, in the text or in a note, are not in the index.
 
 ## Rules (decided with Rev. Matthews, Dec. 2026)
 1. Keep Pope's spelling, capitals, punctuation and his form of scripture references ("2 Chron. vi. 18.").

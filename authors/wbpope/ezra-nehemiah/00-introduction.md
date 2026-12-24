@@ -27,7 +27,7 @@ VIII\. Out of this arises another canon, namely, that this portion of the histor
 IX\. It is of great importance to fix in the mind, before entering on the study of our two historians, a clear idea of the relation of the events they record to profane history and secular chronology. On one or two points opinions are divided; but the following dates may on the whole be relied on as most probably satisfying all demands:—
 
 | B.C. 558-529. Cyrus becomes king of the Medes and Persians, on the defeat of Astyages.
-| 541. Belshazzar, vice-king of Babylon (Daniel's vision, chapter vii.).
+| 541. Belshazzar, vice-king of Babylon (Daniel's vision, [chapter vii]{.iref to="Dan. vii."}.).
 | 538. Babylonian empire subverted, and Medo-Persian empire established by Cyrus. Darius the Mede made king of Babylon.
 | 536. First year of Cyrus. Return under Zerubbabel (Ezra i.).
 | 535. Second Temple founded (Ezra iii. 8).

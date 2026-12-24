@@ -844,7 +844,7 @@ We must be on our guard against opposite errors.
 [^p344-2]: Tr.: "When He had given thanks, He brake it" (1 Cor. xi. 24).
 [^p344-3]: Tr.: "Communion," "participation."
 [^p344-4]: Tr.: "A gathering together." The word is so accented here; the usual form is [σύναξις]{lang=grc}.
-[^p345-1]: Ed.: So both printings. The sacred use is spoken of in 1 Cor. x. 16 and the abuse in 1 Cor. xi. 20--34, so "1 Cor. xi." may have been intended.
+[^p345-1]: Ed.: So both printings. The sacred use is spoken of in [1 Cor. x. 16]{.iref} and the abuse in [1 Cor. xi. 20--34]{.iref}, so "1 Cor. xi." may have been intended.
 [^p347-1]: Tr.: "Real presence."
 [^p349-1]: Ed.: Both printings have in the margin "Gal. i. 9;" the three "who were reputed to be pillars" are at Gal. ii. 9.
 [^p350-1]: Ed.: So both printings. 1 Tim. v. 9 concerns widows; the laying on of hands is at v. 22.

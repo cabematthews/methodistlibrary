@@ -139,11 +139,15 @@ mark{background:light-dark(#fde3cf,#24505d);color:inherit;padding:0 1px;border-r
 .ny .nyh{font-weight:500;color:var(--acc)}
 .ny ul{margin:4px 0 0;padding-left:1.1em}.ny li{margin:2px 0}
 .cmp.nony .ny{display:none}
+.sidx h1{font:300 36px/1.15 var(--ui)}.sidx .lede{font:300 18px var(--ui)}.sidx .muted,.sidx .wider{font:300 14px/1.6 var(--ui);text-align:center;hyphens:none}.sidx .muted b,.sidx li b{font-weight:600}
+.sidx h2{text-align:left;font:500 22px var(--ui);margin:1.4em 0 .3em}
 .sidx ul{list-style:none;padding:0;margin:0 0 1em}
-.sidx li{padding:3px 0;font-size:17px;border-bottom:1px solid var(--rule)}
-.sidx .sref{display:inline-block;min-width:6.5em;font-weight:600}
-.sidx h3{text-align:left;font:500 22px var(--ui);margin:1.4em 0 .3em}
-.sidx .jump{font:14px/1.9 var(--ui);text-align:left}
+.sidx li{display:flex;gap:.7em;padding:4px 0;font-size:17px;line-height:1.45;border-bottom:1px solid var(--rule)}
+.sidx .sref{flex:0 0 5.6em;font-weight:600}.sidx .at{flex:1}
+.sidx .by{display:block}.sidx .by i{color:var(--soft)}
+.sidx .jump{font:15px/2 var(--ui);text-align:center;hyphens:none}.sidx .jump a{display:inline-block;min-width:1.9em}
+.sidx .books{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:28px;font-family:var(--ui)}.sidx .books li{justify-content:space-between;font-size:16px;padding:7px 0}.sidx .books span{color:var(--soft);font-size:14px}
+.work.wide{grid-column:1/-1}
 .half-title{text-align:center;margin:1.5em 0}.half-title p{text-align:center;hyphens:none}
 .question{font-weight:600;text-align:left;hyphens:manual;margin:1.5em 0 .35em;padding-left:1.7em;text-indent:-1.7em}
 .question+p{margin-top:0}
@@ -164,6 +168,7 @@ a.qn{color:var(--acc);display:inline-block;min-width:1.7em;text-indent:0}
  <a class="nav" href="#poc">person of christ</a>
  <a class="nav" href="#pr">prayers</a>
  <a class="nav" href="#compare">compare</a>
+ <a class="nav" href="#scripture">scripture</a>
  <a class="nav" href="#about">about</a>
  <a class="nav" href="#search">search</a>
  <form id="go" aria-label="Go to a cited page"><select id="goed" style="max-width:15em" aria-label="Edition"></select><input id="gopg" inputmode="numeric" placeholder="page" aria-label="Page"><button>Go</button></form>
@@ -191,7 +196,8 @@ function home(){
   const vols=M.editions.filter(e=>e.id[0]=='v');
   return `<div class="title"><div class="tx"><div class="small">A digital edition of the writings of</div><h1><b>William Burt</b> Pope</h1><div class="by">Theologian of the Wesleyan Methodist Church, 1822–1903. Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div><figure class="portrait"><img src="img/pope-1877.jpg" alt="Engraved portrait of William Burt Pope, 1877" width="720" height="800"><figcaption>Pope in 1877, from <a href="https://archive.org/details/sim_illustrated-london-news_1877-08-04_71_1986/page/n14/mode/1up"><i>The Illustrated London News</i></a></figcaption></figure></div>
   <div class="works">
-   <div class="work vol"><h2>A Compendium of Christian Theology</h2><p class="muted">Second edition, revised and enlarged, 1877–79. The main text of this edition. <a href="#scripture">Index of Scripture references</a>.</p><ul>${vols.map(e=>`<li>${live(e)?`<a href="#${e.id}">${esc(e.label)}</a>`:esc(e.label)}<span>${live(e)?e.chapters.length+' chapters, pp. '+e.chapters[0].pages[0]+'–'+e.chapters.at(-1).pages[1]:'In preparation'}</span></li>`).join('')}</ul></div>
+   <div class="work wide"><h2>Index of Scripture</h2><p class="muted">Every Scripture reference in all of Pope’s works.</p><ul><li><a href="#scripture">Open the index</a><span>${M.scripture.toLocaleString('en')} references, by book, chapter and verse</span></li></ul></div>
+   <div class="work vol"><h2>A Compendium of Christian Theology</h2><p class="muted">Second edition, revised and enlarged, 1877–79. The main text of this edition.</p><ul>${vols.map(e=>`<li>${live(e)?`<a href="#${e.id}">${esc(e.label)}</a>`:esc(e.label)}<span>${live(e)?e.chapters.length+' chapters, pp. '+e.chapters[0].pages[0]+'–'+e.chapters.at(-1).pages[1]:'In preparation'}</span></li>`).join('')}</ul></div>
    <div class="work"><h2>The First Edition, 1875</h2><p class="muted">One volume, kept to show how Pope's thought developed.</p><ul><li><a href="#e75">Read the first edition</a><span>The complete text, ${M.editions.find(e=>e.id=='e75').chapters.length} chapters, pp. 1–752</span></li><li><a href="#compare">Compare the editions side by side</a><span>1875 beside 1879, chapter by chapter, changed words highlighted</span></li></ul></div>
    <div class="work"><h2>A Higher Catechism of Theology</h2><p class="muted">London, 1883. Theology in 1,749 questions and answers.</p><ul><li><a href="#hc">Read the Higher Catechism</a><span>The complete text, ${M.editions.find(e=>e.id=='hc').chapters.length-1} chapters and an introduction, pp. 1–389</span></li></ul></div>
    <div class="work"><h2>The Person of Christ</h2><p class="muted">Second edition, London, 1875. The Fernley Lecture of 1871, with essays on the scriptural development and the history of the doctrine.</p><ul><li><a href="#poc">Read The Person of Christ</a><span>The complete text: lecture, two essays and Pope's notes, pp. 1–302</span></li></ul></div>
@@ -211,7 +217,7 @@ function compareIndex(){
   return `<div class="text"><h1>Compare the editions</h1><p class="lede">The first edition (1875, one volume) beside the second edition (1877–79), chapter by chapter. Each row pairs passages that carry the same paragraph label; changed words are highlighted.</p><div class="work vol"><ul>${M.compare.map(c=>`<li><a href="#${c.id}">${esc(c.title)}</a><span>1875 ${esc(c.old_pages)} · ${esc(c.new_pages)}</span></li>`).join('')}</ul></div></div>`;
 }
 function contents(e){
-  return `<div class="text"><h1>${esc(e.work)}</h1><p class="lede">${esc(e.title)} · <a href="#scripture">Index of Scripture references</a></p><div class="work vol"><ul>${e.chapters.map((c,i)=>(c.book&&c.book!==e.chapters[i-1]?.book?`</ul><h3 class="bk">${esc(c.book)}</h3><ul>`:'')+`<li><a href="#${c.id}">${c.chapter?esc(c.chapter)+'. ':''}${esc(c.title)}</a><span>${e.pieces?`${c.cite.match(/1[89]\d\d/)?.[0]||'undated'}, `:''}${c.pages[0]==c.pages[1]?'p. '+c.pages[0]:'pp. '+c.pages.join('–')}</span></li>`).join('')}</ul></div></div>`;
+  return `<div class="text"><h1>${esc(e.work)}</h1><p class="lede">${esc(e.title)} · <a href="#scripture">Index of Scripture in all of Pope’s works</a></p><div class="work vol"><ul>${e.chapters.map((c,i)=>(c.book&&c.book!==e.chapters[i-1]?.book?`</ul><h3 class="bk">${esc(c.book)}</h3><ul>`:'')+`<li><a href="#${c.id}">${c.chapter?esc(c.chapter)+'. ':''}${esc(c.title)}</a><span>${e.pieces?`${c.cite.match(/1[89]\d\d/)?.[0]||'undated'}, `:''}${c.pages[0]==c.pages[1]?'p. '+c.pages[0]:'pp. '+c.pages.join('–')}</span></li>`).join('')}</ul></div></div>`;
 }
 function wrapChapter(c,html){
   const i=order.indexOf(c),pv=order[i-1],nx=order[i+1];
@@ -235,7 +241,7 @@ async function route(){
   try{
     if(h=='home')return show(h,home());
     if(h=='search'){await show(h,searchView);if(lastQ)runSearch(lastQ);$('sq')?.focus();return}
-    if(h=='scripture'||h.startsWith('scripture-'))return show('scripture',async()=>await get('scripture'),h=='scripture'?null:h);
+    const sx=h.match(/^(scripture(?:-\d+)?)(-\d+)?$/);if(sx)return show(sx[1],async()=>await get(sx[1]),sx[2]&&h);  // #scripture-44-8: Romans viii.
     if(h=='about')return show(h,async()=>`<div class="text"><h1>About this edition</h1>${await get('about')}</div>`);
     const ed=M.editions.find(e=>e.id==h);if(ed)return show(h,contents(ed));
     if(pageOf[h]){const c=chap[pageOf[h]];return show(c.id,async()=>wrapChapter(c,await get(c.id)),h)}
