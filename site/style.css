@@ -108,11 +108,15 @@ mark{background:light-dark(#fde3cf,#24505d);color:inherit;padding:0 1px;border-r
 .cite button{font:500 14px var(--ui);min-height:36px;padding:0 12px;border-radius:4px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);cursor:pointer}
 .cite button.done{background:var(--acc);color:#fff}
 .cite .lab{font:500 12px var(--ui);color:var(--soft);margin-bottom:4px}
+.sidx h1{font:300 36px/1.15 var(--ui)}.sidx .lede{font:300 18px var(--ui)}.sidx .muted,.sidx .wider{font:300 14px/1.6 var(--ui);text-align:center;hyphens:none}.sidx .muted b,.sidx li b{font-weight:600}
+.sidx h2{text-align:left;font:500 22px var(--ui);margin:1.4em 0 .3em}
 .sidx ul{list-style:none;padding:0;margin:0 0 1em}
-.sidx li{padding:3px 0;font-size:17px;border-bottom:1px solid var(--rule)}
-.sidx .sref{display:inline-block;min-width:6.5em;font-weight:600}
-.sidx h3{text-align:left;font:500 22px var(--ui);margin:1.4em 0 .3em}
-.sidx .jump{font:14px/1.9 var(--ui);text-align:left}
+.sidx li{display:flex;gap:.7em;padding:4px 0;font-size:17px;line-height:1.45;border-bottom:1px solid var(--rule)}
+.sidx .sref{flex:0 0 5.6em;font-weight:600}.sidx .at{flex:1}
+.sidx .by{display:block}.sidx .by i{color:var(--soft)}
+.sidx .jump{font:15px/2 var(--ui);text-align:center;hyphens:none}.sidx .jump a{display:inline-block;min-width:1.9em}
+.sidx .books{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:28px;font-family:var(--ui)}.sidx .books li{justify-content:space-between;font-size:16px;padding:7px 0}.sidx .books span{color:var(--soft);font-size:14px}
+.work.wide{grid-column:1/-1}
 .title+.works:has(.work:only-child){max-width:36rem}
 .half-title{text-align:center;margin:1.5em 0}.half-title p{text-align:center;hyphens:none}
 .vol h3.bk{font:500 17px/1.3 var(--ui);text-align:left;margin:1.6em 0 .2em}

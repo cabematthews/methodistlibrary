@@ -9,9 +9,9 @@ index.html (the reader) and content/*.html (one fragment per chapter).
 Each author is described in authors/<folder>/author.toml; see README.md.
 """
 import hashlib, html, json, re, shutil, subprocess, sys, tomllib
-from collections import defaultdict
 from pathlib import Path
 from bs4 import BeautifulSoup
+from scripture import BOOKS, Ref, book_list, book_page, book_slug, counts, references, write_author_index
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -61,7 +61,7 @@ def page_markers(frag, ed):
     return re.sub(r'<span class="pb" data-n="(\w+)"></span>', rep, frag)
 
 
-def index_chapter(soup, cid, ed, records, refs):
+def index_chapter(soup, cid, records):
     """Give every paragraph an id and add its text to the search index, split
     at the printed page breaks so that each hit carries the page it is on."""
     page, fnpage, n = None, {}, 0
@@ -91,9 +91,6 @@ def index_chapter(soup, cid, ed, records, refs):
                 state["page"] = page
             elif name == "a" and "footnote-ref" in cls:
                 fnpage[el["href"][1:]] = page
-            elif name == "span" and ("ref" in cls or "iref" in cls) and page:
-                for r in parse_refs(el.get_text()):
-                    refs.append((*r, ed["cite"], page, b["id"]))
             elif name is None and not el.find_parent(class_=skip):
                 margin = el.find_parent(class_=["side", "ref"])
                 seg.append(f" {el} " if margin else str(el))
@@ -103,9 +100,6 @@ def index_chapter(soup, cid, ed, records, refs):
                                           if not x.find_parent(class_=skip))).strip()
         if t and li.get("id"):
             records.append([cid, fnpage.get(li["id"], ""), li["id"], t, "n"])
-            if li["id"] in fnpage:
-                for ref in li.select(".ref, .iref"):
-                    refs.extend((*r, ed["cite"], fnpage[li["id"]], li["id"]) for r in parse_refs(ref.get_text()))
 
 
 def shorten_headings(soup, secs):
@@ -153,7 +147,8 @@ def build_chapter(f, ed, out, records, refs):
             for h in soup.find_all(["h2", "h3", "h4"]) if h.get("id")]
     shorten_headings(soup, secs)
     mark_own_notes(soup)
-    index_chapter(soup, cid, ed, records, refs)
+    index_chapter(soup, cid, records)
+    refs += [(r, ed["cite"]) for r in references(soup)]
     (out / f"{cid}.html").write_text(str(soup))
     return {"id": cid, "title": meta.get("title", slug(f)), "pages": [pages[0], pages[-1]],
             "allpages": pages, "secs": secs} | {k: meta[k] for k in ("book", "chapter") if k in meta}
@@ -180,7 +175,8 @@ def build_about(author, out):
 
 def run_builder(author):
     """An author whose folder has its own site code: run it, and put a link to
-    the library at the top of its pages. Returns the titles of the books in it."""
+    the library at the top of its pages. Returns the titles of the books in it.
+    Its content/scripture.json holds its references for the general Scripture index."""
     subprocess.run([sys.executable, author["dir"] / author["builder"]], check=True)
     out = OUT / author["id"]
     shutil.copytree((author["dir"] / author["builder"]).parent / "_site", out)
@@ -189,6 +185,10 @@ def run_builder(author):
         fail(f'{author["id"]}: no place in the page for the link to the library')
     (out / "index.html").write_text(page.replace(
         "<header><nav>", '<header><nav>\n <a class="library" href="../" style="flex-basis:100%;font-size:14px">← Methodist Library</a>'))
+    listed = out / "content" / "scripture.json"
+    if not listed.exists():
+        print(f'WARNING: {author["id"]} has no content/scripture.json and is left out of the general Scripture index')
+    author["references"] = [(Ref(*r), cite) for *r, cite in json.loads(listed.read_text())] if listed.exists() else []
     found = re.search(r"^const M=(\{.*\});$", page, re.M)
     if not found:
         fail(f'{author["id"]}: no list of editions in the page')
@@ -213,8 +213,9 @@ def build_author(author):
                              "scan": v.get("scan", ""), "lend": v.get("lend", False),
                              "chapters": [build_chapter(f, v, out, records, refs) for f in files]})
     (out / "search.json").write_text(json.dumps(records, ensure_ascii=False, separators=(",", ":")))
+    author["references"] = refs
     if refs:
-        build_scripture(refs, out)
+        write_author_index(refs, out, f'All of {author["name"][1]}’s works in this library')
     build_about(author, out)
     first, last = author["name"]
     about = {k: author[k] for k in ("name", "dates", "tagline") if k in author}
@@ -223,98 +224,11 @@ def build_author(author):
         caption = re.sub(r"\*(.+?)\*", r"<i>\1</i>", html.escape(p["caption"]))
         about["portrait"] = {"src": "../" + portrait_file(author), "alt": p["alt"], "caption": caption, "source": p["source"]}
     data = json.dumps({"author": about, "url": URL + author["id"] + "/",
-                       "works": works, "editions": editions, "scripture": bool(refs)}, ensure_ascii=False)
+                       "works": works, "editions": editions, "scripture": len(refs)}, ensure_ascii=False)
     page = template("reader.html")
     page = page.replace("{{AUTHOR}}", html.escape(f"{first} {last}")).replace("{{SURNAME}}", html.escape(last.lower()))
     (OUT / author["id"] / "index.html").write_text(page.replace("/*MANIFEST*/null", data.replace("</", "<\\/")))
     return sum(len(e["chapters"]) for e in editions)
-
-
-# ---- Scripture index -----------------------------------------------------------
-
-BOOKS = [  # (name, abbreviations the printed books use)
-    ("Genesis", "Gen"), ("Exodus", "Ex Exod"), ("Leviticus", "Lev"), ("Numbers", "Numb Num"),
-    ("Deuteronomy", "Deut"), ("Joshua", "Josh"), ("Judges", "Judg Judges"), ("Ruth", "Ruth"),
-    ("1 Samuel", "1 Sam"), ("2 Samuel", "2 Sam"), ("1 Kings", "1 Kings 1 Kgs"), ("2 Kings", "2 Kings 2 Kgs"),
-    ("1 Chronicles", "1 Chron"), ("2 Chronicles", "2 Chron"), ("Ezra", "Ezra"), ("Nehemiah", "Neh Nehem Nehemiah"),
-    ("Esther", "Esth"), ("Job", "Job"), ("Psalms", "Ps Psalm Psalms Psa"), ("Proverbs", "Prov"),
-    ("Ecclesiastes", "Eccles Eccl"), ("Song of Solomon", "Cant Song"), ("Isaiah", "Isa Is Isaiah"),
-    ("Jeremiah", "Jer"), ("Lamentations", "Lam"), ("Ezekiel", "Ezek Ezekiel"), ("Daniel", "Dan"),
-    ("Hosea", "Hos"), ("Joel", "Joel"), ("Amos", "Amos"), ("Obadiah", "Obad"), ("Jonah", "Jonah"),
-    ("Micah", "Mic Micah"), ("Nahum", "Nah"), ("Habakkuk", "Hab"), ("Zephaniah", "Zeph"), ("Haggai", "Hagg Hag"),
-    ("Zechariah", "Zech"), ("Malachi", "Mal"),
-    ("Matthew", "Matt Mat"), ("Mark", "Mark"), ("Luke", "Luke Lu"), ("John", "John Jn Jno"), ("Acts", "Acts"),
-    ("Romans", "Rom"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal"),
-    ("Ephesians", "Eph Ephes"), ("Philippians", "Phil"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
-    ("2 Thessalonians", "2 Thess"), ("1 Timothy", "1 Tim"), ("2 Timothy", "2 Tim"), ("Titus", "Tit Titus"),
-    ("Philemon", "Philem"), ("Hebrews", "Heb"), ("James", "Jas James"), ("1 Peter", "1 Pet 1 Peter"),
-    ("2 Peter", "2 Pet 2 Peter"), ("1 John", "1 John 1 Jno"), ("2 John", "2 John"), ("3 John", "3 John"),
-    ("Jude", "Jude"), ("Revelation", "Rev"),
-    ("Tobit", "Tob"), ("Wisdom of Solomon", "Wisd Wis"), ("Ecclesiasticus (Sirach)", "Ecclus"),
-    ("Baruch", "Baruch Bar"), ("1 Maccabees", "1 Macc"), ("2 Maccabees", "2 Macc"),
-]
-ABBR = {}
-for i, (name, ab) in enumerate(BOOKS):
-    ABBR[name] = i
-    toks = ab.split()
-    j = 0
-    while j < len(toks):
-        if toks[j] in "123" and j + 1 < len(toks):
-            ABBR[toks[j] + " " + toks[j + 1]] = i; j += 2
-        else:
-            ABBR[toks[j]] = i; j += 1
-ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
-CITE = re.compile(r"(?:(?P<book>(?:[1-3] )?[A-Z][a-z]+)\.?\s+)?(?P<ch>[ivxlc]+)\b\.?(?:\s*(?P<vs>\d+(?:\s*(?:--|–|-|,)\s*\d+)*))?")
-
-
-def roman(r):
-    n = 0
-    for a, b in zip(r, r[1:] + " "):
-        v = ROMAN[a]
-        n += -v if b != " " and ROMAN.get(b, 0) > v else v
-    return n
-
-
-def parse_refs(text):
-    """Scripture references in a margin note, as (book index, chapter, first verse, label 1:1)."""
-    out, book = [], None
-    text = re.sub(r"^(Compare|Comp\.|See|Cf\.)\s+", "", text.strip())
-    text = re.sub(r"\b(Obad|Philem|[23] John|Jude)\.? (?=\d)", r"\1 i. ", text)   # books of one chapter
-    for m in CITE.finditer(text):
-        if m.group("book"):
-            book = ABBR.get(m.group("book"))
-        if book is None:
-            continue
-        vs = m.group("vs")
-        first = int(re.match(r"\d+", vs).group()) if vs else 0
-        ch = roman(m.group("ch"))
-        printed = f'{ch}:{re.sub(r"\s*(--|-)\s*", "–", re.sub(r"\s*,\s*", ", ", vs))}' if vs else str(ch)
-        out.append((book, ch, first, printed))
-    return out
-
-
-def build_scripture(refs, out_dir):
-    """refs: (book, chapter, verse, printed, edition label, page, anchor)."""
-    by = defaultdict(lambda: defaultdict(list))
-    for b, ch, v, printed, cite, page, anchor in refs:
-        by[b][(ch, v, printed)].append((cite, page, anchor))
-    books = sorted(by)
-    out = ['<div class="text sidx"><h1>Index of Scripture references</h1>',
-           '<p class="jump">' + " · ".join(f'<a href="#scripture-{i}">{html.escape(BOOKS[i][0])}</a>' for i in books) + '</p>']
-    for i in books:
-        out.append(f'<h3 id="scripture-{i}">{html.escape(BOOKS[i][0])}</h3><ul>')
-        for (ch, v, printed), places in sorted(by[i].items()):
-            groups = {}
-            for cite, page, anchor in places:
-                groups.setdefault(cite, {}).setdefault(page, anchor)
-            parts = []
-            for cite, pages in groups.items():
-                ps = ", ".join(f'<a href="#{a}">{html.escape(pg)}</a>' for pg, a in pages.items())
-                parts.append(f'{html.escape(cite)}, {"pp." if len(pages) > 1 else "p."}&#160;{ps}')
-            out.append(f'<li><span class="sref">{html.escape(printed)}</span> {"; ".join(parts)}</li>')
-        out.append("</ul>")
-    out.append("</div>")
-    (out_dir / "scripture.html").write_text("\n".join(out))
 
 
 # ---- the library ----------------------------------------------------------------
@@ -354,8 +268,39 @@ def build_library(authors):
         tagline = f'<p>{html.escape(a["tagline"])}</p>' if a.get("tagline") else ""
         cards.append(f'<a class="author" href="{href}">{pic}<h2>{html.escape(name)}</h2>'
                      f'<p class="muted">{html.escape(a["dates"])}</p>{tagline}</a>')
+    grid = "\n".join(cards)
+    total = sum(len(a["references"]) for a in authors)
+    write_page(OUT, "", "Methodist Library", f'''<div class="title"><h1><b>Methodist</b> Library</h1><div class="by">Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div>
+<div class="authors">
+{grid}
+</div>
+<div class="works"><div class="work wide"><h2>Index of Scripture</h2><p class="muted">Every Scripture reference in every author.</p><ul><li><a href="scripture/">Open the index</a><span>{total:,} references, by book, chapter and verse</span></li></ul></div></div>''')
+
+
+def write_page(folder, root, title, main):
+    """A page of the library itself, in the frame of library.html. root leads back to the front page."""
+    folder.mkdir(parents=True, exist_ok=True)
     page = template("library.html")
-    (OUT / "index.html").write_text(page.replace("{{AUTHORS}}", "\n".join(cards)))
+    for key, value in (("TITLE", html.escape(title)), ("ROOT", root), ("MAIN", main)):
+        page = page.replace("{{" + key + "}}", value)
+    (folder / "index.html").write_text(page)
+
+
+def build_general_index(authors):
+    """The Scripture index to every author: scripture/ lists the books, scripture/romans/ holds one,
+    and scripture/romans/#8 is a chapter. Under each passage the authors stand in order of birth."""
+    everyone = [(a["name"][1], [(r, cite, f'../../{a["id"]}/#{r.anchor}') for r, cite in a["references"]])
+                for a in authors if a["references"]]
+    count = counts(r for _, entries in everyone for r, _, _ in entries)
+    names = ", ".join(name for name, _ in everyone[:-1]) + " and " + everyone[-1][0]
+    write_page(OUT / "scripture", "../", "Index of Scripture references · Methodist Library",
+               f'<div class="text sidx"><h1>Index of Scripture references</h1><p class="lede">{html.escape(names)}</p>'
+               f'{book_list(count, lambda b: book_slug(b) + "/")}</div>')
+    for b in count:
+        name = html.escape(BOOKS[b][0])
+        write_page(OUT / "scripture" / book_slug(b), "../../", f"{BOOKS[b][0]} · Index of Scripture references · Methodist Library",
+                   f'<div class="text sidx"><p class="muted up"><a href="../">Index of Scripture references</a> · {html.escape(names)}</p>'
+                   f'<h1>{name}</h1>{book_page(b, everyone, lambda x: "../" + book_slug(x) + "/", str)}</div>')
 
 
 def main():
@@ -371,6 +316,7 @@ def main():
         else:
             print(a["id"] + ":", build_author(a), "chapters")
     build_library(authors)
+    build_general_index(authors)
 
 
 if __name__ == "__main__":

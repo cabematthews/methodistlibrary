@@ -110,7 +110,7 @@ On miracles therefore, like those which attest the mission of Moses and of Chris
 
 [^p167-8]: Bishop [Fleetwood]{.sc} *on Miracles.*
 
-[^p168-9]: “*They also did in like manner with their enchantments.* \[Ed.: [Exod. vii. 11]{.iref}.\] The word [להטים]{lang=he}, *lahatim,* comes from [להט]{lang=he}, *lahat, to burn,* to *set on fire;* and probably signifies such incantations as required *lustral fires, sacrifices, fumigations, burning of incense, aromatic* and *odoriferous drugs,* &c., as the means of evoking departed spirits, or assistant dæmons, by whose ministry it is probable the magicians in question wrought some of their deceptive miracles: for as the term *miracle* properly signifies something which exceeds the power of nature or art to produce (see verse 9); hence there could be no miracle in this case, but those wrought through the power of God, by the ministry of Moses and Aaron.”—[Dr. Adam Clarke]{.sc}, *in loc.*
+[^p168-9]: “*They also did in like manner with their enchantments.* \[Ed.: [Exod. vii. 11]{.iref}.\] The word [להטים]{lang=he}, *lahatim,* comes from [להט]{lang=he}, *lahat, to burn,* to *set on fire;* and probably signifies such incantations as required *lustral fires, sacrifices, fumigations, burning of incense, aromatic* and *odoriferous drugs,* &c., as the means of evoking departed spirits, or assistant dæmons, by whose ministry it is probable the magicians in question wrought some of their deceptive miracles: for as the term *miracle* properly signifies something which exceeds the power of nature or art to produce (see [verse 9]{.iref to="Exod. vii. 9"}); hence there could be no miracle in this case, but those wrought through the power of God, by the ministry of Moses and Aaron.”—[Dr. Adam Clarke]{.sc}, *in loc.*
 
 [^p169-1]: See Note A, at the end of the Chapter.
 
@@ -132,7 +132,7 @@ On miracles therefore, like those which attest the mission of Moses and of Chris
 
 [^p175-4]: Isai. xl. 25, 26; xli. 23.
 
-[^e175-1]: Ed.: Psalm lxviii. 20; [Deut. xxxii. 39]{.iref} (transposed). The 1829 edition omits the first quotation mark.
+[^e175-1]: Ed.: [Psalm lxviii. 20]{.iref}; [Deut. xxxii. 39]{.iref} (transposed). The 1829 edition omits the first quotation mark.
 
 [^e176-1]: Ed.: So printed, and in New York also; the reference should be [Jer. xvii. 9, 10]{.iref}. The other phrases are from [Rom. viii. 27]{.iref} and [John ii. 25]{.iref} (loosely).
 
@@ -154,7 +154,7 @@ On miracles therefore, like those which attest the mission of Moses and of Chris
 
 [^e185-1]: Ed.: [John iii. 2]{.iref}; and for “Son” and “servant,” [Heb. iii. 5, 6]{.iref}.
 
-[^p186-1]: The original word used Exod. vii. 11, is *Belahatehem;* and that which occurs, ch. vii. 22, and ch. viii. 7, 18, is *Belatehem;* the former is probably derived from *Lahat,* which signifies to *burn,* and the substantive a *flame* or *shining sword-blade,* and is applied to the flaming sword which guarded the tree of life, Gen. iii. 24. Those who formerly used legerdemain, dazzled and deceived the sight of spectators by the art of brandishing their swords, and sometimes seemed to eat them, and thrust them into their bodies; and the expression seems to intimate, that the magicians appearing to turn their rods into serpents, was owing to their eluding the eyes of the spectators by a dexterous management of their swords. In the preceding instances they made use of some different contrivance; for the latter word, *belatehem,* comes from *Laat,* to *cover* or *hide,* (which some think the former word also does,) and therefore fitly expresses any secret artifices or methods of deception, whereby false appearances are imposed upon the spectators.
+[^p186-1]: The original word used Exod. vii. 11, is *Belahatehem;* and that which occurs, [ch. vii. 22]{.iref to="Exod. vii. 22"}, and [ch. viii. 7, 18]{.iref to="Exod. viii. 7, 18"}, is *Belatehem;* the former is probably derived from *Lahat,* which signifies to *burn,* and the substantive a *flame* or *shining sword-blade,* and is applied to the flaming sword which guarded the tree of life, Gen. iii. 24. Those who formerly used legerdemain, dazzled and deceived the sight of spectators by the art of brandishing their swords, and sometimes seemed to eat them, and thrust them into their bodies; and the expression seems to intimate, that the magicians appearing to turn their rods into serpents, was owing to their eluding the eyes of the spectators by a dexterous management of their swords. In the preceding instances they made use of some different contrivance; for the latter word, *belatehem,* comes from *Laat,* to *cover* or *hide,* (which some think the former word also does,) and therefore fitly expresses any secret artifices or methods of deception, whereby false appearances are imposed upon the spectators.
 
 [^p186-2]: As we are by Dr. Macknight, in his *Truth of the Gospel History,* p. 372.
 
@@ -164,6 +164,6 @@ On miracles therefore, like those which attest the mission of Moses and of Chris
 
 [^p187-5]: Exod. viii. 6 to 8. Nor, indeed, can it be imagined, that, after this or the former plague had been removed, Pharaoh would order his magicians to renew either.
 
-[^p187-6]: Chap. viii. 8.
+[^p187-6]: [Chap. viii. 8]{.iref to="Exod. viii. 8"}.
 
 [^e188-1]: Ed.: Isai. xlvi. 9, 10.
