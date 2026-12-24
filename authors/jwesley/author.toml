@@ -1,6 +1,13 @@
 name = ["John", "Wesley"]
 born = 1703
 dates = "1703–1791"
+tagline = "Church of England priest and founder of Methodism"
+
+[portrait]
+file = "portrait.jpg"
+alt = "Engraved portrait of John Wesley"
+caption = "Frontispiece of Matthew Simpson’s *Cyclopædia of Methodism* (Philadelphia, 1878)"
+source = "https://archive.org/details/cyclopaediaofmet00simp/page/n8/mode/1up"
 
 [[works]]
 title = "The Forty-Four Sermons"
