@@ -37,7 +37,7 @@ def icons(root):
 def copy_logo():
     """The parts of the logo that the site shows. logo/README.md describes the files."""
     (OUT / "logo").mkdir()
-    for f, name in (("stained-glass-logo.svg", "logo.svg"), ("stained-glass-header.svg", "header.svg"),
+    for f, name in (("stained-glass-banner.svg", "banner.svg"), ("stained-glass-header.svg", "header.svg"),
                     ("stained-glass-icon.svg", "icon.svg"), ("stained-glass-icon.png", "icon.png"),
                     ("stained-glass-touch-icon.png", "touch-icon.png")):
         shutil.copy(LOGO / f, OUT / "logo" / name)
@@ -289,7 +289,7 @@ def build_library(authors):
                      f'<p class="muted">{html.escape(a["dates"])}</p>{tagline}</a>')
     grid = "\n".join(cards)
     total = sum(len(a["references"]) for a in authors)
-    write_page(OUT, "", "Methodist Library", f'''<div class="title"><h1 class="logo"><img src="logo/logo.svg" alt="Methodist Library" width="498" height="170"></h1><div class="by">Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div>
+    write_page(OUT, "", "Methodist Library", f'''<h1 class="unseen">Methodist Library</h1>
 <div class="authors">
 {grid}
 </div>
@@ -302,7 +302,9 @@ def write_page(folder, root, title, main):
     page = template("library.html")
     # the front page has no links at the top; the Scripture index's own pages lead back to its list of books
     nav = f' <a class="nav" href="{root}scripture/">scripture</a>\n' if root else ""
-    for key, value in (("TITLE", html.escape(title)), ("ICONS", icons(root)), ("NAV", nav), ("ROOT", root), ("MAIN", main)):
+    # and it opens with the stained glass banner
+    banner = "" if root else '<div class="banner"><img src="logo/banner.svg" alt="" width="2600" height="320"></div>\n'
+    for key, value in (("TITLE", html.escape(title)), ("ICONS", icons(root)), ("NAV", nav), ("BANNER", banner), ("ROOT", root), ("MAIN", main)):
         page = page.replace("{{" + key + "}}", value)
     (folder / "index.html").write_text(page)
 

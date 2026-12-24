@@ -2,7 +2,8 @@
 
 An open book with a flame, on a shield. The website uses the stained glass version; `site/build.py` copies the files it needs.
 
-- `stained-glass-logo.svg`: shield and name, for the front page
+- `stained-glass-banner.svg`: the book and flame without the shield, across the top of the front page
+- `stained-glass-logo.svg`: shield and name, large; not on the website at present
 - `stained-glass-header.svg`: small shield and name on one line, for the top of every page
 - `stained-glass-shield.svg`: the shield alone
 - `stained-glass-icon.svg`, `.png`: the shield with fewer, larger panes, for small sizes such as a browser tab

@@ -66,13 +66,15 @@ details.toc a{text-decoration:none}
 .title{padding:40px 0 8px;text-align:left;font-family:var(--ui);border-bottom:1px solid var(--rule)}
 .title .small{font-size:16px;color:var(--soft)}
 .title h1{font:400 clamp(33px,6vw,46px)/1.15 var(--head);text-align:left;margin:.2em 0}.title h1 b{font-weight:700}
-.title h1.logo{margin:0 0 .35em}.logo img{display:block;max-width:100%;height:auto}
 .title .by{font:300 18px/1.5 var(--ui);margin-bottom:1.5em}
 
 .title:has(.portrait){display:flex;align-items:center;gap:28px}.title .tx{flex:1}
 .portrait{margin:0 0 12px;width:150px;flex:none;text-align:center}.portrait img{width:100%;height:auto;display:block}.portrait figcaption{font:300 12px/1.35 var(--ui);color:var(--soft);margin-top:4px}
 @media(max-width:560px){.title:has(.portrait){flex-direction:column-reverse;align-items:stretch;gap:0}.portrait{width:130px;margin:0 auto 4px}}
 /* the library's front page */
+.banner img{display:block;width:100%;height:clamp(200px,40vw,320px);object-fit:cover} /* a narrow screen shows the middle of it */
+.unseen{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%)} /* the page's title, for screen readers */
+.unseen+.authors{margin-top:16px}
 .authors{font:300 16px/1.45 var(--ui);display:grid;grid-template-columns:repeat(4,minmax(0,220px));gap:36px 28px;margin-top:40px}
 .author{color:var(--ink);display:block}.author:hover{text-decoration:none}
 .author img,.author .noimg{width:100%;height:auto;aspect-ratio:9/10;display:block;border:1px solid var(--rule)}
