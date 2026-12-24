@@ -3,20 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Methodist Library</title>
+<title>{{TITLE}}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Roboto:wght@300;400;500;700&family=Noto+Serif+Hebrew&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="{{ROOT}}style.css">
 </head>
 <body>
 <header><nav>
- <span class="brand"><a class="home" href="./"><b>Methodist</b> Library</a><span class="beta" title="This library is a work in progress: texts and features are still being added and checked.">beta</span><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
+ <span class="brand"><a class="home" href="{{ROOT}}./"><b>Methodist</b> Library</a><span class="beta" title="This library is a work in progress: texts and features are still being added and checked.">beta</span><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
+ <a class="nav" href="{{ROOT}}scripture/">scripture</a>
 </nav></header>
 <main>
-<div class="title"><h1><b>Methodist</b> Library</h1><div class="by">Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div>
-<div class="authors">
-{{AUTHORS}}
-</div>
+{{MAIN}}
 </main>
 <footer>Methodist Library, edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.<br>© Copyright 2026 Cabe Matthews. Editorial work licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>; the original texts are public domain.<br><a href="https://www.cabematthews.com/">about</a> · <a href="https://www.cabematthews.com/cv/">curriculum vitae</a> · <a href="https://www.cabematthews.com/writing/">writing</a></footer>
 </body>

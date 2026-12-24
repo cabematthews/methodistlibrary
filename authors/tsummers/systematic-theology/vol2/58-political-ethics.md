@@ -73,6 +73,6 @@ book: "Book VIII, Part I. Of the Rulers of the United States of America"
 
 [^e504-6]: Ed.: [Ex. xx. 13]{.iref}.
 
-[^e505-1]: Ed.: So printed. It was Shadrach, Meshach, and Abednego who refused (Dan. iii.); Daniel’s own refusal was to cease from prayer (Dan. vi.).
+[^e505-1]: Ed.: So printed. It was Shadrach, Meshach, and Abednego who refused ([Dan. iii.]{.iref}); Daniel’s own refusal was to cease from prayer ([Dan. vi.]{.iref}).
 
 [^p505-1]: “Systematic Theology,” Vol. III., pp. 357–360.

@@ -136,7 +136,7 @@ This argument is largely supported and illustrated in the work; and thus by refe
 
 [^e262-1]: Ed.: [Deut. xxi. 18–21]{.iref}.
 
-[^e262-2]: Ed.: [Heb. xi. 17–19]{.iref}. The offering of Isaac is in Gen. xxii.
+[^e262-2]: Ed.: [Heb. xi. 17–19]{.iref}. The offering of Isaac is in [Gen. xxii.]{.iref}
 
 [^e263-1]: Ed.: [2 Sam. xii. 31]{.iref}.
 
