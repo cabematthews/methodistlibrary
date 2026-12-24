@@ -16,6 +16,7 @@ from scripture import BOOKS, Ref, book_list, book_page, book_slug, counts, refer
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 OUT = SITE / "_site"
+LOGO = ROOT / "logo"
 URL = "https://cabematthews.com/methodistlibrary/"
 
 
@@ -24,6 +25,22 @@ def template(name):
     so that browsers never show a new page with an old, saved stylesheet."""
     mark = hashlib.sha256((SITE / "style.css").read_bytes()).hexdigest()[:8]
     return (SITE / name).read_text().replace('style.css">', f'style.css?v={mark}">')
+
+
+def icons(root):
+    """The links that give a page the library's shield in the browser tab. root leads back to the front page."""
+    return (f'<link rel="icon" href="{root}logo/icon.png" sizes="96x96" type="image/png">\n'
+            f'<link rel="icon" href="{root}logo/icon.svg" type="image/svg+xml">\n'
+            f'<link rel="apple-touch-icon" href="{root}logo/touch-icon.png">')
+
+
+def copy_logo():
+    """The parts of the logo that the site shows. logo/README.md describes the files."""
+    (OUT / "logo").mkdir()
+    for f, name in (("stained-glass-logo.svg", "logo.svg"), ("stained-glass-header.svg", "header.svg"),
+                    ("stained-glass-icon.svg", "icon.svg"), ("stained-glass-icon.png", "icon.png"),
+                    ("stained-glass-touch-icon.png", "touch-icon.png")):
+        shutil.copy(LOGO / f, OUT / "logo" / name)
 
 
 def fail(message):
@@ -183,6 +200,8 @@ def run_builder(author):
     page = (out / "index.html").read_text()
     if page.count("<header><nav>") != 1:
         fail(f'{author["id"]}: no place in the page for the link to the library')
+    if 'rel="icon"' not in page:
+        page = page.replace("</head>", icons("../") + "\n</head>", 1)
     (out / "index.html").write_text(page.replace(
         "<header><nav>", '<header><nav>\n <a class="library" href="../" style="flex-basis:100%;font-size:14px">← Methodist Library</a>'))
     listed = out / "content" / "scripture.json"
@@ -225,7 +244,7 @@ def build_author(author):
         about["portrait"] = {"src": "../" + portrait_file(author), "alt": p["alt"], "caption": caption, "source": p["source"]}
     data = json.dumps({"author": about, "url": URL + author["id"] + "/",
                        "works": works, "editions": editions, "scripture": len(refs)}, ensure_ascii=False)
-    page = template("reader.html")
+    page = template("reader.html").replace("{{ICONS}}", icons("../"))
     page = page.replace("{{AUTHOR}}", html.escape(f"{first} {last}")).replace("{{SURNAME}}", html.escape(last.lower()))
     (OUT / author["id"] / "index.html").write_text(page.replace("/*MANIFEST*/null", data.replace("</", "<\\/")))
     return sum(len(e["chapters"]) for e in editions)
@@ -270,7 +289,7 @@ def build_library(authors):
                      f'<p class="muted">{html.escape(a["dates"])}</p>{tagline}</a>')
     grid = "\n".join(cards)
     total = sum(len(a["references"]) for a in authors)
-    write_page(OUT, "", "Methodist Library", f'''<div class="title"><h1><b>Methodist</b> Library</h1><div class="by">Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div>
+    write_page(OUT, "", "Methodist Library", f'''<div class="title"><h1 class="logo"><img src="logo/logo.svg" alt="Methodist Library" width="498" height="170"></h1><div class="by">Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div>
 <div class="authors">
 {grid}
 </div>
@@ -281,7 +300,7 @@ def write_page(folder, root, title, main):
     """A page of the library itself, in the frame of library.html. root leads back to the front page."""
     folder.mkdir(parents=True, exist_ok=True)
     page = template("library.html")
-    for key, value in (("TITLE", html.escape(title)), ("ROOT", root), ("MAIN", main)):
+    for key, value in (("TITLE", html.escape(title)), ("ICONS", icons(root)), ("ROOT", root), ("MAIN", main)):
         page = page.replace("{{" + key + "}}", value)
     (folder / "index.html").write_text(page)
 
@@ -309,6 +328,7 @@ def main():
     shutil.copy(SITE / "style.css", OUT)
     authors = read_authors()
     copy_portraits(authors)
+    copy_logo()
     for a in authors:
         if "builder" in a:
             listed = [w["title"] for w in a["works"]]

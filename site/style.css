@@ -9,7 +9,8 @@ header nav{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:4px 18px
 header a{color:var(--ink);text-decoration:none;font:400 16px var(--ui)}
 header a:hover,header a[aria-current]{color:var(--acc)}
 header .brand{margin-right:auto;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-header a.home{font:300 21px var(--ui)}header a.home b{font-weight:700}
+header a.home{align-self:center}header a.home img{display:block;height:auto;max-width:100%}
+header .brand{align-items:center}
 header .beta{font:500 11px/1 var(--ui);letter-spacing:.03em;color:#fff;background:#cc5500;border-radius:4px;padding:4px 6px;align-self:center;cursor:help}
 header a.me{font-size:14px;color:var(--soft)}
 header form{display:flex;gap:6px;align-items:center}
@@ -64,6 +65,7 @@ details.toc a{text-decoration:none}
 .title{padding:40px 0 8px;text-align:left;font-family:var(--ui);border-bottom:1px solid var(--rule)}
 .title .small{font-size:16px;color:var(--soft)}
 .title h1{font:300 clamp(36px,6vw,48px)/1.1 var(--ui);text-align:left;margin:.2em 0}.title h1 b{font-weight:700}
+.title h1.logo{margin:0 0 .35em}.logo img{display:block;max-width:100%;height:auto}
 .title .by{font:300 18px/1.5 var(--ui);margin-bottom:1.5em}
 
 .title:has(.portrait){display:flex;align-items:center;gap:28px}.title .tx{flex:1}

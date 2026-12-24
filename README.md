@@ -10,6 +10,7 @@ The site's address is <https://cabematthews.com/methodistlibrary/>.
 - `authors/<folder>/...`: the texts in Pandoc Markdown, one folder per volume and one file per chapter (`01-name.md`, `02-name.md`).
 - `EDITORIAL.md`: markup and rules for all the texts.
 - `site/`: the website's code.
+- `logo/`: the library's logo.
 
 The front page lists the authors by year of birth, each with a portrait, dates and a tagline.
 ## William Burt Pope

@@ -1,0 +1,12 @@
+# Logo
+
+An open book with a flame, on a shield. The website uses the stained glass version; `site/build.py` copies the files it needs.
+
+- `stained-glass-logo.svg`: shield and name, for the front page
+- `stained-glass-header.svg`: small shield and name on one line, for the top of every page
+- `stained-glass-shield.svg`: the shield alone
+- `stained-glass-icon.svg`, `.png`: the shield with fewer, larger panes, for small sizes such as a browser tab
+- `stained-glass-touch-icon.png`: the same on white, for a phone's home screen
+- `plain-*.svg`: the simpler version in black and orange, kept for later use. It is not on the website.
+
+The lettering is Baskervville, turned into outlines, so no font is needed.
