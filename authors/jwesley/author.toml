@@ -30,3 +30,12 @@ title = "Volume II (Bristol, 1771)"
 ref = "in Works (Bristol: William Pine, 1771), 2:"
 folder = "sermons/vol2"
 scan = "worksofrevjohnwe2wesl"
+
+[[works.volumes]]
+id = "serm3"
+label = "Vol. III"
+cite = "Sermons, Vol. III"
+title = "Volume III (Bristol, 1771)"
+ref = "in Works (Bristol: William Pine, 1771), 3:"
+folder = "sermons/vol3"
+scan = "worksofrevjohnwe3wesl"
