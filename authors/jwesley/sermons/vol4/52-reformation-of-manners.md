@@ -160,7 +160,7 @@ N. B. After this Society had subscribed several years, and done unspeakable good
 
 [^p84-1]: Preached before the Society for Reformation of Manners, on Sunday, January 30, 1763, at the Chappel in West-street, Seven Dials.
 
-[^p84-2]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 84-115. The sermon was first printed by itself in 1763, and the text has been compared with that pamphlet. Differences of wording are given in the notes. 1771 prints no title under the number of the sermon. The one given here is supplied from its subject. This sermon is not one of the forty-four.
+[^p84-2]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 84-115. The sermon was first printed by itself in 1763, and the text has been compared with that pamphlet. Differences of wording are given in the notes. 1771 prints no title under the number of the sermon. The title here is that of Thomas Jackson's edition of the *Works* (vol. VI, London, 1829). This sermon is not one of the forty-four.
 
 [^p85-1]: Ed.: Compare 1 John iii. 8.
 

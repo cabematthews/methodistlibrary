@@ -1,10 +1,10 @@
 ---
-title: "Sermon LIII. On the Death of Mr. Whitefield"
+title: "Sermon LIII. On the Death of the Rev. Mr. George Whitefield"
 ---
 
 []{.pb n="116"}
 
-## Sermon LIII. On the Death of Mr. Whitefield[^p116-1]
+## Sermon LIII. On the Death of the Rev. Mr. George Whitefield[^p116-1]
 
 [[Numb.]{.sc} xxiii. 10.]{.epi}[^p116-2]
 
@@ -145,7 +145,7 @@ An [Hymn]{.sc}.[^p142-9]
 
 [^p116-1]: On the death of the Rev. Mr. George Whitefield. Preached at the Chappel in Tottenham-Court-Road, and at the Tabernacle near Moorfields, on Sunday, November 18, 1770.
 
-[^p116-2]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 116-143. The sermon was first printed by itself in 1770, and the text has been compared with two printings of that year. Differences of wording are given in the notes. 1771 prints no title under the number of the sermon. The one given here is supplied from the note at its head. This sermon is not one of the forty-four.
+[^p116-2]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 116-143. The sermon was first printed by itself in 1770, and the text has been compared with two printings of that year. Differences of wording are given in the notes. 1771 prints no title under the number of the sermon. The title here is that of Thomas Jackson's edition of the *Works* (vol. VI, London, 1829). This sermon is not one of the forty-four.
 
 [^p116-3]: Ed.: Job iii. 17.
 

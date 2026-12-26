@@ -8,3 +8,4 @@
 6. References are supplied in `Ed.:` footnotes for quotations of Scripture that have none in the text.
 7. Notes without a prefix are Wesley's own.
 8. Every correction of the 1771 printing has a footnote.
+9. Where 1771 prints no title over a sermon (III, VII, XLVII, LII and LIII), the title is that of Thomas Jackson's edition of the *Works* (vols. V and VI, London, 1829), and a footnote says so.

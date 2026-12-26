@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLVII. Heaviness Through Manifold Temptations"
+title: "Sermon XLVII. Heaviness through Manifold Temptations"
 ---
 
 []{.pb n="336"}
 
-## Sermon XLVII. Heaviness thro' Manifold Temptations
+## Sermon XLVII. Heaviness through Manifold Temptations
 
 [1 [Peter]{.sc} i. 6.]{.epi}[^p336-1]
 
@@ -88,7 +88,7 @@ There may be sorrow without sin.
 
 []{#s47-5-4}4. We ought therefore, lastly, to watch and pray and use our utmost endeavours to avoid falling into darkness. But we need not be solicitous how to avoid, so much as how to improve by heaviness. Our great care should be, so to behave ourselves under it, so to wait upon the Lord therein, that it may fully answer all the design of his love, in permitting it to come upon us: that it may be a means of increasing our faith, of confirming our hope, of perfecting us in all holiness. Whenever it comes, let us have an eye to these gracious ends, for which it is permitted, and use all diligence, that we may not *make void the counsel of* God *against ourselves.*[^p355-1] Let us earnestly *work together with him,*[^p355-2] by the grace which he is continually giving us, in *purifying ourselves from all pollution both of flesh and spirit,*[^p355-3] and daily *growing in the grace of our*[^p355-4] Lord Jesus Christ, till we are received into his everlasting kingdom!
 
-[^p336-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 336-355. The sermon was first printed in *Sermons on Several Occasions*, vol. IV (1760), and the text has been compared with two different printings of that volume, one by John Grabham alone and one by J. Grabham and W. Pine. Differences of wording are given in the notes. 1771 prints no title, either here or in its table of contents; the title is supplied from 1760.
+[^p336-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 336-355. The sermon was first printed in *Sermons on Several Occasions*, vol. IV (1760), and the text has been compared with two different printings of that volume, one by John Grabham alone and one by J. Grabham and W. Pine. Differences of wording are given in the notes. 1771 prints no title, either here or in its table of contents; the title here is that of Thomas Jackson's edition of the *Works* (vol. VI, London, 1829). 1760 has "Heaviness thro' Manifold Temptations."
 
 [^p336-2]: Ed.: 1 Pet. i. 6.
 
