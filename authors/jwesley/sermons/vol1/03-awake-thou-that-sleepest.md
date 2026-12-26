@@ -100,7 +100,7 @@ In discoursing on these words, I shall, with the help of God,
 
 [^p46-1]: Preached on Sunday, April 4, 1742, before the University of Oxford, by the Rev. Mr. Charles Wesley.
 
-[^p46-2]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 46-66. It has been compared with two early printings of the sermon by itself (1742 and 1743) and with *Sermons on Several Occasions*, vol. I, in the editions of 1746, 1754 and 1769. "1742 to 1769" in these notes means that all five agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not. The sermon is by Charles Wesley; 1771 prints it without a title, and the title here is taken from its text.
+[^p46-2]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 46-66. It has been compared with two early printings of the sermon by itself (1742 and 1743) and with *Sermons on Several Occasions*, vol. I, in the editions of 1746, 1754 and 1769. "1742 to 1769" in these notes means that all five agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not. The sermon is by Charles Wesley; 1771 prints it without a title, and the title here is that of Thomas Jackson's edition of the *Works* (vol. V, London, 1829).
 
 [^p46-3]: Ed.: Eph. v. 14.
 
