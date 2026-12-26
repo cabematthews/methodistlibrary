@@ -273,6 +273,6 @@ And yet surely, if any man could, *Paul* himself might have attained thereto by 
 
 [^p252-11]: Ed.: Heb. xiii. 21.
 
-[^p252-12]: Ed.: This paragraph, marked with a pointing hand, was not found in the copies of 1746, 1754 and 1769. "The following discourse" is Sermon XIII, "On Sin in Believers," which is not one of the forty-four.
+[^p252-12]: Ed.: This paragraph, marked with a pointing hand, was not found in the copies of 1746, 1754 and 1769. "The following discourse" is Sermon XIII, "On Sin in Believers," which follows.
 
 [^p246-6]: Ed.: 1769 reads "a Person."
