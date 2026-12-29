@@ -38,6 +38,7 @@ source = "https://archive.org/details/..."      # the page of the scan
 [[works]]
 title = "Title of the Work"
 note = "A short line under the title (optional)"
+unit = "sermon"             # optional; what the site calls a chapter of this work (files named 00-… are not counted)
 
 [[works.volumes]]
 id = "title1"               # begins every link to this volume: #title1-p25

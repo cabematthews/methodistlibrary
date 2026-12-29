@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXX. Upon Our Lord's Sermon on the Mount, Discourse X"
+title: "Sermon 30. Upon Our Lord's Sermon on the Mount, Discourse X"
 ---
 
 []{.pb n="335"}
 
-## Sermon XXX. Upon Our Lord's Sermon on the Mount: Discourse X
+## Sermon 30. Upon Our Lord's Sermon on the Mount: Discourse X
 
 [[Matt.]{.sc} vii. 1—12.]{.epi}[^p335-1]
 

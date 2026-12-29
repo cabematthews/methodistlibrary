@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLV. The New Birth"
+title: "Sermon 45. The New Birth"
 ---
 
 []{.pb n="290"}
 
-## Sermon XLV. The New Birth
+## Sermon 45. The New Birth
 
 [[John]{.sc} iii. 7.]{.epi}[^p290-1]
 

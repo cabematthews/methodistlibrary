@@ -1,10 +1,10 @@
 ---
-title: "Sermon XV. The Great Assize"
+title: "Sermon 15. The Great Assize"
 ---
 
 []{.pb n="298"}
 
-## Sermon XV. The Great Assize[^p298-1]
+## Sermon 15. The Great Assize[^p298-1]
 
 [[Rom.]{.sc} xiv. 10.]{.epi}[^p298-2]
 

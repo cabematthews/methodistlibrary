@@ -1,10 +1,10 @@
 ---
-title: "Sermon LIII. On the Death of the Rev. Mr. George Whitefield"
+title: "Sermon 53. On the Death of the Rev. Mr. George Whitefield"
 ---
 
 []{.pb n="116"}
 
-## Sermon LIII. On the Death of the Rev. Mr. George Whitefield[^p116-1]
+## Sermon 53. On the Death of the Rev. Mr. George Whitefield[^p116-1]
 
 [[Numb.]{.sc} xxiii. 10.]{.epi}[^p116-2]
 

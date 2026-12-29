@@ -1,10 +1,10 @@
 ---
-title: "Sermon XI. The Witness of the Spirit, Discourse II"
+title: "Sermon 11. The Witness of the Spirit, Discourse II"
 ---
 
 []{.pb n="216"}
 
-## Sermon XI. The Witness of the Spirit, Discourse II
+## Sermon 11. The Witness of the Spirit, Discourse II
 
 [[Rom.]{.sc} viii. 16.]{.epi}[^p216-1]
 
@@ -129,7 +129,7 @@ The preceding objections are the most considerable that I have heard, and I beli
 
 [^p218-4]: Ed.: Compare Eph. iv. 30.
 
-[^p218-5]: Ed.: In Sermon X., *The Witness of the Spirit*, Discourse I., i. 7.
+[^p218-5]: Ed.: In Sermon 10, *The Witness of the Spirit*, Discourse I., i. 7.
 
 [^p218-6]: Ed.: Compare Gal. ii. 20.
 

@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXXVI. The Law Established Thro' Faith, Discourse II"
+title: "Sermon 36. The Law Established Thro' Faith, Discourse II"
 ---
 
 []{.pb n="96"}
 
-## Sermon XXXVI. The Law Established thro' Faith: Discourse II
+## Sermon 36. The Law Established thro' Faith: Discourse II
 
 [[Rom.]{.sc} iii. 31.]{.epi}[^p96-1]
 

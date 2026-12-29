@@ -1,10 +1,10 @@
 ---
-title: "Sermon LVIII. On Predestination"
+title: "Sermon 58. On Predestination"
 ---
 
 []{.pb n="75"}
 
-## Sermon LVIII. On Predestination
+## Sermon 58. On Predestination
 
 [[Romans]{.sc} viii. 29, 30.]{.epi}[^p75-1]
 

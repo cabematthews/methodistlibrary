@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLVII. Heaviness through Manifold Temptations"
+title: "Sermon 47. Heaviness through Manifold Temptations"
 ---
 
 []{.pb n="336"}
 
-## Sermon XLVII. Heaviness through Manifold Temptations
+## Sermon 47. Heaviness through Manifold Temptations
 
 [1 [Peter]{.sc} i. 6.]{.epi}[^p336-1]
 
@@ -92,7 +92,7 @@ There may be sorrow without sin.
 
 [^p336-2]: Ed.: 1 Pet. i. 6.
 
-[^p336-3]: Ed.: Sermon XLVI., *The Wilderness State*.
+[^p336-3]: Ed.: Sermon 46, *The Wilderness State*.
 
 [^p337-1]: Ed.: 1 Pet. i. 6.
 

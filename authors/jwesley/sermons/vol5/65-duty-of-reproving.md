@@ -1,10 +1,10 @@
 ---
-title: "Sermon LXV. The Duty of Reproving Our Neighbour"
+title: "Sermon 65. The Duty of Reproving Our Neighbour"
 ---
 
 []{.pb n="225"}
 
-## Sermon LXV. The Duty of Reproving Our Neighbour
+## Sermon 65. The Duty of Reproving Our Neighbour
 
 [[Leviticus]{.sc} xix. 17.]{.epi}[^p225-1]
 

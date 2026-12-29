@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXXVII. The Nature of Enthusiasm"
+title: "Sermon 37. The Nature of Enthusiasm"
 ---
 
 []{.pb n="112"}
 
-## Sermon XXXVII. The Nature of Enthusiasm
+## Sermon 37. The Nature of Enthusiasm
 
 [[Acts]{.sc} xxvi. 24.]{.epi}[^p112-1]
 

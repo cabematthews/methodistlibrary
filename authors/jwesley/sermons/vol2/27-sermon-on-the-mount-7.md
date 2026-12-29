@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXVII. Upon Our Lord's Sermon on the Mount, Discourse VII"
+title: "Sermon 27. Upon Our Lord's Sermon on the Mount, Discourse VII"
 ---
 
 []{.pb n="248"}
 
-## Sermon XXVII. Upon Our Lord's Sermon on the Mount: Discourse VII
+## Sermon 27. Upon Our Lord's Sermon on the Mount: Discourse VII
 
 [[Matt.]{.sc} vi. 16, 17, 18.]{.epi}[^p248-1]
 

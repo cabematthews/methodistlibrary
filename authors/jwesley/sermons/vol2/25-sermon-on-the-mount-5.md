@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXV. Upon Our Lord's Sermon on the Mount, Discourse V"
+title: "Sermon 25. Upon Our Lord's Sermon on the Mount, Discourse V"
 ---
 
 []{.pb n="190"}
 
-## Sermon XXV. Upon Our Lord's Sermon on the Mount: Discourse V
+## Sermon 25. Upon Our Lord's Sermon on the Mount: Discourse V
 
 [[Matt.]{.sc} v. 17, 18, 19, 20.]{.epi}[^p190-1]
 

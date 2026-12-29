@@ -1,10 +1,10 @@
 ---
-title: "Sermon II. The Almost Christian"
+title: "Sermon 2. The Almost Christian"
 ---
 
 []{.pb n="32"}
 
-## Sermon II. The Almost Christian
+## Sermon 2. The Almost Christian
 
 [[Acts]{.sc} xxvi. 28.]{.epi}[^p32-1][^p32-2]
 

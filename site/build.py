@@ -224,7 +224,8 @@ def build_author(author):
                 fail(f'{author["id"]}/{v["folder"]}: two chapters have the same name')
             editions.append({"id": v["id"], "work": w["title"], "book": w["title"], "label": v["label"],
                              "cite": v["cite"], "title": v["title"], "ref": v.get("ref", ""),
-                             "scan": v.get("scan", ""), "lend": v.get("lend", False),
+                             "scan": v.get("scan", ""), "lend": v.get("lend", False), "unit": w.get("unit", "chapter"),
+                             "count": len([f for f in files if not ("unit" in w and f.name.startswith("00-"))]),
                              "chapters": [build_chapter(f, v, out, records, refs) for f in files]})
     (out / "search.json").write_text(json.dumps(records, ensure_ascii=False, separators=(",", ":")))
     author["references"] = refs

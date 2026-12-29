@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXVIII. Upon Our Lord's Sermon on the Mount, Discourse VIII"
+title: "Sermon 28. Upon Our Lord's Sermon on the Mount, Discourse VIII"
 ---
 
 []{.pb n="278"}
 
-## Sermon XXVIII. Upon Our Lord's Sermon on the Mount: Discourse VIII
+## Sermon 28. Upon Our Lord's Sermon on the Mount: Discourse VIII
 
 [[Matt.]{.sc} vi. 19, 20, 21, 22, 23.]{.epi}[^p278-1]
 

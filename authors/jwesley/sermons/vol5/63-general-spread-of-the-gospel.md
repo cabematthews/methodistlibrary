@@ -1,10 +1,10 @@
 ---
-title: "Sermon LXIII. The General Spread of the Gospel"
+title: "Sermon 63. The General Spread of the Gospel"
 ---
 
 []{.pb n="191"}
 
-## Sermon LXIII. The General Spread of the Gospel
+## Sermon 63. The General Spread of the Gospel
 
 [[Isaiah]{.sc} xi. 9.]{.epi}[^p191-1]
 

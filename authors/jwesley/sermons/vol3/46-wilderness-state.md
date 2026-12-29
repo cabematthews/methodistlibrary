@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLVI. The Wilderness State"
+title: "Sermon 46. The Wilderness State"
 ---
 
 []{.pb n="311"}
 
-## Sermon XLVI. The Wilderness State
+## Sermon 46. The Wilderness State
 
 [[John]{.sc} xvi. 22.]{.epi}[^p311-1]
 

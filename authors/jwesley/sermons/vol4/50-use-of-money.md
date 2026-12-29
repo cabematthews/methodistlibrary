@@ -1,10 +1,10 @@
 ---
-title: "Sermon L. The Use of Money"
+title: "Sermon 50. The Use of Money"
 ---
 
 []{.pb n="40"}
 
-## Sermon L. The Use of Money
+## Sermon 50. The Use of Money
 
 [[Luke]{.sc} xvi. 9.]{.epi}[^p40-1]
 

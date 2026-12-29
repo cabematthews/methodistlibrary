@@ -1,10 +1,10 @@
 ---
-title: "Sermon LXIV. The New Creation"
+title: "Sermon 64. The New Creation"
 ---
 
 []{.pb n="211"}
 
-## Sermon LXIV. The New Creation
+## Sermon 64. The New Creation
 
 [[Revelation]{.sc} xxi. 5.]{.epi}[^p211-1]
 
@@ -181,7 +181,7 @@ For all the earth shall[^p220-2] be a more beautiful paradise than Adam ever saw
 
 [^p218-4]: Ed.: Compare Milton, *Paradise Lost* x. 668-671.
 
-[^p219-1]: Ed.: See the note on this line in Sermon LVI.
+[^p219-1]: Ed.: See the note on this line in Sermon 56.
 
 [^p219-2]: Ed.: Compare Milton, *Paradise Lost* vi. 640-641.
 

@@ -1,10 +1,10 @@
 ---
-title: "Sermon LVI. God's Approbation of His Works"
+title: "Sermon 56. God's Approbation of His Works"
 ---
 
 []{.pb n="43"}
 
-## Sermon LVI. God's Approbation of His Works
+## Sermon 56. God's Approbation of His Works
 
 [[Genesis]{.sc} i. 31.]{.epi}[^p43-1]
 

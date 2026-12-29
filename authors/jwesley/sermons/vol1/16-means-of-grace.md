@@ -1,10 +1,10 @@
 ---
-title: "Sermon XVI. The Means of Grace"
+title: "Sermon 16. The Means of Grace"
 ---
 
 []{.pb n="322"}
 
-## Sermon XVI. The Means of Grace
+## Sermon 16. The Means of Grace
 
 [[Malachi]{.sc} iii. 7.]{.epi}[^p322-1]
 
@@ -154,7 +154,7 @@ Remember also, to use all means, *as means:* as ordained, not for their own sake
 
 Lastly, *After* you have used any of these, take care, how you value yourself thereon: how you congratulate yourself, as having done some great thing. This is turning all into poison. Think, "If God was not there, what does this avail? Have I not been adding sin to sin? How long! O Lord! Save or I perish![^p350-2] O lay not this sin to my charge!"[^p350-3] If God was there, if his love flowed into your heart, you have forgot, as it were, the outward work. You see, you know, you feel, God is all in all.[^p350-4] Be abased. Sink down before him. Give him all the praise. Let God *in all things be glorified through Christ Jesus.*[^p350-5] Let *all* your *bones cry out, My song shall be always of the loving-kindness of the Lord: with my mouth will I ever be telling of thy truth, from one generation to another!*[^p350-6]
 
-[^p322-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 322-350. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed as Sermon XII), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not. Sermons XIII, XIV and XV, which stand before this one in 1771, were not in that collection.
+[^p322-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 322-350. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed as Sermon 12), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not. Sermons 13, 14 and 15, which stand before this one in 1771, were not in that collection.
 
 [^p322-2]: Ed.: Mal. iii. 7.
 

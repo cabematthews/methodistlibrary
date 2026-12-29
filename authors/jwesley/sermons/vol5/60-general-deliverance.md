@@ -1,10 +1,10 @@
 ---
-title: "Sermon LX. The General Deliverance"
+title: "Sermon 60. The General Deliverance"
 ---
 
 []{.pb n="127"}
 
-## Sermon LX. The General Deliverance
+## Sermon 60. The General Deliverance
 
 [[Romans]{.sc} viii. 19, 20, 21, 22.]{.epi}[^p127-1]
 

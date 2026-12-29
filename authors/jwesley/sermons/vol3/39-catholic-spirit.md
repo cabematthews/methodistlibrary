@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXXIX. Catholic Spirit"
+title: "Sermon 39. Catholic Spirit"
 ---
 
 []{.pb n="156"}
 
-## Sermon XXXIX. Catholic Spirit
+## Sermon 39. Catholic Spirit
 
 [2 [Kings]{.sc} x. 15.]{.epi}[^p156-1]
 

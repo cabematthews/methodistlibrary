@@ -1,10 +1,10 @@
 ---
-title: "Sermon VII. The Way to the Kingdom"
+title: "Sermon 7. The Way to the Kingdom"
 ---
 
 []{.pb n="135"}
 
-## Sermon VII. The Way to the Kingdom
+## Sermon 7. The Way to the Kingdom
 
 [[Mark]{.sc} i. 15.]{.epi}[^p135-1]
 

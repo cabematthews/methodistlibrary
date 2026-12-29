@@ -1,10 +1,10 @@
 ---
-title: "Sermon LXII. The End of Christ's Coming"
+title: "Sermon 62. The End of Christ's Coming"
 ---
 
 []{.pb n="173"}
 
-## Sermon LXII. The End of Christ's Coming
+## Sermon 62. The End of Christ's Coming
 
 [1 [John]{.sc} v. 8.]{.epi}[^p173-1]
 

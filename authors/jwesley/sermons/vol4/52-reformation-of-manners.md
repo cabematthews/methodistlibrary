@@ -1,10 +1,10 @@
 ---
-title: "Sermon LII. The Reformation of Manners"
+title: "Sermon 52. The Reformation of Manners"
 ---
 
 []{.pb n="84"}
 
-## Sermon LII. The Reformation of Manners[^p84-1]
+## Sermon 52. The Reformation of Manners[^p84-1]
 
 [[Psalm]{.sc} xciv. 16.]{.epi}[^p84-2]
 

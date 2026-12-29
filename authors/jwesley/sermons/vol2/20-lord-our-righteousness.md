@@ -1,10 +1,10 @@
 ---
-title: "Sermon XX. The Lord Our Righteousness"
+title: "Sermon 20. The Lord Our Righteousness"
 ---
 
 []{.pb n="58"}
 
-## Sermon XX. The Lord Our Righteousness
+## Sermon 20. The Lord Our Righteousness
 
 [[Jeremiah]{.sc} xxiii. 6.]{.epi}[^p58-1]
 
@@ -187,7 +187,7 @@ I would, secondly, add a few words, to you who are fond of these expressions. An
 
 [^p68-2]: Ed.: Nicolaus Ludwig von Zinzendorf, translated by John Wesley. The source is given from memory. One of the printings of 1766 reads "mine head."
 
-[^p68-3]: Ed.: In Sermon V, "Justification by Faith," i. 8. The page is that of the first collection of the *Sermons.*
+[^p68-3]: Ed.: In Sermon 5, "Justification by Faith," i. 8. The page is that of the first collection of the *Sermons.*
 
 [^p68-4]: Ed.: Heb. ii. 9.
 

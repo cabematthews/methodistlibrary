@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLI. Wandering Thoughts"
+title: "Sermon 41. Wandering Thoughts"
 ---
 
 []{.pb n="215"}
 
-## Sermon XLI. Wandering Thoughts
+## Sermon 41. Wandering Thoughts
 
 [2 [Cor.]{.sc} x. 5.]{.epi}[^p215-1]
 

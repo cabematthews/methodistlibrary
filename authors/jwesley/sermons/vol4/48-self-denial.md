@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLVIII. Self-Denial"
+title: "Sermon 48. Self-Denial"
 ---
 
 []{.pb n="3"}
 
-## Sermon XLVIII. Self-Denial
+## Sermon 48. Self-Denial
 
 [[Luke]{.sc} ix. 23.]{.epi}[^p3-1]
 

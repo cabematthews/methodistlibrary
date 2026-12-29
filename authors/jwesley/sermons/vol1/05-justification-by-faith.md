@@ -1,10 +1,10 @@
 ---
-title: "Sermon V. Justification by Faith"
+title: "Sermon 5. Justification by Faith"
 ---
 
 []{.pb n="94"}
 
-## Sermon V. Justification by Faith
+## Sermon 5. Justification by Faith
 
 [[Romans]{.sc} iv. 5.]{.epi}[^p94-1]
 

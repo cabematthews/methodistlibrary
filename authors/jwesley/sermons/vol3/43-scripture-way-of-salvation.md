@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLIII. The Scripture-Way of Salvation"
+title: "Sermon 43. The Scripture-Way of Salvation"
 ---
 
 []{.pb n="252"}
 
-## Sermon XLIII. The Scripture-Way of Salvation
+## Sermon 43. The Scripture-Way of Salvation
 
 [[Eph.]{.sc} ii. 8.]{.epi}[^p252-1]
 

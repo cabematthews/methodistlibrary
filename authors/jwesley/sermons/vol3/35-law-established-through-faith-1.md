@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXXV. The Law Established Thro' Faith, Discourse I"
+title: "Sermon 35. The Law Established Thro' Faith, Discourse I"
 ---
 
 []{.pb n="77"}
 
-## Sermon XXXV. The Law Established thro' Faith: Discourse I
+## Sermon 35. The Law Established thro' Faith: Discourse I
 
 [[Rom.]{.sc} iii. 31.]{.epi}[^p77-1]
 

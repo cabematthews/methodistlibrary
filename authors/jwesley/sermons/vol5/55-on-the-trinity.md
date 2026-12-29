@@ -1,10 +1,10 @@
 ---
-title: "Sermon LV. On the Trinity"
+title: "Sermon 55. On the Trinity"
 ---
 
 []{.pb n="29"}
 
-## Sermon LV. On the Trinity
+## Sermon 55. On the Trinity
 
 ### Advertisement[^p29-1]
 
