@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLII. Satan's Devices"
+title: "Sermon 42. Satan's Devices"
 ---
 
 []{.pb n="232"}
 
-## Sermon XLII. Satan's Devices
+## Sermon 42. Satan's Devices
 
 [2 [Cor.]{.sc} ii. 11.]{.epi}[^p232-1]
 

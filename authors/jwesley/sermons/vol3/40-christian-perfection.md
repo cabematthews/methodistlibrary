@@ -1,10 +1,10 @@
 ---
-title: "Sermon XL. Christian Perfection"
+title: "Sermon 40. Christian Perfection"
 ---
 
 []{.pb n="178"}
 
-## Sermon XL. Christian Perfection
+## Sermon 40. Christian Perfection
 
 [[Phil.]{.sc} iii. 12.]{.epi}[^p178-1]
 

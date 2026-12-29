@@ -1,10 +1,10 @@
 ---
-title: "Sermon LXI. The Mystery of Iniquity"
+title: "Sermon 61. The Mystery of Iniquity"
 ---
 
 []{.pb n="149"}
 
-## Sermon LXI. The Mystery of Iniquity
+## Sermon 61. The Mystery of Iniquity
 
 [2 [Thessalonians]{.sc} ii. 7.]{.epi}[^p149-1]
 

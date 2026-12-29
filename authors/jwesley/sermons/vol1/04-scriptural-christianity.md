@@ -1,10 +1,10 @@
 ---
-title: "Sermon IV. Scriptural Christianity"
+title: "Sermon 4. Scriptural Christianity"
 ---
 
 []{.pb n="67"}
 
-## Sermon IV. Scriptural Christianity
+## Sermon 4. Scriptural Christianity
 
 [[Acts]{.sc} iv. 31.]{.epi}[^p67-1][^p67-2]
 

@@ -1,10 +1,10 @@
 ---
-title: "Sermon VIII. The First-Fruits of the Spirit"
+title: "Sermon 8. The First-Fruits of the Spirit"
 ---
 
 []{.pb n="153"}
 
-## Sermon VIII. The First-Fruits of the Spirit
+## Sermon 8. The First-Fruits of the Spirit
 
 [[Rom.]{.sc} viii. 1.]{.epi}[^p153-1]
 

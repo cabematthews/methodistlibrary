@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXXIII. Upon Our Lord's Sermon on the Mount, Discourse XIII"
+title: "Sermon 33. Upon Our Lord's Sermon on the Mount, Discourse XIII"
 ---
 
 []{.pb n="35"}
 
-## Sermon XXXIII. Upon Our Lord's Sermon on the Mount, Discourse XIII
+## Sermon 33. Upon Our Lord's Sermon on the Mount, Discourse XIII
 
 [[Matt.]{.sc} vii. 21—27.]{.epi}[^p35-1]
 

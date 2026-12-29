@@ -1,10 +1,10 @@
 ---
-title: "Sermon LI. The Good Steward"
+title: "Sermon 51. The Good Steward"
 ---
 
 []{.pb n="61"}
 
-## Sermon LI. The Good Steward
+## Sermon 51. The Good Steward
 
 [[Luke]{.sc} xvi. 2.]{.epi}[^p61-1]
 

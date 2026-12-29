@@ -1,10 +1,10 @@
 ---
-title: "Sermon LIV. On Eternity"
+title: "Sermon 54. On Eternity"
 ---
 
 []{.pb n="11"}
 
-## Sermon LIV. On Eternity
+## Sermon 54. On Eternity
 
 [[Psalm]{.sc} xc. 2.]{.epi}[^p11-1]
 

@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXIV. Upon Our Lord's Sermon on the Mount, Discourse IV"
+title: "Sermon 24. Upon Our Lord's Sermon on the Mount, Discourse IV"
 ---
 
 []{.pb n="162"}
 
-## Sermon XXIV. Upon Our Lord's Sermon on the Mount: Discourse IV
+## Sermon 24. Upon Our Lord's Sermon on the Mount: Discourse IV
 
 [[Matt.]{.sc} v. 13, 14, 15, 16.]{.epi}[^p162-1]
 

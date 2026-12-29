@@ -1,10 +1,10 @@
 ---
-title: "Sermon XIV. The Repentance of Believers"
+title: "Sermon 14. The Repentance of Believers"
 ---
 
 []{.pb n="273"}
 
-## Sermon XIV. The Repentance of Believers
+## Sermon 14. The Repentance of Believers
 
 [[Mark]{.sc} i. 15.]{.epi}[^p273-1]
 

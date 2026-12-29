@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLIV. Original Sin"
+title: "Sermon 44. Original Sin"
 ---
 
 []{.pb n="271"}
 
-## Sermon XLIV. Original Sin
+## Sermon 44. Original Sin
 
 [[Gen.]{.sc} vi. 5.]{.epi}[^p271-1]
 

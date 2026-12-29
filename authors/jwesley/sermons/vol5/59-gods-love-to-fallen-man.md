@@ -1,10 +1,10 @@
 ---
-title: "Sermon LIX. God's Love to Fallen Man"
+title: "Sermon 59. God's Love to Fallen Man"
 ---
 
 []{.pb n="87"}
 
-## Sermon LIX. God's Love to Fallen Man
+## Sermon 59. God's Love to Fallen Man
 
 [[Romans]{.sc} v. 15.]{.epi}[^p87-1]
 

@@ -1,10 +1,10 @@
 ---
-title: "Sermon LXVI. The Signs of the Times"
+title: "Sermon 66. The Signs of the Times"
 ---
 
 []{.pb n="239"}
 
-## Sermon LXVI. The Signs of the Times
+## Sermon 66. The Signs of the Times
 
 [[Matthew]{.sc} xvi. 3.]{.epi}[^p239-1]
 

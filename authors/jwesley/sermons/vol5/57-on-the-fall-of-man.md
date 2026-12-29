@@ -1,10 +1,10 @@
 ---
-title: "Sermon LVII. On the Fall of Man"
+title: "Sermon 57. On the Fall of Man"
 ---
 
 []{.pb n="59"}
 
-## Sermon LVII. On the Fall of Man
+## Sermon 57. On the Fall of Man
 
 [[Genesis]{.sc} iii. 19.]{.epi}[^p59-1]
 
@@ -161,7 +161,7 @@ There was still wanting a creature of a higher rank, capable of wisdom and holin
 
 [^p68-5]: Ed.: 1782 has "simplicity, in."
 
-[^p69-1]: Ed.: John Hutchinson (1674–1737). See the note on him in Sermon LVI.
+[^p69-1]: Ed.: John Hutchinson (1674–1737). See the note on him in Sermon 56.
 
 [^p69-2]: Ed.: Gen. i. 2.
 

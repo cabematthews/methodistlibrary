@@ -1,10 +1,10 @@
 ---
-title: "Sermon XVII. The Circumcision of the Heart"
+title: "Sermon 17. The Circumcision of the Heart"
 ---
 
 []{.pb n="3"}
 
-## Sermon XVII. The Circumcision of the Heart
+## Sermon 17. The Circumcision of the Heart
 
 [[Rom.]{.sc} ii. 29.]{.epi}[^p3-1][^p3-2]
 

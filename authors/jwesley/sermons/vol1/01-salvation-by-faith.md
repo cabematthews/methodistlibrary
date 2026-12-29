@@ -1,10 +1,10 @@
 ---
-title: "Sermon I. Salvation by Faith"
+title: "Sermon 1. Salvation by Faith"
 ---
 
 []{.pb n="15"}
 
-## Sermon I. Salvation by Faith
+## Sermon 1. Salvation by Faith
 
 [[Ephes.]{.sc} ii. 8.]{.epi}[^p15-1][^p15-2]
 

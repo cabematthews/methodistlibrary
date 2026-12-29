@@ -1,10 +1,10 @@
 ---
-title: "Sermon XLIX. The Cure of Evil-Speaking"
+title: "Sermon 49. The Cure of Evil-Speaking"
 ---
 
 []{.pb n="22"}
 
-## Sermon XLIX. The Cure of Evil-Speaking
+## Sermon 49. The Cure of Evil-Speaking
 
 [[Matt.]{.sc} xviii. 15, 16, 17.]{.epi}[^p22-1]
 

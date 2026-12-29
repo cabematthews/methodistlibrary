@@ -1,10 +1,10 @@
 ---
-title: "Sermon III. Awake, Thou That Sleepest"
+title: "Sermon 3. Awake, Thou That Sleepest"
 ---
 
 []{.pb n="46"}
 
-## Sermon III. Awake, Thou That Sleepest
+## Sermon 3. Awake, Thou That Sleepest
 
 [[Ephes.]{.sc} v. 14.]{.epi}[^p46-1][^p46-2]
 

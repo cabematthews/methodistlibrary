@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXXIV. The Original, Nature, Property and Use of the Law"
+title: "Sermon 34. The Original, Nature, Property and Use of the Law"
 ---
 
 []{.pb n="53"}
 
-## Sermon XXXIV. The Original, Nature, Property and Use of the Law
+## Sermon 34. The Original, Nature, Property and Use of the Law
 
 [[Rom.]{.sc} vii. 12.]{.epi}[^p53-1]
 

@@ -1,10 +1,10 @@
 ---
-title: "Sermon XIX. The Great Privilege of Those That Are Born of God"
+title: "Sermon 19. The Great Privilege of Those That Are Born of God"
 ---
 
 []{.pb n="40"}
 
-## Sermon XIX. The Great Privilege of Those That Are Born of God
+## Sermon 19. The Great Privilege of Those That Are Born of God
 
 [1 [John]{.sc} iii. 9.]{.epi}[^p40-1]
 

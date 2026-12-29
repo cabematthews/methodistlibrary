@@ -1,10 +1,10 @@
 ---
-title: "Sermon IX. The Spirit of Bondage and of Adoption"
+title: "Sermon 9. The Spirit of Bondage and of Adoption"
 ---
 
 []{.pb n="172"}
 
-## Sermon IX. The Spirit of Bondage and of Adoption
+## Sermon 9. The Spirit of Bondage and of Adoption
 
 [[Romans]{.sc} viii. 15.]{.epi}[^p172-1]
 

@@ -1,10 +1,10 @@
 ---
-title: "Sermon XVIII. The Marks of the New Birth"
+title: "Sermon 18. The Marks of the New Birth"
 ---
 
 []{.pb n="21"}
 
-## Sermon XVIII. The Marks of the New Birth
+## Sermon 18. The Marks of the New Birth
 
 [[John]{.sc} iii. 8.]{.epi}[^p21-1]
 

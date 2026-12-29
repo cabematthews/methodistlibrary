@@ -1,10 +1,10 @@
 ---
-title: "Sermon VI. The Righteousness of Faith"
+title: "Sermon 6. The Righteousness of Faith"
 ---
 
 []{.pb n="115"}
 
-## Sermon VI. The Righteousness of Faith
+## Sermon 6. The Righteousness of Faith
 
 [[Rom.]{.sc} x. 5, 6, 7, 8.]{.epi}[^p115-1]
 

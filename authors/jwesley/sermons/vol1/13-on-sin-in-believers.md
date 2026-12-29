@@ -1,10 +1,10 @@
 ---
-title: "Sermon XIII. On Sin in Believers"
+title: "Sermon 13. On Sin in Believers"
 ---
 
 []{.pb n="253"}
 
-## Sermon XIII. On Sin in Believers
+## Sermon 13. On Sin in Believers
 
 [2 [Cor.]{.sc} v. 17.]{.epi}[^p253-1]
 

@@ -1,10 +1,10 @@
 ---
-title: "Sermon XII. The Witness of Our Own Spirit"
+title: "Sermon 12. The Witness of Our Own Spirit"
 ---
 
 []{.pb n="236"}
 
-## Sermon XII. The Witness of Our Own Spirit
+## Sermon 12. The Witness of Our Own Spirit
 
 [2 [Cor.]{.sc} i. 12.]{.epi}[^p236-1]
 
@@ -67,7 +67,7 @@ And yet surely, if any man could, *Paul* himself might have attained thereto by 
 
 ☞ *It may easily be observed, that the preceding discourse, describes the experience of those that are strong in faith. But hereby those that are* weak in *faith may be discouraged: to prevent which the following discourse may be of use.*[^p252-12]
 
-[^p236-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 236-252. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed as Sermon XI), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not.
+[^p236-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 236-252. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed as Sermon 11), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not.
 
 [^p236-2]: Ed.: 2 Cor. i. 12.
 
@@ -273,6 +273,6 @@ And yet surely, if any man could, *Paul* himself might have attained thereto by 
 
 [^p252-11]: Ed.: Heb. xiii. 21.
 
-[^p252-12]: Ed.: This paragraph, marked with a pointing hand, was not found in the copies of 1746, 1754 and 1769. "The following discourse" is Sermon XIII, "On Sin in Believers," which follows.
+[^p252-12]: Ed.: This paragraph, marked with a pointing hand, was not found in the copies of 1746, 1754 and 1769. "The following discourse" is Sermon 13, "On Sin in Believers," which follows.
 
 [^p246-6]: Ed.: 1769 reads "a Person."

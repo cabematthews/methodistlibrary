@@ -1,10 +1,10 @@
 ---
-title: "Sermon XXXVIII. A Caution Against Bigotry"
+title: "Sermon 38. A Caution Against Bigotry"
 ---
 
 []{.pb n="133"}
 
-## Sermon XXXVIII. A Caution against Bigotry
+## Sermon 38. A Caution against Bigotry
 
 [[Mark]{.sc} ix. 38, 39.]{.epi}[^p133-1]
 
