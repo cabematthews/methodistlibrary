@@ -20,9 +20,9 @@ I\. In endeavoring to ascertain *the Scripture doctrine in reference to the natu
 
 1\. In inquiring for the Scripture import of repentance, it is natural that our first appeal be made to the *etymology of the word.*
 
-Here we find that two different words in the Greek Testament, varying in their signification, are rendered “repent.” These are [μεταμέλομαι]{lang=grc} and [μετανοέω]{lang=grc}. The former implies *a sorrowful change of the mind,* or properly, *contrition for sin;* the latter implies all that is meant by the former, together with *reformation from sin—*that is, it implies a *sorrow for,* and a consequent *forsaking of, or turning away from, sin.* Macknight, in reference to these words, makes the following critical remarks: “The word, *metanoia,* properly denotes such a change of one’s opinion concerning some action which he hath done, as produceth a change in his conduct to the better. But the word, *metameleia,* signifies the *grief* which one feels for what he hath done, though it is followed with no alteration of conduct. The two words, however, are used indiscriminately in the LXX., for *a change of conduct,* and for *grief* on account of what hath been done.” (See Macknight on [2 Cor. vii. 10]{.iref}.) Here it may be observed that, although there is a diversity, there is no opposition of meaning in these two words. The only difference is, []{.pb n="344"}the one implies more than the other. *Metanoeo*[^p344-1] implies all that is implied by *metamelomai,* together with something farther. It is worthy of notice that with us, in common conversation, we frequently use the English word *repent,* merely to denote the idea of sorrow or contrition for the past, whether that sorrow be accompanied by any change of conduct or not. But in the investigation of the Scripture meaning of repentance, the distinction above made is important to be kept in mind.
+Here we find that two different words in the Greek Testament, varying in their signification, are rendered “repent.” These are [μεταμέλομαι]{lang=grc} and [μετανοέω]{lang=grc}. The former implies *a sorrowful change of the mind,* or properly, *contrition for sin;* the latter implies all that is meant by the former, together with *reformation from sin—*that is, it implies a *sorrow for,* and a consequent *forsaking of, or turning away from, sin.* Macknight, in reference to these words, makes the following critical remarks: “The word, *metanoia,* properly denotes such a change of one’s opinion concerning some action which he hath done, as produceth a change in his conduct to the better. But the word, *metameleia,* signifies the *grief* which one feels for what he hath done, though it is followed with no alteration of conduct. The two words, however, are used indiscriminately in the LXX., for *a change of conduct,* and for *grief* on account of what hath been done.” (See Macknight on [2 Cor. 7:10]{.iref}.) Here it may be observed that, although there is a diversity, there is no opposition of meaning in these two words. The only difference is, []{.pb n="344"}the one implies more than the other. *Metanoeo*[^p344-1] implies all that is implied by *metamelomai,* together with something farther. It is worthy of notice that with us, in common conversation, we frequently use the English word *repent,* merely to denote the idea of sorrow or contrition for the past, whether that sorrow be accompanied by any change of conduct or not. But in the investigation of the Scripture meaning of repentance, the distinction above made is important to be kept in mind.
 
-In reference to the repentance of Judas, spoken of in [Matt. xxvii. 3]{.iref}, a form of the verb *metamelomai* is used, from which we conclude that there is no evidence from that expression whether his repentance went farther than mere contrition or not. But generally, where repentance is spoken of in Scripture, connected in any sense with salvation, the word used is a derivative of *metanoeo.* Hence we conclude that the proper definition of *evangelical repentance,* or that repentance which the gospel requires, includes both *contrition* and *reformation.*
+In reference to the repentance of Judas, spoken of in [Matt. 27:3]{.iref}, a form of the verb *metamelomai* is used, from which we conclude that there is no evidence from that expression whether his repentance went farther than mere contrition or not. But generally, where repentance is spoken of in Scripture, connected in any sense with salvation, the word used is a derivative of *metanoeo.* Hence we conclude that the proper definition of *evangelical repentance,* or that repentance which the gospel requires, includes both *contrition* and *reformation.*
 
 2\. In accordance with what we have said, we find the definition of repentance, as adopted by Dr. Thomas Scott, to be as follows: “A genuine sorrow for sin, attended with a real inclination to undo, if it were possible, all we have sinfully done; and consequently an endeavor, as far as we have it in our power, to counteract the consequences of our former evil conduct; with a determination of mind, through divine grace, to walk for the future in newness of life, evidenced to be sincere by fruits meet for repentance—that is, by all holy dispositions, words, and actions.” (Scott’s Works, Vol. IV., p. 43.).
 
@@ -44,11 +44,11 @@ Again: that conviction cannot be a part of repentance is clear, not only from th
 
 \(2) Again, we remark that *contrition, the first part of repentance, when not stifled or resisted by the sinner, results in, and leads to, reformation—the second part of repentance.*
 
-This may be seen from the words of the apostle, in [2 Cor. vii. 10]{.iref}: “For godly sorrow worketh repentance to salvation not to be repented of.” Some have concluded from this passage that “godly sorrow” cannot be a part of repentance, because it is said to “work repentance;” and “repentance,” say they, “cannot be said to work, or produce, itself.” This seems to be rather a play upon words. We readily admit that a thing cannot be both effect and cause, at the same time and in the same sense; and consequently, in this acceptation, repentance cannot be the cause of itself. But one part of repentance may be the cause of the other; and this we believe is the clear meaning of the passage quoted: “Godly sorrow (that is, contrition, or the first part of repentance) worketh (or leadeth to, the second part of repentance—that is, the completion of repentance—or, as it is expressed in the text) repentance to salvation.” Although “godly sorrow” is repentance begun, yet no repentance is “repentance to salvation” till it is completed; or till it extends to a thorough reformation of heart and life. Hence we say with propriety that repentance begun worketh repentance completed; or, which is the same thing, “godly sorrow worketh repentance to salvation.”
+This may be seen from the words of the apostle, in [2 Cor. 7:10]{.iref}: “For godly sorrow worketh repentance to salvation not to be repented of.” Some have concluded from this passage that “godly sorrow” cannot be a part of repentance, because it is said to “work repentance;” and “repentance,” say they, “cannot be said to work, or produce, itself.” This seems to be rather a play upon words. We readily admit that a thing cannot be both effect and cause, at the same time and in the same sense; and consequently, in this acceptation, repentance cannot be the cause of itself. But one part of repentance may be the cause of the other; and this we believe is the clear meaning of the passage quoted: “Godly sorrow (that is, contrition, or the first part of repentance) worketh (or leadeth to, the second part of repentance—that is, the completion of repentance—or, as it is expressed in the text) repentance to salvation.” Although “godly sorrow” is repentance begun, yet no repentance is “repentance to salvation” till it is completed; or till it extends to a thorough reformation of heart and life. Hence we say with propriety that repentance begun worketh repentance completed; or, which is the same thing, “godly sorrow worketh repentance to salvation.”
 
 \(3) Repentance presupposes *the sinful condition of man.*
 
-“A just person needeth no repentance.” As none can repent of their sins till they are first convicted, so none can be convicted of sin but such as have sinned. The general position here assumed—that sinners, and such only,[^p346-1] are proper subjects for repentance—is clear from the Scriptures. One or two quotations may be allowed. In [Matt. ix. 13]{.iref}, the Saviour says: “I am not come to call the righteous, but *sinners,* to repentance.” In [Luke xiii. 2, 3]{.iref}: “Jesus answering, said unto them, Suppose ye that these Galileans were *sinners* above all the Galileans, because they suffered such things? I tell you, Nay; but except ye *repent,* ye shall all likewise perish.” Here the argument is, that as *all* are sinners, therefore they must repent, or perish.
+“A just person needeth no repentance.” As none can repent of their sins till they are first convicted, so none can be convicted of sin but such as have sinned. The general position here assumed—that sinners, and such only,[^p346-1] are proper subjects for repentance—is clear from the Scriptures. One or two quotations may be allowed. In [Matt. 9:13]{.iref}, the Saviour says: “I am not come to call the righteous, but *sinners,* to repentance.” In [Luke 13:2, 3]{.iref}: “Jesus answering, said unto them, Suppose ye that these Galileans were *sinners* above all the Galileans, because they suffered such things? I tell you, Nay; but except ye *repent,* ye shall all likewise perish.” Here the argument is, that as *all* are sinners, therefore they must repent, or perish.
 
 \(4) The last question we shall discuss concerning the nature of repentance, *relates to its connection with faith and regeneration.*
 
@@ -66,19 +66,19 @@ We shall examine this subject in the light of Scripture.
 
 1\. It appears evident from *the total depravity of human nature,* as taught in Scripture, that the soul must first be visited by the convicting grace of God, and that a degree of faith must be produced before the first step can be taken toward salvation.
 
-This we find also clearly taught in the word of God. In [Heb. xi. 6]{.iref}, we read: “But without *faith* it is impossible to please him; for he that cometh to God must *believe that he is,* and that *he is a rewarder* of them that diligently seek him.” To show that at least a degree of conviction and of faith must necessarily precede evangelical repentance, many []{.pb n="348"}other texts might be adduced; but as this is a point which will scarcely be disputed, we deem the above sufficient.
+This we find also clearly taught in the word of God. In [Heb. 11:6]{.iref}, we read: “But without *faith* it is impossible to please him; for he that cometh to God must *believe that he is,* and that *he is a rewarder* of them that diligently seek him.” To show that at least a degree of conviction and of faith must necessarily precede evangelical repentance, many []{.pb n="348"}other texts might be adduced; but as this is a point which will scarcely be disputed, we deem the above sufficient.
 
 We proceed now to show that evangelical repentance precedes justifying faith and regeneration. It should, however, be remembered, that we do not contend that there is no repentance after faith and regeneration. It is freely admitted that repentance may and does continue, in some sense and to some extent, as long as there are remains of sin in the soul, or perhaps as long as the soul continues in the body; for even if we suppose the soul to be “cleansed from all sin,” a sorrowful remembrance of past sins, which constitutes one part of repentance, may still be properly exercised. But the point of controversy is not whether repentance may succeed, but whether it precedes justifying faith and regeneration. A few passages of Scripture, we think, may determine the question.
 
 2\. The general custom with the sacred writers, wherever repentance is spoken of in connection with faith or regeneration, *is to place repentance first.*
 
-Thus we read, [Acts xx. 21]{.iref}: “Testifying both to the Jews, and also to the Greeks, *repentance* toward God, and *faith* toward our Lord Jesus Christ.” [Acts v. 31]{.iref}: “Him hath God exalted with his right hand to be a Prince and a Saviour, for to give *repentance* to Israel, and *forgiveness of sins.*” [Mark i. 15]{.iref}: “*Repent ye, and believe* the gospel.” In these passages *repentance* is placed *before faith* and *forgiveness.* Now, although we would not rest our argument simply on the fact that repentance is placed invariably foremost by the inspired writers, yet, upon the supposition that it is always preceded by faith and regeneration, it would be difficult to account for the general observance of this order in the Scriptures.
+Thus we read, [Acts 20:21]{.iref}: “Testifying both to the Jews, and also to the Greeks, *repentance* toward God, and *faith* toward our Lord Jesus Christ.” [Acts 5:31]{.iref}: “Him hath God exalted with his right hand to be a Prince and a Saviour, for to give *repentance* to Israel, and *forgiveness of sins.*” [Mark 1:15]{.iref}: “*Repent ye, and believe* the gospel.” In these passages *repentance* is placed *before faith* and *forgiveness.* Now, although we would not rest our argument simply on the fact that repentance is placed invariably foremost by the inspired writers, yet, upon the supposition that it is always preceded by faith and regeneration, it would be difficult to account for the general observance of this order in the Scriptures.
 
-Again: the Scriptures frequently speak of repentance as the first step or commencement of religion. The dispensation of John the Baptist was introductory or preparatory to the gospel; and his preaching was emphatically the doctrine of repentance. He called on the people to repent and be baptized with “the baptism of *repentance,*” and this was to prepare the way for Christ—to prepare the people by repentance for the reception of the gospel by *faith.* In [Heb. vi. 1]{.iref}, we read: “Not laying again the *foundation of repentance* from dead works, and *of faith* toward God.” Here repentance is not only placed before faith, but it is spoken of as the “foundation,” or commencement, in religion.
+Again: the Scriptures frequently speak of repentance as the first step or commencement of religion. The dispensation of John the Baptist was introductory or preparatory to the gospel; and his preaching was emphatically the doctrine of repentance. He called on the people to repent and be baptized with “the baptism of *repentance,*” and this was to prepare the way for Christ—to prepare the people by repentance for the reception of the gospel by *faith.* In [Heb. 6:1]{.iref}, we read: “Not laying again the *foundation of repentance* from dead works, and *of faith* toward God.” Here repentance is not only placed before faith, but it is spoken of as the “foundation,” or commencement, in religion.
 
-3\. In [Acts ii. 38]{.iref}, St. Peter says: “*Repent,* and be baptized every one of you in the name of Jesus Christ, for the *remission of sins,* and ye shall receive *the gift of the Holy Ghost.*” These persons could not have []{.pb n="349"}been regenerated believers, for if so, their sins must have been already remitted; but they were commanded to “repent and be baptized,” in order to remission. Hence it is clear that with them repentance preceded remission; but, as remission always accompanies faith and regeneration, their repentance must have preceded faith and regeneration. It is said in [Matt. xxi. 32]{.iref}: “And ye, when ye had seen it, repented not afterward, that ye *might believe* him.” Here repentance is presented as a necessary antecedent of faith.
+3\. In [Acts 2:38]{.iref}, St. Peter says: “*Repent,* and be baptized every one of you in the name of Jesus Christ, for the *remission of sins,* and ye shall receive *the gift of the Holy Ghost.*” These persons could not have []{.pb n="349"}been regenerated believers, for if so, their sins must have been already remitted; but they were commanded to “repent and be baptized,” in order to remission. Hence it is clear that with them repentance preceded remission; but, as remission always accompanies faith and regeneration, their repentance must have preceded faith and regeneration. It is said in [Matt. 21:32]{.iref}: “And ye, when ye had seen it, repented not afterward, that ye *might believe* him.” Here repentance is presented as a necessary antecedent of faith.
 
-Quotations on this point might be greatly extended, but we will add but one text more—[Acts iii. 19]{.iref}: “*Repent ye,* therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord.” Here repentance, so far from being presented as “an after-thought,” following saving faith and regeneration, is presented as one of the conditions in order to remission; and, consequently, in order to faith and regeneration.
+Quotations on this point might be greatly extended, but we will add but one text more—[Acts 3:19]{.iref}: “*Repent ye,* therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord.” Here repentance, so far from being presented as “an after-thought,” following saving faith and regeneration, is presented as one of the conditions in order to remission; and, consequently, in order to faith and regeneration.
 
 4\. We here simply add, that the Calvinistic scheme, in requiring regeneration and justifying faith to precede repentance, appears to be not only not countenanced by the general tenor of Scripture, but is likewise seriously objectionable on other grounds. As “all men, everywhere,” are “commanded to repent,” and that, not after they shall become regenerated, but “now”—at this moment—it follows either that they are commanded to do what God knows they cannot do, or that repentance may precede regeneration.
 
@@ -207,35 +207,35 @@ Thus have we considered the *nature,* the *means,* and the *necessity* of repent
 
 [^p344-1]: Ed.: Printed “Matanoeo.” The word is *metanoeo,* as it is spelled in the next paragraph.
 
-[^p345-1]: Ed.: [Num. xxiii. 19]{.iref}.
+[^p345-1]: Ed.: [Num. 23:19]{.iref}.
 
-[^p350-1]: Ed.: [2 Cor. iv. 7]{.iref}.
+[^p350-1]: Ed.: [2 Cor. 4:7]{.iref}.
 
-[^p350-2]: Ed.: [Deut. xxxii. 29]{.iref}.
+[^p350-2]: Ed.: [Deut. 32:29]{.iref}.
 
-[^p351-1]: Ed.: [Isa. i. 3]{.iref}.
+[^p351-1]: Ed.: [Isa. 1:3]{.iref}.
 
-[^p351-2]: Ed.: [Isa. vi. 5]{.iref}.
+[^p351-2]: Ed.: [Isa. 6:5]{.iref}.
 
-[^p351-3]: Ed.: [Dan. v. 27]{.iref}.
+[^p351-3]: Ed.: [Dan. 5:27]{.iref}.
 
-[^p351-4]: Ed.: [Rom. ii. 4]{.iref}.
+[^p351-4]: Ed.: [Rom. 2:4]{.iref}.
 
-[^p352-1]: Ed.: See [Matt. vii. 7]{.iref}.
+[^p352-1]: Ed.: See [Matt. 7:7]{.iref}.
 
-[^p352-2]: Ed.: [Matt. vii. 8]{.iref}; [Luke xi. 10]{.iref}.
+[^p352-2]: Ed.: [Matt. 7:8]{.iref}; [Luke 11:10]{.iref}.
 
-[^p352-3]: Ed.: See [Heb. iv. 16]{.iref}.
+[^p352-3]: Ed.: See [Heb. 4:16]{.iref}.
 
-[^p352-4]: Ed.: [Luke xiii. 3]{.iref}; [Luke xiii. 5]{.iref}.
+[^p352-4]: Ed.: [Luke 13:3]{.iref}; [Luke 13:5]{.iref}.
 
-[^p353-1]: Ed.: [Matt. vi. 24]{.iref}; [Luke xvi. 13]{.iref}.
+[^p353-1]: Ed.: [Matt. 6:24]{.iref}; [Luke 16:13]{.iref}.
 
-[^p353-2]: Ed.: [Rom. xiii. 12]{.iref}.
+[^p353-2]: Ed.: [Rom. 13:12]{.iref}.
 
-[^p354-1]: Ed.: [2 Thess. i. 7, 8]{.iref}.
+[^p354-1]: Ed.: [2 Thess. 1:7, 8]{.iref}.
 
-[^p354-2]: Ed.: See [2 Thess. i. 8]{.iref}.
+[^p354-2]: Ed.: See [2 Thess. 1:8]{.iref}.
 
 [^p344-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

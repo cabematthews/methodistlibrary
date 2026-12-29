@@ -16,4 +16,4 @@ title: "Preface to the Eighteenth Edition"
 
 [^1859-2]: Ed.: The text of 1885 omits “still.”
 
-[^1859-3]: Ed.: See [1 John v. 19]{.iref}.
+[^1859-3]: Ed.: See [1 John 5:19]{.iref}.

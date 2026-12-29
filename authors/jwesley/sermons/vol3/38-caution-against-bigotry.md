@@ -6,7 +6,7 @@ title: "Sermon 38. A Caution Against Bigotry"
 
 ## Sermon 38. A Caution against Bigotry
 
-[[Mark]{.sc} ix. 38, 39.]{.epi}[^p133-1]
+[[Mark]{.sc} 9:38, 39.]{.epi}[^p133-1]
 
 *And John answered him saying, Master, we saw one casting out devils in thy name, and we forbad him, because he followeth not us.*
 
@@ -84,13 +84,13 @@ Is the fact allowed? Is there reasonable proof, that this man has or does *cast 
 
 []{#s38-3-7}[]{.pb n="149"}7. I allow, That it is *highly expedient,* whoever preaches in his name, should have an outward as well as an inward call. But that it is *absolutely necessary* I deny.
 
-“Nay, is not the scripture express? *No man taketh this honour unto himself but he that is called of God, as was Aaron?*” [Heb. v. 4.]{.iref}
+“Nay, is not the scripture express? *No man taketh this honour unto himself but he that is called of God, as was Aaron?*” [Heb. 5:4.]{.iref}
 
 Numberless times has this text been quoted on the occasion, as containing the very strength of the cause. But surely never was so unhappy a quotation. For, first, *Aaron* was not called to preach at all. He was called *to offer gifts and sacrifice for sin.*[^p149-1] That was his peculiar employment. Secondly, These men do not offer sacrifice at all; but only preach, which *Aaron* did not. Therefore it is not possible to find one text in all the Bible, which is more wide of the point than this.
 
-[]{#s38-3-8}8. “But what was the practice of the apostolic age?” You may easily see in the *Acts of the apostles.*[^p149-2] In the 8th chapter we read, *There was a great persecution against the church which was at Jerusalem: and they were all scattered abroad throughout the regions of Judea and Samaria, except the apostles,* [ver. 1.]{.iref to="Acts viii. 1"} *Therefore they that were scattered abroad, went every-where preaching the word,* [ver. 4.]{.iref to="Acts viii. 4"} Now were all these outwardly called to preach? No man in his senses can think so. Here then is an undeniable proof, what was the practice of the apostolic age. Here you see not one, but a multitude of *Lay-preachers,* men that were only sent of God. 
+[]{#s38-3-8}8. “But what was the practice of the apostolic age?” You may easily see in the *Acts of the apostles.*[^p149-2] In the 8th chapter we read, *There was a great persecution against the church which was at Jerusalem: and they were all scattered abroad throughout the regions of Judea and Samaria, except the apostles,* [ver. 1.]{.iref to="Acts 8:1"} *Therefore they that were scattered abroad, went every-where preaching the word,* [ver. 4.]{.iref to="Acts 8:4"} Now were all these outwardly called to preach? No man in his senses can think so. Here then is an undeniable proof, what was the practice of the apostolic age. Here you see not one, but a multitude of *Lay-preachers,* men that were only sent of God. 
 
-[]{#s38-3-9}[]{.pb n="150"}9. Indeed so far is the practice of the apostolic age, from inclining us to think it was *unlawful* for a man to preach before he was ordained, that we have reason to think, it was then accounted *necessary.* Certainly the practice and the direction of the apostle *Paul* was, to *prove* a man before he was ordained at all. *Let these,* (the deacons) says he, *first be proved: then let them use the office of a deacon*—[1 *Tim.* iii. 10.]{.iref} Proved? How? By setting them to construe a sentence of *Greek?* And asking them a few common-place questions? O amazing proof of a minister of Christ! Nay: but by making a clear, open trial (as is still done by most of the Protestant churches in *Europe)* not only whether their lives be holy and unblameable, but whether they have such gifts as are absolutely and indispensably necessary, in order to edify the church of Christ.
+[]{#s38-3-9}[]{.pb n="150"}9. Indeed so far is the practice of the apostolic age, from inclining us to think it was *unlawful* for a man to preach before he was ordained, that we have reason to think, it was then accounted *necessary.* Certainly the practice and the direction of the apostle *Paul* was, to *prove* a man before he was ordained at all. *Let these,* (the deacons) says he, *first be proved: then let them use the office of a deacon*—[1 *Tim.* 3:10.]{.iref} Proved? How? By setting them to construe a sentence of *Greek?* And asking them a few common-place questions? O amazing proof of a minister of Christ! Nay: but by making a clear, open trial (as is still done by most of the Protestant churches in *Europe)* not only whether their lives be holy and unblameable, but whether they have such gifts as are absolutely and indispensably necessary, in order to edify the church of Christ.
 
 []{#s38-3-10}10. \* “But what if a man has these? And has brought sinners to repentance? And yet the bishop will not ordain him?” Then the bishop does *forbid him to cast out devils.* But I dare not forbid him. I have published my reasons to all the world.[^p150-1] Yet 'tis still insisted, I ought to do it. You who insist upon it, answer those reasons. I know not that any have done this yet, or even made an attempt of doing it. Only some have spoken of them as very weak and trifling. And this was prudent enough. For 'tis far easier to despise, at least, seem to despise an argument than []{.pb n="151"}to answer it. Yet till this is done I must say, when I have reasonable proof that any man does cast out devils, Whatever others do, I dare not forbid him, lest I be found even to fight against God.[^p151-1]
 
@@ -112,134 +112,134 @@ Numberless times has this text been quoted on the occasion, as containing the ve
 
 [^p133-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 133-155. 
 
-[^p133-2]: Ed.: Compare Mark ix. 34; Luke ix. 46.
+[^p133-2]: Ed.: Compare Mark 9:34; Luke 9:46.
 
-[^p133-3]: Ed.: Compare Mark ix. 36, 37.
+[^p133-3]: Ed.: Compare Mark 9:36, 37.
 
-[^p134-1]: Ed.: 2 Cor. iv. 4.
+[^p134-1]: Ed.: 2 Cor. 4:4.
 
-[^p134-2]: Ed.: John xii. 31; xiv. 30.
+[^p134-2]: Ed.: John 12:31; 14:30.
 
-[^p135-1]: Ed.: 1 John v. 19.
+[^p135-1]: Ed.: 1 John 5:19.
 
 [^p135-2]: Tr.: "lieth in the wicked one."
 
-[^p135-3]: Ed.: 1 John v. 19.
+[^p135-3]: Ed.: 1 John 5:19.
 
-[^p135-4]: Ed.: 1 Pet. v. 8.
+[^p135-4]: Ed.: 1 Pet. 5:8.
 
-[^p135-5]: Ed.: Compare 2 Tim. ii. 26.
+[^p135-5]: Ed.: Compare 2 Tim. 2:26.
 
-[^p135-6]: Ed.: Compare Eph. vi. 12.
+[^p135-6]: Ed.: Compare Eph. 6:12.
 
-[^p135-7]: Ed.: Compare 2 Cor. x. 5.
+[^p135-7]: Ed.: Compare 2 Cor. 10:5.
 
-[^p135-8]: Ed.: Compare Luke xi. 21.
+[^p135-8]: Ed.: Compare Luke 11:21.
 
-[^p135-9]: Ed.: Compare Luke xi. 24-26.
+[^p135-9]: Ed.: Compare Luke 11:24-26.
 
-[^p135-10]: Ed.: Eph. ii. 2.
+[^p135-10]: Ed.: Eph. 2:2.
 
-[^p136-1]: Ed.: Compare Acts i. 25.
+[^p136-1]: Ed.: Compare Acts 1:25.
 
 [^p137-1]: Ed.: So printed in 1771. 1750 reads "as those."
 
-[^p137-2]: Ed.: Compare Luke xi. 21.
+[^p137-2]: Ed.: Compare Luke 11:21.
 
-[^p137-3]: Ed.: Compare 2 Cor. iv. 4.
+[^p137-3]: Ed.: Compare 2 Cor. 4:4.
 
-[^p137-4]: Ed.: Compare Ps. lxxxviii. 2, *Prayer Book* version.
+[^p137-4]: Ed.: Compare Ps. 88:2, *Prayer Book* version.
 
-[^p138-1]: Ed.: Rom. i. 29-31.
+[^p138-1]: Ed.: Rom. 1:29-31.
 
 [^p138-2]: Ed.: The reference is to Dio Cassius, *Roman History*, book xl. It has not been checked.
 
-[^p139-1]: Ed.: Compare Eph. ii. 2.
+[^p139-1]: Ed.: Compare Eph. 2:2.
 
-[^p140-1]: Ed.: Compare 2 Tim. ii. 19.
+[^p140-1]: Ed.: Compare 2 Tim. 2:19.
 
-[^p140-2]: Ed.: Compare Isa. liii. 10.
+[^p140-2]: Ed.: Compare Isa. 53:10.
 
-[^p140-3]: Ed.: Compare Luke xi. 21, 22.
+[^p140-3]: Ed.: Compare Luke 11:21, 22.
 
-[^p140-4]: Ed.: Eph. ii. 22.
+[^p140-4]: Ed.: Eph. 2:22.
 
-[^p140-5]: Ed.: Compare 1 John iii. 8.
+[^p140-5]: Ed.: Compare 1 John 3:8.
 
-[^p141-1]: Ed.: 1 Pet. i. 15.
+[^p141-1]: Ed.: 1 Pet. 1:15.
 
-[^p141-2]: Ed.: Compare Isa. lv. 8.
+[^p141-2]: Ed.: Compare Isa. 55:8.
 
-[^p141-3]: Ed.: Compare 1 Cor. i. 27.
+[^p141-3]: Ed.: Compare 1 Cor. 1:27.
 
-[^p141-4]: Ed.: 1 Cor. i. 29.
+[^p141-4]: Ed.: 1 Cor. 1:29.
 
-[^p141-5]: Ed.: Compare Matt. ix. 38.
+[^p141-5]: Ed.: Compare Matt. 9:38.
 
-[^p142-1]: Ed.: Compare Ps. cxxii. 6.
+[^p142-1]: Ed.: Compare Ps. 122:6.
 
-[^p142-2]: Ed.: Compare Acts iv. 32, 33.
+[^p142-2]: Ed.: Compare Acts 4:32, 33.
 
-[^p143-1]: Ed.: Compare Gal. ii. 9; Rev. iii. 12.
+[^p143-1]: Ed.: Compare Gal. 2:9; Rev. 3:12.
 
 [^p144-1]: Ed.: Compare Jude 3.
 
-[^p144-2]: Ed.: Compare Mark vii. 13.
+[^p144-2]: Ed.: Compare Mark 7:13.
 
-[^p145-1]: Ed.: Compare Prov. xvi. 28; xvii. 9.
+[^p145-1]: Ed.: Compare Prov. 16:28; 17:9.
 
-[^p145-2]: Ed.: Compare Matt. x. 36.
+[^p145-2]: Ed.: Compare Matt. 10:36.
 
-[^p145-3]: Ed.: Compare Matt. x. 21.
+[^p145-3]: Ed.: Compare Matt. 10:21.
 
-[^p145-4]: Ed.: Compare John xvi. 2.
+[^p145-4]: Ed.: Compare John 16:2.
 
-[^p146-1]: Ed.: Mark ix. 39.
+[^p146-1]: Ed.: Mark 9:39.
 
-[^p146-2]: Ed.: Compare Acts v. 39.
+[^p146-2]: Ed.: Compare Acts 5:39.
 
-[^p147-1]: Ed.: Compare Dan. iv. 27.
+[^p147-1]: Ed.: Compare Dan. 4:27.
 
-[^p148-1]: Ed.: Compare Acts v. 40.
+[^p148-1]: Ed.: Compare Acts 5:40.
 
-[^p148-2]: Ed.: Compare Ezek. iii. 18.
+[^p148-2]: Ed.: Compare Ezek. 3:18.
 
-[^p148-3]: Ed.: Compare John iii. 2.
+[^p148-3]: Ed.: Compare John 3:2.
 
-[^p148-4]: Ed.: Compare John ix. 30.
+[^p148-4]: Ed.: Compare John 9:30.
 
-[^p148-5]: Ed.: John ix. 30.
+[^p148-5]: Ed.: John 9:30.
 
-[^p148-6]: Ed.: Compare Acts iv. 16.
+[^p148-6]: Ed.: Compare Acts 4:16.
 
-[^p148-7]: Ed.: Compare Acts iv. 17, 18.
+[^p148-7]: Ed.: Compare Acts 4:17, 18.
 
-[^p149-1]: Ed.: Compare Heb. v. 1.
+[^p149-1]: Ed.: Compare Heb. 5:1.
 
-[^p149-2]: Ed.: John xxi. 25.
+[^p149-2]: Ed.: John 21:25.
 
 [^p150-1]: Ed.: In *A Farther Appeal to Men of Reason and Religion*, part III (1745). The reference is given from memory.
 
-[^p151-1]: Ed.: Acts v. 39.
+[^p151-1]: Ed.: Acts 5:39.
 
-[^p151-2]: Ed.: Compare Acts xiii. 26.
+[^p151-2]: Ed.: Compare Acts 13:26.
 
-[^p151-3]: Ed.: Compare James i. 21.
+[^p151-3]: Ed.: Compare James 1:21.
 
-[^p151-4]: Ed.: Compare Matt. xii. 30; Luke xi. 23.
+[^p151-4]: Ed.: Compare Matt. 12:30; Luke 11:23.
 
-[^p152-1]: Ed.: Compare Acts iv. 20.
+[^p152-1]: Ed.: Compare Acts 4:20.
 
-[^p153-1]: Ed.: Compare Ps. xxvi. 2; cxxxix. 23, 24, *Prayer Book* version.
+[^p153-1]: Ed.: Compare Ps. 26:2; 139:23, 24, *Prayer Book* version.
 
-[^p153-2]: Ed.: Compare Ps. cxxxix. 24, *Prayer Book* version.
+[^p153-2]: Ed.: Compare Ps. 139:24, *Prayer Book* version.
 
-[^p154-1]: Ed.: Compare Exod. viii. 19; Luke xi. 20.
+[^p154-1]: Ed.: Compare Exod. 8:19; Luke 11:20.
 
-[^p154-2]: Ed.: Compare 1 Tim. iv. 16.
+[^p154-2]: Ed.: Compare 1 Tim. 4:16.
 
-[^p155-1]: Ed.: Compare Rom. xii. 17.
+[^p155-1]: Ed.: Compare Rom. 12:17.
 
-[^p155-2]: Ed.: Compare 2 Cor. ii. 8.
+[^p155-2]: Ed.: Compare 2 Cor. 2:8.
 
 [^p155-3]: Ed.: The great man is Calvin. It is found in his letter to Bullinger of 25 November 1544. The reference is given from memory.

@@ -110,22 +110,22 @@ For some time previous to this we had been much in prayer for the salvation of h
 
 [^p246-1]: Ed.: This heading is not in the book, where Section VIII runs on from p. 115 to the end without a break. It is divided here where the author’s Contents begins a new group of topics; the title is the first topic of that group.
 
-[^p246-2]: Ed.: 1 Pet. iv. 17.
+[^p246-2]: Ed.: 1 Pet. 4:17.
 
-[^p247-1]: Ed.: See 2 Pet. i. 11.
+[^p247-1]: Ed.: See 2 Pet. 1:11.
 
-[^p251-1]: Ed.: See Matt. xiii. 46.
+[^p251-1]: Ed.: See Matt. 13:46.
 
 [^p251-2]: Ed.: From Charles Wesley’s hymn “Jesus, shall I never be.”
 
-[^p252-1]: Ed.: James i. 4.
+[^p252-1]: Ed.: James 1:4.
 
-[^p255-1]: Ed.: Exod. xx. 3.
+[^p255-1]: Ed.: Exod. 20:3.
 
-[^p255-2]: Ed.: See Exod. xx. 5.
+[^p255-2]: Ed.: See Exod. 20:5.
 
-[^p256-1]: Ed.: See Exod. ii. 9.
+[^p256-1]: Ed.: See Exod. 2:9.
 
-[^p257-1]: Ed.: Matt. xviii. 10.
+[^p257-1]: Ed.: Matt. 18:10.
 
-[^p257-2]: Ed.: Luke xviii. 16.
+[^p257-2]: Ed.: Luke 18:16.

@@ -177,7 +177,7 @@ When we look at the example of the New Testament, its spirit, usages, and princi
 
 The New Testament ministry rests not on mental, emotional, or educational strength, but, []{.pb n="205"}using each of these as occasion may serve, finds its own power in a spiritual influence; and all reasoning applied to it, without being[^p205-1] founded on this fact, is reasoning on the rifle upon principles belonging to the bow.
 
-The miraculous gifts imparted to many in the early Church are carefully ranked and marked by the hand of the Apostle as inferior to those gifts which were “for edification, and exhortation, and comfort.”[^p205-2] “And God hath set some in the Church, first Apostles, secondarily Prophets, thirdly Teachers, *after that* miracles, then gifts of healing, helps, governments, diversities of tongues.”[^p205-3] Here miracle-working, healing, and speaking with divers tongues, are set as inferior gifts to those whereby men were[^p205-4] constituted teachers or prophets. A similar design is observed in Ephesians iv. 11: “And he gave some, Apostles; and some, Prophets; and some, Evangelists; and some, Pastors and Teachers.”[^p205-5] Here we *do not find any miraculous gifts even mentioned as part of the institution of Christ* “for the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ:”[^p205-6] to this—the true end of the ministry—the effects produced by miraculous gifts were only auxiliary. True, the Apostles, []{.pb n="206"}Prophets, and Evangelists, as, indeed, also the Pastors and Teachers, possessed, and often exercised, miraculous gifts; but it was not by these they effected the “perfecting of the saints, the work of the ministry, or the edifying of the body of Christ.” The essential point with regard to every one proposed for the sacred office is, to ascertain whether or not he is “a man sent of God.”[^p206-1]
+The miraculous gifts imparted to many in the early Church are carefully ranked and marked by the hand of the Apostle as inferior to those gifts which were “for edification, and exhortation, and comfort.”[^p205-2] “And God hath set some in the Church, first Apostles, secondarily Prophets, thirdly Teachers, *after that* miracles, then gifts of healing, helps, governments, diversities of tongues.”[^p205-3] Here miracle-working, healing, and speaking with divers tongues, are set as inferior gifts to those whereby men were[^p205-4] constituted teachers or prophets. A similar design is observed in Ephesians 4:11: “And he gave some, Apostles; and some, Prophets; and some, Evangelists; and some, Pastors and Teachers.”[^p205-5] Here we *do not find any miraculous gifts even mentioned as part of the institution of Christ* “for the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ:”[^p205-6] to this—the true end of the ministry—the effects produced by miraculous gifts were only auxiliary. True, the Apostles, []{.pb n="206"}Prophets, and Evangelists, as, indeed, also the Pastors and Teachers, possessed, and often exercised, miraculous gifts; but it was not by these they effected the “perfecting of the saints, the work of the ministry, or the edifying of the body of Christ.” The essential point with regard to every one proposed for the sacred office is, to ascertain whether or not he is “a man sent of God.”[^p206-1]
 
 As the gift of the Spirit Himself is represented as consequent upon the ascension of our Lord, so, in the passage in Ephesians[^p206-2] to which we have just alluded, the institution of the ministry also is represented as the result of His triumphant ascension. “He ascended up on high, He led captivity captive, and gave gifts unto men;”[^p206-3] and “*He gave* some, Apostles; and some, Prophets,” &c. These were the gifts which He, from His throne of mediation, bestowed on His Church,—men endued with power by His Spirit, and also moved by the same Spirit to spend their lives in the work of the ministry for the edifying of the body of Christ. Whether we take the Prophets under the old dispensation, or the Lord’s messengers under the new, we find that the distinctive characteristics of a true Minister of God lay in a call and a qualification. The qualification involved a gift, a power, and a training. He who had a call from God, a gift from God, and a power from God, and he only, was []{.pb n="207"}ever Prophet, Evangelist, or Pastor and Teacher, in any scriptural sense. The training varied with the age, dispensation, and circumstances; but no training ever did, or ever can, make him a Minister who has no call, no gifts, and no power sent upon his soul by the anointing of the eternal Spirit.
 
@@ -461,13 +461,13 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p154-1]: Ed.: 1885 reads “as to themselves at the first, so to the Gentiles the Lord had now given a Pentecost.”
 
-[^p154-2]: Ed.: See [Acts xix. 2]{.iref}.
+[^p154-2]: Ed.: See [Acts 19:2]{.iref}.
 
 [^p154-3]: Ed.: 1859 reads “argue.”
 
 [^p154-4]: Ed.: 1859 reads “doubt.”
 
-[^p154-5]: Ed.: [1 Cor. xiv. 22]{.iref}.
+[^p154-5]: Ed.: [1 Cor. 14:22]{.iref}.
 
 [^p155-1]: Ed.: For “gift of tongues was” 1859 reads “tongues were.”
 
@@ -481,25 +481,25 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p160-2]: Ed.: 1885 begins a new section here: “II. Communion of God with Man.”
 
-[^p162-1]: Ed.: [Matt. xxv. 21]{.iref}.
+[^p162-1]: Ed.: [Matt. 25:21]{.iref}.
 
-[^p163-1]: Ed.: [1 Cor. ii. 11]{.iref}.
+[^p163-1]: Ed.: [1 Cor. 2:11]{.iref}.
 
 [^p164-1]: Ed.: For “strike the air, in which the stroke makes” 1859 reads “move the air; the movement makes.”
 
 [^p165-1]: Ed.: 1859 reads “that is, has defective means of expression.”
 
-[^p166-1]: Ed.: [Eccles. xi. 5]{.iref}.
+[^p166-1]: Ed.: [Eccles. 11:5]{.iref}.
 
-[^p167-1]: Ed.: [1 Cor. ii. 9]{.iref}.
+[^p167-1]: Ed.: [1 Cor. 2:9]{.iref}.
 
-[^p167-2]: Ed.: See [1 Pet. v. 1]{.iref}.
+[^p167-2]: Ed.: See [1 Pet. 5:1]{.iref}.
 
-[^p167-3]: Ed.: [1 Cor. ii. 10]{.iref}.
+[^p167-3]: Ed.: [1 Cor. 2:10]{.iref}.
 
 [^p167-4]: Ed.: 1885 omits “a.”
 
-[^p168-1]: Ed.: See [1 Cor. ii. 12]{.iref}.
+[^p168-1]: Ed.: See [1 Cor. 2:12]{.iref}.
 
 [^p169-1]: Ed.: 1859 reads “Holy One.”
 
@@ -511,17 +511,17 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p170-1]: Ed.: 1885 reads “the.”
 
-[^p170-2]: Ed.: [1 John iv. 8]{.iref}.
+[^p170-2]: Ed.: [1 John 4:8]{.iref}.
 
-[^p170-3]: Ed.: [Acts xvi. 31]{.iref}.
+[^p170-3]: Ed.: [Acts 16:31]{.iref}.
 
-[^p171-1]: Ed.: See [Luke xii. 49]{.iref}.
+[^p171-1]: Ed.: See [Luke 12:49]{.iref}.
 
 [^p173-1]: Ed.: 1859 reads “are led to deem it not enough.”
 
 [^p173-2]: Ed.: 1859 reads “it not enough.”
 
-[^p173-3]: Ed.: See [1 Cor. ii. 4]{.iref}.
+[^p173-3]: Ed.: See [1 Cor. 2:4]{.iref}.
 
 [^p174-1]: Ed.: 1885 reads “is.”
 
@@ -535,85 +535,85 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p178-1]: Ed.: For “but higher motives … could not be calculated on” 1885 reads “but one in the propagation of which no higher motives than these could inspire us, no strength above that of nature could fortify labourers.”
 
-[^p178-2]: Ed.: See [John xiv. 16]{.iref}.
+[^p178-2]: Ed.: See [John 14:16]{.iref}.
 
-[^p178-3]: Ed.: [Matt. xxviii. 20]{.iref}.
+[^p178-3]: Ed.: [Matt. 28:20]{.iref}.
 
-[^p180-1]: Ed.: [John xv. 5]{.iref}.
+[^p180-1]: Ed.: [John 15:5]{.iref}.
 
 [^p180-2]: Ed.: 1885 reads “or.”
 
 [^p181-1]: Ed.: 1885 begins a new section here: “V. Comforts and Privileges of Believers.”
 
-[^p181-2]: Ed.: [Gal. v. 22]{.iref}.
+[^p181-2]: Ed.: [Gal. 5:22]{.iref}.
 
 [^p181-3]: Ed.: 1885 reads “the natural effect of such a Comforter dwelling in the heart as the Redeemer had promised.”
 
-[^p181-4]: Ed.: [Eph. v. 8]{.iref}.
+[^p181-4]: Ed.: [Eph. 5:8]{.iref}.
 
-[^p181-5]: Ed.: [Rom. viii. 17]{.iref}.
+[^p181-5]: Ed.: [Rom. 8:17]{.iref}.
 
 [^p181-6]: Ed.: 1859 omits “personal.”
 
-[^p181-7]: Ed.: [Rom. v. 11]{.iref}.
+[^p181-7]: Ed.: [Rom. 5:11]{.iref}.
 
-[^p182-1]: Ed.: [Rom. viii. 9]{.iref}.
+[^p182-1]: Ed.: [Rom. 8:9]{.iref}.
 
-[^p182-2]: Ed.: [1 John iii. 14]{.iref}.
+[^p182-2]: Ed.: [1 John 3:14]{.iref}.
 
-[^p182-3]: Ed.: [2 Cor. v. 1]{.iref}.
+[^p182-3]: Ed.: [2 Cor. 5:1]{.iref}.
 
 [^p183-1]: Ed.: For “at once” 1859 reads “both.”
 
-[^p183-2]: Ed.: [Rom. v. 1]{.iref}.
+[^p183-2]: Ed.: [Rom. 5:1]{.iref}.
 
-[^p183-3]: Ed.: [1 Pet. i. 8]{.iref}.
+[^p183-3]: Ed.: [1 Pet. 1:8]{.iref}.
 
-[^p183-4]: Ed.: See [Luke xv. 24]{.iref}.
+[^p183-4]: Ed.: See [Luke 15:24]{.iref}.
 
-[^p184-1]: Ed.: [2 Cor. iii. 17]{.iref}.
+[^p184-1]: Ed.: [2 Cor. 3:17]{.iref}.
 
-[^p184-2]: Ed.: [Isa. lxi. 1]{.iref}.
+[^p184-2]: Ed.: [Isa. 61:1]{.iref}.
 
-[^p184-3]: Ed.: [Isa. xii. 1]{.iref}.
+[^p184-3]: Ed.: [Isa. 12:1]{.iref}.
 
-[^p185-1]: Ed.: [1 John v. 19]{.iref}.
+[^p185-1]: Ed.: [1 John 5:19]{.iref}.
 
-[^p185-2]: Ed.: [1 John v. 1]{.iref}.
+[^p185-2]: Ed.: [1 John 5:1]{.iref}.
 
-[^p185-3]: Ed.: [Eph. v. 1]{.iref}.
+[^p185-3]: Ed.: [Eph. 5:1]{.iref}.
 
-[^p185-4]: Ed.: See [Eph. ii. 19]{.iref}.
+[^p185-4]: Ed.: See [Eph. 2:19]{.iref}.
 
-[^p186-1]: Ed.: See [1 Tim. i. 16]{.iref}.
+[^p186-1]: Ed.: See [1 Tim. 1:16]{.iref}.
 
-[^p186-2]: Psalm xxxii.
+[^p186-2]: Psalm 32.
 
 [^p187-1]: Ed.: 1885 reads “in.”
 
-[^p188-1]: Ed.: [Prov. iii. 17]{.iref}.
+[^p188-1]: Ed.: [Prov. 3:17]{.iref}.
 
-[^p188-2]: Ed.: See [Psalm iv. 7]{.iref}.
+[^p188-2]: Ed.: See [Psalm 4:7]{.iref}.
 
-[^p189-1]: Ed.: [Rom. xv. 13]{.iref}.
+[^p189-1]: Ed.: [Rom. 15:13]{.iref}.
 
-[^p189-2]: Ed.: [Neh. viii. 10]{.iref}.
+[^p189-2]: Ed.: [Neh. 8:10]{.iref}.
 
-[^p189-3]: Ed.: [Rom. xiv. 17]{.iref}.
+[^p189-3]: Ed.: [Rom. 14:17]{.iref}.
 
 [^p189-4]: Ed.: 1885 reads “come.”
 
-[^p189-5]: Ed.: [Matt. ix. 2]{.iref}.
+[^p189-5]: Ed.: [Matt. 9:2]{.iref}.
 
-[^p190-1]: Ed.: [Gal. iv. 6]{.iref}.
+[^p190-1]: Ed.: [Gal. 4:6]{.iref}.
 
-[^p190-2]: Ed.: [Eph. i. 13]{.iref}.
+[^p190-2]: Ed.: [Eph. 1:13]{.iref}.
 
-[^p190-3]: Ed.: See [Luke xv. 19]{.iref}.
+[^p190-3]: Ed.: See [Luke 15:19]{.iref}.
 
 [^p192-1]: Ed.: 1859 reads “absolved.”
 
-[^p192-2]: Ed.: See [Gal. i. 16]{.iref}.
+[^p192-2]: Ed.: See [Gal. 1:16]{.iref}.
 
 [^p193-1]: Ed.: 1859 omits “feeling of.”
 
@@ -623,15 +623,15 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p194-2]: Ed.: For “to be first” 1859 reads “first to be.”
 
-[^p195-1]: Ed.: [1 John iv. 19]{.iref}.
+[^p195-1]: Ed.: [1 John 4:19]{.iref}.
 
-[^p195-2]: Ed.: [Psalm ciii. 2, 3]{.iref}.
+[^p195-2]: Ed.: [Psalm 103:2, 3]{.iref}.
 
-[^p195-3]: Ed.: See [Eph. ii. 3]{.iref}.
+[^p195-3]: Ed.: See [Eph. 2:3]{.iref}.
 
 [^p195-4]: Ed.: Both 1859 and 1885 read “convincing.”
 
-[^p196-1]: Ed.: [Phil. iii. 1]{.iref}.
+[^p196-1]: Ed.: [Phil. 3:1]{.iref}.
 
 [^p196-2]: Ed.: See Bunyan, *The Pilgrim’s Progress*, Part I, for this and the quotations that follow.
 
@@ -639,33 +639,33 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p198-1]: Ed.: Isaac Watts, *Hymns and Spiritual Songs* (1707), Book II, Hymn 65: “When I can read my title clear.”
 
-[^p198-2]: Ed.: See [2 Cor. xiii. 5]{.iref}.
+[^p198-2]: Ed.: See [2 Cor. 13:5]{.iref}.
 
-[^p198-3]: Ed.: [Isa. xxxii. 17]{.iref}.
+[^p198-3]: Ed.: [Isa. 32:17]{.iref}.
 
 [^p199-1]: Ed.: 1885 reads “attempt.”
 
-[^p199-2]: Ed.: [John iii. 9]{.iref}.
+[^p199-2]: Ed.: [John 3:9]{.iref}.
 
-[^p199-3]: Ed.: [1 Cor. ii. 14]{.iref}.
+[^p199-3]: Ed.: [1 Cor. 2:14]{.iref}.
 
-[^p199-4]: Ed.: [John ix. 25]{.iref}.
+[^p199-4]: Ed.: [John 9:25]{.iref}.
 
 [^p201-1]: Ed.: 1859 omits “most.”
 
-[^p201-2]: Ed.: [1 John i. 3]{.iref}.
+[^p201-2]: Ed.: [1 John 1:3]{.iref}.
 
 [^p201-3]: Ed.: For “the religion” 1859 reads “that.”
 
-[^p201-4]: Ed.: See [Isa. lv. 7]{.iref}.
+[^p201-4]: Ed.: See [Isa. 55:7]{.iref}.
 
-[^p201-5]: Ed.: See [Acts ii. 39]{.iref}.
+[^p201-5]: Ed.: See [Acts 2:39]{.iref}.
 
-[^p202-1]: Ed.: See [2 Cor. v. 17]{.iref}.
+[^p202-1]: Ed.: See [2 Cor. 5:17]{.iref}.
 
-[^p202-2]: Ed.: See [1 Cor. xiii. 1]{.iref}.
+[^p202-2]: Ed.: See [1 Cor. 13:1]{.iref}.
 
-[^p202-3]: Ed.: [Rom. viii. 14]{.iref}.
+[^p202-3]: Ed.: [Rom. 8:14]{.iref}.
 
 [^p202-4]: Ed.: 1885 begins a new section here: “VI. The True Ministers of Christ.”
 
@@ -675,23 +675,23 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p205-1]: Ed.: For “applied to it, without being” 1859 reads “upon its forces not.”
 
-[^p205-2]: Ed.: See [1 Cor. xiv. 3]{.iref}.
+[^p205-2]: Ed.: See [1 Cor. 14:3]{.iref}.
 
-[^p205-3]: 1 Cor. xii. 28.
+[^p205-3]: 1 Cor. 12:28.
 
 [^p205-4]: Ed.: 1885 reads “are.”
 
-[^p205-5]: Ed.: [Eph. iv. 11]{.iref}.
+[^p205-5]: Ed.: [Eph. 4:11]{.iref}.
 
-[^p205-6]: Ed.: [Eph. iv. 12]{.iref}.
+[^p205-6]: Ed.: [Eph. 4:12]{.iref}.
 
-[^p206-1]: Ed.: See [John i. 6]{.iref}.
+[^p206-1]: Ed.: See [John 1:6]{.iref}.
 
 [^p206-2]: Ed.: 1859 reads “in the Ephesians.”
 
-[^p206-3]: Ed.: [Eph. iv. 8]{.iref}.
+[^p206-3]: Ed.: [Eph. 4:8]{.iref}.
 
-[^p207-1]: Ed.: [2 Cor. v. 14]{.iref}.
+[^p207-1]: Ed.: [2 Cor. 5:14]{.iref}.
 
 [^p208-1]: Ed.: 1859 omits “alone.”
 
@@ -705,21 +705,21 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p209-2]: Ed.: 1885 reads “Ghost, so.”
 
-[^p210-1]: Ed.: See [Col. i. 28]{.iref}.
+[^p210-1]: Ed.: See [Col. 1:28]{.iref}.
 
 [^p210-2]: Ed.: For “does love Him, intrusts” 1859 reads “did love Him, intrusted.”
 
-[^p210-3]: Ed.: [John xxi. 16]{.iref}.
+[^p210-3]: Ed.: [John 21:16]{.iref}.
 
-[^p210-4]: Ed.: [2 Tim. ii. 2]{.iref}.
+[^p210-4]: Ed.: [2 Tim. 2:2]{.iref}.
 
-[^p210-5]: Ed.: See [Luke xii. 42]{.iref}.
+[^p210-5]: Ed.: See [Luke 12:42]{.iref}.
 
 [^p210-6]: Ed.: 1856 does not print the mark that closes this quotation.
 
-[^p211-1]: Ed.: See [1 Cor. xii. 8–10]{.iref}.
+[^p211-1]: Ed.: See [1 Cor. 12:8–10]{.iref}.
 
-[^p211-2]: Ed.: See [Rom. xii. 6–8]{.iref}.
+[^p211-2]: Ed.: See [Rom. 12:6–8]{.iref}.
 
 [^p211-3]: Ed.: For “rightly assigned to any sphere” 1859 reads “employed in any way.”
 
@@ -737,27 +737,27 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p214-2]: Ed.: 1885 omits “all.”
 
-[^p215-1]: Ed.: [1 Cor. xiv. 5, 24, 25]{.iref}.
+[^p215-1]: Ed.: [1 Cor. 14:5, 24, 25]{.iref}.
 
-[^p215-2]: Ed.: [Acts xv. 32]{.iref}.
+[^p215-2]: Ed.: [Acts 15:32]{.iref}.
 
-[^p215-3]: Ed.: [1 Pet. i. 11]{.iref}.
+[^p215-3]: Ed.: [1 Pet. 1:11]{.iref}.
 
 [^p215-4]: Ed.: 1885 omits “had.”
 
 [^p216-1]: Ed.: 1859 reads “The gift whereby the Spirit … was so far from being considered.”
 
-[^p216-2]: Ed.: See [1 Pet. i. 8]{.iref}.
+[^p216-2]: Ed.: See [1 Pet. 1:8]{.iref}.
 
 [^p216-3]: Ed.: 1859 reads “loved was so far from.”
 
-[^p217-1]: Ed.: [1 Thess. i. 5]{.iref}.
+[^p217-1]: Ed.: [1 Thess. 1:5]{.iref}.
 
-[^p217-2]: Ed.: [1 Cor. iv. 20]{.iref}.
+[^p217-2]: Ed.: [1 Cor. 4:20]{.iref}.
 
-[^p217-3]: Ed.: [1 Cor. i. 18]{.iref}.
+[^p217-3]: Ed.: [1 Cor. 1:18]{.iref}.
 
-[^p217-4]: Ed.: [1 Cor. ii. 4, 5]{.iref}.
+[^p217-4]: Ed.: [1 Cor. 2:4, 5]{.iref}.
 
 [^p217-5]: Ed.: 1859 reads “mental.”
 
@@ -771,7 +771,7 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p218-1]: Ed.: 1859 reads “or to enlighten; and without spiritual power, any exposition or argument to awaken or regenerate.”
 
-[^p218-2]: Ed.: [Acts xxvi. 18]{.iref}.
+[^p218-2]: Ed.: [Acts 26:18]{.iref}.
 
 [^p218-3]: Ed.: 1859 reads “whatever truth he, as the bearer of the great message, might utter.”
 
@@ -779,7 +779,7 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p219-1]: Ed.: For “tending to give him” 1885 reads “leading to.”
 
-[^p220-1]: Ed.: [Acts iv. 13]{.iref}.
+[^p220-1]: Ed.: [Acts 4:13]{.iref}.
 
 [^p220-2]: Ed.: For “noticed before” 1885 reads “before noticed.”
 
@@ -797,15 +797,15 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p225-1]: Ed.: For “only which” 1885 reads “which alone.”
 
-[^p225-2]: Ed.: See [1 John v. 19]{.iref}.
+[^p225-2]: Ed.: See [1 John 5:19]{.iref}.
 
 [^p226-1]: Ed.: For “candle, which flame has never touched” 1859 reads “taper, never kindled.”
 
-[^p226-2]: Ed.: [1 Cor. xii. 7]{.iref}.
+[^p226-2]: Ed.: [1 Cor. 12:7]{.iref}.
 
 [^p227-1]: Ed.: 1859 reads “Such a change would not be in the direction of improvement, but of degeneracy; not in progressive increase … but in progressive increase … not in bringing … but in removing.”
 
-[^p227-2]: Ed.: [Jer. vii. 25]{.iref}.
+[^p227-2]: Ed.: [Jer. 7:25]{.iref}.
 
 [^p228-1]: Ed.: For “indicative of” 1859 reads “fraught with.”
 
@@ -835,7 +835,7 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p233-4]: Ed.: 1859 reads “of.”
 
-[^p234-1]: Ed.: [Luke xxiv. 49]{.iref}.
+[^p234-1]: Ed.: [Luke 24:49]{.iref}.
 
 [^p234-2]: Ed.: 1885 reads “the whole neighbourhood would begin to breathe a purer, nobler spirit.”
 
@@ -843,7 +843,7 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p235-2]: Ed.: 1885 reads “has such power.”
 
-[^p235-3]: Ed.: See [Psalm lxii. 11]{.iref}.
+[^p235-3]: Ed.: See [Psalm 62:11]{.iref}.
 
 [^p236-1]: Ed.: 1859 reads “feelings.”
 
@@ -855,9 +855,9 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p238-2]: Ed.: 1859 omits “formed.”
 
-[^p240-1]: Ed.: See [Acts xvi. 30]{.iref}.
+[^p240-1]: Ed.: See [Acts 16:30]{.iref}.
 
-[^p240-2]: Ed.: See [1 Cor. xiv. 23–25]{.iref}.
+[^p240-2]: Ed.: See [1 Cor. 14:23–25]{.iref}.
 
 [^p240-3]: Ed.: 1885 reads “vigour.”
 
@@ -891,7 +891,7 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p256-1]: Ed.: 1859 reads “religious.”
 
-[^p258-1]: Ed.: See [Psalm xxxiii. 2]{.iref}.
+[^p258-1]: Ed.: See [Psalm 33:2]{.iref}.
 
 [^p258-2]: Ed.: 1885 reads “let us only feel in thy message that fire which lies.”
 
@@ -905,31 +905,31 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p262-1]: Ed.: 1859 omits “were.”
 
-[^p263-1]: Ed.: See [Matt. viii. 25]{.iref}.
+[^p263-1]: Ed.: See [Matt. 8:25]{.iref}.
 
 [^p263-2]: Ed.: 1859 reads “miracle.”
 
 [^p264-1]: Ed.: 1859 omits “dead.”
 
-[^p264-2]: Ed.: [John xiv. 12]{.iref}.
+[^p264-2]: Ed.: [John 14:12]{.iref}.
 
-[^p265-1]: Ed.: [Matt. i. 21]{.iref}.
+[^p265-1]: Ed.: [Matt. 1:21]{.iref}.
 
-[^p265-2]: Ed.: See [2 Cor. iv. 11]{.iref}.
+[^p265-2]: Ed.: See [2 Cor. 4:11]{.iref}.
 
-[^p265-3]: Ed.: See [Heb. ii. 10]{.iref}.
+[^p265-3]: Ed.: See [Heb. 2:10]{.iref}.
 
-[^p265-4]: Ed.: [Isa. lxiii. 1]{.iref}.
+[^p265-4]: Ed.: [Isa. 63:1]{.iref}.
 
-[^p266-1]: Ed.: [Prov. xi. 30]{.iref}.
+[^p266-1]: Ed.: [Prov. 11:30]{.iref}.
 
-[^p266-2]: Ed.: See [Dan. xii. 3]{.iref}.
+[^p266-2]: Ed.: See [Dan. 12:3]{.iref}.
 
 [^p266-3]: Ed.: For “and would accompany” 1885 reads “accompanying.”
 
-[^p267-1]: Ed.: [Acts xxvi. 28]{.iref}.
+[^p267-1]: Ed.: [Acts 26:28]{.iref}.
 
-[^p267-2]: Ed.: [Acts xxiv. 25]{.iref}.
+[^p267-2]: Ed.: [Acts 24:25]{.iref}.
 
 [^p268-1]: Ed.: 1859 omits “clear.”
 
@@ -953,79 +953,79 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p274-1]: Ed.: For “and clearly explain, and” 1885 reads “may clearly explain.”
 
-[^p274-2]: Ed.: [1 Cor. xiv. 25]{.iref}.
+[^p274-2]: Ed.: [1 Cor. 14:25]{.iref}.
 
-[^p275-1]: Ed.: See [1 Tim. iv. 16]{.iref}.
+[^p275-1]: Ed.: See [1 Tim. 4:16]{.iref}.
 
 [^p276-1]: Ed.: For “talking of it” 1859 reads “doing so.”
 
-[^p276-2]: Ed.: See [Luke ix. 43]{.iref}.
+[^p276-2]: Ed.: See [Luke 9:43]{.iref}.
 
-[^p278-1]: Ed.: [2 Cor. v. 20]{.iref}.
+[^p278-1]: Ed.: [2 Cor. 5:20]{.iref}.
 
 [^p278-2]: Ed.: 1885 begins a new section here: “VIII. The Converting Influence of the Holy Spirit.”
 
-[^p280-1]: Ed.: [Acts xix. 20]{.iref}.
+[^p280-1]: Ed.: [Acts 19:20]{.iref}.
 
 [^p281-1]: Ed.: 1859 reads “expanse.”
 
-[^p282-1]: Ed.: See [1 Pet. iv. 2]{.iref}.
+[^p282-1]: Ed.: See [1 Pet. 4:2]{.iref}.
 
-[^p283-1]: Ed.: [Acts ii. 38]{.iref}.
+[^p283-1]: Ed.: [Acts 2:38]{.iref}.
 
-[^p283-2]: Ed.: See [Acts ii. 37]{.iref}.
+[^p283-2]: Ed.: See [Acts 2:37]{.iref}.
 
-[^p284-1]: Ed.: [Acts iii. 26]{.iref}.
+[^p284-1]: Ed.: [Acts 3:26]{.iref}.
 
-[^p285-1]: Ed.: [Rom. vi. 16]{.iref}.
+[^p285-1]: Ed.: [Rom. 6:16]{.iref}.
 
-[^p285-2]: Rev. v. 6.
+[^p285-2]: Rev. 5:6.
 
-[^p287-1]: Ed.: [Rom. viii. 11]{.iref}.
+[^p287-1]: Ed.: [Rom. 8:11]{.iref}.
 
-[^p287-2]: Ed.: See [Matt. v. 45]{.iref}.
+[^p287-2]: Ed.: See [Matt. 5:45]{.iref}.
 
 [^p287-3]: Ed.: 1859 reads “but that which was also in Christ, they being made partakers.”
 
 [^p287-4]: Ed.: 1859 reads “Christ they being.”
 
-[^p287-5]: Ed.: [Rom. vi. 20, 22]{.iref}.
+[^p287-5]: Ed.: [Rom. 6:20, 22]{.iref}.
 
-[^p288-1]: Ed.: [1 Cor. vi. 11]{.iref}.
+[^p288-1]: Ed.: [1 Cor. 6:11]{.iref}.
 
 [^p288-2]: Ed.: 1859 omits “up.”
 
-[^p288-3]: Eph. ii. 1–7.
+[^p288-3]: Eph. 2:1–7.
 
 [^p288-4]: Ed.: For “Christ Jesus” 1859 reads “Jesus Christ.”
 
-[^p289-1]: Col. i. 12, 13.
+[^p289-1]: Col. 1:12, 13.
 
-[^p289-2]: 1 Thess. i. 6, 7.
+[^p289-2]: 1 Thess. 1:6, 7.
 
 [^p289-3]: Ed.: 1859 omits “the Church of.”
 
-[^p289-4]: Ed.: See [Rev. iii. 4]{.iref}.
+[^p289-4]: Ed.: See [Rev. 3:4]{.iref}.
 
 [^p289-5]: Ed.: For “the one” 1859 reads “that.”
 
 [^p290-1]: Ed.: 1859 reads “knowledge.”
 
-[^p291-1]: Ed.: See [2 Cor. iii. 2]{.iref}.
+[^p291-1]: Ed.: See [2 Cor. 3:2]{.iref}.
 
-[^p291-2]: Acts v. 31, 32.
+[^p291-2]: Acts 5:31, 32.
 
-[^p292-1]: Ed.: [Acts x. 43]{.iref}.
+[^p292-1]: Ed.: [Acts 10:43]{.iref}.
 
 [^p292-2]: Ed.: 1885 reads “quoted.”
 
-[^p292-3]: Ed.: [Acts xv. 9]{.iref}.
+[^p292-3]: Ed.: [Acts 15:9]{.iref}.
 
-[^p292-4]: Ed.: [Rom. i. 16]{.iref}.
+[^p292-4]: Ed.: [Rom. 1:16]{.iref}.
 
 [^p293-1]: Ed.: 1859 omits “ever.”
 
-[^p293-2]: Ed.: See [Rom. xii. 2]{.iref}.
+[^p293-2]: Ed.: See [Rom. 12:2]{.iref}.
 
 [^p294-1]: Ed.: For “the fame” 1859 reads “that.”
 
@@ -1041,17 +1041,17 @@ On the whole question as to what permanent benefits remain to the Church from th
 
 [^p295-4]: Ed.: 1859 reads “so.”
 
-[^p296-1]: Ed.: [Col. i. 27]{.iref}.
+[^p296-1]: Ed.: [Col. 1:27]{.iref}.
 
-[^p297-1]: Ed.: See [Zech. viii. 21, 22]{.iref}.
+[^p297-1]: Ed.: See [Zech. 8:21, 22]{.iref}.
 
 [^p297-2]: Ed.: 1859 reads “joyfully.”
 
-[^p297-3]: Ed.: [Col. i. 14]{.iref}.
+[^p297-3]: Ed.: [Col. 1:14]{.iref}.
 
 [^p297-4]: Ed.: 1859 reads “then some will assuredly appear.”
 
-[^p298-1]: Ed.: See [Acts xvi. 14]{.iref}.
+[^p298-1]: Ed.: See [Acts 16:14]{.iref}.
 
 [^p300-1]: Ed.: For “they end” 1885 reads “the end of.”
 

@@ -36,9 +36,9 @@ It cannot be doubted but that the holy apostles were invested with all the divin
 
 But that we may decide this matter, we will examine the record of the teachings and doings of the apostles bearing upon the subject. We commence with the establishment of the first Christian Church at Jerusalem on the day of Pentecost. About three thousand were added unto the Church by baptism on this occasion. In the account here given, there is not one word about the apostles delegating to this large community, or to any portion of them, the right to make their own regulations and govern themselves; on the contrary, it is obvious that this right remained in the apostles, and was exercised by them.
 
-It is said ([Acts ii. 42]{.iref}): “And they continued steadfastly in the *apostles’* doctrine and fellowship”—clearly implying that they were still under the jurisdiction of the apostles.
+It is said ([Acts 2:42]{.iref}): “And they continued steadfastly in the *apostles’* doctrine and fellowship”—clearly implying that they were still under the jurisdiction of the apostles.
 
-A few days after this about two thousand more were added to the Church; and still we find no evidence of the transfer of the governmental authority from the apostles, but direct proof to the contrary. So full and complete was the apostolic jurisdiction, that, when the people had sold their possessions, “they brought the prices of the things that were sold, and laid them down at the apostles’ feet.” [Acts iv. 34, 35]{.iref}. Here we find that even the temporal treasures of the Church were subjected to the control of the apostles.
+A few days after this about two thousand more were added to the Church; and still we find no evidence of the transfer of the governmental authority from the apostles, but direct proof to the contrary. So full and complete was the apostolic jurisdiction, that, when the people had sold their possessions, “they brought the prices of the things that were sold, and laid them down at the apostles’ feet.” [Acts 4:34, 35]{.iref}. Here we find that even the temporal treasures of the Church were subjected to the control of the apostles.
 
 But it may be contended that we find a transfer of governmental authority in the sixth chapter of the Acts of the Apostles, when the “seven deacons” were appointed. The passage reads thus: “Then the twelve called the multitude of the disciples unto them, and said, It is not reason that we should leave the word of God, and serve tables. Wherefore, brethren, look ye out among you seven men of honest report, full of the Holy Ghost and wisdom, whom we *may appoint* over this business. But we will give ourselves continually to prayer, and to the ministry of the word.”
 
@@ -110,23 +110,23 @@ We think it must now be manifest that the history of this council presents no pr
 
 :::
 
-[^p890-1]: Ed.: [Acts vi. 3]{.iref}.
+[^p890-1]: Ed.: [Acts 6:3]{.iref}.
 
-[^p890-2]: Ed.: See [Acts vi. 6]{.iref}.
+[^p890-2]: Ed.: See [Acts 6:6]{.iref}.
 
-[^p891-1]: Ed.: [Acts xv. 2]{.iref}.
+[^p891-1]: Ed.: [Acts 15:2]{.iref}.
 
-[^p892-1]: Ed.: [Acts xv. 28]{.iref}.
+[^p892-1]: Ed.: [Acts 15:28]{.iref}.
 
-[^p892-2]: Ed.: [Acts xv. 6]{.iref}.
+[^p892-2]: Ed.: [Acts 15:6]{.iref}.
 
-[^p892-3]: Ed.: See [Acts xv. 22]{.iref}.
+[^p892-3]: Ed.: See [Acts 15:22]{.iref}.
 
-[^p892-4]: Ed.: [Acts xv. 23]{.iref}.
+[^p892-4]: Ed.: [Acts 15:23]{.iref}.
 
-[^p892-5]: Ed.: [Acts xvi. 4]{.iref}.
+[^p892-5]: Ed.: [Acts 16:4]{.iref}.
 
-[^p894-1]: Ed.: See [Matt. xxviii. 20]{.iref}.
+[^p894-1]: Ed.: See [Matt. 28:20]{.iref}.
 
 [^p891-2]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a colon, as the sense requires.
 

@@ -6,7 +6,7 @@ title: "Sermon 62. The End of Christ's Coming"
 
 ## Sermon 62. The End of Christ's Coming
 
-[1 [John]{.sc} v. 8.]{.epi}[^p173-1]
+[1 [John]{.sc} 5:8.]{.epi}[^p173-1]
 
 *For this purpose was the Son of God manifested, that he might destroy the works of the devil.*
 
@@ -93,7 +93,7 @@ Both ignorance and error belong to humanity. He entrusts us with only an exceedi
 
 []{#s62-3-6}6. O do not take any thing less than this for the religion of Jesus Christ! Do not take[^p187-2] part of it for the whole. What God hath joined together, put not asunder.[^p187-3] Take no less for his religion, than *the faith that worketh by love*[^p187-4] all inward and outward holiness. Be not content with any religion which does not imply the destruction of all the works of the devil, that is, of all sin. We know, weakness of understanding, and a thousand infirmities will remain, while this corruptible body remains. But sin need not remain: this is that work of the devil, eminently so called, which the Son of God was manifested to destroy in this present life. He is able, he is willing to destroy it now, in all that believe in him. Only be not straitened in your own bowels![^p187-5] Do not distrust his power or his love! Put his promise to the proof! He hath spoken: and is he not ready likewise to perform? Only *come boldly to the throne of grace,*[^p187-6] trusting in his[^p187-7] mercy: and you shall find, *He saveth to the uttermost all those that come to God through him!*[^p187-8]
 
-[^p173-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 173-187; the title stands on a page of its own, p. 171. The number is that of Thomas Jackson's edition of the *Works* (1829). The sermon was first printed in the *Arminian Magazine,* vol. IV (1781), pp. 360-366 and 408-414, and the text has been compared with that printing. It is dated there at the end, "Jan. 20, 1781." So 1788, here and on the title page. The text is 1 John iii. 8.
+[^p173-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 173-187; the title stands on a page of its own, p. 171. The number is that of Thomas Jackson's edition of the *Works* (1829). The sermon was first printed in the *Arminian Magazine,* vol. IV (1781), pp. 360-366 and 408-414, and the text has been compared with that printing. It is dated there at the end, "Jan. 20, 1781." So 1788, here and on the title page. The text is 1 John 3:8.
 
 [^p174-1]: Ed.: Compare George Herbert, *The Temple,* "Sinne": "Yet all these fences and their whole aray / One cunning bosome-sinne blows quite away."
 
@@ -103,7 +103,7 @@ Both ignorance and error belong to humanity. He entrusts us with only an exceedi
 
 [^p174-4]: Tr.: "I see and approve the better things; I follow the worse." Ovid, *Metamorphoses* vii. 20-21.
 
-[^p174-5]: Ed.: Rom. vii. 19.
+[^p174-5]: Ed.: Rom. 7:19.
 
 [^p175-1]: Ed.: Compare Cicero, *De Natura Deorum* ii. 167. Wesley gives the English in the next words.
 
@@ -111,196 +111,196 @@ Both ignorance and error belong to humanity. He entrusts us with only an exceedi
 
 [^p175-3]: Ed.: Compare Horace, *Epistles* I. xviii. 111-112. Wesley's English follows. 1788 misprints the first line "Hæa satis est orare Jovem, quæ dona tet aufert."
 
-[^p175-4]: Ed.: 1 John iii. 8; 2 Tim. i. 10.
+[^p175-4]: Ed.: 1 John 3:8; 2 Tim. 1:10.
 
-[^p175-5]: Ed.: 1 John iii. 8.
+[^p175-5]: Ed.: 1 John 3:8.
 
-[^p176-1]: Ed.: 1 John iii. 5.
+[^p176-1]: Ed.: 1 John 3:5.
 
-[^p176-2]: Ed.: 1 John iii. 6.
+[^p176-2]: Ed.: 1 John 3:6.
 
-[^p176-3]: Ed.: 1 John iii. 8.
+[^p176-3]: Ed.: 1 John 3:8.
 
-[^p176-4]: Ed.: 1 John iii. 9.
+[^p176-4]: Ed.: 1 John 3:9.
 
-[^p176-5]: Ed.: 1 John iii. 8.
+[^p176-5]: Ed.: 1 John 3:8.
 
-[^p176-6]: Ed.: Gen. i. 27.
+[^p176-6]: Ed.: Gen. 1:27.
 
 [^p176-7]: Ed.: 1781 has "like the."
 
 [^p176-8]: Ed.: So 1788. Jackson's edition has "like the angelical."
 
-[^p178-1]: Ed.: Compare 1 John iv. 16.
+[^p178-1]: Ed.: Compare 1 John 4:16.
 
-[^p178-2]: Ed.: Isa. xiv. 12.
+[^p178-2]: Ed.: Isa. 14:12.
 
-[^p179-1]: Ed.: 1 John iii. 8.
+[^p179-1]: Ed.: 1 John 3:8.
 
 [^p179-2]: Ed.: Compare Milton, *Paradise Lost* v. 659-660.
 
-[^p179-3]: Ed.: Isa. xiv. 14.
+[^p179-3]: Ed.: Isa. 14:14.
 
-[^p179-4]: Ed.: Compare Rev. xii. 4.
+[^p179-4]: Ed.: Compare Rev. 12:4.
 
-[^p179-5]: Ed.: Rev. xii. 12.
+[^p179-5]: Ed.: Rev. 12:12.
 
-[^p179-6]: Ed.: Gen. iii. 1.
+[^p179-6]: Ed.: Gen. 3:1.
 
 [^p180-1]: Ed.: 1781 has "open to."
 
-[^p180-2]: Ed.: 1 John ii. 16.
+[^p180-2]: Ed.: 1 John 2:16.
 
-[^p180-3]: Ed.: Gen. iii. 6.
+[^p180-3]: Ed.: Gen. 3:6.
 
-[^p180-4]: Ed.: 1 John ii. 16.
+[^p180-4]: Ed.: 1 John 2:16.
 
-[^p180-5]: Ed.: Gen. iii. 6.
+[^p180-5]: Ed.: Gen. 3:6.
 
 [^p180-6]: Ed.: 1781 has not "of."
 
-[^p180-7]: Ed.: Gen. iii. 6.
+[^p180-7]: Ed.: Gen. 3:6.
 
-[^p180-8]: Ed.: Gen. iii. 6.
+[^p180-8]: Ed.: Gen. 3:6.
 
-[^p180-9]: Ed.: Gen. ii. 17.
+[^p180-9]: Ed.: Gen. 2:17.
 
-[^p180-10]: Ed.: Gen. iii. 10.
+[^p180-10]: Ed.: Gen. 3:10.
 
-[^p180-11]: Ed.: Gen. iii. 8.
+[^p180-11]: Ed.: Gen. 3:8.
 
-[^p180-12]: Ed.: 1 John iii. 8.
+[^p180-12]: Ed.: 1 John 3:8.
 
-[^p181-1]: Ed.: Job xxxviii. 7.
+[^p181-1]: Ed.: Job 38:7.
 
-[^p181-2]: Ed.: Gen. i. 3.
+[^p181-2]: Ed.: Gen. 1:3.
 
-[^p181-3]: Ed.: Job xxvi. 7.
+[^p181-3]: Ed.: Job 26:7.
 
 [^p181-4]: Ed.: 1781 has "like."
 
-[^p181-5]: Ed.: Isa. xl. 22.
+[^p181-5]: Ed.: Isa. 40:22.
 
-[^p181-6]: Ed.: Compare 1 Tim. vi. 16.
+[^p181-6]: Ed.: Compare 1 Tim. 6:16.
 
 [^p181-7]: Ed.: Isaac Watts, *The Glory of Christ as God-Man displayed* (1746). The source is given from memory.
 
 [^p181-8]: Ed.: Compare Jude 3.
 
-[^p182-1]: Ed.: Gen. v. 24.
+[^p182-1]: Ed.: Gen. 5:24.
 
-[^p182-2]: Ed.: Num. xii. 7, 8.
+[^p182-2]: Ed.: Num. 12:7, 8.
 
-[^p182-3]: Ed.: Heb. i. 6; Gal. iv. 4.
+[^p182-3]: Ed.: Heb. 1:6; Gal. 4:4.
 
-[^p182-4]: Ed.: Compare Luke i. 35.
+[^p182-4]: Ed.: Compare Luke 1:35.
 
-[^p182-5]: Ed.: Luke ii. 38.
+[^p182-5]: Ed.: Luke 2:38.
 
-[^p182-6]: Ed.: Mark i. 14.
+[^p182-6]: Ed.: Mark 1:14.
 
-[^p182-7]: Ed.: John vii. 46.
+[^p182-7]: Ed.: John 7:46.
 
-[^p182-8]: Ed.: Matt. vii. 29.
+[^p182-8]: Ed.: Matt. 7:29.
 
-[^p182-9]: Ed.: Compare 1 Cor. i. 24.
+[^p182-9]: Ed.: Compare 1 Cor. 1:24.
 
-[^p182-10]: Ed.: 2 Cor. xii. 12.
+[^p182-10]: Ed.: 2 Cor. 12:12.
 
-[^p182-11]: Ed.: 2 Cor. v. 21.
+[^p182-11]: Ed.: 2 Cor. 5:21.
 
-[^p182-12]: Ed.: Mark vii. 37.
+[^p182-12]: Ed.: Mark 7:37.
 
-[^p182-13]: Ed.: John vi. 38.
+[^p182-13]: Ed.: John 6:38.
 
-[^p183-1]: Ed.: John i. 29.
+[^p183-1]: Ed.: John 1:29.
 
-[^p183-2]: Ed.: Isa. liii. 5.
+[^p183-2]: Ed.: Isa. 53:5.
 
-[^p183-3]: Ed.: 1 Pet. ii. 24.
+[^p183-3]: Ed.: 1 Pet. 2:24.
 
 [^p183-4]: Ed.: See the Prayer of Consecration in the *Book of Common Prayer.*
 
-[^p183-5]: Ed.: John xix. 30.
+[^p183-5]: Ed.: John 19:30.
 
-[^p183-6]: Ed.: Compare John xvii. 5.
+[^p183-6]: Ed.: Compare John 17:5.
 
-[^p183-7]: Ed.: Ps. lxviii. 18; Eph. iv. 8.
+[^p183-7]: Ed.: Ps. 68:18; Eph. 4:8.
 
-[^p183-8]: Ed.: John xiv. 22.
+[^p183-8]: Ed.: John 14:22.
 
-[^p183-9]: Ed.: John xx. 28.
+[^p183-9]: Ed.: John 20:28.
 
-[^p183-10]: Ed.: Gal. ii. 20.
+[^p183-10]: Ed.: Gal. 2:20.
 
 [^p184-1]: Ed.: 1781 has not "first."
 
-[^p184-2]: Ed.: Compare Eph. i. 18.
+[^p184-2]: Ed.: Compare Eph. 1:18.
 
-[^p184-3]: Ed.: Compare 2 Cor. iv. 4, 6; iii. 15.
+[^p184-3]: Ed.: Compare 2 Cor. 4:4, 6; 3:15.
 
-[^p184-4]: Ed.: 2 Cor. v. 19.
+[^p184-4]: Ed.: 2 Cor. 5:19.
 
-[^p184-5]: Ed.: 1 John v. 19.
+[^p184-5]: Ed.: 1 John 5:19.
 
-[^p184-6]: Ed.: Eph. i. 7.
+[^p184-6]: Ed.: Eph. 1:7.
 
-[^p184-7]: Ed.: Rom. v. 1.
+[^p184-7]: Ed.: Rom. 5:1.
 
-[^p184-8]: Ed.: Compare Phil. iv. 11.
+[^p184-8]: Ed.: Compare Phil. 4:11.
 
-[^p184-9]: Ed.: Heb. ii. 15.
+[^p184-9]: Ed.: Heb. 2:15.
 
-[^p184-10]: Ed.: Compare Job xlii. 6.
+[^p184-10]: Ed.: Compare Job 42:6.
 
-[^p184-11]: Ed.: Matt. xxvi. 39.
+[^p184-11]: Ed.: Matt. 26:39.
 
 [^p184-12]: Ed.: 1781 has not "the."
 
-[^p185-1]: Ed.: 1 Tim. vi. 9.
+[^p185-1]: Ed.: 1 Tim. 6:9.
 
-[^p185-2]: Ed.: 1 John ii. 16.
+[^p185-2]: Ed.: 1 John 2:16.
 
 [^p185-3]: Ed.: 1781 has "seeking any."
 
-[^p185-4]: Ed.: Compare Rom. vii. 18.
+[^p185-4]: Ed.: Compare Rom. 7:18.
 
-[^p185-5]: Ed.: Compare 1 Pet. i. 8.
+[^p185-5]: Ed.: Compare 1 Pet. 1:8.
 
 [^p185-6]: Tr.: "To err and to be ignorant is human."
 
-[^p185-7]: Ed.: Compare Gen. iii. 5.
+[^p185-7]: Ed.: Compare Gen. 3:5.
 
-[^p186-1]: Ed.: Gen. iii. 19.
+[^p186-1]: Ed.: Gen. 3:19.
 
 [^p186-2]: Ed.: 1781 has "destroyed by death."
 
-[^p186-3]: Ed.: 1 Cor. xv. 26.
+[^p186-3]: Ed.: 1 Cor. 15:26.
 
-[^p186-4]: Ed.: Compare 1 Thess. iv. 16.
+[^p186-4]: Ed.: Compare 1 Thess. 4:16.
 
-[^p186-5]: Ed.: 1 Cor. xv. 54.
+[^p186-5]: Ed.: 1 Cor. 15:54.
 
-[^p186-6]: Ed.: 1 Cor. xv. 53.
+[^p186-6]: Ed.: 1 Cor. 15:53.
 
-[^p186-7]: Ed.: Compare Eph. iii. 19.
+[^p186-7]: Ed.: Compare Eph. 3:19.
 
 [^p186-8]: Ed.: 1781 has "or."
 
 [^p186-9]: Ed.: 1781 has "the beginning of the world."
 
-[^p187-1]: Ed.: Compare 1 Cor. iii. 12; Rev. iii. 18.
+[^p187-1]: Ed.: Compare 1 Cor. 3:12; Rev. 3:18.
 
 [^p187-2]: Ed.: 1781 has "take any."
 
-[^p187-3]: Ed.: Compare Matt. xix. 6.
+[^p187-3]: Ed.: Compare Matt. 19:6.
 
-[^p187-4]: Ed.: Gal. v. 6.
+[^p187-4]: Ed.: Gal. 5:6.
 
-[^p187-5]: Ed.: Compare 2 Cor. vi. 12.
+[^p187-5]: Ed.: Compare 2 Cor. 6:12.
 
-[^p187-6]: Ed.: Heb. iv. 16.
+[^p187-6]: Ed.: Heb. 4:16.
 
 [^p187-7]: Ed.: 1781 has "his mere."
 
-[^p187-8]: Ed.: Heb. vii. 25.
+[^p187-8]: Ed.: Heb. 7:25.

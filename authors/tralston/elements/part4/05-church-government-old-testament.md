@@ -30,9 +30,9 @@ If there be no Church-government laid down in the New Testament, as of divine au
 
 In the Old Testament, the language of prophecy speaks of the coming Messiah and of gospel times in terms which can scarcely be intelligibly interpreted, but upon the supposition that Christ has instituted a Church with a specific organization and government.
 
-The Messiah is repeatedly spoken of by the prophets as a *King,* and his Church as a *kingdom.* “Yet have I set my King upon my holy hill of Zion. I will declare the decree: the Lord hath said unto me, Thou art my Son; this day have I begotten thee. Ask of me, and I shall give thee the heathen for thine inheritance, and the uttermost parts of the earth for thy possession.” [Ps. ii. 6-8]{.iref}. Here the Messiah is []{.pb n="881"}denominated a King. He is represented as publishing his laws—“I will declare the decree”—and as extending his dominion over the Gentiles—“Ask of me, and I shall give thee the heathen for thine inheritance,” etc.
+The Messiah is repeatedly spoken of by the prophets as a *King,* and his Church as a *kingdom.* “Yet have I set my King upon my holy hill of Zion. I will declare the decree: the Lord hath said unto me, Thou art my Son; this day have I begotten thee. Ask of me, and I shall give thee the heathen for thine inheritance, and the uttermost parts of the earth for thy possession.” [Ps. 2:6-8]{.iref}. Here the Messiah is []{.pb n="881"}denominated a King. He is represented as publishing his laws—“I will declare the decree”—and as extending his dominion over the Gentiles—“Ask of me, and I shall give thee the heathen for thine inheritance,” etc.
 
-In [Isa. ix. 6, 7]{.iref}, he is styled the “Prince of Peace;” and it is added: “Of the increase of his government and peace, there shall be no end.” [Isa. xxxii. 1]{.iref}: “Behold a King shall reign in righteousness, and princes shall rule in judgment.” [Dan. ii. 44]{.iref}: “And in the days of these kings shall the God of heaven set up a kingdom,” etc.
+In [Isa. 9:6, 7]{.iref}, he is styled the “Prince of Peace;” and it is added: “Of the increase of his government and peace, there shall be no end.” [Isa. 32:1]{.iref}: “Behold a King shall reign in righteousness, and princes shall rule in judgment.” [Dan. 2:44]{.iref}: “And in the days of these kings shall the God of heaven set up a kingdom,” etc.
 
 But in what sense, we ask, are we to understand these predictions? Surely no Christian will construe them, like the blinded Jew, as referring to an earthly monarch. While we do not construe the kingdom of Messiah as referring to an earthly monarchy, on the other hand we should not restrict it to the internal dominion over the heart, and thus fall into the error of the Mystic or the Quaker. Christ said, “My kingdom is not of this world;”[^p881-1] but, at the same time, he came to establish a new institution of a peculiarly excellent order. He said to Peter: “On this rock will I build my Church;” hence it is evident that the kingdom of Messiah, foretold by prophets, was not only to consist of righteousness, and peace, and joy in the Holy Ghost—of internal principles of holiness—but it was to consist of an outward, visible Church. Assuming, then, that the kingdom of Christ referred to by the prophets embraced the visible gospel Church, we now ask, how can we reconcile the language of prophecy with the supposition that there is no Church-government and polity established by Christ and his apostles? What is a kingdom without laws, and a regular administration of those laws?
 
@@ -64,10 +64,10 @@ In allusion to the Jewish kingdom, Isaiah speaks of the Messiah as sitting “on
 
 :::
 
-[^p878-1]: Ed.: See [Heb. vii. 19]{.iref}.
+[^p878-1]: Ed.: See [Heb. 7:19]{.iref}.
 
-[^p881-1]: Ed.: [John xviii. 36]{.iref}.
+[^p881-1]: Ed.: [John 18:36]{.iref}.
 
-[^p881-2]: Ed.: See [Isa. ix. 7]{.iref}.
+[^p881-2]: Ed.: See [Isa. 9:7]{.iref}.
 
 [^p879-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.

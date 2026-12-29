@@ -6,7 +6,7 @@ title: "Sermon 15. The Great Assize"
 
 ## Sermon 15. The Great Assize[^p298-1]
 
-[[Rom.]{.sc} xiv. 10.]{.epi}[^p298-2]
+[[Rom.]{.sc} 14:10.]{.epi}[^p298-2]
 
 *We shall all stand before the judgment seat of Christ.*[^p298-3]
 
@@ -116,282 +116,282 @@ How will ye escape? Will ye call to the mountains to fall on you, the rocks to c
 
 [^p298-2]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 298-321. The sermon was first printed by itself in 1758, and the text has been compared with two different printings that bear that date. Where both have the same reading, the notes give it as "1758." In 1771 Wesley's marks of reference stand before or within the words they refer to. Here they follow the words. This sermon is not one of the forty-four.
 
-[^p298-3]: Ed.: Rom. xiv. 10.
+[^p298-3]: Ed.: Rom. 14:10.
 
-[^p299-1]: Ed.: Rom. xiv. 12.
+[^p299-1]: Ed.: Rom. 14:12.
 
-[^p299-2]: Ed.: Compare James v. 9.
+[^p299-2]: Ed.: Compare James 5:9.
 
-[^p300-1]: Acts ii. 19.
+[^p300-1]: Acts 2:19.
 
-[^p300-2]: Luke xxi. 11.
+[^p300-2]: Luke 21:11.
 
 [^p300-3]: Tr.: "place by place."
 
 [^p300-4]: Ed.: 1771 opens the bracket and does not close it. The closing one is supplied here.
 
-[^p300-5]: Ed.: Compare Rev. xvi. 18.
+[^p300-5]: Ed.: Compare Rev. 16:18.
 
-[^p300-6]: Rev. xvi. 20.
+[^p300-6]: Rev. 16:20.
 
-[^p300-7]: Luke xxi. 25.
+[^p300-7]: Luke 21:25.
 
-[^p300-8]: Ed.: Compare Gen. vii. 11.
+[^p300-8]: Ed.: Compare Gen. 7:11.
 
-[^p300-9]: Ed.: Compare 2 Pet. iii. 5.
+[^p300-9]: Ed.: Compare 2 Pet. 3:5.
 
-[^p300-10]: Joel ii. 30.
+[^p300-10]: Joel 2:30.
 
-[^p301-1]: Luke xxi. 25, 26.
+[^p301-1]: Luke 21:25, 26.
 
-[^p301-2]: Ed.: Luke xxi. 25.
+[^p301-2]: Ed.: Luke 21:25.
 
-[^p301-3]: Joel ii. 31.
+[^p301-3]: Joel 2:31.
 
-[^p301-4]: Ed.: 1771 prints the reference in the note above badly. It looks like "Joel ii. 3," but the verse is Joel ii. 31.
+[^p301-4]: Ed.: 1771 prints the reference in the note above badly. It looks like "Joel ii. 3," but the verse is Joel 2:31.
 
-[^p301-5]: Joel iii. 15.
+[^p301-5]: Joel 3:15.
 
-[^p301-6]: Ed.: Compare Matt. xxiv. 29.
+[^p301-6]: Ed.: Compare Matt. 24:29.
 
-[^p301-7]: 1 Thess. iv. 16.
+[^p301-7]: 1 Thess. 4:16.
 
-[^p301-8]: Ed.: Compare Dan. xii. 2.
+[^p301-8]: Ed.: Compare Dan. 12:2.
 
-[^p301-9]: Rev. xx. 13.
+[^p301-9]: Rev. 20:13.
 
-[^p301-10]: Ed.: Compare 1 Cor. xv. 38.
+[^p301-10]: Ed.: Compare 1 Cor. 15:38.
 
-[^p301-11]: 1 Cor. xv. 53.
+[^p301-11]: 1 Cor. 15:53.
 
-[^p301-12]: Ed.: Compare Rev. xx. 13.
+[^p301-12]: Ed.: Compare Rev. 20:13.
 
-[^p301-13]: Matt. xxiv. 31.
+[^p301-13]: Matt. 24:31.
 
-[^p302-1]: Ed.: Compare Rev. i. 7; Luke ix. 26; Jude 14.
+[^p302-1]: Ed.: Compare Rev. 1:7; Luke 9:26; Jude 14.
 
-[^p302-2]: Ed.: Matt. xxv. 32.
+[^p302-2]: Ed.: Matt. 25:32.
 
-[^p302-3]: Matt. xxv. 31, &c.
+[^p302-3]: Matt. 25:31, &c.
 
-[^p302-4]: Ed.: Rev. xx. 12.
+[^p302-4]: Ed.: Rev. 20:12.
 
-[^p302-5]: Ed.: Rev. xx. 12.
+[^p302-5]: Ed.: Rev. 20:12.
 
-[^p302-6]: Rev. xx. 12.
+[^p302-6]: Rev. 20:12.
 
-[^p302-7]: Ed.: Acts xvii. 31.
+[^p302-7]: Ed.: Acts 17:31.
 
-[^p302-8]: Ed.: Compare Mic. v. 2; Rom. ix. 5.
+[^p302-8]: Ed.: Compare Mic. 5:2; Rom. 9:5.
 
-[^p302-9]: Heb. i. 2.
+[^p302-9]: Heb. 1:2.
 
-[^p302-10]: John v. 22, 27.
+[^p302-10]: John 5:22, 27.
 
-[^p303-1]: Phil. ii. 6, 7.
+[^p303-1]: Phil. 2:6, 7.
 
 [^p303-2]: Ed.: 1771 prints "likness."
 
-[^p303-3]: Ed.: Phil. ii. 8.
+[^p303-3]: Ed.: Phil. 2:8.
 
-[^p303-4]: Ed.: Compare Phil. ii. 8, 9.
+[^p303-4]: Ed.: Compare Phil. 2:8, 9.
 
-[^p303-5]: Ed.: Compare Acts x. 42.
+[^p303-5]: Ed.: Compare Acts 10:42.
 
-[^p303-6]: Ed.: Compare Judg. ii. 10.
+[^p303-6]: Ed.: Compare Judg. 2:10.
 
-[^p303-7]: Ed.: Compare Joel ii. 31.
+[^p303-7]: Ed.: Compare Joel 2:31.
 
-[^p303-8]: 2 Pet. iii. 8.
+[^p303-8]: 2 Pet. 3:8.
 
 [^p304-1]: Ed.: Edward Young, *The Last Day,* book ii. The source is given from memory. Young is the "eminent writer."
 
-[^p304-2]: Ed.: Compare Matt. xxiv. 30.
+[^p304-2]: Ed.: Compare Matt. 24:30.
 
 [^p304-3]: Ed.: The editor has not found the source of this phrase.
 
-[^p304-4]: 1 Thess. iv. 16, 17.
+[^p304-4]: 1 Thess. 4:16, 17.
 
-[^p304-5]: Ed.: Rev. xx. 11.
+[^p304-5]: Ed.: Rev. 20:11.
 
-[^p304-6]: Ed.: Compare Rev. vii. 9.
+[^p304-6]: Ed.: Compare Rev. 7:9.
 
 [^p305-1]: Ed.: Edward Young, *The Last Day,* book ii. The source is given from memory.
 
-[^p305-2]: Ed.: Rev. xx. 12.
+[^p305-2]: Ed.: Rev. 20:12.
 
-[^p306-1]: Ed.: Compare Rom. xiv. 12.
+[^p306-1]: Ed.: Compare Rom. 14:12.
 
 [^p306-2]: Tr.: "He punishes, and hears their deceits, and forces them to confess whatever guilt any one in the world above, glad of a useless concealment, has put off atoning for till the late hour of death." Virgil, *Aeneid* vi. 567-569. The place is given from memory. The subject is Rhadamanthus, a judge of the dead, whose name 1771 prints without its first "h."
 
-[^p306-3]: Matt. xii. 36, 37.
+[^p306-3]: Matt. 12:36, 37.
 
-[^p306-4]: Ed.: Matt. xii. 37.
+[^p306-4]: Ed.: Matt. 12:37.
 
-[^p306-5]: Ed.: Compare Ps. cxxxix. 2, in the *Book of Common Prayer.*
+[^p306-5]: Ed.: Compare Ps. 139:2, in the *Book of Common Prayer.*
 
-[^p306-6]: Ed.: Compare Ps. cxxxix. 11, in the *Book of Common Prayer.*
+[^p306-6]: Ed.: Compare Ps. 139:11, in the *Book of Common Prayer.*
 
-[^p306-7]: Ed.: 1 Cor. iv. 5.
+[^p306-7]: Ed.: 1 Cor. 4:5.
 
-[^p307-1]: Ed.: Compare 1 Cor. iv. 5.
+[^p307-1]: Ed.: Compare 1 Cor. 4:5.
 
-[^p307-2]: Ed.: Compare Heb. iv. 12.
+[^p307-2]: Ed.: Compare Heb. 4:12.
 
-[^p307-3]: Ed.: Compare Rev. ii. 23; Ps. cxxxix. 1; Heb. iv. 13; Prov. xv. 11.
+[^p307-3]: Ed.: Compare Rev. 2:23; Ps. 139:1; Heb. 4:13; Prov. 15:11.
 
-[^p307-4]: Ed.: Compare Matt. xxv. 34-36.
+[^p307-4]: Ed.: Compare Matt. 25:34-36.
 
-[^p307-5]: Ed.: Compare Col. iii. 17.
+[^p307-5]: Ed.: Compare Col. 3:17.
 
 [^p307-6]: Ed.: One of the printings of 1758 reads "forgot."
 
-[^p308-1]: Ed.: 2 Cor. iv. 17.
+[^p308-1]: Ed.: 2 Cor. 4:17.
 
-[^p308-2]: Ed.: Compare Eccles. vii. 20.
+[^p308-2]: Ed.: Compare Eccles. 7:20.
 
 [^p308-3]: Ed.: 1758 reads "transgressions," with the Bible, and "transactions" is probably a printer's error of 1771. It has been kept, since the word makes some sense.
 
-[^p308-4]: Ezek. xviii. 21, 22.
+[^p308-4]: Ezek. 18:21, 22.
 
-[^p308-5]: Jer. xxxi. 34.
+[^p308-5]: Jer. 31:34.
 
-[^p308-6]: Heb. viii. 12.
+[^p308-6]: Heb. 8:12.
 
 [^p309-1]: Ed.: Milton, *Paradise Lost,* i. 26, where the last word is "men." The place is given from memory.
 
-[^p309-2]: Matt. x. 26.
+[^p309-2]: Matt. 10:26.
 
-[^p309-3]: Ed.: Compare Job xxii. 13, 14.
+[^p309-3]: Ed.: Compare Job 22:13, 14.
 
-[^p309-4]: Ed.: Eph. i. 11.
+[^p309-4]: Ed.: Eph. 1:11.
 
 [^p309-5]: Ed.: 1758 reads "to the chance."
 
-[^p309-6]: Ed.: Compare Wisd. viii. 1.
+[^p309-6]: Ed.: Compare Wisd. 8:1.
 
-[^p310-1]: Ed.: Compare Ezek. xviii. 22; Heb. viii. 12.
+[^p310-1]: Ed.: Compare Ezek. 18:22; Heb. 8:12.
 
-[^p310-2]: Ed.: Compare Rev. xx. 13.
+[^p310-2]: Ed.: Compare Rev. 20:13.
 
-[^p311-1]: Ed.: Compare Matt. xxv. 46.
+[^p311-1]: Ed.: Compare Matt. 25:46.
 
-[^p311-2]: Ed.: Compare Matt. xiii. 43.
+[^p311-2]: Ed.: Compare Matt. 13:43.
 
-[^p311-3]: Ed.: Compare Ps. xxxvi. 8; xvi. 11.
+[^p311-3]: Ed.: Compare Ps. 36:8; 16:11.
 
-[^p311-4]: Ed.: Compare 2 Cor. xii. 4.
+[^p311-4]: Ed.: Compare 2 Cor. 12:4.
 
-[^p311-5]: Ed.: Compare Ps. ix. 17.
+[^p311-5]: Ed.: Compare Ps. 9:17.
 
-[^p311-6]: Ed.: 2 Thess. i. 9.
+[^p311-6]: Ed.: 2 Thess. 1:9.
 
-[^p311-7]: Ed.: Compare Rev. xix. 20.
+[^p311-7]: Ed.: Compare Rev. 19:20.
 
-[^p311-8]: Ed.: Matt. xxv. 41.
+[^p311-8]: Ed.: Matt. 25:41.
 
-[^p311-9]: Ed.: Compare Rev. xvi. 10.
+[^p311-9]: Ed.: Compare Rev. 16:10.
 
-[^p311-10]: Ed.: Compare Isa. viii. 21.
+[^p311-10]: Ed.: Compare Isa. 8:21.
 
-[^p312-1]: Ed.: Compare Rev. xiv. 11; Mark ix. 44.
+[^p312-1]: Ed.: Compare Rev. 14:11; Mark 9:44.
 
-[^p312-2]: Ed.: Compare Rev. vi. 14; 2 Pet. iii. 10.
+[^p312-2]: Ed.: Compare Rev. 6:14; 2 Pet. 3:10.
 
-[^p312-3]: Rev. xx. 11.
+[^p312-3]: Rev. 20:11.
 
-[^p312-4]: 2 Pet. iii. 12.
+[^p312-4]: 2 Pet. 3:12.
 
-[^p312-5]: [Ibid. v. 10.]{.iref to="2 Pet. iii. 10"}
+[^p312-5]: [Ibid. 5:10.]{.iref to="2 Pet. 3:10"}
 
-[^p312-6]: Ed.: Gen. xlix. 26.
+[^p312-6]: Ed.: Gen. 49:26.
 
-[^p313-1]: [Chap. iv. 6.]{.iref to="Rev. iv. 6"}
+[^p313-1]: [Chap. 4:6.]{.iref to="Rev. 4:6"}
 
 [^p313-2]: Tr.: "He remembers too that it is in the fates that a time shall come when the sea, when the earth and the palace of heaven shall catch fire and burn, and the mass of the world, so laboriously made, shall be in distress." Ovid, *Metamorphoses* i. 256-258. The place is given from memory.
 
-[^p314-1]: Ed.: Compare Ps. xcvii. 4, in the *Book of Common Prayer.*
+[^p314-1]: Ed.: Compare Ps. 97:4, in the *Book of Common Prayer.*
 
 [^p314-2]: Ed.: 1758 reads "And to produce."
 
-[^p315-1]: [v. 13.]{.iref to="2 Pet. iii. 13"}
+[^p315-1]: [5:13.]{.iref to="2 Pet. 3:13"}
 
-[^p315-2]: [c. lxv. 17.]{.iref to="Isa. lxv. 17"}
+[^p315-2]: [c. 65:17.]{.iref to="Isa. 65:17"}
 
-[^p315-3]: Rev. xxi. 1.
+[^p315-3]: Rev. 21:1.
 
-[^p315-4]: Ed.: 1771 prints "Rev. xx. 1." The passage is Rev. xxi. 1, and the references that follow are to that chapter.
+[^p315-4]: Ed.: 1771 prints "Rev. xx. 1." The passage is Rev. 21:1, and the references that follow are to that chapter.
 
-[^p315-5]: Ed.: Compare 2 Pet. iii. 13.
+[^p315-5]: Ed.: Compare 2 Pet. 3:13.
 
-[^p315-6]: [v. 3.]{.iref to="Rev. xxi. 3"}
+[^p315-6]: [5:3.]{.iref to="Rev. 21:3"}
 
-[^p315-7]: [v. 4.]{.iref to="Rev. xxi. 4"}
+[^p315-7]: [5:4.]{.iref to="Rev. 21:4"}
 
-[^p315-8]: [c. xxii. 3, 4.]{.iref to="Rev. xxii. 3, 4"}
+[^p315-8]: [c. 22:3, 4.]{.iref to="Rev. 22:3, 4"}
 
-[^p316-1]: Ed.: Compare Rev. xxii. 4, 5.
+[^p316-1]: Ed.: Compare Rev. 22:4, 5.
 
-[^p316-2]: Ed.: Rev. xxii. 5.
+[^p316-2]: Ed.: Rev. 22:5.
 
-[^p316-3]: Ed.: Acts xvii. 31.
+[^p316-3]: Ed.: Acts 17:31.
 
-[^p316-4]: Ed.: Compare Isa. lii. 7; Rom. x. 15.
+[^p316-4]: Ed.: Compare Isa. 52:7; Rom. 10:15.
 
-[^p316-5]: Ed.: Compare Rom. xiii. 4.
+[^p316-5]: Ed.: Compare Rom. 13:4.
 
-[^p317-1]: Ed.: Compare Rev. xix. 16.
+[^p317-1]: Ed.: Compare Rev. 19:16.
 
-[^p317-2]: Ed.: Compare Ps. lxxx. 17.
+[^p317-2]: Ed.: Compare Ps. 80:17.
 
-[^p317-3]: Ed.: Compare Wisd. ix. 4.
+[^p317-3]: Ed.: Compare Wisd. 9:4.
 
-[^p317-4]: Ed.: Compare Rev. xx. 13.
+[^p317-4]: Ed.: Compare Rev. 20:13.
 
-[^p317-5]: Ed.: Compare Rom. xiii. 4.
+[^p317-5]: Ed.: Compare Rom. 13:4.
 
-[^p317-6]: Ed.: Compare Prov. xxv. 5.
+[^p317-6]: Ed.: Compare Prov. 25:5.
 
-[^p318-1]: Ed.: Compare Ps. ciii. 20, 21, in the *Book of Common Prayer.*
+[^p318-1]: Ed.: Compare Ps. 103:20, 21, in the *Book of Common Prayer.*
 
-[^p318-2]: Ed.: Compare Matt. xxv. 21.
+[^p318-2]: Ed.: Compare Matt. 25:21.
 
 [^p318-3]: Ed.: The printings of 1758 read "who are this day present."
 
-[^p318-4]: Ed.: Compare Rom. xiv. 10.
+[^p318-4]: Ed.: Compare Rom. 14:10.
 
-[^p319-1]: Ed.: Compare Luke xvi. 2.
+[^p319-1]: Ed.: Compare Luke 16:2.
 
-[^p319-2]: Ed.: Compare Zech. iv. 10.
+[^p319-2]: Ed.: Compare Zech. 4:10.
 
-[^p319-3]: Ed.: Compare Titus ii. 13.
+[^p319-3]: Ed.: Compare Titus 2:13.
 
-[^p320-1]: Ed.: Matt. xxv. 34.
+[^p320-1]: Ed.: Matt. 25:34.
 
-[^p320-2]: Ed.: Matt. xxv. 41.
+[^p320-2]: Ed.: Matt. 25:41.
 
-[^p320-3]: Ed.: Compare Isa. xiv. 9.
+[^p320-3]: Ed.: Compare Isa. 14:9.
 
-[^p320-4]: Ed.: Compare Ps. xxiv. 7.
+[^p320-4]: Ed.: Compare Ps. 24:7.
 
-[^p320-5]: Ed.: Compare 2 Pet. iii. 11.
+[^p320-5]: Ed.: Compare 2 Pet. 3:11.
 
-[^p320-6]: Ed.: Compare 1 Thess. iv. 16.
+[^p320-6]: Ed.: Compare 1 Thess. 4:16.
 
-[^p320-7]: Ed.: Compare 2 Pet. iii. 14.
+[^p320-7]: Ed.: Compare 2 Pet. 3:14.
 
-[^p321-1]: Ed.: Compare 2 Pet. iii. 9.
+[^p321-1]: Ed.: Compare 2 Pet. 3:9.
 
-[^p321-2]: Ed.: Compare 1 Tim. iv. 10.
+[^p321-2]: Ed.: Compare 1 Tim. 4:10.
 
-[^p321-3]: Ed.: Compare John iii. 16.
+[^p321-3]: Ed.: Compare John 3:16.
 
-[^p321-4]: Ed.: Acts xvii. 27.
+[^p321-4]: Ed.: Acts 17:27.
 
-[^p321-5]: Ed.: Compare John iii. 17.
+[^p321-5]: Ed.: Compare John 3:17.
 
-[^p321-6]: Ed.: Compare Luke xix. 42.
+[^p321-6]: Ed.: Compare Luke 19:42.
 
-[^p321-7]: Ed.: Compare Gal. ii. 20.
+[^p321-7]: Ed.: Compare Gal. 2:20.
 
-[^p321-8]: Ed.: Compare Luke xvii. 24.
+[^p321-8]: Ed.: Compare Luke 17:24.

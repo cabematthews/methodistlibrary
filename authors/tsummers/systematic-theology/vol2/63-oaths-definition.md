@@ -19,7 +19,7 @@ The Quakers and some others in our day think it unlawful to swear before a magis
 
 Indeed, some of the orthodox Fathers expressed themselves unguardedly on this subject. Chrysostom, in his Homilies to the people of Antioch, declaims more against swearing than perhaps any other man. “He and some others,” as Bingham says, “in their sharp invectives against common swearing, seem sometimes to deny the lawfulness of all oaths to Christians in any case whatever.”
 
-So Tertullian says: “I say nothing of perjury, since it is unlawful even to swear.” Yet he elsewhere says that Christians, though they did not swear by the emperor’s genius—which was nothing but a devil—yet they did swear by the emperor’s safety, which Bingham explains to be not swearing by the creature, but only naming it with relation to God by whom they swore—as Joseph, [Gen. xlii. 15]{.iref}. Perhaps such a custom is more honored in the breach than in the observance.
+So Tertullian says: “I say nothing of perjury, since it is unlawful even to swear.” Yet he elsewhere says that Christians, though they did not swear by the emperor’s genius—which was nothing but a devil—yet they did swear by the emperor’s safety, which Bingham explains to be not swearing by the creature, but only naming it with relation to God by whom they swore—as Joseph, [Gen. 42:15]{.iref}. Perhaps such a custom is more honored in the breach than in the observance.
 
 But oaths before magistrates, councils, etc., were not only allowed by the Fathers, but were also required by them, and were as common among them as among us. (See Bingham, *Antiquities* xvi. 7.)
 

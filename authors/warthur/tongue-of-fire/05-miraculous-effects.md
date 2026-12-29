@@ -46,7 +46,7 @@ When St. Paul finds fault with the use of the gift of tongues in Corinth, he doe
 
 Another question is as to whether the speakers understood what they said in the foreign languages. The doubt as to this is not raised upon the narrative of the Pentecost, but on certain expressions used by St. Paul in writing to the Corinthians. There he says, “Let him that speaketh in an unknown tongue pray that he may interpret;”[^p78-1] and again, “If one speak in an unknown tongue, let one interpret.”[^p78-2] Hence it would appear that some could speak with tongues, who could not render into their own language that which they had spoken. This, however, is not clear; for he also says, “Greater is he that prophesieth than he that speaketh with tongues, except he interpret, that *the Church may receive edification.*”[^p78-3] Here he supposes, that the person who possesses the gift of tongues, does also possess the power of interpreting into the common language, that which he has uttered in a miraculous way.
 
-But, even granting that some were unable to interpret, *so as to edify the Church,* that which they had themselves spoken, it would appear that this did not at all arise from their not understanding what they had said, but from their being destitute of the gift of prophecy, whereby only []{.pb n="79"}they could edify believers. As to any doubt whether the person speaking really understood his own utterances,[^p79-1] it is completely removed by the text, 1 Cor. xiv. 14-19: “For if I pray in an unknown tongue, my spirit prayeth, but my understanding is unfruitful. What is it then? I will pray with the spirit, and I will pray with the understanding also: I will sing with the spirit, and I will sing with the understanding also. Else when thou shalt bless with the spirit, how shall he that occupieth the room of the unlearned say Amen at thy giving of thanks, seeing he understandeth not what thou sayest? For thou verily givest thanks well, but the other is not edified. I thank my God, I speak with tongues more than ye all: yet in the Church I had rather speak five words with my understanding, that by my voice I might teach others also, than ten thousand words in an unknown tongue.” Here, publicly praising “with the understanding” is taken to be, so praising that a common man may understand; and publicly preaching “with the understanding” is taken to be, so to speak as to “teach others also.” To praise and to preach in public without these, is to act without understanding. The words, “He understandeth not what thou sayest,” though “thou verily givest thanks well,” settle the whole matter. They take []{.pb n="80"}it for granted,—as, indeed, the Apostle does all through,—that the speaker clearly understands himself; but the fault is, that he uses speech, which[^p80-1] was never given for the sake of intercourse with God, but for that of intercourse with man, in a way that defeats its own object. Speech is man’s revelation of his own spirit to his fellow man; and when nothing is revealed, it becomes a mockery. Feelings and thoughts are the language which God listens to: man hearkens in the air, God in the soul within. To speak to Him we need no sounds: sounds are for human ears, and useful only when the ear can recognise the[^p80-2] meaning. The fact that some who could not prophesy could yet speak with tongues, is apparent in several parts of Scripture, and is a singular proof at once of the generality and the diversity of gifts. The lower gift, that of tongues, was more generally diffused than the higher, that of prophecy.
+But, even granting that some were unable to interpret, *so as to edify the Church,* that which they had themselves spoken, it would appear that this did not at all arise from their not understanding what they had said, but from their being destitute of the gift of prophecy, whereby only []{.pb n="79"}they could edify believers. As to any doubt whether the person speaking really understood his own utterances,[^p79-1] it is completely removed by the text, 1 Cor. 14:14-19: “For if I pray in an unknown tongue, my spirit prayeth, but my understanding is unfruitful. What is it then? I will pray with the spirit, and I will pray with the understanding also: I will sing with the spirit, and I will sing with the understanding also. Else when thou shalt bless with the spirit, how shall he that occupieth the room of the unlearned say Amen at thy giving of thanks, seeing he understandeth not what thou sayest? For thou verily givest thanks well, but the other is not edified. I thank my God, I speak with tongues more than ye all: yet in the Church I had rather speak five words with my understanding, that by my voice I might teach others also, than ten thousand words in an unknown tongue.” Here, publicly praising “with the understanding” is taken to be, so praising that a common man may understand; and publicly preaching “with the understanding” is taken to be, so to speak as to “teach others also.” To praise and to preach in public without these, is to act without understanding. The words, “He understandeth not what thou sayest,” though “thou verily givest thanks well,” settle the whole matter. They take []{.pb n="80"}it for granted,—as, indeed, the Apostle does all through,—that the speaker clearly understands himself; but the fault is, that he uses speech, which[^p80-1] was never given for the sake of intercourse with God, but for that of intercourse with man, in a way that defeats its own object. Speech is man’s revelation of his own spirit to his fellow man; and when nothing is revealed, it becomes a mockery. Feelings and thoughts are the language which God listens to: man hearkens in the air, God in the soul within. To speak to Him we need no sounds: sounds are for human ears, and useful only when the ear can recognise the[^p80-2] meaning. The fact that some who could not prophesy could yet speak with tongues, is apparent in several parts of Scripture, and is a singular proof at once of the generality and the diversity of gifts. The lower gift, that of tongues, was more generally diffused than the higher, that of prophecy.
 
 * * *
 
@@ -76,15 +76,15 @@ The usual idea of priesthood is that of a power standing between man and God, th
 
 Looking on the universal movement of that Pentecostal day, who could think that the new religion was ever to come down to this? that speaking of its joys, its hopes, its pardon, its mercy for the wide world, was to be considered a professional work, for set solemnities alone, and not to be a daily joy and heart’s-ease, to ever-growing multitudes of happy, simple men? Cheerless is the work of that Christian Minister who, at set times, raises his testimony in the ears of a people, all of whom make a practice of hiding it in their hearts! Blessed in his office is he who knows that, while he in his own sphere proclaims the glad tidings, hundreds around him are ready, each one in his sphere, to make them their boast and their song! Spiritual office and spiritual gifts vary greatly in degree, honour, and authority, and he who has the less ought to reverence him who has the greater, remembering who it is that dispenses them; but the greater should never attempt to extinguish the less, and to reduce the exercise of spiritual gifts within the limits of the public and ordained Ministry. To do so is to depart from primitive Christianity.
 
-[^p68-1]: Ed.: See [Acts ii. 4]{.iref}.
+[^p68-1]: Ed.: See [Acts 2:4]{.iref}.
 
-[^p68-2]: Ed.: See [Acts ii. 8]{.iref}.
+[^p68-2]: Ed.: See [Acts 2:8]{.iref}.
 
 [^p69-1]: Ed.: For “makes it the servant of its will” 1859 reads “makes of it a servant.”
 
 [^p69-2]: Ed.: 1859 reads “it.”
 
-[^p70-1]: Ed.: See [Deut. vii. 19]{.iref}.
+[^p70-1]: Ed.: See [Deut. 7:19]{.iref}.
 
 [^p71-1]: Ed.: 1859 reads “word.”
 
@@ -94,13 +94,13 @@ Looking on the universal movement of that Pentecostal day, who could think that 
 
 [^p71-4]: Ed.: For “as if he felt that he was carrying … in his breast” 1859 reads “as if he felt that he was carrying in his breast a balm for the world’s sores,” and 1885 “as if he was carrying in his breast the balm for the world’s sore.”
 
-[^p72-1]: Ed.: See [Acts ii. 13]{.iref}.
+[^p72-1]: Ed.: See [Acts 2:13]{.iref}.
 
 [^p73-1]: Ed.: 1859 reads “up.”
 
 [^p73-2]: Ed.: 1859 reads “up.”
 
-[^p73-3]: Ed.: [Zech. xii. 1]{.iref}.
+[^p73-3]: Ed.: [Zech. 12:1]{.iref}.
 
 [^p73-4]: Ed.: 1885 reads “use.”
 
@@ -108,37 +108,37 @@ Looking on the universal movement of that Pentecostal day, who could think that 
 
 [^p73-6]: Ed.: For “a thought” 1859 reads “an idea.”
 
-[^p74-1]: Ed.: [1 Cor. ii. 10]{.iref}.
+[^p74-1]: Ed.: [1 Cor. 2:10]{.iref}.
 
 [^p74-2]: Ed.: 1885 reads “a man.”
 
 [^p74-3]: Ed.: 1885 begins a new section here: “II. The Word of God to all Nations.”
 
-[^p74-4]: Ed.: See [Eccles. iii. 21]{.iref}.
+[^p74-4]: Ed.: See [Eccles. 3:21]{.iref}.
 
 [^p74-5]: Ed.: For “lights, following which so” 1859 reads “ones, following which.”
 
 [^p75-1]: Ed.: 1859 reads “guessing.”
 
-[^p75-2]: Ed.: See [Exod. xx. 1]{.iref}.
+[^p75-2]: Ed.: See [Exod. 20:1]{.iref}.
 
-[^p75-3]: Exod. xx. 19.
+[^p75-3]: Exod. 20:19.
 
-[^p76-1]: Ed.: [Deut. iv. 11–13]{.iref}.
+[^p76-1]: Ed.: [Deut. 4:11–13]{.iref}.
 
 [^p76-2]: Ed.: Both 1859 and 1885 read “dying is traced.”
 
 [^p76-3]: Ed.: 1859 reads “dialect.”
 
-[^p77-1]: Ed.: See [Acts ii. 6]{.iref}.
+[^p77-1]: Ed.: See [Acts 2:6]{.iref}.
 
-[^p77-2]: Ed.: See [1 Cor. xiv. 9]{.iref}.
+[^p77-2]: Ed.: See [1 Cor. 14:9]{.iref}.
 
-[^p78-1]: Ed.: [1 Cor. xiv. 13]{.iref}.
+[^p78-1]: Ed.: [1 Cor. 14:13]{.iref}.
 
-[^p78-2]: Ed.: See [1 Cor. xiv. 27]{.iref}.
+[^p78-2]: Ed.: See [1 Cor. 14:27]{.iref}.
 
-[^p78-3]: Ed.: [1 Cor. xiv. 5]{.iref}.
+[^p78-3]: Ed.: [1 Cor. 14:5]{.iref}.
 
 [^p79-1]: Ed.: 1859 reads “utterance.”
 
@@ -148,31 +148,31 @@ Looking on the universal movement of that Pentecostal day, who could think that 
 
 [^p80-3]: Ed.: 1885 reads “adaption.”
 
-[^p80-4]: Ed.: See [Acts ii. 5]{.iref}.
+[^p80-4]: Ed.: See [Acts 2:5]{.iref}.
 
-[^p81-1]: Ed.: See [Acts i. 8]{.iref}.
+[^p81-1]: Ed.: See [Acts 1:8]{.iref}.
 
 [^p81-2]: Ed.: 1885 begins a new section here: “III. All Disciples set upon Spiritual Services.”
 
-[^p81-3]: Matt. x. 20.
+[^p81-3]: Matt. 10:20.
 
 [^p82-1]: Ed.: 1885 reads “fluent.”
 
-[^p82-2]: Ed.: [Exod. iv. 12]{.iref}.
+[^p82-2]: Ed.: [Exod. 4:12]{.iref}.
 
-[^p83-1]: Ed.: [John i. 41]{.iref}.
+[^p83-1]: Ed.: [John 1:41]{.iref}.
 
 [^p84-1]: Ed.: 1885 reads “possible.”
 
-[^p84-2]: Ed.: See [Luke i. 37]{.iref}.
+[^p84-2]: Ed.: See [Luke 1:37]{.iref}.
 
-[^p84-3]: Ed.: [Acts ii. 3, 4]{.iref}.
+[^p84-3]: Ed.: [Acts 2:3, 4]{.iref}.
 
-[^p84-4]: Ed.: See [1 Cor. xiv. 18]{.iref}.
+[^p84-4]: Ed.: See [1 Cor. 14:18]{.iref}.
 
-[^p85-1]: Ed.: [1 Cor. xii. 6]{.iref}.
+[^p85-1]: Ed.: [1 Cor. 12:6]{.iref}.
 
-[^p85-2]: Ed.: See [1 Cor. xii. 8–10]{.iref}.
+[^p85-2]: Ed.: See [1 Cor. 12:8–10]{.iref}.
 
 [^p85-3]: Ed.: 1859 omits “&c.”
 

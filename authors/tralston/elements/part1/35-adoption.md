@@ -12,15 +12,15 @@ I\. [The nature of adoption.]{.sc}
 
 Adoption may be defined, “that act of God’s free grace by which, upon our being justified by faith in Christ, we are received into the family of God, and entitled to the inheritance of heaven.”
 
-1\. Adoption *grows out of the fall of man,* and his consequent alienation from God. That state from which adoption is a deliverance, is thus described by the apostle: “Ye were without Christ, being *aliens* from the commonwealth of Israel, and *strangers* from the covenants of promise, having *no hope, and without God* in the world.” [Eph. ii. 12]{.iref}. Again: “And you that were sometime *alienated* and *enemies* in your mind by wicked works, yet now hath he reconciled.” [Col. i. 21]{.iref}. Into the condition thus described all men have been brought by sin; but from this state adoption is a deliverance.
+1\. Adoption *grows out of the fall of man,* and his consequent alienation from God. That state from which adoption is a deliverance, is thus described by the apostle: “Ye were without Christ, being *aliens* from the commonwealth of Israel, and *strangers* from the covenants of promise, having *no hope, and without God* in the world.” [Eph. 2:12]{.iref}. Again: “And you that were sometime *alienated* and *enemies* in your mind by wicked works, yet now hath he reconciled.” [Col. 1:21]{.iref}. Into the condition thus described all men have been brought by sin; but from this state adoption is a deliverance.
 
-2\. Adoption implies *deliverance from all servile fear.* “Ye have not received the spirit of *bondage* again to *fear.*” [Rom. viii. 15]{.iref}.
+2\. Adoption implies *deliverance from all servile fear.* “Ye have not received the spirit of *bondage* again to *fear.*” [Rom. 8:15]{.iref}.
 
-3\. It implies filial confidence in God, as our *Father.* God now graciously receives us as his revolted but returning children, according to the promise of his word: “Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing, and I will receive you, and will be a Father unto you, and ye shall be my sons and daughters, saith the Lord Almighty.” [2 Cor. vi. 17, 18]{.iref}.
+3\. It implies filial confidence in God, as our *Father.* God now graciously receives us as his revolted but returning children, according to the promise of his word: “Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing, and I will receive you, and will be a Father unto you, and ye shall be my sons and daughters, saith the Lord Almighty.” [2 Cor. 6:17, 18]{.iref}.
 
 4\. Adoption *follows immediately upon justification.* The Spirit of adoption is “sent forth,” and that “into our hearts,” the very moment we are pardoned and born of God. Justification, regeneration, and adoption, though distinct from each other in nature, are always simultaneous in occurrence. Justification removes our *guilt,* which is a barrier in the way of our admission into God’s family; regeneration changes our *hearts,* imparting a fitness for admission into that family; and adoption *actually receives* us therein, recognizing us as God’s children []{.pb n="436"}redeemed by Christ, washed and sanctified by his blood and Spirit, and admitted into covenant relation with God as our Father.
 
-5\. This state *entitles us to all the immunities of God’s Church on earth;* to the comforting influence of his Holy Spirit; to the guidance of his counsel; and to the protection of his grace; and seals us heirs of the eternal inheritance of the saints in glory. How exalted the relation thus conferred! How precious the privileges and consolations it imparts! How enrapturing the hope it inspires! Well might St.[^p436-2] John exclaim: “Beloved, now are we the *sons of God,* and it doth not yet appear what we shall be; but we know that, when he shall appear, we shall be like him; for we shall see him as he is.” [1 John iii. 2]{.iref}.
+5\. This state *entitles us to all the immunities of God’s Church on earth;* to the comforting influence of his Holy Spirit; to the guidance of his counsel; and to the protection of his grace; and seals us heirs of the eternal inheritance of the saints in glory. How exalted the relation thus conferred! How precious the privileges and consolations it imparts! How enrapturing the hope it inspires! Well might St.[^p436-2] John exclaim: “Beloved, now are we the *sons of God,* and it doth not yet appear what we shall be; but we know that, when he shall appear, we shall be like him; for we shall see him as he is.” [1 John 3:2]{.iref}.
 
 II\. *We now consider* [the evidence of adoption.]{.sc}
 
@@ -28,7 +28,7 @@ This, according to the teachings of the New Testament, is to be found in *the di
 
 The doctrine here stated, while it has ever furnished a theme for sport and ridicule to the infidel world, has been denied by many professing the Christian name, and explained away by others. Yet we think that the following passages will clearly evince that it is taught in Scripture:—
 
-[Rom. viii. 15, 16]{.iref}: “For ye have not received the spirit of bondage again to fear, but ye have received the Spirit of adoption, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit, that we are the children of God.” [Gal. iv. 4, 5, 6]{.iref}: “But when the fullness of the time was come, God sent forth his Son, made of a woman, made under the law, to redeem them that were under the law, that we might receive the adoption of sons; and because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.” [1 John v. 10]{.iref}: “He that believeth on the Son of God *hath the witness in himself.*” That the above passages teach that the Holy Spirit bears witness to the adoption of the Christian, is undeniable. But, we inquire, in what sense is that witness[^p436-1] to be understood?
+[Rom. 8:15, 16]{.iref}: “For ye have not received the spirit of bondage again to fear, but ye have received the Spirit of adoption, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit, that we are the children of God.” [Gal. 4:4, 5, 6]{.iref}: “But when the fullness of the time was come, God sent forth his Son, made of a woman, made under the law, to redeem them that were under the law, that we might receive the adoption of sons; and because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.” [1 John 5:10]{.iref}: “He that believeth on the Son of God *hath the witness in himself.*” That the above passages teach that the Holy Spirit bears witness to the adoption of the Christian, is undeniable. But, we inquire, in what sense is that witness[^p436-1] to be understood?
 
 1\. Some have contended that it is only the privilege of a “favored few” to know that their sins are forgiven; and that, consequently, the witness in question can be possessed by none others.
 
@@ -113,12 +113,12 @@ In reference to the *latter* branch of the objection, we reply, that it cannot b
 
 [^p436-1]: Ed.: Printed “winesss.”
 
-[^p437-1]: Ed.: See [Gal. iv. 6]{.iref}.
+[^p437-1]: Ed.: See [Gal. 4:6]{.iref}.
 
-[^p439-1]: Ed.: [1 John iv. 19]{.iref}.
+[^p439-1]: Ed.: [1 John 4:19]{.iref}.
 
-[^p440-1]: Ed.: [Rom. v. 1]{.iref}.
+[^p440-1]: Ed.: [Rom. 5:1]{.iref}.
 
-[^p441-1]: Ed.: [John iii. 8]{.iref}.
+[^p441-1]: Ed.: [John 3:8]{.iref}.
 
 [^p436-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.

@@ -6,7 +6,7 @@ title: "Sermon 10. The Witness of the Spirit. Discourse I"
 
 ## Sermon 10. The Witness of the Spirit: Discourse I
 
-[[Rom.]{.sc} viii. 16.]{.epi}[^p195-1]
+[[Rom.]{.sc} 8:16.]{.epi}[^p195-1]
 
 *The Spirit itself beareth witness with our spirit, that we are the children of God.*[^p195-2]
 
@@ -22,9 +22,9 @@ First, What is this *witness* or *testimony of our spirit?* What is the *testimo
 
 []{#s10-1-1}I. 1. Let us first consider, what is the *witness* or *testimony of our spirit.* But here I cannot but desire all those who are for swallowing up the *testimony of the Spirit of God,* in the *rational testimony* of our own spirit, to observe, that in this text the apostle is so far from speaking of the testimony of our own spirit *only,* that it may be questioned, whether he speaks of it *at all?* Whether he does not speak, *only* of the testimony of God's Spirit? It does not appear, but the original text may be fairly understood thus. The apostle had just said, in the preceding verse, *Ye have received the Spirit of adoption, whereby we cry Abba, Father,*[^p197-1] and immediately subjoins [Αὐτὸ τὸ πνεῦμα]{lang=grc}[^p197-2] (some copies read [τὸ αὐτὸ πνεῦμα]{lang=grc})[^p197-3] [συμμαρτυρεῖ τῷ πνεύματι ἡμῶν, ὅτι ἐσμὲν τέκνα Θεοῦ]{lang=grc}.[^p197-4] Which may be translated, *The same Spirit beareth witness* to *our spirit, that we are the children of God*[^p197-5] (the preposition [σὺν]{lang=grc} only[^p197-6] denoting, that he witnesses this *at the same time* that he enables us to cry Abba, Father!) But I contend not; seeing so many other texts, with the experience of all real Christians, sufficiently evince, that there is, in every believer, both the testimony of God's Spirit, and the testimony of his own, that he is a child of God. 
 
-[]{#s10-1-2}[]{.pb n="198"}2. With regard to the latter, the foundation thereof is laid in those numerous texts of scripture, which describe the marks of the children of God, and that so plain, that he which runneth may read them.[^p198-1] These are also collected together, and placed in the strongest light, by many both antient and modern writers. If any need farther light, he may receive it by attending on the ministry of God's word; by meditating thereon before God in secret, and by conversing with those who have the knowledge of his ways. And by the reason or understanding that God has given him (which religion was designed not to extinguish, but to perfect: according to that of the apostle, *brethren, be not children in understanding; in malice*[^p198-2] (or wickedness) *be ye children; but in understanding be ye men,* 1 Cor. xiv. 20.) Every man applying those scriptural marks to himself, may know, whether he is a child of God. Thus if he know, first, *as many as are led by the Spirit of God,* into all holy tempers and actions, *they are the sons of God,* (for which he has the infallible assurance of holy writ;) secondly, I am thus *led by the Spirit of God:* he will easily conclude, therefore I am a *son of God.*
+[]{#s10-1-2}[]{.pb n="198"}2. With regard to the latter, the foundation thereof is laid in those numerous texts of scripture, which describe the marks of the children of God, and that so plain, that he which runneth may read them.[^p198-1] These are also collected together, and placed in the strongest light, by many both antient and modern writers. If any need farther light, he may receive it by attending on the ministry of God's word; by meditating thereon before God in secret, and by conversing with those who have the knowledge of his ways. And by the reason or understanding that God has given him (which religion was designed not to extinguish, but to perfect: according to that of the apostle, *brethren, be not children in understanding; in malice*[^p198-2] (or wickedness) *be ye children; but in understanding be ye men,* 1 Cor. 14:20.) Every man applying those scriptural marks to himself, may know, whether he is a child of God. Thus if he know, first, *as many as are led by the Spirit of God,* into all holy tempers and actions, *they are the sons of God,* (for which he has the infallible assurance of holy writ;) secondly, I am thus *led by the Spirit of God:* he will easily conclude, therefore I am a *son of God.*
 
-[]{#s10-1-3}3. Agreeable to this are all those plain declarations of St. *John* in his first epistle, *Hereby we know, that we do know him, if we keep his commandments,*[^p198-3] chap. ii. ver. 3. *Whoso keepeth his word, in him verily is the love of God perfected; hereby know we[^p198-5], that we are in him,*[^p198-4] that []{.pb n="199"}we are indeed the children of God, ver. 5. *If ye know that he is righteous, ye know that every one that doeth righteousness is born of him,*[^p199-1] ver. 29. *We know, that we have passed from death unto life, because we love the brethren,*[^p199-2] chap. iii. ver. 4,[^p199-3] *Hereby we know that we are of the truth, and shall assure our hearts before him,*[^p199-4] ver. 18.[^p199-5] Namely because we *love* one another, *not in word, neither in tongue; but in deed and in truth. Hereby know we, that we dwell in him, because he hath given us of his*[^p199-6] (loving) *Spirit,* chap. iv. 13. And, *Hereby we know that he abideth in us, by the*[^p199-7] (obedient) *Spirit which he hath given us,*[^p199-8] chap. iii. 24.
+[]{#s10-1-3}3. Agreeable to this are all those plain declarations of St. *John* in his first epistle, *Hereby we know, that we do know him, if we keep his commandments,*[^p198-3] [chap. 2, ver. 3]{.iref to="1 John 2:3"}. *Whoso keepeth his word, in him verily is the love of God perfected; hereby know we[^p198-5], that we are in him,*[^p198-4] that []{.pb n="199"}we are indeed the children of God, ver. 5. *If ye know that he is righteous, ye know that every one that doeth righteousness is born of him,*[^p199-1] ver. 29. *We know, that we have passed from death unto life, because we love the brethren,*[^p199-2] [chap. 3, ver. 4]{.iref to="1 John 3:14"},[^p199-3] *Hereby we know that we are of the truth, and shall assure our hearts before him,*[^p199-4] ver. 18.[^p199-5] Namely because we *love* one another, *not in word, neither in tongue; but in deed and in truth. Hereby know we, that we dwell in him, because he hath given us of his*[^p199-6] (loving) *Spirit,* [chap. 4:13]{.iref to="1 John 4:13"}. And, *Hereby we know that he abideth in us, by the*[^p199-7] (obedient) *Spirit which he hath given us,*[^p199-8] [chap. 3:24]{.iref to="1 John 3:24"}.
 
 []{#s10-1-4}4. It is highly probable, there never were any children of God, from the beginning of the world unto this day, who were farther advanced in the grace of God, and the knowledge of our Lord Jesus Christ,[^p199-9] than the apostle *John* at the time when he wrote these words, and the *Fathers in Christ* to whom he wrote. Notwithstanding which, it is evident, both the apostle himself, and all those pillars in God's temple,[^p199-10] were very far from despising these marks, of their being the children of God; and that they applied them to their own souls, for the confirmation of their faith. Yet all this is no other than rational evidence; *the witness of our spirit,* our reason or understanding. It all resolves into this: those who have these marks,[^p199-11] are []{.pb n="200"}children of God. But we have these marks: therefore we are children of God.
 
@@ -58,13 +58,13 @@ Then a Christian can in no wise doubt, of his being a child of God. Of the forme
 
 []{#s10-2-3}3. I answer, the holy scriptures abound with marks, whereby the one may be distinguished from the other. They describe in the plainest manner the circumstances which go before, which accompany, and which follow, the true, genuine testimony of the Spirit of God with the spirit of a believer. Whoever carefully weighs and attends to these, will not need to put darkness for light.[^p206-2] He will perceive so wide a difference with respect to all these, between the real and the pretended witness of the Spirit, that there will be no danger, I might say, no possibility, of confounding the one with the other.
 
-[]{#s10-2-4}4. By these, one who vainly presumes on the gift of God, might surely know, if he really desired it, that he hath been hitherto *given up to a strong delusion,*[^p206-3] and suffered to *believe a lie.* For the scriptures lay down those clear, obvious marks as preceding, accompanying and following that gift, which a little reflection would convince him, beyond all doubt, were never found in his soul. For instance, the scripture describes []{.pb n="207"}repentance, or conviction of sin, as constantly going before this witness of pardon. So, *Repent; for the kingdom of heaven, is at hand,* Matt. iii. 2. *Repent ye, and believe the gospel,* Mark i. 15. *Repent, and be baptized every one of you, for the remission of sins,* Acts ii. 38. *Repent ye therefore and be converted, that your sins may be blotted out,* chap. iii. 19. In conformity whereto our church also continually places repentance, before pardon or the witness of it. "He pardoneth and absolveth all them that truly repent and unfeignedly believe his holy gospel."[^p207-1] "Almighty God—hath promised forgiveness of sins to all them, who with hearty repentance and true faith turn[^p207-6] unto him."[^p207-2] But he is a stranger even to this repentance. He hath never known *a broken and a contrite heart. The remembrance of*[^p207-3] his *sins* was never *grievous unto* him, nor *the burthen of them intolerable.* In repeating those words, he never meant what he said; he merely paid a compliment to God. And were it only from the want of this previous work of God, he hath too great reason to believe, that he hath grasped a mere shadow, and never yet known the real privilege of the sons of God.
+[]{#s10-2-4}4. By these, one who vainly presumes on the gift of God, might surely know, if he really desired it, that he hath been hitherto *given up to a strong delusion,*[^p206-3] and suffered to *believe a lie.* For the scriptures lay down those clear, obvious marks as preceding, accompanying and following that gift, which a little reflection would convince him, beyond all doubt, were never found in his soul. For instance, the scripture describes []{.pb n="207"}repentance, or conviction of sin, as constantly going before this witness of pardon. So, *Repent; for the kingdom of heaven, is at hand,* Matt. 3:2. *Repent ye, and believe the gospel,* Mark 1:15. *Repent, and be baptized every one of you, for the remission of sins,* Acts 2:38. *Repent ye therefore and be converted, that your sins may be blotted out,* [chap. 3:19]{.iref to="Acts 3:19"}. In conformity whereto our church also continually places repentance, before pardon or the witness of it. "He pardoneth and absolveth all them that truly repent and unfeignedly believe his holy gospel."[^p207-1] "Almighty God—hath promised forgiveness of sins to all them, who with hearty repentance and true faith turn[^p207-6] unto him."[^p207-2] But he is a stranger even to this repentance. He hath never known *a broken and a contrite heart. The remembrance of*[^p207-3] his *sins* was never *grievous unto* him, nor *the burthen of them intolerable.* In repeating those words, he never meant what he said; he merely paid a compliment to God. And were it only from the want of this previous work of God, he hath too great reason to believe, that he hath grasped a mere shadow, and never yet known the real privilege of the sons of God.
 
-[]{#s10-2-5}5. Again, the scriptures describe the being born of God, which must precede the witness that we are his children, as a vast and mighty change, a change *from darkness to light,*[^p207-4] as well as *from the power of Satan unto God:*[^p207-5] as []{.pb n="208"}a *passing from death unto life,*[^p208-1] a resurrection from the dead. Thus the apostle to the *Ephesians; you hath he quickened who were dead in trespasses and sins,*[^p208-2] chap. ii. ver. 1. And again, *When we were dead in sins, he hath quickened us together with Christ; and hath raised us up together, and made us sit together, in heavenly places, in Christ Jesus,*[^p208-3] ver. 5, 6. But what knoweth he concerning whom we now speak, of any such change as this? He is altogether unacquainted with this whole matter. This is a language which he does not understand. He tells you, "He always was a Christian. He knows no time when he had need of such a change." By this also, if he give himself leave to think, may he know, that he is not born of the Spirit: that he has never yet known God; but has mistaken the voice of nature for the voice of God.
+[]{#s10-2-5}5. Again, the scriptures describe the being born of God, which must precede the witness that we are his children, as a vast and mighty change, a change *from darkness to light,*[^p207-4] as well as *from the power of Satan unto God:*[^p207-5] as []{.pb n="208"}a *passing from death unto life,*[^p208-1] a resurrection from the dead. Thus the apostle to the *Ephesians; you hath he quickened who were dead in trespasses and sins,*[^p208-2] [chap. 2, ver. 1]{.iref to="Eph. 2:1"}. And again, *When we were dead in sins, he hath quickened us together with Christ; and hath raised us up together, and made us sit together, in heavenly places, in Christ Jesus,*[^p208-3] ver. 5, 6. But what knoweth he concerning whom we now speak, of any such change as this? He is altogether unacquainted with this whole matter. This is a language which he does not understand. He tells you, "He always was a Christian. He knows no time when he had need of such a change." By this also, if he give himself leave to think, may he know, that he is not born of the Spirit: that he has never yet known God; but has mistaken the voice of nature for the voice of God.
 
 []{#s10-2-6}6. But waving the consideration[^p208-4] of whatever he has or has not experienced in time past; by the present marks may we easily distinguish a child of God, from a presumptuous self-deceiver. The scriptures describe that joy in the Lord which accompanies the witness of his Spirit, as an humble joy, a joy that abases to the dust; that makes a pardoned sinner cry out, "I am vile! What am I or my father's house?—Now mine eye seeth thee, I abhor myself in dust and ashes?"[^p208-5] And wherever lowliness is, there is meekness, patience, gentleness, long-suffering. There is a soft yielding spirit; a mildness and []{.pb n="209"}sweetness; a tenderness of soul which words cannot express. But do these fruits attend that *supposed* testimony of the Spirit, in a presumptuous man? Just the reverse. The more confident he is of the favour of God, the more is he lifted up. The more does he exalt himself; the more haughty and assuming is his whole behaviour. The stronger witness he imagines himself to have, the more overbearing is he to all around him; the more incapable of receiving any reproof, the more impatient of contradiction. Instead of being more meek, and gentle, and teachable, more *swift to hear, and slow to speak,*[^p209-1] he is more slow to hear and swift to speak, more unready to learn of any one; more fiery and vehement in his temper, and eager in his conversation. Yea, perhaps, there will sometimes appear a kind of fierceness, in his air, his manner of speaking, his whole deportment, as if he were just going to take the matter out of God's hands, and himself to *devour the adversaries.*[^p209-2]
 
-[]{#s10-2-7}7. \* Once more. The scriptures teach, *this is the love of God* (the sure mark thereof) *that we keep his commandments,*[^p209-3] 1 *John* v. 3. And our Lord himself saith, *he that keepeth my commandments, he it is that loveth me,*[^p209-4] *John* xiv. 21. Love rejoices to obey; to do in every point, whatever is acceptable to the Beloved. A true lover of God hastens to do his will on earth as it is done in heaven.[^p209-5] But is this the character of the presumptuous pretender to the love of []{.pb n="210"}God? Nay, but his love gives him a liberty to disobey, to break, not to keep,[^p210-1] the commandments of God. Perhaps when he was in fear of the wrath of God, he did labour to do his will. But now looking on himself as *not under the law,*[^p210-2] he thinks he is no longer obliged to observe it. He is therefore less zealous of good works,[^p210-3] less careful to abstain from evil; less watchful over his own heart, less jealous over his tongue. He is less earnest to deny himself, and to take up his cross daily.[^p210-4] In a word, the whole form of his life is changed, since he has fancied himself to be at *liberty.* He is no longer *exercising himself unto godliness; wrestling not*[^p210-5] only *with flesh and blood, but with principalities and powers, enduring hardships, agonizing to enter in at the strait gate.*[^p210-6] No; he has found an easier way to heaven; a broad, smooth, flowry path; in which he can say to his soul, "Soul, take thy ease, eat, drink, and be merry."[^p210-7] It follows with undeniable evidence, that he has not the true testimony of his own spirit. He cannot be conscious of having those marks which he hath not; that lowliness, meekness, and obedience. Nor yet can the Spirit of the God of truth bear witness to a lie; or testify that he is a child of God, when he is manifestly a child of the devil.
+[]{#s10-2-7}7. \* Once more. The scriptures teach, *this is the love of God* (the sure mark thereof) *that we keep his commandments,*[^p209-3] 1 *John* 5:3. And our Lord himself saith, *he that keepeth my commandments, he it is that loveth me,*[^p209-4] *John* 14:21. Love rejoices to obey; to do in every point, whatever is acceptable to the Beloved. A true lover of God hastens to do his will on earth as it is done in heaven.[^p209-5] But is this the character of the presumptuous pretender to the love of []{.pb n="210"}God? Nay, but his love gives him a liberty to disobey, to break, not to keep,[^p210-1] the commandments of God. Perhaps when he was in fear of the wrath of God, he did labour to do his will. But now looking on himself as *not under the law,*[^p210-2] he thinks he is no longer obliged to observe it. He is therefore less zealous of good works,[^p210-3] less careful to abstain from evil; less watchful over his own heart, less jealous over his tongue. He is less earnest to deny himself, and to take up his cross daily.[^p210-4] In a word, the whole form of his life is changed, since he has fancied himself to be at *liberty.* He is no longer *exercising himself unto godliness; wrestling not*[^p210-5] only *with flesh and blood, but with principalities and powers, enduring hardships, agonizing to enter in at the strait gate.*[^p210-6] No; he has found an easier way to heaven; a broad, smooth, flowry path; in which he can say to his soul, "Soul, take thy ease, eat, drink, and be merry."[^p210-7] It follows with undeniable evidence, that he has not the true testimony of his own spirit. He cannot be conscious of having those marks which he hath not; that lowliness, meekness, and obedience. Nor yet can the Spirit of the God of truth bear witness to a lie; or testify that he is a child of God, when he is manifestly a child of the devil.
 
 []{#s10-2-8}8. Discover thyself, thou poor self-deceiver! Thou who art confident of being a child of God, thou who sayest, "I have the witness in myself," []{.pb n="211"}and therefore defiest all thy enemies. Thou art weighed in the balance and found wanting;[^p211-1] even in the balance of the sanctuary. The word of the Lord hath tried thy soul, and proved thee to be reprobate silver.[^p211-2] Thou art not lowly of heart. Therefore thou hast not received the Spirit of Jesus unto this day. Thou art not gentle and meek; therefore thy joy is nothing worth: it is not joy in the Lord. Thou dost not keep his commandments; therefore thou lovest him not, neither art thou partaker of the Holy Ghost. It is consequently, as certain and as evident, as the oracles of God can make it, his Spirit doth not bear witness with thy Spirit, that thou art a child of God. O cry unto him that the scales may fall off thine eyes, that thou mayst know thyself as thou art known;[^p211-3] that thou mayst receive the sentence of death in thyself,[^p211-4] till thou hear the voice that raises the dead, saying, "Be of good cheer: thy sins are forgiven; thy faith hath made thee whole."[^p211-5]
 
@@ -82,21 +82,21 @@ Then a Christian can in no wise doubt, of his being a child of God. Of the forme
 
 [^p195-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 195-215. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not. "Discourse I." is so printed in 1771, where a second discourse on the same text, written later, follows as Sermon 11.
 
-[^p195-2]: Ed.: Rom. viii. 16.
+[^p195-2]: Ed.: Rom. 8:16.
 
-[^p195-3]: Ed.: 1 Tim. i. 7.
+[^p195-3]: Ed.: 1 Tim. 1:7.
 
-[^p195-4]: Ed.: 1 John iv. 6.
+[^p195-4]: Ed.: 1 John 4:6.
 
-[^p195-5]: Ed.: Compare Acts v. 39.
+[^p195-5]: Ed.: Compare Acts 5:39.
 
 [^p195-6]: Ed.: Jude 3.
 
-[^p196-1]: Ed.: Mark x. 27.
+[^p196-1]: Ed.: Mark 10:27.
 
-[^p196-2]: Ed.: Rom. viii. 16.
+[^p196-2]: Ed.: Rom. 8:16.
 
-[^p197-1]: Ed.: Rom. viii. 15.
+[^p197-1]: Ed.: Rom. 8:15.
 
 [^p197-2]: Tr.: "the Spirit itself."
 
@@ -104,189 +104,189 @@ Then a Christian can in no wise doubt, of his being a child of God. Of the forme
 
 [^p197-4]: Tr.: "bears witness with our spirit, that we are children of God."
 
-[^p197-5]: Ed.: Rom. viii. 16.
+[^p197-5]: Ed.: Rom. 8:16.
 
 [^p197-6]: Tr.: "with"; here the first part of the verb.
 
-[^p198-1]: Ed.: Compare Hab. ii. 2.
+[^p198-1]: Ed.: Compare Hab. 2:2.
 
-[^p198-2]: Ed.: 1 Cor. xiv. 20.
+[^p198-2]: Ed.: 1 Cor. 14:20.
 
-[^p198-3]: Ed.: 1 John ii. 3.
+[^p198-3]: Ed.: 1 John 2:3.
 
-[^p198-4]: Ed.: 1 John ii. 5.
+[^p198-4]: Ed.: 1 John 2:5.
 
-[^p199-1]: Ed.: 1 John ii. 29.
+[^p199-1]: Ed.: 1 John 2:29.
 
-[^p199-2]: Ed.: 1 John iii. 14.
+[^p199-2]: Ed.: 1 John 3:14.
 
-[^p199-3]: Ed.: So printed in 1771; the words are in 1 John iii. 14.
+[^p199-3]: Ed.: So printed in 1771; the words are in 1 John 3:14.
 
-[^p199-4]: Ed.: 1 John iii. 19.
+[^p199-4]: Ed.: 1 John 3:19.
 
-[^p199-5]: Ed.: So printed in 1771; these words are in 1 John iii. 19, and those that follow, "not in word," in verse 18.
+[^p199-5]: Ed.: So printed in 1771; these words are in 1 John 3:19, and those that follow, "not in word," in verse 18.
 
-[^p199-6]: Ed.: 1 John iii. 18; 1 John iv. 13.
+[^p199-6]: Ed.: 1 John 3:18; 1 John 4:13.
 
-[^p199-7]: Ed.: 1 John iii. 24.
+[^p199-7]: Ed.: 1 John 3:24.
 
-[^p199-8]: Ed.: 1 John iii. 24.
+[^p199-8]: Ed.: 1 John 3:24.
 
-[^p199-9]: Ed.: 2 Pet. iii. 18.
+[^p199-9]: Ed.: 2 Pet. 3:18.
 
-[^p199-10]: Ed.: Compare Rev. iii. 12.
+[^p199-10]: Ed.: Compare Rev. 3:12.
 
-[^p200-1]: Ed.: 1 Pet. iii. 4.
+[^p200-1]: Ed.: 1 Pet. 3:4.
 
-[^p200-2]: Ed.: Gal. v. 22.
+[^p200-2]: Ed.: Gal. 5:22.
 
-[^p200-3]: Ed.: Heb. xii. 28.
+[^p200-3]: Ed.: Heb. 12:28.
 
-[^p201-1]: Ed.: 1 Thess. iv. 4.
+[^p201-1]: Ed.: 1 Thess. 4:4.
 
-[^p201-2]: Ed.: 1 Cor. x. 31.
+[^p201-2]: Ed.: 1 Cor. 10:31.
 
-[^p201-3]: Ed.: 1746 to 1769 read "of our Conscience." 2 Cor. i. 12.
+[^p201-3]: Ed.: 1746 to 1769 read "of our Conscience." 2 Cor. 1:12.
 
-[^p201-4]: Ed.: 1 Pet. v. 7.
+[^p201-4]: Ed.: 1 Pet. 5:7.
 
-[^p201-5]: Ed.: 1746 to 1769 add "so as to be ready to lay down our Life for our Brother, as Christ laid down his Life for us" (1 John iii. 16).
+[^p201-5]: Ed.: 1746 to 1769 add "so as to be ready to lay down our Life for our Brother, as Christ laid down his Life for us" (1 John 3:16).
 
-[^p201-6]: Ed.: Rom. viii. 29.
+[^p201-6]: Ed.: Rom. 8:29.
 
-[^p201-7]: Ed.: Rom. viii. 16.
+[^p201-7]: Ed.: Rom. 8:16.
 
-[^p201-8]: Ed.: 1 Cor. ii. 10.
+[^p201-8]: Ed.: 1 Cor. 2:10.
 
-[^p202-1]: Ed.: Gal. ii. 20.
+[^p202-1]: Ed.: Gal. 2:20.
 
-[^p202-2]: Ed.: 1 John iv. 19.
+[^p202-2]: Ed.: 1 John 4:19.
 
-[^p203-1]: Ed.: Rev. i. 5; 1 John iv. 10.
+[^p203-1]: Ed.: Rev. 1:5; 1 John 4:10.
 
-[^p203-2]: Ed.: 1 John iv. 19.
+[^p203-2]: Ed.: 1 John 4:19.
 
-[^p203-3]: Ed.: 1 John iv. 21.
+[^p203-3]: Ed.: 1 John 4:21.
 
-[^p203-4]: Ed.: 1 Cor. ii. 12.
+[^p203-4]: Ed.: 1 Cor. 2:12.
 
-[^p203-5]: Ed.: 1 John v. 19.
+[^p203-5]: Ed.: 1 John 5:19.
 
-[^p203-6]: Ed.: Rom. viii. 16.
+[^p203-6]: Ed.: Rom. 8:16.
 
-[^p203-7]: Ed.: 1 Cor. ii. 12.
+[^p203-7]: Ed.: 1 Cor. 2:12.
 
-[^p203-8]: Ed.: 2 Cor. i. 12.
+[^p203-8]: Ed.: 2 Cor. 1:12.
 
-[^p203-9]: Ed.: Rom. viii. 16.
+[^p203-9]: Ed.: Rom. 8:16.
 
 [^p204-1]: Ed.: 1746 to 1769 read "an holy Delight."
 
-[^p205-1]: Ed.: John iii. 8.
+[^p205-1]: Ed.: John 3:8.
 
-[^p205-2]: Ed.: 1 Cor. ii. 11.
+[^p205-2]: Ed.: 1 Cor. 2:11.
 
-[^p205-3]: Ed.: Rom. xii. 3.
+[^p205-3]: Ed.: Rom. 12:3.
 
-[^p206-1]: Ed.: Col. ii. 18.
+[^p206-1]: Ed.: Col. 2:18.
 
-[^p206-2]: Ed.: Isa. v. 20.
+[^p206-2]: Ed.: Isa. 5:20.
 
-[^p206-3]: Ed.: 2 Thess. ii. 11.
+[^p206-3]: Ed.: 2 Thess. 2:11.
 
 [^p207-1]: Ed.: *Book of Common Prayer*, the Absolution at Morning Prayer.
 
 [^p207-2]: Ed.: *Book of Common Prayer*, the Absolution at the Lord's Supper.
 
-[^p207-3]: Ed.: Ps. li. 17.
+[^p207-3]: Ed.: Ps. 51:17.
 
-[^p207-4]: Ed.: Acts xxvi. 18.
+[^p207-4]: Ed.: Acts 26:18.
 
-[^p207-5]: Ed.: Acts xxvi. 18.
+[^p207-5]: Ed.: Acts 26:18.
 
-[^p208-1]: Ed.: 1 John iii. 14.
+[^p208-1]: Ed.: 1 John 3:14.
 
-[^p208-2]: Ed.: Eph. ii. 1.
+[^p208-2]: Ed.: Eph. 2:1.
 
-[^p208-3]: Ed.: Eph. ii. 5, 6.
+[^p208-3]: Ed.: Eph. 2:5, 6.
 
 [^p208-4]: Ed.: That is, waiving it.
 
-[^p208-5]: Ed.: Job xl. 4; 2 Sam. vii. 18; Job xlii. 5, 6. The question mark is so placed in 1771.
+[^p208-5]: Ed.: Job 40:4; 2 Sam. 7:18; Job 42:5, 6. The question mark is so placed in 1771.
 
-[^p209-1]: Ed.: James i. 19.
+[^p209-1]: Ed.: James 1:19.
 
-[^p209-2]: Ed.: Heb. x. 27.
+[^p209-2]: Ed.: Heb. 10:27.
 
-[^p209-3]: Ed.: 1 John v. 3.
+[^p209-3]: Ed.: 1 John 5:3.
 
-[^p209-4]: Ed.: John xiv. 21.
+[^p209-4]: Ed.: John 14:21.
 
-[^p209-5]: Ed.: Matt. vi. 10.
+[^p209-5]: Ed.: Matt. 6:10.
 
 [^p210-1]: Ed.: 1746 to 1769 read "not keep."
 
-[^p210-2]: Ed.: Rom. vi. 14.
+[^p210-2]: Ed.: Rom. 6:14.
 
-[^p210-3]: Ed.: Titus ii. 14.
+[^p210-3]: Ed.: Titus 2:14.
 
-[^p210-4]: Ed.: Luke ix. 23.
+[^p210-4]: Ed.: Luke 9:23.
 
-[^p210-5]: Ed.: 1 Tim. iv. 7.
+[^p210-5]: Ed.: 1 Tim. 4:7.
 
-[^p210-6]: Ed.: Eph. vi. 12; 2 Tim. ii. 3; Luke xiii. 24. "Agonizing" keeps the Greek word that the Authorized Version translates "strive".
+[^p210-6]: Ed.: Eph. 6:12; 2 Tim. 2:3; Luke 13:24. "Agonizing" keeps the Greek word that the Authorized Version translates "strive".
 
-[^p210-7]: Ed.: Luke xii. 19.
+[^p210-7]: Ed.: Luke 12:19.
 
-[^p211-1]: Ed.: Dan. v. 27.
+[^p211-1]: Ed.: Dan. 5:27.
 
-[^p211-2]: Ed.: Jer. vi. 30.
+[^p211-2]: Ed.: Jer. 6:30.
 
-[^p211-3]: Ed.: 1 Cor. xiii. 12.
+[^p211-3]: Ed.: 1 Cor. 13:12.
 
-[^p211-4]: Ed.: 2 Cor. i. 9.
+[^p211-4]: Ed.: 2 Cor. 1:9.
 
-[^p211-5]: Ed.: Matt. ix. 2, 22.
+[^p211-5]: Ed.: Matt. 9:2, 22.
 
-[^p212-1]: Ed.: Mal. iv. 2.
+[^p212-1]: Ed.: Mal. 4:2.
 
-[^p212-2]: Ed.: Acts xxvi. "The wise Roman" is Festus.
+[^p212-2]: Ed.: Acts 26. "The wise Roman" is Festus.
 
-[^p212-3]: Ed.: Luke v. 20.
+[^p212-3]: Ed.: Luke 5:20.
 
-[^p213-1]: Ed.: 1 Cor. ii. 14.
+[^p213-1]: Ed.: 1 Cor. 2:14.
 
-[^p213-2]: Ed.: 1 Pet. iii. 21.
+[^p213-2]: Ed.: 1 Pet. 3:21.
 
-[^p214-1]: Ed.: Gal. v. 22, 23; Col. iii. 12.
+[^p214-1]: Ed.: Gal. 5:22, 23; Col. 3:12.
 
-[^p214-2]: Ed.: Eph. vi. 11.
+[^p214-2]: Ed.: Eph. 6:11.
 
-[^p214-3]: Ed.: Matt. xii. 26.
+[^p214-3]: Ed.: Matt. 12:26.
 
-[^p214-4]: Ed.: 1 John iii. 8.
+[^p214-4]: Ed.: 1 John 3:8.
 
-[^p214-5]: Ed.: 2 Cor. ix. 15.
+[^p214-5]: Ed.: 2 Cor. 9:15.
 
-[^p214-6]: Ed.: 2 Tim. i. 12.
+[^p214-6]: Ed.: 2 Tim. 1:12.
 
-[^p214-7]: Ed.: Gal. iv. 6.
+[^p214-7]: Ed.: Gal. 4:6.
 
-[^p214-8]: Ed.: Rom. viii. 16.
+[^p214-8]: Ed.: Rom. 8:16.
 
 [^p214-9]: Ed.: *Book of Common Prayer*, A General Thanksgiving: "that we shew forth thy praise, not only with our lips, but in our lives."
 
 [^p214-10]: Ed.: 1746 to 1769 read "sealed."
 
-[^p214-11]: Ed.: 1 Cor. vi. 20.
+[^p214-11]: Ed.: 1 Cor. 6:20.
 
-[^p215-1]: Ed.: 1 John iii. 3.
+[^p215-1]: Ed.: 1 John 3:3.
 
-[^p215-2]: Ed.: 1 John iii. 1.
+[^p215-2]: Ed.: 1 John 3:1.
 
-[^p215-3]: Ed.: 2 Cor. vii. 1.
+[^p215-3]: Ed.: 2 Cor. 7:1.
 
-[^p215-4]: Ed.: Rom. xii. 1; 1 Pet. ii. 5.
+[^p215-4]: Ed.: Rom. 12:1; 1 Pet. 2:5.
 
 [^p198-5]: Ed.: 1769 reads "hereby we know."
 

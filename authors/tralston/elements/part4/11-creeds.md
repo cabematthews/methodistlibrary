@@ -156,13 +156,13 @@ Those who acknowledge no creed but the Bible must, in the nature of things, adop
 
 :::
 
-[^p923-1]: Ed.: See [1 Pet. iii. 15]{.iref}.
+[^p923-1]: Ed.: See [1 Pet. 3:15]{.iref}.
 
-[^p925-1]: Ed.: See [Eph. v. 19]{.iref}.
+[^p925-1]: Ed.: See [Eph. 5:19]{.iref}.
 
-[^p925-2]: Ed.: [1 Tim. iv. 14]{.iref}.
+[^p925-2]: Ed.: [1 Tim. 4:14]{.iref}.
 
-[^p928-1]: Ed.: [Rom. ii. 14]{.iref}.
+[^p928-1]: Ed.: [Rom. 2:14]{.iref}.
 
 [^p922-1]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.
 

@@ -6,7 +6,7 @@ title: "Sermon 65. The Duty of Reproving Our Neighbour"
 
 ## Sermon 65. The Duty of Reproving Our Neighbour
 
-[[Leviticus]{.sc} xix. 17.]{.epi}[^p225-1]
+[[Leviticus]{.sc} 19:17.]{.epi}[^p225-1]
 
 *Thou shalt not hate thy brother in thy heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.*
 
@@ -79,94 +79,94 @@ But they despair; they have no hope of escaping out of it. And they sink into it
 
 [^p225-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 225-236; the title stands on a page of its own, p. 223. The number is that of Thomas Jackson's edition of the *Works* (1829). The Wesley Works Editorial Project dates it July 28, 1787. No earlier printing could be found online, so there are no variants to give.
 
-[^p225-2]: Ed.: Compare Acts xv. 10.
+[^p225-2]: Ed.: Compare Acts 15:10.
 
-[^p225-3]: Ed.: Gal. v. 1.
+[^p225-3]: Ed.: Gal. 5:1.
 
-[^p225-4]: Ed.: Lev. xix. 10.
+[^p225-4]: Ed.: Lev. 19:10.
 
-[^p225-5]: Ed.: Lev. xix. 11.
+[^p225-5]: Ed.: Lev. 19:11.
 
-[^p225-6]: Ed.: Lev. xix. 13.
+[^p225-6]: Ed.: Lev. 19:13.
 
-[^p225-7]: Ed.: Lev. xix. 14.
+[^p225-7]: Ed.: Lev. 19:14.
 
-[^p226-1]: Ed.: Compare Ps. xxxiv. 15.
+[^p226-1]: Ed.: Compare Ps. 34:15.
 
-[^p226-2]: Ed.: Lev. xix. 15.
+[^p226-2]: Ed.: Lev. 19:15.
 
-[^p226-3]: Ed.: Lev. xix. 16.
+[^p226-3]: Ed.: Lev. 19:16.
 
-[^p226-4]: Ed.: Lev. xix. 17.
+[^p226-4]: Ed.: Lev. 19:17.
 
-[^p227-1]: Ed.: Compare Rom. xiv. 4.
+[^p227-1]: Ed.: Compare Rom. 14:4.
 
-[^p228-1]: Ed.: Matt. vii. 6.
+[^p228-1]: Ed.: Matt. 7:6.
 
-[^p228-2]: Ed.: Compare Rom. iii. 18.
+[^p228-2]: Ed.: Compare Rom. 3:18.
 
-[^p228-3]: Ed.: Compare Matt. iii. 7.
+[^p228-3]: Ed.: Compare Matt. 3:7.
 
 [^p228-4]: Ed.: Compare Richard Baxter, *The Saints Everlasting Rest* (1650). The place is not given.
 
-[^p229-1]: Ed.: 1 John ii. 11.
+[^p229-1]: Ed.: 1 John 2:11.
 
-[^p229-2]: Ed.: 1 John iii. 15.
+[^p229-2]: Ed.: 1 John 3:15.
 
-[^p230-1]: Ed.: Compare 2 Tim. i. 12.
+[^p230-1]: Ed.: Compare 2 Tim. 1:12.
 
-[^p230-2]: Ed.: Deut. xxxiii. 25.
+[^p230-2]: Ed.: Deut. 33:25.
 
-[^p230-3]: Ed.: 2 Tim. i. 7.
+[^p230-3]: Ed.: 2 Tim. 1:7.
 
-[^p231-1]: Ed.: Compare 1 Cor. xv. 58.
+[^p231-1]: Ed.: Compare 1 Cor. 15:58.
 
-[^p231-2]: Ed.: James i. 20.
+[^p231-2]: Ed.: James 1:20.
 
-[^p231-3]: Ed.: Compare James i. 17.
+[^p231-3]: Ed.: Compare James 1:17.
 
-[^p232-1]: Ed.: Compare 1 Cor. xiv. 25.
+[^p232-1]: Ed.: Compare 1 Cor. 14:25.
 
-[^p233-1]: Ed.: Heb. iv. 12.
+[^p233-1]: Ed.: Heb. 4:12.
 
 [^p233-2]: Tr.: "A jest does more than severity." Compare Horace, *Satires* I. x. 14-15.
 
-[^p233-3]: Ed.: Prov. xxvi. 5.
+[^p233-3]: Ed.: Prov. 26:5.
 
-[^p234-1]: Ed.: Prov. xv. 23.
+[^p234-1]: Ed.: Prov. 15:23.
 
-[^p234-2]: Ed.: 2 Tim. iv. 2.
+[^p234-2]: Ed.: 2 Tim. 4:2.
 
 [^p234-3]: Tr.: "If he is well, if he is cheerful, if, in short, he asks." Compare Horace, *Epistles* I. xiii. 3.
 
 [^p234-4]: Tr.: "The favourable times for speaking." Compare Virgil, *Aeneid* iv. 293-294.
 
-[^p235-1]: Ed.: Rom. xii. 1.
+[^p235-1]: Ed.: Rom. 12:1.
 
-[^p235-2]: Ed.: Compare 2 Tim. iv. 2.
+[^p235-2]: Ed.: Compare 2 Tim. 4:2.
 
 [^p235-3]: Ed.: So 1788. Jackson's edition has "are self-condemned."
 
 [^p235-4]: Ed.: Compare Milton, *Paradise Lost* i. 335-336.
 
-[^p235-5]: Ed.: Compare John viii. 44.
+[^p235-5]: Ed.: Compare John 8:44.
 
-[^p235-6]: Ed.: Compare John i. 29.
+[^p235-6]: Ed.: Compare John 1:29.
 
-[^p235-7]: Ed.: Compare Matt. ix. 2.
+[^p235-7]: Ed.: Compare Matt. 9:2.
 
-[^p236-1]: Ed.: Compare Heb. x. 36. Pages 236 and 237 are missing from the clearer scan; the text of page 236 is from a microfilm of another copy.
+[^p236-1]: Ed.: Compare Heb. 10:36. Pages 236 and 237 are missing from the clearer scan; the text of page 236 is from a microfilm of another copy.
 
-[^p236-2]: Ed.: Compare Gal. vi. 9.
+[^p236-2]: Ed.: Compare Gal. 6:9.
 
-[^p236-3]: Ed.: Compare Rom. iv. 18.
+[^p236-3]: Ed.: Compare Rom. 4:18.
 
-[^p236-4]: Ed.: Compare Eccles. xi. 1.
+[^p236-4]: Ed.: Compare Eccles. 11:1.
 
-[^p236-5]: Ed.: Compare Gal. v. 6.
+[^p236-5]: Ed.: Compare Gal. 5:6.
 
-[^p236-6]: Ed.: Compare Rom. v. 1.
+[^p236-6]: Ed.: Compare Rom. 5:1.
 
-[^p236-7]: Ed.: Compare 1 Cor. ix. 7.
+[^p236-7]: Ed.: Compare 1 Cor. 9:7.
 
-[^p236-8]: Ed.: Ps. lxvii. 7, in the *Book of Common Prayer.*
+[^p236-8]: Ed.: Ps. 67:7, in the *Book of Common Prayer.*

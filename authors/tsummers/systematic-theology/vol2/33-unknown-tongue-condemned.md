@@ -9,7 +9,7 @@ book: "Book VII, Part III. Of Speaking in the Congregation in Such a Tongue as t
 
 ## § 1. By Scripture
 
-Let us refer to the word of God. It is only incidentally—we had almost said, by chance—that there is an allusion to this subject in the Scriptures. Uninspired men would never have imagined it necessary to interdict a custom so absurd. But the Holy Spirit knew what is in man and of what he is capable, and hence there is one trenchant passage which settles the question, we were going to say, without controversy or cavil; but no question can be so settled—men will cavil at every thing, oppose every thing; but to every candid mind the language of the apostle in [1 Cor. xiv.]{.iref} is the end of controversy on this subject.
+Let us refer to the word of God. It is only incidentally—we had almost said, by chance—that there is an allusion to this subject in the Scriptures. Uninspired men would never have imagined it necessary to interdict a custom so absurd. But the Holy Spirit knew what is in man and of what he is capable, and hence there is one trenchant passage which settles the question, we were going to say, without controversy or cavil; but no question can be so settled—men will cavil at every thing, oppose every thing; but to every candid mind the language of the apostle in [1 Cor. 14]{.iref} is the end of controversy on this subject.
 
 The Corinthians, who were endowed with the miraculous gift of tongues for the confirmation and spread of Christianity, were beginning to make an ostentatious display of this wonderful accomplishment. For this the apostle rebukes them: “Except ye utter by the tongue words easy to be understood, how shall it be known what is spoken? for ye shall speak into the air.”[^e289-1] “For if I pray in an unknown tongue, my spirit prayeth, but my understanding is unfruitful. What is it then? I will pray with the spirit, and I will pray with the understanding also: I will sing with the spirit, and I will sing with the understanding also. Else when thou shalt bless with the spirit, how shall he that occupieth the room of the unlearned say Amen at thy giving of thanks, seeing he understandeth not what thou sayest? For thou verily givest thanks well, but the other is not edified. I thank my God, I speak with tongues more than you all: yet in the Church I had rather speak five words with my understanding, that by my voice I might teach others also, than ten thousand words in an unknown tongue.... Let all things be done unto edifying.... For God is not the author of confusion, but of peace, as in all Churches of the saints.”[^e289-2] If it was folly for the Corinthians to speak with foreign tongues, when there was no occasion for it and []{.pb n="290"}none to interpret them, what folly must it be to make that the law of the Church all over the world. It is useless to speak of the Latin as being universally understood: it is rather universally unknown. There was a time when many of the clergy knew little or nothing of the Latin which they mumbled and muttered in the mass. Some know none too much of it now, and not one in a thousand of their hearers (if indeed they can hear any thing in the mass) understand a sentence of it. Paul decides the question: “If I know not the meaning of the voice, I shall be unto him that speaketh a barbarian; and he that speaketh shall be a barbarian unto me.”[^e290-1]
 
@@ -35,10 +35,10 @@ Papists say this is not a matter of dogma, but of discipline, and so may be vari
 
 This much must be said, that the defense of this absurd, unscriptural, and anti-patristic custom is worthy of it. No more need be added.
 
-[^e289-1]: Ed.: [1 Cor. xiv. 9]{.iref}.
+[^e289-1]: Ed.: [1 Cor. 14:9]{.iref}.
 
-[^e289-2]: Ed.: [1 Cor. xiv. 14–19, 26, 33]{.iref}.
+[^e289-2]: Ed.: [1 Cor. 14:14–19, 26, 33]{.iref}.
 
-[^e290-1]: Ed.: [1 Cor. xiv. 11]{.iref}.
+[^e290-1]: Ed.: [1 Cor. 14:11]{.iref}.
 
 [^e291-1]: Tr.: “By the work done.”

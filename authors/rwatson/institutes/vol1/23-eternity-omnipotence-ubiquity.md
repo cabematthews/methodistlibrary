@@ -82,21 +82,21 @@ The usual argument *a priori,* on this attribute of the Divine nature, has been 
 
 Among metaphysicians, it has been matter of dispute, whether God is present everywhere by an infinite extension of his essence. This is the opinion of Newton, Dr. S. Clarke, and their followers; others have objected to this notion, that it might then be said, God is neither in heaven nor in earth, but only a part of God in []{.pb n="413"}each. The former opinion, however, appears most in harmony with the Scriptures; though the term *extension,* through the inadequacy of language, conveys too material an idea. The objection just stated is wholly grounded on notions taken from material objects, and is therefore of little weight, because it is not applicable to an immaterial substance. It is best to confess with one who had thought deeply on the subject, “There is an incomprehensibleness in the *manner* of every thing about which no controversy can or ought to be concerned.”[^p413-8] That we cannot comprehend how God is fully, and completely, and undividedly present everywhere, need not surprise us, when we reflect that the manner in which our own minds are present with our bodies is as incomprehensible, as the manner in which the Supreme mind is present with every thing in the universe.
 
-[^e393-3]: Ed.: [Exod. iii. 14]{.iref}.
+[^e393-3]: Ed.: [Exod. 3:14]{.iref}.
 
 [^e393-4]: Tr.: “on the side of what comes after;” eternity without end.
 
-[^e393-5]: Ed.: [1 Tim. vi. 16]{.iref}.
+[^e393-5]: Ed.: [1 Tim. 6:16]{.iref}.
 
-[^e393-6]: Ed.: [Ps. xc. 2]{.iref}. The words that follow are [Ps. cii. 25–27]{.iref}.
+[^e393-6]: Ed.: [Ps. 90:2]{.iref}. The words that follow are [Ps. 102:25–27]{.iref}.
 
-[^e394-1]: Ed.: [Isa. lvii. 15]{.iref}.
+[^e394-1]: Ed.: [Isa. 57:15]{.iref}.
 
-[^e394-2]: Ed.: [Isa. xliv. 6]{.iref}; [Rev. i. 17]{.iref}.
+[^e394-2]: Ed.: [Isa. 44:6]{.iref}; [Rev. 1:17]{.iref}.
 
-[^e394-3]: Ed.: [Ps. xxxvi. 9]{.iref}.
+[^e394-3]: Ed.: [Ps. 36:9]{.iref}.
 
-[^e394-4]: Ed.: [Rom. i. 20]{.iref}.
+[^e394-4]: Ed.: [Rom. 1:20]{.iref}.
 
 [^p395-5]: A curious instance of the transmission of this *name,* and one of the peculiarities of the Hebrew faith, even into China, is mentioned in the following extract of “A *Memoir of Lao-tseu, a Chinese philosopher, who flourished in the sixth century before our era, and who professed the opinions ascribed to Plato and to Pythagoras.*” (By M. Abel [Remusat]{.sc}.)—“The metaphysics of Lao-tseu have many other remarkable features, which I have endeavoured to develope in my memoir, and which for various reasons I am obliged to pass over in silence. How, in fact, should I give an idea of those lofty abstractions, of those inextricable subtleties, in which the oriental imagination disports and goes astray? It will suffice to say here, that the opinions of the Chinese philosopher on the origin and constitution of the universe, have neither ridiculous fables nor offensive absurdities; that they bear the stamp of a noble and elevated mind; and that in the sublime reveries which distinguish them, they exhibit a striking and incontestable conformity with the doctrine which was professed a little later by the schools of Pythagoras and Plato. Like the Pythagoreans and the Stoics, our author admits, as the First Cause, Reason, an ineffable uncreated Being, that is the type of the universe, and has no type but itself. Like Pythagoras, he takes human souls to be emanations of the ethereal substance, which are re-united with it after death; and, like Plato, he refuses to the wicked the faculty of returning into the bosom of the Universal Soul. Like Pythagoras, he gives to the first principles of things the names of numbers; and his cosmogony is, in some degree, algebraical. He attaches the chain of beings to that which he calls *One,* then to *Two,* then to *Three,* which have made all things. The divine Plato, who had adopted this mysterious dogma, seems to be afraid of revealing it to the profane. He envelopes it in clouds in his famous letter to the three friends; he teaches it to Dionysius of Syracuse; but by enigmas, as he says himself, lest his tablets falling into the hands of some stranger, they should be read and understood. Perhaps the recollection of the recent death of Socrates imposed this reserve upon him. Lao-tseu does not make use of these indirect ways; and what is most clear in his book is, that a *Triune* being formed the universe. To complete the singularity, he gives to his being a Hebrew name hardly changed, the very name which in our book designates Him [who was, and is, and shall be]{.sc}. This last circumstance confirms all that the tradition indicated of the journey to the west, and leaves no doubt of the origin of his doctrine. Probably he received it either from the Jews of the ten tribes, whom the conquest of Sulmanazan had just dispersed throughout Asia, or from the apostles of some Phenician sect, to which those philosophers also belonged who were the masters and precursors of Pythagoras and Plato.”
 
@@ -110,77 +110,77 @@ Among metaphysicians, it has been matter of dispute, whether God is present ever
 
 [^p400-7]: [Paley]{.sc}.
 
-[^e400-1]: Ed.: [Rev. i. 4, 8; iv. 8]{.iref}.
+[^e400-1]: Ed.: [Rev. 1:4, 8; 4:8]{.iref}.
 
-[^e400-2]: Ed.: [Gen. i. 1]{.iref}.
+[^e400-2]: Ed.: [Gen. 1:1]{.iref}.
 
-[^e400-3]: Ed.: [Gen. i. 16]{.iref}.
+[^e400-3]: Ed.: [Gen. 1:16]{.iref}.
 
-[^e401-1]: Ed.: [Ps. lxxxvi. 8]{.iref}, where the Authorized Version has only “Among the gods.”
+[^e401-1]: Ed.: [Ps. 86:8]{.iref}, where the Authorized Version has only “Among the gods.”
 
-[^e401-2]: Ed.: [Ps. xxxiii. 9]{.iref}.
+[^e401-2]: Ed.: [Ps. 33:9]{.iref}.
 
-[^e401-3]: Ed.: [Ps. xix. 1]{.iref}.
+[^e401-3]: Ed.: [Ps. 19:1]{.iref}.
 
-[^e401-4]: Ed.: [Job ix. 8–10; xxvi. 7, 8, 10]{.iref}.
+[^e401-4]: Ed.: [Job 9:8–10; 26:7, 8, 10]{.iref}.
 
-[^e401-5]: Ed.: [Col. i. 17]{.iref}.
+[^e401-5]: Ed.: [Col. 1:17]{.iref}.
 
-[^e401-6]: Ed.: [Job xxxviii. 10, 11]{.iref}.
+[^e401-6]: Ed.: [Job 38:10, 11]{.iref}.
 
-[^e401-7]: Ed.: [Job xxviii. 24–26]{.iref}.
+[^e401-7]: Ed.: [Job 28:24–26]{.iref}.
 
-[^e401-8]: Ed.: [Isa. xl. 12]{.iref}, where the Authorized Version has “the hills in a balance.”
+[^e401-8]: Ed.: [Isa. 40:12]{.iref}, where the Authorized Version has “the hills in a balance.”
 
-[^e401-9]: Ed.: [Job xxvi. 11, 12]{.iref}.
+[^e401-9]: Ed.: [Job 26:11, 12]{.iref}.
 
-[^e402-1]: Ed.: [Job ix. 5–7]{.iref}.
+[^e402-1]: Ed.: [Job 9:5–7]{.iref}.
 
-[^e402-2]: Ed.: [Ps. civ. 4]{.iref}; [Heb. i. 7]{.iref}.
+[^e402-2]: Ed.: [Ps. 104:4]{.iref}; [Heb. 1:7]{.iref}.
 
-[^e402-3]: Ed.: See [Isa. vi. 2]{.iref}.
+[^e402-3]: Ed.: See [Isa. 6:2]{.iref}.
 
-[^e402-4]: Ed.: [Isa. xl. 22, 15, 17, 23]{.iref}.
+[^e402-4]: Ed.: [Isa. 40:22, 15, 17, 23]{.iref}.
 
-[^e402-5]: Ed.: [Ps. lxxv. 7]{.iref}.
+[^e402-5]: Ed.: [Ps. 75:7]{.iref}.
 
-[^e402-6]: Ed.: [Ps. xxii. 28]{.iref}.
+[^e402-6]: Ed.: [Ps. 22:28]{.iref}.
 
-[^e402-7]: Ed.: [2 Pet. ii. 4]{.iref}.
+[^e402-7]: Ed.: [2 Pet. 2:4]{.iref}.
 
-[^e402-8]: Ed.: See [John v. 28, 29]{.iref}; [Rev. xx. 11–13]{.iref}; [Matt. xxiv. 29; xxv. 32, 46]{.iref}.
+[^e402-8]: Ed.: See [John 5:28, 29]{.iref}; [Rev. 20:11–13]{.iref}; [Matt. 24:29; 25:32, 46]{.iref}.
 
-[^e402-9]: Ed.: [Jer. v. 22]{.iref}.
+[^e402-9]: Ed.: [Jer. 5:22]{.iref}.
 
-[^e402-10]: Ed.: See [Ps. civ. 32; cxliv. 5]{.iref}.
+[^e402-10]: Ed.: See [Ps. 104:32; 144:5]{.iref}.
 
-[^e402-11]: Ed.: See [Job ix. 6]{.iref}.
+[^e402-11]: Ed.: See [Job 9:6]{.iref}.
 
-[^e403-1]: Ed.: See [Ps. cxlvii. 16, 17]{.iref}.
+[^e403-1]: Ed.: See [Ps. 147:16, 17]{.iref}.
 
-[^e403-2]: Ed.: [Isa. xl. 17]{.iref}.
+[^e403-2]: Ed.: [Isa. 40:17]{.iref}.
 
-[^e403-3]: Ed.: [1 Chron. xvi. 24, 25, 27–29]{.iref}; [Ps. xxvii. 1]{.iref}; [Rom. viii. 31]{.iref}; [Ps. cxxiv. 8; lvi. 3]{.iref}.
+[^e403-3]: Ed.: [1 Chron. 16:24, 25, 27–29]{.iref}; [Ps. 27:1]{.iref}; [Rom. 8:31]{.iref}; [Ps. 124:8; 56:3]{.iref}.
 
-[^e403-4]: Ed.: [Exod. iii. 14]{.iref}.
+[^e403-4]: Ed.: [Exod. 3:14]{.iref}.
 
 [^p404-8]: [Howe]{.sc}.
 
 [^p404-9]: Bishop [Wilkins]{.sc}.
 
-[^e404-1]: Ed.: [Job xxvi. 14]{.iref}.
+[^e404-1]: Ed.: [Job 26:14]{.iref}.
 
 [^p405-1]: [Pearson]{.sc} *On the Creed.*
 
-[^e405-1]: Ed.: [Job xxvi. 14]{.iref}.
+[^e405-1]: Ed.: [Job 26:14]{.iref}.
 
-[^e406-1]: Ed.: [Ps. cxxxix. 7–10]{.iref}; [Jer. xxiii. 24, 23]{.iref}; [Isa. lxvi. 1]{.iref}; [1 Kings viii. 27]{.iref}; [Amos ix. 2, 3]{.iref}; [Acts xvii. 28]{.iref}; [Eph. i. 23; iv. 10]{.iref}.
+[^e406-1]: Ed.: [Ps. 139:7–10]{.iref}; [Jer. 23:24, 23]{.iref}; [Isa. 66:1]{.iref}; [1 Kings 8:27]{.iref}; [Amos 9:2, 3]{.iref}; [Acts 17:28]{.iref}; [Eph. 1:23; 4:10]{.iref}.
 
 [^p407-2]: [Sumner]{.sc}’s *Records of the Creation.*
 
 [^p407-3]: *Decline and Fall,* &c.
 
-[^e407-1]: Ed.: [1 Cor. i. 19–21]{.iref}.
+[^e407-1]: Ed.: [1 Cor. 1:19–21]{.iref}.
 
 [^p409-4]: [Amory]{.sc}’s *Sermons.*
 

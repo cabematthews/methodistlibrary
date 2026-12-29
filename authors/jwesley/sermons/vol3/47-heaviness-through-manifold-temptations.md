@@ -6,7 +6,7 @@ title: "Sermon 47. Heaviness through Manifold Temptations"
 
 ## Sermon 47. Heaviness through Manifold Temptations
 
-[1 [Peter]{.sc} i. 6.]{.epi}[^p336-1]
+[1 [Peter]{.sc} 1:6.]{.epi}[^p336-1]
 
 *Now for a season, if need be, ye are in heaviness through manifold temptations.*[^p336-2]
 
@@ -90,113 +90,113 @@ There may be sorrow without sin.
 
 [^p336-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 336-355. The sermon was first printed in *Sermons on Several Occasions*, vol. IV (1760), and the text has been compared with two different printings of that volume, one by John Grabham alone and one by J. Grabham and W. Pine. Differences of wording are given in the notes. 1771 prints no title, either here or in its table of contents; the title here is that of Thomas Jackson's edition of the *Works* (vol. VI, London, 1829). 1760 has "Heaviness thro' Manifold Temptations."
 
-[^p336-2]: Ed.: 1 Pet. i. 6.
+[^p336-2]: Ed.: 1 Pet. 1:6.
 
 [^p336-3]: Ed.: Sermon 46, *The Wilderness State*.
 
-[^p337-1]: Ed.: 1 Pet. i. 6.
+[^p337-1]: Ed.: 1 Pet. 1:6.
 
-[^p337-2]: Ed.: 1 Pet. i. 6.
+[^p337-2]: Ed.: 1 Pet. 1:6.
 
-[^p337-3]: Ed.: 1 Pet. i. 7.
+[^p337-3]: Ed.: 1 Pet. 1:7.
 
-[^p337-4]: Ed.: 1 Pet. i. 9.
+[^p337-4]: Ed.: 1 Pet. 1:9.
 
-[^p337-5]: Ed.: Compare Heb. xi. 27.
+[^p337-5]: Ed.: Compare Heb. 11:27.
 
-[^p337-6]: Ed.: Compare Phil. iv. 7.
+[^p337-6]: Ed.: Compare Phil. 4:7.
 
-[^p338-1]: Ed.: Compare 1 Pet. i. 3.
+[^p338-1]: Ed.: Compare 1 Pet. 1:3.
 
-[^p338-2]: Ed.: Compare 1 Pet. i. 2.
+[^p338-2]: Ed.: Compare 1 Pet. 1:2.
 
-[^p338-3]: Ed.: Compare Rom. v. 2.
+[^p338-3]: Ed.: Compare Rom. 5:2.
 
-[^p338-4]: Ed.: 1 Pet. i. 8.
+[^p338-4]: Ed.: 1 Pet. 1:8.
 
-[^p338-5]: Ed.: Compare Rom. v. 5.
+[^p338-5]: Ed.: Compare Rom. 5:5.
 
-[^p338-6]: Ed.: 1 Pet. i. 8.
+[^p338-6]: Ed.: 1 Pet. 1:8.
 
-[^p338-7]: Ed.: Compare 1 Cor. xiii. 12.
+[^p338-7]: Ed.: Compare 1 Cor. 13:12.
 
-[^p339-1]: Ed.: Prov. xxiii. 26.
+[^p339-1]: Ed.: Prov. 23:26.
 
-[^p339-2]: Ed.: Compare Ezek. xxiv. 16.
+[^p339-2]: Ed.: Compare Ezek. 24:16.
 
-[^p339-3]: Ed.: Compare Gen. xv. 1.
+[^p339-3]: Ed.: Compare Gen. 15:1.
 
-[^p339-4]: Ed.: Compare Ps. xxxvii. 4.
+[^p339-4]: Ed.: Compare Ps. 37:4.
 
-[^p339-5]: Ed.: Compare 1 Pet. i. 5.
+[^p339-5]: Ed.: Compare 1 Pet. 1:5.
 
-[^p339-6]: Ed.: Compare 1 Pet. i. 14, 15.
+[^p339-6]: Ed.: Compare 1 Pet. 1:14, 15.
 
-[^p339-7]: Ed.: Compare 1 Pet. i. 18, 19.
+[^p339-7]: Ed.: Compare 1 Pet. 1:18, 19.
 
-[^p339-8]: Ed.: Compare 1 Pet. i. 21, 22.
+[^p339-8]: Ed.: Compare 1 Pet. 1:21, 22.
 
-[^p339-9]: Ed.: Compare 1 Pet. i. 2.
+[^p339-9]: Ed.: Compare 1 Pet. 1:2.
 
 [^p340-1]: Ed.: Wesley's translation follows.
 
-[^p341-1]: Ed.: Compare Wisd. ix. 15.
+[^p341-1]: Ed.: Compare Wisd. 9:15.
 
-[^p341-2]: Ed.: Compare Gal. v. 6.
+[^p341-2]: Ed.: Compare Gal. 5:6.
 
-[^p341-3]: Ed.: Compare 1 Pet. iv. 14.
+[^p341-3]: Ed.: Compare 1 Pet. 4:14.
 
-[^p341-4]: Ed.: Compare 2 Cor. vi. 10.
+[^p341-4]: Ed.: Compare 2 Cor. 6:10.
 
-[^p341-5]: Ed.: 1 Pet. i. 6.
+[^p341-5]: Ed.: 1 Pet. 1:6.
 
 [^p342-9]: Ed.: 1771 prints "his," the "t" having dropped out at the start of the line.
 
 [^p342-1]: Ed.: Compare Milton, *Paradise Lost*, vi. 462-464: "But pain is perfet miserie, the worst / Of evils, and excessive, overturnes / All patience." The lines are given from memory.
 
-[^p342-2]: Ed.: Compare Luke xxi. 19.
+[^p342-2]: Ed.: Compare Luke 21:19.
 
-[^p343-1]: Ed.: Compare Lev. xxvi. 16.
+[^p343-1]: Ed.: Compare Lev. 26:16.
 
-[^p343-2]: Ed.: Compare Prov. i. 27.
+[^p343-2]: Ed.: Compare Prov. 1:27.
 
-[^p343-3]: Ed.: Compare Prov. vi. 11.
+[^p343-3]: Ed.: Compare Prov. 6:11.
 
-[^p343-4]: Ed.: Compare Luke x. 31, 32.
+[^p343-4]: Ed.: Compare Luke 10:31, 32.
 
-[^p343-5]: Ed.: Compare 1 Tim. vi. 8.
+[^p343-5]: Ed.: Compare 1 Tim. 6:8.
 
-[^p343-6]: Ed.: Compare Job xxiv. 8.
+[^p343-6]: Ed.: Compare Job 24:8.
 
 [^p343-7]: Ed.: Juvenal, *Satires*, iii. 152, 153. Tr.: "Unhappy poverty has nothing harder in it than this, that it makes men ridiculous." The source is given from memory.
 
-[^p344-1]: Ed.: Compare Gen. iii. 19.
+[^p344-1]: Ed.: Compare Gen. 3:19.
 
-[^p344-2]: Ed.: Compare Judg. xviii. 7.
+[^p344-2]: Ed.: Compare Judg. 18:7.
 
-[^p344-3]: Ed.: Compare Deut. xxix. 4.
+[^p344-3]: Ed.: Compare Deut. 29:4.
 
-[^p344-4]: Ed.: Compare Deut. xiii. 6; 1 Sam. xviii. 1.
+[^p344-4]: Ed.: Compare Deut. 13:6; 1 Sam. 18:1.
 
 [^p345-1]: Ed.: Compare Milton, *Paradise Lost*, v. 19: "Heav'ns last best gift."
 
-[^p345-2]: Ed.: Compare Job xiv. 2.
+[^p345-2]: Ed.: Compare Job 14:2.
 
 [^p345-3]: Ed.: The source of this line has not been found.
 
-[^p345-4]: Ed.: Compare 1 Tim. v. 6.
+[^p345-4]: Ed.: Compare 1 Tim. 5:6.
 
-[^p345-5]: Ed.: Compare Jer. viii. 6.
+[^p345-5]: Ed.: Compare Jer. 8:6.
 
-[^p345-6]: Ed.: Compare, and contrast, Phil. ii. 12.
+[^p345-6]: Ed.: Compare, and contrast, Phil. 2:12.
 
-[^p345-7]: Ed.: Compare Gal. v. 7.
+[^p345-7]: Ed.: Compare Gal. 5:7.
 
-[^p346-1]: Ed.: 1 Pet. v. 8.
+[^p346-1]: Ed.: 1 Pet. 5:8.
 
-[^p346-2]: Ed.: Compare Eph. vi. 16.
+[^p346-2]: Ed.: Compare Eph. 6:16.
 
-[^p346-3]: Ed.: Compare Eph. iv. 30.
+[^p346-3]: Ed.: Compare Eph. 4:30.
 
 [^p347-1]: Ed.: The writer has not been identified.
 
@@ -206,74 +206,74 @@ There may be sorrow without sin.
 
 [^p348-1]: Ed.: So 1771, an old spelling of "than," which 1760 has.
 
-[^p348-2]: Ed.: Compare John vi. 44.
+[^p348-2]: Ed.: Compare John 6:44.
 
-[^p349-1]: Ed.: Compare Col. i. 12.
+[^p349-1]: Ed.: Compare Col. 1:12.
 
-[^p349-2]: Ed.: Compare John iv. 14.
+[^p349-2]: Ed.: Compare John 4:14.
 
-[^p349-3]: Ed.: 1 Pet. i. 7.
+[^p349-3]: Ed.: 1 Pet. 1:7.
 
-[^p349-4]: Ed.: Compare Gen. xv. 1.
+[^p349-4]: Ed.: Compare Gen. 15:1.
 
-[^p349-5]: Ed.: Compare 1 Pet. iv. 12, 13.
+[^p349-5]: Ed.: Compare 1 Pet. 4:12, 13.
 
-[^p350-1]: Ed.: Compare 1 Pet. i. 3.
+[^p350-1]: Ed.: Compare 1 Pet. 1:3.
 
-[^p350-2]: Ed.: Compare Wisd. iii. 4.
+[^p350-2]: Ed.: Compare Wisd. 3:4.
 
-[^p350-3]: Ed.: Compare 1 Pet. iv. 13.
+[^p350-3]: Ed.: Compare 1 Pet. 4:13.
 
-[^p350-4]: Ed.: 1 Pet. iv. 14.
+[^p350-4]: Ed.: 1 Pet. 4:14.
 
-[^p350-5]: Ed.: 1 Pet. i. 8.
+[^p350-5]: Ed.: 1 Pet. 1:8.
 
-[^p351-1]: Ed.: Compare 1 John iv. 19.
+[^p351-1]: Ed.: Compare 1 John 4:19.
 
-[^p351-2]: Ed.: Compare 2 Cor. i. 22.
+[^p351-2]: Ed.: Compare 2 Cor. 1:22.
 
-[^p351-3]: Ed.: Compare Matt. vii. 17.
+[^p351-3]: Ed.: Compare Matt. 7:17.
 
-[^p351-4]: Ed.: Compare Gal. v. 6.
+[^p351-4]: Ed.: Compare Gal. 5:6.
 
-[^p351-5]: Ed.: Compare 1 Tim. vi. 9.
+[^p351-5]: Ed.: Compare 1 Tim. 6:9.
 
-[^p351-6]: Ed.: Compare Gal. vi. 14.
+[^p351-6]: Ed.: Compare Gal. 6:14.
 
-[^p352-1]: Ed.: Compare 1 Pet. i. 7.
+[^p352-1]: Ed.: Compare 1 Pet. 1:7.
 
-[^p352-2]: Ed.: Compare Matt. xxiv. 13.
+[^p352-2]: Ed.: Compare Matt. 24:13.
 
-[^p352-3]: Ed.: Compare Rom. ii. 6; Rev. xx. 13.
+[^p352-3]: Ed.: Compare Rom. 2:6; Rev. 20:13.
 
-[^p352-4]: Ed.: Compare 2 Cor. iv. 17.
+[^p352-4]: Ed.: Compare 2 Cor. 4:17.
 
-[^p352-5]: Ed.: 2 Pet. i. 1.
+[^p352-5]: Ed.: 2 Pet. 1:1.
 
-[^p352-6]: Ed.: Compare 2 Cor. vi. 10.
+[^p352-6]: Ed.: Compare 2 Cor. 6:10.
 
-[^p352-7]: Ed.: John xviii. 11.
+[^p352-7]: Ed.: John 18:11.
 
-[^p352-8]: Ed.: Job i. 21.
+[^p352-8]: Ed.: Job 1:21.
 
-[^p353-1]: Ed.: 1 Pet. i. 8.
+[^p353-1]: Ed.: 1 Pet. 1:8.
 
-[^p353-2]: Ed.: Compare Heb. xi. 1.
+[^p353-2]: Ed.: Compare Heb. 11:1.
 
-[^p354-1]: Ed.: 1 Pet. i. 6.
+[^p354-1]: Ed.: 1 Pet. 1:6.
 
 [^p354-2]: Ed.: 1760 reads "he has both power."
 
-[^p354-3]: Ed.: Compare Ps. lxxxiv. 7.
+[^p354-3]: Ed.: Compare Ps. 84:7.
 
-[^p354-4]: Ed.: Compare 2 Cor. vii. 1.
+[^p354-4]: Ed.: Compare 2 Cor. 7:1.
 
-[^p354-5]: Ed.: Ecclus. ii. 5.
+[^p354-5]: Ed.: Ecclus. 2:5.
 
-[^p355-1]: Ed.: Compare Luke vii. 30.
+[^p355-1]: Ed.: Compare Luke 7:30.
 
-[^p355-2]: Ed.: Compare 2 Cor. vi. 1.
+[^p355-2]: Ed.: Compare 2 Cor. 6:1.
 
-[^p355-3]: Ed.: Compare 2 Cor. vii. 1.
+[^p355-3]: Ed.: Compare 2 Cor. 7:1.
 
-[^p355-4]: Ed.: Compare 2 Pet. iii. 18.
+[^p355-4]: Ed.: Compare 2 Pet. 3:18.

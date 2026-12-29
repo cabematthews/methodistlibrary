@@ -28,11 +28,11 @@ St. Peter still proceeds: “Now, therefore, why tempt ye God to put a yoke upon
 
 After St. Peter had closed his argument, St. Paul and St. Barnabas next spoke on the same side of the question, and using a similar mode of reasoning. They appealed to the fact that God, through their instrumentality, had “wrought miracles and wonders among the Gentiles.” In other words, they argued, God has conferred upon the Gentiles the spiritual blessings of Christianity, therefore they have right to the external privileges and ordinances of the Church. Here, let it be remembered, there is not one word about the peculiar notions of these persons concerning doctrines and ordinances, about “baptisms and the laying on of hands”[^p1001-4]—no, nor about any thing else, but the simple fact []{.pb n="1002"}of their *conversion to God. This,* and *this alone,* was *the ground* upon which their right to communion was affirmed. This fact no man dare deny.
 
-If we turn our attention to the Apostolic Epistles, we find frequent reference to the same platform of communion. St. Paul (see [1 Cor. x.]{.iref}), in commenting on the Lord’s-supper, says: “The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ? For we being many are *one bread,* and *one body;* for we are all partakers of that one bread.” We subjoin for the better understanding of this passage a few extracts from leading commentators. Dr. Clarke says: “As only the one loaf was used at the Passover, and those who partook of it were considered to be *one religious body,* so we who partake of the eucharistical bread and wine, in commemoration of the sacrificial death of Christ, are one spiritual society, because we are all made partakers of that *one* Christ whose blood was shed for us to make an atonement for our sins, as the blood of the paschal lamb was shed and sprinkled in reference to this of which it was the type. All who join together in celebrating the Lord’s-supper, and are partakers of that one bread, give proof by this that they are Christians, and have fellowship with Christ.” Whitby paraphrases as follows: “For we being many are one bread, and one body (or, because the bread is one, one loaf being broken for us all, we who partake of it being many are one body, owning ourselves thereby all members of that body of which Christ Jesus is the Head); for we are all partakers of that one bread; and thus you see that by partaking of this Christian sacrifice we own ourselves to have communion with the Lord Jesus, and with the *whole society of Christians.*” Macknight paraphrases thus: “The cup of blessing for which we bless, is it not the joint participation of the body of Christ?”[^p1002-1]
+If we turn our attention to the Apostolic Epistles, we find frequent reference to the same platform of communion. St. Paul (see [1 Cor. 10]{.iref}), in commenting on the Lord’s-supper, says: “The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ? For we being many are *one bread,* and *one body;* for we are all partakers of that one bread.” We subjoin for the better understanding of this passage a few extracts from leading commentators. Dr. Clarke says: “As only the one loaf was used at the Passover, and those who partook of it were considered to be *one religious body,* so we who partake of the eucharistical bread and wine, in commemoration of the sacrificial death of Christ, are one spiritual society, because we are all made partakers of that *one* Christ whose blood was shed for us to make an atonement for our sins, as the blood of the paschal lamb was shed and sprinkled in reference to this of which it was the type. All who join together in celebrating the Lord’s-supper, and are partakers of that one bread, give proof by this that they are Christians, and have fellowship with Christ.” Whitby paraphrases as follows: “For we being many are one bread, and one body (or, because the bread is one, one loaf being broken for us all, we who partake of it being many are one body, owning ourselves thereby all members of that body of which Christ Jesus is the Head); for we are all partakers of that one bread; and thus you see that by partaking of this Christian sacrifice we own ourselves to have communion with the Lord Jesus, and with the *whole society of Christians.*” Macknight paraphrases thus: “The cup of blessing for which we bless, is it not the joint participation of the body of Christ?”[^p1002-1]
 
 In reference to the passage under review, we may remark that it affords clear evidence, first, that all the disciples of Christ are *one body,* represented by the *one loaf.* Secondly, that all who belong to that *one body*—that is, all Christians, or believers—have a right to partake of that *one* communion. Thirdly, that all who partake of this communion in a proper manner, not only commune with Christ, but with the whole body of Christ, or the entire Christian Church. Fourthly, that all who have communion with Christ, the Head, have a right to communion with his entire body, or with the whole Church of believers; hence we derive from this passage another proof of the correctness of our position. It clearly demonstrates that all Christians have a divine []{.pb n="1003"}right to the communion and fellowship of the Christian Church; and this right is based *alone* upon the fact that *they are the children of God.*
 
-In [Romans xiv. 1-3]{.iref}, we read as follows: “Him that is weak in the faith receive ye, but not to doubtful disputations. For one believeth that he may eat all things: another, who is weak, eateth herbs. Let not him that eateth despise him that eateth not; and let not him which eateth not judge him that eateth; for *God hath received him.*”
+In [Romans 14:1-3]{.iref}, we read as follows: “Him that is weak in the faith receive ye, but not to doubtful disputations. For one believeth that he may eat all things: another, who is weak, eateth herbs. Let not him that eateth despise him that eateth not; and let not him which eateth not judge him that eateth; for *God hath received him.*”
 
 On the third verse, Dr. Clarke remarks: “Both, being sincere and upright, and acting in the fear of God, are *received* as *heirs of eternal life,* without any difference on account of these religious scruples or prejudices.” Whitby remarks: “‘God hath received him’—that is, into communion with him, viz., by giving them that Spirit which is the medium of our union to and communion with him.” Here we perceive a clear recognition of the same basis of communion. A question arose in the Church at Rome whether certain professed Christians, who had partaken of meat which had been offered in sacrifice to idols, ought to be admitted to the communion of the Church. St. Paul decides in their favor; but on what *ground* does he render that verdict? He bases it *alone on the ground that “God had received them.*” No allusion is made to ordinances or peculiar notions of doctrine. The *fact* that God recognizes them as his children is presented as the great, the *only,* thing required as an indispensable prerequisite to communion.
 
@@ -54,24 +54,24 @@ The Scriptures might be quoted much more extensively still in confirmation of th
 
 :::
 
-[^p999-1]: Ed.: [Gal. iii. 26]{.iref}.
+[^p999-1]: Ed.: [Gal. 3:26]{.iref}.
 
-[^p999-2]: Ed.: [1 Pet. i. 23]{.iref}.
+[^p999-2]: Ed.: [1 Pet. 1:23]{.iref}.
 
-[^p1001-1]: Ed.: [Acts xv. 8]{.iref}.
+[^p1001-1]: Ed.: [Acts 15:8]{.iref}.
 
-[^p1001-2]: Ed.: [Acts xv. 9]{.iref}.
+[^p1001-2]: Ed.: [Acts 15:9]{.iref}.
 
-[^p1001-3]: Ed.: [Acts xv. 10, 11]{.iref}.
+[^p1001-3]: Ed.: [Acts 15:10, 11]{.iref}.
 
-[^p1001-4]: Ed.: See [Heb. vi. 2]{.iref}.
+[^p1001-4]: Ed.: See [Heb. 6:2]{.iref}.
 
-[^p1002-1]: Ed.: See [1 Cor. x. 16]{.iref}.
+[^p1002-1]: Ed.: See [1 Cor. 10:16]{.iref}.
 
-[^p1003-1]: Ed.: [1 Cor. xii. 13]{.iref}.
+[^p1003-1]: Ed.: [1 Cor. 12:13]{.iref}.
 
-[^p1003-2]: Ed.: [Rom. xii. 5]{.iref}.
+[^p1003-2]: Ed.: [Rom. 12:5]{.iref}.
 
-[^p1003-3]: Ed.: [1 Cor. xii. 25]{.iref}.
+[^p1003-3]: Ed.: [1 Cor. 12:25]{.iref}.
 
 [^p1001-5]: Tr.: “Which was to be proved.”

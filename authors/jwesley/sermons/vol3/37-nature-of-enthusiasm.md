@@ -6,7 +6,7 @@ title: "Sermon 37. The Nature of Enthusiasm"
 
 ## Sermon 37. The Nature of Enthusiasm
 
-[[Acts]{.sc} xxvi. 24.]{.epi}[^p112-1]
+[[Acts]{.sc} 26:24.]{.epi}[^p112-1]
 
 *And Festus said with a loud voice, Paul, Thou art beside thyself.*[^p112-2]
 
@@ -94,31 +94,31 @@ Such is the nature, such the dreadful effects, of that many-headed monster *Enth
 
 [^p112-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 112-132. The sermon was first printed in *Sermons on Several Occasions*, vol. III (1750), and the text has been compared with that volume and with the separate printing of 1755. Differences of wording are given in the notes.
 
-[^p112-2]: Ed.: Acts xxvi. 24.
+[^p112-2]: Ed.: Acts 26:24.
 
-[^p112-3]: Ed.: Compare 1 Thess. iv. 5.
+[^p112-3]: Ed.: Compare 1 Thess. 4:5.
 
-[^p112-4]: Ed.: Compare 1 Cor. xi. 1.
+[^p112-4]: Ed.: Compare 1 Cor. 11:1.
 
-[^p112-5]: Ed.: Compare Acts xxvi. 24.
+[^p112-5]: Ed.: Compare Acts 26:24.
 
-[^p112-6]: Ed.: Rom. xiv. 17.
+[^p112-6]: Ed.: Rom. 14:17.
 
-[^p112-7]: Ed.: Acts xxvi. 24.
+[^p112-7]: Ed.: Acts 26:24.
 
-[^p113-1]: Ed.: Compare Rom. v. 5.
+[^p113-1]: Ed.: Compare Rom. 5:5.
 
-[^p113-2]: Ed.: 1 Pet. i. 8.
+[^p113-2]: Ed.: 1 Pet. 1:8.
 
-[^p113-3]: Ed.: Compare Rom. vi. 11.
+[^p113-3]: Ed.: Compare Rom. 6:11.
 
-[^p113-4]: Ed.: Compare Heb. xi. 27.
+[^p113-4]: Ed.: Compare Heb. 11:27.
 
-[^p113-5]: Ed.: Compare 2 Cor. v. 7.
+[^p113-5]: Ed.: Compare 2 Cor. 5:7.
 
-[^p113-6]: Ed.: Compare Heb. xi. 1.
+[^p113-6]: Ed.: Compare Heb. 11:1.
 
-[^p113-7]: Ed.: Compare Rom. viii. 16.
+[^p113-7]: Ed.: Compare Rom. 8:16.
 
 [^p114-1]: Tr.: "enthusiasm," "inspiration."
 
@@ -128,104 +128,104 @@ Such is the nature, such the dreadful effects, of that many-headed monster *Enth
 
 [^p115-1]: Ed.: 1755 reads "speak."
 
-[^p115-2]: Ed.: Compare 2 Pet. i. 21.
+[^p115-2]: Ed.: Compare 2 Pet. 1:21.
 
 [^p116-1]: Ed.: The writer is perhaps Lord Shaftesbury, in *A Letter concerning Enthusiasm* (1708), where the same thought is found; Wesley does not name the source, and the words have not been traced.
 
-[^p117-1]: Ed.: Compare 2 Tim. i. 7.
+[^p117-1]: Ed.: Compare 2 Tim. 1:7.
 
 [^p117-2]: Ed.: 1750 and 1755 read "of God or of the things of God."
 
-[^p118-1]: Ed.: Col. i. 14.
+[^p118-1]: Ed.: Col. 1:14.
 
-[^p118-2]: Ed.: Compare Mark iv. 17.
+[^p118-2]: Ed.: Compare Mark 4:17.
 
-[^p118-3]: Ed.: Compare Matt. xiii. 20; Luke viii. 13.
+[^p118-3]: Ed.: Compare Matt. 13:20; Luke 8:13.
 
-[^p118-4]: Ed.: Compare Matt. xiii. 5.
+[^p118-4]: Ed.: Compare Matt. 13:5.
 
-[^p118-5]: Ed.: Compare Heb. vi. 5.
+[^p118-5]: Ed.: Compare Heb. 6:5.
 
-[^p118-6]: Ed.: Compare Rev. i. 6.
+[^p118-6]: Ed.: Compare Rev. 1:6.
 
-[^p118-7]: Ed.: Heb. xii. 28.
+[^p118-7]: Ed.: Heb. 12:28.
 
 [^p119-1]: Ed.: Compare Jude 3.
 
-[^p119-2]: Ed.: Compare Phil. ii. 5.
+[^p119-2]: Ed.: Compare Phil. 2:5.
 
-[^p120-1]: Ed.: Heb. vi. 4.
+[^p120-1]: Ed.: Heb. 6:4.
 
 [^p120-2]: Ed.: 1750 and 1755 read "an high degree."
 
-[^p120-3]: Ed.: Compare Luke iv. 23.
+[^p120-3]: Ed.: Compare Luke 4:23.
 
-[^p121-1]: Ed.: Compare Ps. xxxix. 7, *Prayer Book* version.
+[^p121-1]: Ed.: Compare Ps. 39:7, *Prayer Book* version.
 
 [^p121-2]: Ed.: Probably the case of the "French Prophets," who in 1708 foretold that Thomas Emes would rise from the dead. The identification is from memory.
 
-[^p121-3]: Ed.: Compare John xv. 5.
+[^p121-3]: Ed.: Compare John 15:5.
 
-[^p122-1]: Ed.: Compare Rom. viii. 26.
+[^p122-1]: Ed.: Compare Rom. 8:26.
 
-[^p122-2]: Ed.: Compare Ps. lxxiv. 13, *Prayer Book* version.
+[^p122-2]: Ed.: Compare Ps. 74:13, *Prayer Book* version.
 
-[^p122-3]: Ed.: Compare 1 Cor. xii. 6.
+[^p122-3]: Ed.: Compare 1 Cor. 12:6.
 
-[^p122-4]: Ed.: Rom. viii. 9.
+[^p122-4]: Ed.: Rom. 8:9.
 
-[^p124-1]: Ed.: Isa. viii. 20.
+[^p124-1]: Ed.: Isa. 8:20.
 
-[^p124-2]: Ed.: Compare Rom. xii. 2.
+[^p124-2]: Ed.: Compare Rom. 12:2.
 
-[^p124-3]: Ed.: Compare 1 Thess. iv. 3.
+[^p124-3]: Ed.: Compare 1 Thess. 4:3.
 
-[^p124-4]: Ed.: Compare Ps. cxix. 68.
+[^p124-4]: Ed.: Compare Ps. 119:68.
 
 [^p125-1]: Ed.: 1771 omits the stop after the number.
 
-[^p127-1]: Ed.: Matt. x. 30.
+[^p127-1]: Ed.: Matt. 10:30.
 
-[^p127-2]: Ed.: Compare Matt. x. 29.
+[^p127-2]: Ed.: Compare Matt. 10:29.
 
 [^p127-3]: Tr.: "all as if they were single persons, and single persons as if they were all." The saying recalls Augustine, *Confessions*, iii. 11. The reference is given from memory.
 
 [^p128-1]: Tr.: "he presides over all as if they were single persons."
 
-[^p128-2]: Ed.: Compare Eph. iv. 18.
+[^p128-2]: Ed.: Compare Eph. 4:18.
 
-[^p128-3]: Ed.: Eph. iv. 24.
+[^p128-3]: Ed.: Eph. 4:24.
 
-[^p128-4]: Ed.: James iv. 6; 1 Pet. v. 5.
+[^p128-4]: Ed.: James 4:6; 1 Pet. 5:5.
 
-[^p129-1]: Ed.: Compare Job xli. 34.
+[^p129-1]: Ed.: Compare Job 41:34.
 
-[^p129-2]: Ed.: Rom. xiii. 12.
+[^p129-2]: Ed.: Rom. 13:12.
 
-[^p129-3]: Ed.: Compare 1 Cor. v. 1.
+[^p129-3]: Ed.: Compare 1 Cor. 5:1.
 
-[^p130-1]: Ed.: Compare Matt. xxvi. 41.
+[^p130-1]: Ed.: Compare Matt. 26:41.
 
-[^p130-2]: Ed.: Compare Heb. xii. 1.
+[^p130-2]: Ed.: Compare Heb. 12:1.
 
-[^p130-3]: Ed.: Compare Rom. xii. 3.
+[^p130-3]: Ed.: Compare Rom. 12:3.
 
 [^p130-4]: Ed.: 1771 omits "not," by an evident slip of the press. It is supplied from 1750 and 1755.
 
-[^p130-5]: Ed.: Compare Gal. i. 16.
+[^p130-5]: Ed.: Compare Gal. 1:16.
 
-[^p130-6]: Ed.: 1750 and 1755 add "and" after these words. Compare Rom. viii. 16.
+[^p130-6]: Ed.: 1750 and 1755 add "and" after these words. Compare Rom. 8:16.
 
-[^p131-1]: Ed.: Compare Luke ix. 56.
+[^p131-1]: Ed.: Compare Luke 9:56.
 
-[^p131-2]: Ed.: Compare Luke xiv. 23.
+[^p131-2]: Ed.: Compare Luke 14:23.
 
-[^p131-3]: Ed.: Compare Phil. ii. 5.
+[^p131-3]: Ed.: Compare Phil. 2:5.
 
-[^p131-4]: Ed.: Compare 1 John ii. 6.
+[^p131-4]: Ed.: Compare 1 John 2:6.
 
-[^p131-5]: Ed.: Heb. xii. 28.
+[^p131-5]: Ed.: Heb. 12:28.
 
-[^p132-1]: Ed.: Compare 1 Cor. i. 24.
+[^p132-1]: Ed.: Compare 1 Cor. 1:24.
 
-[^p132-2]: Ed.: Compare John iv. 14.
+[^p132-2]: Ed.: Compare John 4:14.

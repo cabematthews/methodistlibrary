@@ -6,7 +6,7 @@ title: "Sermon 41. Wandering Thoughts"
 
 ## Sermon 41. Wandering Thoughts
 
-[2 [Cor.]{.sc} x. 5.]{.epi}[^p215-1]
+[2 [Cor.]{.sc} 10:5.]{.epi}[^p215-1]
 
 *Bringing into captivity every thought to the obedience of Christ.*[^p215-2]
 
@@ -89,84 +89,84 @@ See how *these Christians*[^p218-3] love one another! Wherein are they preferabl
 
 []{#s41-4-8}8. Rather let us pray, both with the spirit and with the understanding,[^p230-3] that *all* these *things may work together for our good:*[^p230-4] that we may suffer all the infirmities of our nature, all the interruptions of men, all the assaults and suggestions of evil spirits, and in all be *more than conquerors.*[^p230-5] Let us pray, that we may be delivered from all sin, that both root and branch may be destroyed; that we may be *cleansed from all pollution of flesh and spirit,*[^p230-6] from every evil temper and word and []{.pb n="231"}work: that we may *love the Lord our God with all our heart, with all our mind, and with all our soul, and with all our strength:*[^p231-1] that all *the fruit of the spirit* may be found in us; not only *love, joy, peace;* but also *long-suffering, gentleness, goodness; fidelity, meekness, temperance.*[^p231-2] Pray that all *these things may flourish and abound,* may increase in you more and more, 'till an abundant *entrance be ministered unto you, into the everlasting kingdom of our Lord Jesus Christ!*[^p231-3]
 
-[^p215-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 215-231. The sermon was first printed as a separate pamphlet; the text has been compared with the printings of 1762, 1763 and 1764. Differences of wording are given in the notes. 1771 and the pamphlets give the reference as 2 Cor. x. 4; the words are from verse 5, and Wesley himself speaks of verse 4 below as "the verse preceding the text."
+[^p215-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 215-231. The sermon was first printed as a separate pamphlet; the text has been compared with the printings of 1762, 1763 and 1764. Differences of wording are given in the notes. 1771 and the pamphlets give the reference as 2 Cor. 10:4; the words are from verse 5, and Wesley himself speaks of verse 4 below as "the verse preceding the text."
 
-[^p215-2]: Ed.: 2 Cor. x. 4, 5.
+[^p215-2]: Ed.: 2 Cor. 10:4, 5.
 
-[^p215-3]: Ed.: 2 Cor. x. 5.
+[^p215-3]: Ed.: 2 Cor. 10:5.
 
-[^p216-1]: Ed.: Compare Heb. xii. 1.
+[^p216-1]: Ed.: Compare Heb. 12:1.
 
-[^p216-2]: Ed.: Compare Eph. iv. 30.
+[^p216-2]: Ed.: Compare Eph. 4:30.
 
-[^p217-1]: Ed.: Compare Ps. x. 4.
+[^p217-1]: Ed.: Compare Ps. 10:4.
 
-[^p217-2]: Ed.: Eph. ii. 12.
+[^p217-2]: Ed.: Eph. 2:12.
 
-[^p217-3]: Ed.: Compare Matt. vi. 31.
+[^p217-3]: Ed.: Compare Matt. 6:31.
 
-[^p217-4]: Ed.: Eph. ii. 12.
+[^p217-4]: Ed.: Eph. 2:12.
 
-[^p217-5]: Ed.: Rom. viii. 7.
+[^p217-5]: Ed.: Rom. 8:7.
 
-[^p217-6]: Ed.: Compare Ps. xiv. 1.
+[^p217-6]: Ed.: Compare Ps. 14:1.
 
-[^p218-1]: Ed.: 2 Cor. x. 4.
+[^p218-1]: Ed.: 2 Cor. 10:4.
 
 [^p218-2]: Ed.: From Charles Wesley's *Hymns of Intercession for all Mankind* (1758), the hymn "Our earth we now lament to see." The source is given from memory and has not been checked against that book.
 
 [^p218-3]: Ed.: A saying of the heathen about the early Christians, here turned to reproach: Tertullian, *Apology*, ch. xxxix.
 
-[^p219-1]: Ed.: Ps. x. 4.
+[^p219-1]: Ed.: Ps. 10:4.
 
-[^p220-1]: Ed.: Compare Wisd. ix. 15.
+[^p220-1]: Ed.: Compare Wisd. 9:15.
 
 [^p221-1]: Ed.: The pamphlets of 1762, 1763 and 1764 read "sickness, of preternatural."
 
 [^p221-2]: Ed.: 1771 prints "in a state or perfect health"; corrected from the pamphlets.
 
-[^p222-1]: Ed.: Compare 1 Pet. v. 8.
+[^p222-1]: Ed.: Compare 1 Pet. 5:8.
 
 [^p223-1]: Ed.: That is, cannot wonder.
 
-[^p223-2]: Ed.: Compare Luke xix. 14.
+[^p223-2]: Ed.: Compare Luke 19:14.
 
-[^p223-3]: Ed.: Compare Matt. x. 29.
+[^p223-3]: Ed.: Compare Matt. 10:29.
 
-[^p224-1]: Ed.: Matt. x. 30.
+[^p224-1]: Ed.: Matt. 10:30.
 
-[^p224-2]: Ed.: Compare Matt. vii. 18.
+[^p224-2]: Ed.: Compare Matt. 7:18.
 
-[^p224-3]: Ed.: James iii. 15.
+[^p224-3]: Ed.: James 3:15.
 
-[^p224-4]: Ed.: Compare 1 John ii. 16.
+[^p224-4]: Ed.: Compare 1 John 2:16.
 
 [^p225-1]: Ed.: 1762 and 1764 read "motion of the blood."
 
-[^p226-1]: Ed.: Matt. iv. 9.
+[^p226-1]: Ed.: Matt. 4:9.
 
-[^p226-2]: Ed.: 1 John iii. 5.
+[^p226-2]: Ed.: 1 John 3:5.
 
 [^p227-1]: Ed.: The pamphlets of 1762 and 1763 do not number this paragraph. 1771 numbers it 2, but leaves the next paragraph also as 2.
 
-[^p229-1]: Ed.: Compare 1 Cor. xv. 53.
+[^p229-1]: Ed.: Compare 1 Cor. 15:53.
 
-[^p229-2]: Ed.: Job iii. 17.
+[^p229-2]: Ed.: Job 3:17.
 
-[^p230-1]: Ed.: Compare 1 Pet. v. 8.
+[^p230-1]: Ed.: Compare 1 Pet. 5:8.
 
-[^p230-2]: Ed.: Compare 1 Cor. xiii. 10; xv. 53, 54.
+[^p230-2]: Ed.: Compare 1 Cor. 13:10; 15:53, 54.
 
-[^p230-3]: Ed.: Compare 1 Cor. xiv. 15.
+[^p230-3]: Ed.: Compare 1 Cor. 14:15.
 
-[^p230-4]: Ed.: Compare Rom. viii. 28.
+[^p230-4]: Ed.: Compare Rom. 8:28.
 
-[^p230-5]: Ed.: Rom. viii. 37.
+[^p230-5]: Ed.: Rom. 8:37.
 
-[^p230-6]: Ed.: Compare 2 Cor. vii. 1.
+[^p230-6]: Ed.: Compare 2 Cor. 7:1.
 
-[^p231-1]: Ed.: Compare Mark xii. 30.
+[^p231-1]: Ed.: Compare Mark 12:30.
 
-[^p231-2]: Ed.: Gal. v. 22, 23.
+[^p231-2]: Ed.: Gal. 5:22, 23.
 
-[^p231-3]: Ed.: Compare 2 Pet. i. 8, 11.
+[^p231-3]: Ed.: Compare 2 Pet. 1:8, 11.

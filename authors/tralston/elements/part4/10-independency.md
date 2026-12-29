@@ -16,7 +16,7 @@ I\. We will examine the proof of the position, that the laity *have the power of
 
 1\. The first proof of this position offered by the advocates of Independency, is founded upon the following scripture:
 
-“Moreover, if thy brother shall trespass against thee, go and tell him his fault between thee and him alone. If he shall hear thee, thou hast gained thy brother; but if he will not hear thee, then take with thee one or two more, that in the mouth of two or three witnesses every word may be established. And if he shall neglect to hear them, tell it unto the Church; but if he neglect to hear the Church, let him be unto thee as a heathen man and a publican.” [Matt. xviii. 15-17]{.iref}.
+“Moreover, if thy brother shall trespass against thee, go and tell him his fault between thee and him alone. If he shall hear thee, thou hast gained thy brother; but if he will not hear thee, then take with thee one or two more, that in the mouth of two or three witnesses every word may be established. And if he shall neglect to hear them, tell it unto the Church; but if he neglect to hear the Church, let him be unto thee as a heathen man and a publican.” [Matt. 18:15-17]{.iref}.
 
 It is admitted on all hands, that our Lord did not set up and organize the Christian Church by his personal agency, but that he committed this work to his inspired apostles; hence the Christian Church dates its origin from the day of Pentecost, when the apostles were “endued with power from on high.”[^p914-1] Bearing in mind this admitted fact, it will readily be perceived how futile must be the attempt to prove, by the scripture adduced, that the Church-government is vested in the laity.
 
@@ -24,21 +24,21 @@ It is admitted on all hands, that our Lord did not set up and organize the Chris
 
 \(2) The argument here postulated for Independency fails, because it substitutes a general direction relating to individual behavior for an ecclesiastical law for the government of the Christian Church. The scripture under review contains a salutary precept for regulating the deportment of the disciples in their association with each other and with their Jewish brethren, but not one word as to the polity of the Christian Church, which was not to be organized till after Pentecost. There is no intimation here given as to the form according to which the Christian Church should proceed in the trial and expulsion of an unruly member. Shall it be done through the medium of appropriate officers? and, if so, how are they to be chosen? and by what form inducted into office? by what laws is the case to be tried? and who shall interpret those laws? Or is the whole Church, as a collective body, to be prosecutor, advocate, judge, jury, and every thing else? Here we find not one word in reference to any of these important particulars; and the reason is obvious. Our Lord was not prescribing a code of laws or form of government for the Christian organization which the apostles were to erect after his departure. He was simply instructing his disciples in reference to their behavior in their intercourse and fellowship with each other as individuals. So far as his instructions embodied *principles* of behavior concerning Christian fellowship, they would apply, of course, after the organization of the gospel Church as well as before; but by no legitimate mode of interpretation can they shed any light as to the form of ecclesiastical polity.
 
-“If thy brother trespass against *thee,*”[^p915-2] said our Saviour. Hence it is a private, personal offense, to which he refers, therefore take private means to reclaim him; but if these fail, “then tell it unto the Church”[^p915-3]—that is, inform the Church *through her rulers.* For surely our Saviour would not encourage his disciples to ignore or set at naught the established []{.pb n="916"}order of the synagogue; on the contrary, he encouraged submission to existing authorities, saying, “The scribes and Pharisees sit in Moses’ seat: all therefore whatsoever they bid you observe, that observe and do.” [Matt. xxiii. 2, 3]{.iref}. But when the Church has thus, through her rulers, been informed of the sin of the offender, there is not one word here as to the form of the investigation. Was it before the whole Church, or before their stated rulers? On this question our Saviour is silent. But that the matter was adjudicated, not by the whole Church, but by the “rulers of the synagogue,” cannot be denied.
+“If thy brother trespass against *thee,*”[^p915-2] said our Saviour. Hence it is a private, personal offense, to which he refers, therefore take private means to reclaim him; but if these fail, “then tell it unto the Church”[^p915-3]—that is, inform the Church *through her rulers.* For surely our Saviour would not encourage his disciples to ignore or set at naught the established []{.pb n="916"}order of the synagogue; on the contrary, he encouraged submission to existing authorities, saying, “The scribes and Pharisees sit in Moses’ seat: all therefore whatsoever they bid you observe, that observe and do.” [Matt. 23:2, 3]{.iref}. But when the Church has thus, through her rulers, been informed of the sin of the offender, there is not one word here as to the form of the investigation. Was it before the whole Church, or before their stated rulers? On this question our Saviour is silent. But that the matter was adjudicated, not by the whole Church, but by the “rulers of the synagogue,” cannot be denied.
 
 Our Saviour proceeds: “If he neglect to hear the Church, let him be unto thee as a heathen man and a publican”—that is, after the Church has finished its proceedings, whatever they may have been, and failed to reclaim the offender, withdraw, as individual Christians, your fellowship from him.
 
 2\. The effort has also been made to prove that the power of discipline, with the right to receive and exclude members, is vested in the laity, by appealing to the testimony of St. Paul. The following passages have been relied on for this purpose:
 
-“Now we command you, brethren, in the name of our Lord Jesus Christ, that ye withdraw yourselves from every brother that walketh disorderly.” [2 Thess. iii. 6]{.iref}. “Mark them which cause divisions and offenses, contrary to doctrines which ye have learned, and avoid them.” [Rom. xvi. 17]{.iref}.
+“Now we command you, brethren, in the name of our Lord Jesus Christ, that ye withdraw yourselves from every brother that walketh disorderly.” [2 Thess. 3:6]{.iref}. “Mark them which cause divisions and offenses, contrary to doctrines which ye have learned, and avoid them.” [Rom. 16:17]{.iref}.
 
 These passages only instruct Christians in reference to their deportment, as individuals, toward disorderly members—that is, they are admonished to avoid associating with disorderly persons; to shun their society; to come not under their influence; to be not contaminated by their example; to give them no countenance; not to “bid them God speed” in their sinful course.
 
 3\. Again: To show that the power of discipline is in the laity, strong reliance has been placed on the following text:
 
-“Purge out therefore the old leaven, that ye may be a new lump.” [1 Cor. v. 7]{.iref}.
+“Purge out therefore the old leaven, that ye may be a new lump.” [1 Cor. 5:7]{.iref}.
 
-If, by “purging out the old leaven,” the apostle means that the pestiferous member is to be expelled, he only expresses the general truth, that discipline should be so maintained as to preserve the body of the Church in a sound and healthy condition, free from the contagious influence of immorality; but as to the form or mode of procedure in the carrying out of that discipline, he utters not a word. The Church at Corinth, at that time, was composed of private members, together with ministers, officers, and rulers. Already parties had ranged themselves []{.pb n="917"}under their respective leaders, clearly showing the existence of inequality among the people in the management of Church affairs. In this same Epistle, the apostle mentions the fact that these officers, rulers, or leaders, existed among them by divine appointment. His words are: “*God hath set* some in the Church, first apostles, secondarily prophets, thirdly teachers, after that miracles, then gifts of healings, helps, governments, diversities of tongues.” [1 Cor. xii. 28]{.iref}.
+If, by “purging out the old leaven,” the apostle means that the pestiferous member is to be expelled, he only expresses the general truth, that discipline should be so maintained as to preserve the body of the Church in a sound and healthy condition, free from the contagious influence of immorality; but as to the form or mode of procedure in the carrying out of that discipline, he utters not a word. The Church at Corinth, at that time, was composed of private members, together with ministers, officers, and rulers. Already parties had ranged themselves []{.pb n="917"}under their respective leaders, clearly showing the existence of inequality among the people in the management of Church affairs. In this same Epistle, the apostle mentions the fact that these officers, rulers, or leaders, existed among them by divine appointment. His words are: “*God hath set* some in the Church, first apostles, secondarily prophets, thirdly teachers, after that miracles, then gifts of healings, helps, governments, diversities of tongues.” [1 Cor. 12:28]{.iref}.
 
 Now, we demand, what right have we to infer that the apostle intended by the general exhortation to the Corinthians, “Purge out the old leaven,” to establish a platform of Independency in Church-government? In this same letter he refers to an existing order of government, with officers of various grades and powers, and *that* under the appointment of God. These officers originated, not in the popular election of the Church, for the apostle declares, “*God hath set* some in the Church,” referring the arrangement, not to voluntary Church-action, but to divine control. The apostle then proceeds in his enumeration expressly to mention “governments,” clearly implying that the power of government had been placed in individuals, and was not deposited in the collective body according to Independency.
 
@@ -132,17 +132,17 @@ Such characters they are exhorted to detect, to shun their influence, and not to
 
 :::
 
-[^p914-1]: Ed.: [Luke xxiv. 49]{.iref}.
+[^p914-1]: Ed.: [Luke 24:49]{.iref}.
 
-[^p915-1]: Ed.: [Matt. x. 9, 10]{.iref}.
+[^p915-1]: Ed.: [Matt. 10:9, 10]{.iref}.
 
-[^p915-2]: Ed.: [Luke xvii. 3]{.iref}.
+[^p915-2]: Ed.: [Luke 17:3]{.iref}.
 
-[^p915-3]: Ed.: See [Matt. xviii. 17]{.iref}.
+[^p915-3]: Ed.: See [Matt. 18:17]{.iref}.
 
-[^p918-1]: Ed.: See [Acts i. 24]{.iref}.
+[^p918-1]: Ed.: See [Acts 1:24]{.iref}.
 
-[^p919-1]: Ed.: [Tit. i. 5]{.iref}.
+[^p919-1]: Ed.: [Tit. 1:5]{.iref}.
 
 [^p919-2]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.
 

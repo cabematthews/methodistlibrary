@@ -6,7 +6,7 @@ title: "Sermon 25. Upon Our Lord's Sermon on the Mount, Discourse V"
 
 ## Sermon 25. Upon Our Lord's Sermon on the Mount: Discourse V
 
-[[Matt.]{.sc} v. 17, 18, 19, 20.]{.epi}[^p190-1]
+[[Matt.]{.sc} 5:17, 18, 19, 20.]{.epi}[^p190-1]
 
 *Think not that I am come to destroy the law or the prophets; I am not come to destroy, but to fulfil.*[^p190-2]
 
@@ -130,376 +130,376 @@ Thirdly, Fall not short of a Pharisee in doing good. Give alms of all thou dost 
 
 [^p190-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 190-219. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p190-2]: Ed.: Matt. v. 17.
+[^p190-2]: Ed.: Matt. 5:17.
 
-[^p190-3]: Ed.: Matt. v. 18.
+[^p190-3]: Ed.: Matt. 5:18.
 
-[^p190-4]: Ed.: Matt. v. 19.
+[^p190-4]: Ed.: Matt. 5:19.
 
-[^p190-5]: Ed.: Matt. v. 20.
+[^p190-5]: Ed.: Matt. 5:20.
 
-[^p190-6]: Ed.: Isa. liii. 3.
+[^p190-6]: Ed.: Isa. 53:3.
 
-[^p191-1]: Ed.: John iv. 24.
+[^p191-1]: Ed.: John 4:24.
 
-[^p191-2]: Ed.: 2 Tim. iii. 5.
+[^p191-2]: Ed.: 2 Tim. 3:5.
 
-[^p191-3]: Ed.: Matt. v. 17.
+[^p191-3]: Ed.: Matt. 5:17.
 
-[^p192-1]: Acts xv. 6.
+[^p192-1]: Acts 15:6.
 
 [^p192-2]: Ed.: The words are nearest to verses 5 and 24.
 
-[^p192-3]: Ed.: Acts xv. 10.
+[^p192-3]: Ed.: Acts 15:10.
 
-[^p192-4]: Acts xv. 10.
+[^p192-4]: Acts 15:10.
 
-[^p192-5]: Ed.: Compare Acts xv. 23, 25.
+[^p192-5]: Ed.: Compare Acts 15:23, 25.
 
 [^p192-6]: Ver. 24.
 
-[^p192-7]: Ed.: Acts xv. 28.
+[^p192-7]: Ed.: Acts 15:28.
 
-[^p192-8]: Ed.: Acts xv. 28.
+[^p192-8]: Ed.: Acts 15:28.
 
-[^p192-9]: Ed.: Col. ii. 14.
+[^p192-9]: Ed.: Col. 2:14.
 
-[^p192-10]: Ed.: Ps. lxxxix. 36, *Prayer Book* version.
+[^p192-10]: Ed.: Ps. 89:36, *Prayer Book* version.
 
-[^p192-11]: Ed.: Compare Exod. xxxii. 9.
+[^p192-11]: Ed.: Compare Exod. 32:9.
 
-[^p192-12]: Ed.: 2 Cor. iii. 3.
+[^p192-12]: Ed.: 2 Cor. 3:3.
 
-[^p192-13]: Ed.: Exod. xxxi. 18.
+[^p192-13]: Ed.: Exod. 31:18.
 
-[^p193-1]: Ed.: Matt. v. 17.
+[^p193-1]: Ed.: Matt. 5:17.
 
-[^p193-2]: Ed.: Compare Eph. iii. 18.
+[^p193-2]: Ed.: Compare Eph. 3:18.
 
 [^p194-1]: Ed.: *Christianity as Old as the Creation* (1730) was the title of a book by the Deist Matthew Tindal. Wesley turns the phrase to his own use.
 
-[^p194-2]: Ed.: Gen. ii. 7.
+[^p194-2]: Ed.: Gen. 2:7.
 
-[^p194-3]: Ed.: Rom. iii. 21.
+[^p194-3]: Ed.: Rom. 3:21.
 
-[^p194-4]: Ed.: Matt. v. 18.
+[^p194-4]: Ed.: Matt. 5:18.
 
-[^p194-5]: Tr.: "one tittle," or little horn, Matt. v. 18.
+[^p194-5]: Tr.: "one tittle," or little horn, Matt. 5:18.
 
 [^p194-6]: Ed.: 1797 reads "of any one."
 
-[^p194-7]: Ed.: Matt. v. 18.
+[^p194-7]: Ed.: Matt. 5:18.
 
-[^p194-8]: Tr.: "shall in no wise pass from the law," Matt. v. 18.
+[^p194-8]: Tr.: "shall in no wise pass from the law," Matt. 5:18.
 
 [^p194-9]: Tr.: "pass," or "shall pass."
 
-[^p195-1]: Ed.: Ps. cxi. 8.
+[^p195-1]: Ed.: Ps. 111:8.
 
-[^p195-2]: Ed.: Matt. v. 18.
+[^p195-2]: Ed.: Matt. 5:18.
 
-[^p195-3]: Tr.: "till all things come to pass," Matt. v. 18.
+[^p195-3]: Tr.: "till all things come to pass," Matt. 5:18.
 
-[^p196-1]: Ed.: 2 Pet. i. 4.
+[^p196-1]: Ed.: 2 Pet. 1:4.
 
-[^p196-2]: Ed.: 2 Cor. ii. 16.
+[^p196-2]: Ed.: 2 Cor. 2:16.
 
-[^p196-3]: Ed.: Matt. xix. 26.
+[^p196-3]: Ed.: Matt. 19:26.
 
-[^p196-4]: Ed.: Matt. ix. 29.
+[^p196-4]: Ed.: Matt. 9:29.
 
-[^p196-5]: Ed.: Rom. viii. 4.
+[^p196-5]: Ed.: Rom. 8:4.
 
-[^p196-6]: Ed.: 2 Tim. iii. 15.
+[^p196-6]: Ed.: 2 Tim. 3:15.
 
-[^p196-7]: Ed.: Heb. viii. 10.
+[^p196-7]: Ed.: Heb. 8:10.
 
-[^p197-1]: Ed.: Heb. viii. 10; Jer. xxxi. 33.
+[^p197-1]: Ed.: Heb. 8:10; Jer. 31:33.
 
-[^p197-2]: Ed.: 1 Thess. v. 17.
+[^p197-2]: Ed.: 1 Thess. 5:17.
 
-[^p197-3]: Ed.: 1 Thess. v. 16.
+[^p197-3]: Ed.: 1 Thess. 5:16.
 
-[^p197-4]: Ed.: 1 Pet. i. 15, 16.
+[^p197-4]: Ed.: 1 Pet. 1:15, 16.
 
-[^p197-5]: Ed.: Compare Luke i. 38.
+[^p197-5]: Ed.: Compare Luke 1:38.
 
-[^p197-6]: Ed.: Luke xxi. 33.
+[^p197-6]: Ed.: Luke 21:33.
 
-[^p197-7]: Ed.: Matt. xxiv. 35.
+[^p197-7]: Ed.: Matt. 24:35.
 
-[^p197-8]: Ed.: Matt. v. 19.
+[^p197-8]: Ed.: Matt. 5:19.
 
-[^p198-1]: Ed.: Compare Luke x. 16.
+[^p198-1]: Ed.: Compare Luke 10:16.
 
-[^p198-2]: Ed.: John iii. 17.
+[^p198-2]: Ed.: John 3:17.
 
-[^p198-3]: Ed.: 2 Tim. i. 10.
+[^p198-3]: Ed.: 2 Tim. 1:10.
 
-[^p198-4]: Ed.: Matt. v. 19.
+[^p198-4]: Ed.: Matt. 5:19.
 
-[^p198-5]: Ed.: 2 Pet. i. 21.
+[^p198-5]: Ed.: 2 Pet. 1:21.
 
-[^p198-6]: Ed.: Matt. v. 19.
+[^p198-6]: Ed.: Matt. 5:19.
 
-[^p199-1]: Ed.: James ii. 10.
+[^p199-1]: Ed.: James 2:10.
 
-[^p199-2]: Ed.: John iii. 36.
+[^p199-2]: Ed.: John 3:36.
 
-[^p199-3]: Ed.: Compare Ps. cxix. 6.
+[^p199-3]: Ed.: Compare Ps. 119:6.
 
-[^p199-4]: Ed.: Matt. v. 19.
+[^p199-4]: Ed.: Matt. 5:19.
 
-[^p199-5]: Ed.: Compare James i. 22.
+[^p199-5]: Ed.: Compare James 1:22.
 
-[^p199-6]: Ed.: Gen. xix. 20.
+[^p199-6]: Ed.: Gen. 19:20.
 
-[^p199-7]: Ed.: Compare 2 Kings v. 18.
+[^p199-7]: Ed.: Compare 2 Kings 5:18.
 
-[^p199-8]: Ed.: Ps. cxxx. 3, *Prayer Book* version.
+[^p199-8]: Ed.: Ps. 130:3, *Prayer Book* version.
 
 [^p199-9]: Ed.: 1797 reads "on the great."
 
-[^p199-10]: Ed.: Matt. v. 19.
+[^p199-10]: Ed.: Matt. 5:19.
 
-[^p200-1]: Ed.: Compare Prov. xxix. 1; xv. 10, 12.
+[^p200-1]: Ed.: Compare Prov. 29:1; 15:10, 12.
 
-[^p200-2]: Ed.: Matt. v. 19.
+[^p200-2]: Ed.: Matt. 5:19.
 
-[^p200-3]: Ed.: Rom. xiv. 17.
+[^p200-3]: Ed.: Rom. 14:17.
 
-[^p200-4]: Ed.: Rom. viii. 18.
+[^p200-4]: Ed.: Rom. 8:18.
 
-[^p200-5]: Ed.: Matt. v. 19.
+[^p200-5]: Ed.: Matt. 5:19.
 
-[^p200-6]: Ed.: Eph. v. 5.
+[^p200-6]: Ed.: Eph. 5:5.
 
-[^p200-7]: Ed.: Matt. xxv. 30.
+[^p200-7]: Ed.: Matt. 25:30.
 
-[^p201-1]: Ed.: Isa. xiv. 9.
+[^p201-1]: Ed.: Isa. 14:9.
 
-[^p201-2]: Ed.: 2 Tim. iii. 5.
+[^p201-2]: Ed.: 2 Tim. 3:5.
 
-[^p201-3]: Ed.: 1 Pet. i. 17.
+[^p201-3]: Ed.: 1 Pet. 1:17.
 
-[^p201-4]: Ed.: Phil. ii. 12.
+[^p201-4]: Ed.: Phil. 2:12.
 
-[^p201-5]: Ed.: Luke xii. 35.
+[^p201-5]: Ed.: Luke 12:35.
 
-[^p202-1]: Ed.: Luke xiii. 24. "Agonize" is the Greek word there, [ἀγωνίζεσθε]{lang=grc}.
+[^p202-1]: Ed.: Luke 13:24. "Agonize" is the Greek word there, [ἀγωνίζεσθε]{lang=grc}.
 
-[^p202-2]: Ed.: Compare Matt. xxvi. 45.
+[^p202-2]: Ed.: Compare Matt. 26:45.
 
-[^p202-3]: Ed.: Isa. xxxiii. 14.
+[^p202-3]: Ed.: Isa. 33:14.
 
-[^p202-4]: Ed.: James iv. 11.
+[^p202-4]: Ed.: James 4:11.
 
 [^p202-5]: Tr.: "to loose," as Wesley goes on to translate.
 
 [^p202-6]: Ed.: Wesley does not name the speakers of these four sayings, and the editor has not traced them.
 
-[^p202-7]: Ed.: Compare Gal. ii. 11.
+[^p202-7]: Ed.: Compare Gal. 2:11.
 
-[^p202-8]: Ed.: Acts vii. 60.
+[^p202-8]: Ed.: Acts 7:60.
 
-[^p202-9]: Ed.: Luke xxiii. 34.
+[^p202-9]: Ed.: Luke 23:34.
 
-[^p203-1]: Ed.: 2 Thess. ii. 11.
+[^p203-1]: Ed.: 2 Thess. 2:11.
 
-[^p203-2]: Ed.: Matt. xxvi. 49.
+[^p203-2]: Ed.: Matt. 26:49.
 
-[^p203-3]: Ed.: Luke xxii. 48.
+[^p203-3]: Ed.: Luke 22:48.
 
-[^p203-4]: Ed.: Tit. i. 1.
+[^p203-4]: Ed.: Tit. 1:1.
 
-[^p203-5]: Ed.: Eph. ii. 8, 9.
+[^p203-5]: Ed.: Eph. 2:8, 9.
 
-[^p203-6]: Ed.: Acts xvi. 31.
+[^p203-6]: Ed.: Acts 16:31.
 
-[^p203-7]: Ed.: Gal. v. 6.
+[^p203-7]: Ed.: Gal. 5:6.
 
-[^p204-1]: Ed.: Compare Mark xii. 30.
+[^p204-1]: Ed.: Compare Mark 12:30.
 
-[^p204-2]: Ed.: Rom. ii. 7.
+[^p204-2]: Ed.: Rom. 2:7.
 
-[^p204-3]: Ed.: Rom. ii. 7.
+[^p204-3]: Ed.: Rom. 2:7.
 
-[^p204-4]: Ed.: Matt. v. 19.
+[^p204-4]: Ed.: Matt. 5:19.
 
-[^p204-5]: Ed.: Ps. xxxvii. 38, *Prayer Book* version.
+[^p204-5]: Ed.: Ps. 37:38, *Prayer Book* version.
 
-[^p204-6]: Ed.: Matt. v. 20.
+[^p204-6]: Ed.: Matt. 5:20.
 
 [^p205-1]: Tr.: "lawyers," or men of the law.
 
 [^p205-2]: Tr.: "to separate."
 
-[^p205-3]: Ed.: Acts xxi. 20.
+[^p205-3]: Ed.: Acts 21:20.
 
-[^p205-4]: Ed.: Matt. xxiii. 23.
+[^p205-4]: Ed.: Matt. 23:23.
 
-[^p205-5]: Ed.: Compare Acts v. 34.
+[^p205-5]: Ed.: Compare Acts 5:34.
 
-[^p206-1]: Ed.: Acts xxii. 3.
+[^p206-1]: Ed.: Acts 22:3.
 
-[^p206-2]: Acts xxiii. 6.
+[^p206-2]: Acts 23:6.
 
-[^p206-3]: Chap. xxvi. 5.
+[^p206-3]: [Chap. 26:5.]{.iref to="Acts 26:5"}
 
-[^p206-4]: Ed.: Matt. v. 20.
+[^p206-4]: Ed.: Matt. 5:20.
 
-[^p206-5]: Ed.: Luke xviii. 10.
+[^p206-5]: Ed.: Luke 18:10.
 
-[^p207-1]: Ed.: Luke xviii. 11, 12.
+[^p207-1]: Ed.: Luke 18:11, 12.
 
-[^p207-2]: Ed.: Luke xviii. 11, 12.
+[^p207-2]: Ed.: Luke 18:11, 12.
 
-[^p207-3]: Ed.: Luke xviii. 11.
+[^p207-3]: Ed.: Luke 18:11.
 
-[^p207-4]: Ed.: Luke xviii. 12.
+[^p207-4]: Ed.: Luke 18:12.
 
-[^p207-5]: Ed.: Luke xviii. 11.
+[^p207-5]: Ed.: Luke 18:11.
 
-[^p207-6]: Ed.: Luke xviii. 11.
+[^p207-6]: Ed.: Luke 18:11.
 
-[^p207-7]: Ed.: Luke xviii. 12.
+[^p207-7]: Ed.: Luke 18:12.
 
-[^p208-1]: Ed.: Luke xviii. 12.
+[^p208-1]: Ed.: Luke 18:12.
 
-[^p208-2]: Ed.: Luke xviii. 12.
+[^p208-2]: Ed.: Luke 18:12.
 
-[^p209-1]: Ed.: Matt. xxii. 21.
+[^p209-1]: Ed.: Matt. 22:21.
 
-[^p209-2]: Ed.: Matt. v. 20.
+[^p209-2]: Ed.: Matt. 5:20.
 
-[^p209-3]: Ed.: John v. 44.
+[^p209-3]: Ed.: John 5:44.
 
-[^p209-4]: Ed.: John xii. 43.
+[^p209-4]: Ed.: John 12:43.
 
-[^p209-5]: Ed.: Luke xviii. 9.
+[^p209-5]: Ed.: Luke 18:9.
 
-[^p210-1]: Ed.: Acts xxiv. 16.
+[^p210-1]: Ed.: Acts 24:16.
 
-[^p210-2]: Acts xxiv. 16.
+[^p210-2]: Acts 24:16.
 
-[^p210-3]: Ed.: Acts xxiii. 1.
+[^p210-3]: Ed.: Acts 23:1.
 
-[^p210-4]: Chap. xxiii. 1.
+[^p210-4]: [Chap. 23:1.]{.iref to="Acts 23:1"}
 
-[^p210-5]: Ed.: Gal. i. 23.
+[^p210-5]: Ed.: Gal. 1:23.
 
-[^p210-6]: Ed.: Matt. v. 20.
+[^p210-6]: Ed.: Matt. 5:20.
 
-[^p210-7]: Ed.: John xvi. 2.
+[^p210-7]: Ed.: John 16:2.
 
-[^p210-8]: Ed.: Matt. v. 20.
+[^p210-8]: Ed.: Matt. 5:20.
 
-[^p211-1]: Ed.: Luke xviii. 11.
+[^p211-1]: Ed.: Luke 18:11.
 
-[^p211-2]: Ed.: Acts v. 29.
+[^p211-2]: Ed.: Acts 5:29.
 
-[^p211-3]: Ed.: Compare 1 John iii. 21.
+[^p211-3]: Ed.: Compare 1 John 3:21.
 
-[^p211-4]: Ed.: Compare Matt. vii. 12.
+[^p211-4]: Ed.: Compare Matt. 7:12.
 
 [^p212-1]: Ed.: The *Book of Common Prayer,* in the table of "Days of Fasting, or Abstinence," names the forty days of Lent, the Ember days, the Rogation days, and "All the Fridays in the Year, except Christmas-day."
 
-[^p213-1]: Ed.: Exod. xx. 8.
+[^p213-1]: Ed.: Exod. 20:8.
 
-[^p213-2]: Ed.: Ps. cxxii. 1, *Prayer Book* version.
+[^p213-2]: Ed.: Ps. 122:1, *Prayer Book* version.
 
-[^p213-3]: Ed.: Matt. vi. 6.
+[^p213-3]: Ed.: Matt. 6:6.
 
-[^p213-4]: Ed.: Compare Matt. xii. 41.
+[^p213-4]: Ed.: Compare Matt. 12:41.
 
-[^p213-5]: Ed.: Compare Ps. ciii. 11.
+[^p213-5]: Ed.: Compare Ps. 103:11.
 
-[^p214-1]: Ed.: Matt. v. 20.
+[^p214-1]: Ed.: Matt. 5:20.
 
-[^p214-2]: Ed.: Compare Matt. xv. 2.
+[^p214-2]: Ed.: Compare Matt. 15:2.
 
-[^p214-3]: Ed.: Luke vi. 1, 2.
+[^p214-3]: Ed.: Luke 6:1, 2.
 
-[^p215-1]: Ed.: Compare Ps. cxix. 72, 127.
+[^p215-1]: Ed.: Compare Ps. 119:72, 127.
 
-[^p215-2]: Ed.: Phil. iii. 6.
+[^p215-2]: Ed.: Phil. 3:6.
 
-[^p215-3]: Ed.: Eph. iii. 16.
+[^p215-3]: Ed.: Eph. 3:16.
 
-[^p215-4]: Ed.: Matt. xxiii. 25.
+[^p215-4]: Ed.: Matt. 23:25.
 
-[^p215-5]: Ed.: Matt. iii. 10.
+[^p215-5]: Ed.: Matt. 3:10.
 
-[^p215-6]: Ed.: 2 Tim. iii. 5.
+[^p215-6]: Ed.: 2 Tim. 3:5.
 
-[^p215-7]: Ed.: Rom. i. 16.
+[^p215-7]: Ed.: Rom. 1:16.
 
-[^p216-1]: Ed.: Luke xviii. 11.
+[^p216-1]: Ed.: Luke 18:11.
 
 [^p216-2]: Ed.: The line recalls Milton, *Paradise Lost,* xi. 809, "against example good." The editor has not found it in just this form.
 
-[^p216-3]: Ed.: Exod. xxiii. 2.
+[^p216-3]: Ed.: Exod. 23:2.
 
-[^p216-4]: Ed.: Rom. xiv. 12.
+[^p216-4]: Ed.: Rom. 14:12.
 
-[^p217-1]: Ed.: Compare Matt. vii. 13.
+[^p217-1]: Ed.: Compare Matt. 7:13.
 
-[^p217-2]: Ed.: Compare Ecclus. xxi. 2.
+[^p217-2]: Ed.: Compare Ecclus. 21:2.
 
-[^p217-3]: Ed.: 1 John iii. 8.
+[^p217-3]: Ed.: 1 John 3:8.
 
-[^p217-4]: Ed.: Compare 2 Cor. xii. 9.
+[^p217-4]: Ed.: Compare 2 Cor. 12:9.
 
-[^p217-5]: Ed.: Acts xxiv. 16.
+[^p217-5]: Ed.: Acts 24:16.
 
-[^p217-6]: Ed.: Luke xviii. 12.
+[^p217-6]: Ed.: Luke 18:12.
 
-[^p217-7]: Ed.: 1 Cor. x. 16.
+[^p217-7]: Ed.: 1 Cor. 10:16.
 
-[^p217-8]: Ed.: Ps. i. 2; Josh. i. 8.
+[^p217-8]: Ed.: Ps. 1:2; Josh. 1:8.
 
-[^p217-9]: Ed.: 2 Cor. v. 19.
+[^p217-9]: Ed.: 2 Cor. 5:19.
 
-[^p217-10]: Ed.: 2 Cor. v. 20.
+[^p217-10]: Ed.: 2 Cor. 5:20.
 
-[^p217-11]: Ed.: 1 Cor. iv. 1.
+[^p217-11]: Ed.: 1 Cor. 4:1.
 
-[^p217-12]: Ed.: 1 Cor. iv. 1.
+[^p217-12]: Ed.: 1 Cor. 4:1.
 
-[^p218-1]: Ed.: Matt. v. 20.
+[^p218-1]: Ed.: Matt. 5:20.
 
-[^p218-2]: Ed.: Compare Ezek. xviii. 7; Matt. xxv. 35, 36.
+[^p218-2]: Ed.: Compare Ezek. 18:7; Matt. 25:35, 36.
 
-[^p218-3]: Ed.: 1 John iii. 17.
+[^p218-3]: Ed.: 1 John 3:17.
 
-[^p218-4]: Ed.: Compare Tob. iv. 7, 8.
+[^p218-4]: Ed.: Compare Tob. 4:7, 8.
 
-[^p218-5]: Ed.: Luke xvi. 9.
+[^p218-5]: Ed.: Luke 16:9.
 
-[^p218-6]: Ed.: 2 Cor. v. 1.
+[^p218-6]: Ed.: 2 Cor. 5:1.
 
-[^p218-7]: Ed.: Luke xvi. 9.
+[^p218-7]: Ed.: Luke 16:9.
 
-[^p218-8]: Ed.: Matt. v. 20.
+[^p218-8]: Ed.: Matt. 5:20.
 
-[^p218-9]: Ed.: James ii. 10.
+[^p218-9]: Ed.: James 2:10.
 
-[^p218-10]: Ed.: Ps. cxix. 128, *Prayer Book* version.
+[^p218-10]: Ed.: Ps. 119:128, *Prayer Book* version.
 
-[^p218-11]: Ed.: Compare Matt. xxviii. 20.
+[^p218-11]: Ed.: Compare Matt. 28:20.
 
-[^p218-12]: Ed.: Phil. iv. 13.
+[^p218-12]: Ed.: Phil. 4:13.
 
-[^p218-13]: Ed.: John xv. 5.
+[^p218-13]: Ed.: John 15:5.
 
-[^p219-1]: Ed.: Rom. viii. 39.
+[^p219-1]: Ed.: Rom. 8:39.
 
 [^p219-2]: Ed.: 1797 reads "the great gulph, that thou and all the children of men, are just ready."
 
-[^p219-3]: Ed.: Ps. xlii. 2, *Prayer Book* version.
+[^p219-3]: Ed.: Ps. 42:2, *Prayer Book* version.
 
-[^p219-4]: Ed.: Ps. xvii. 15.
+[^p219-4]: Ed.: Ps. 17:15.
 
-[^p219-5]: Ed.: Matt. v. 20.
+[^p219-5]: Ed.: Matt. 5:20.
 
-[^p219-6]: Ed.: Matt. v. 19.
+[^p219-6]: Ed.: Matt. 5:19.

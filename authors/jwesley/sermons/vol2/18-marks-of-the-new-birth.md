@@ -6,7 +6,7 @@ title: "Sermon 18. The Marks of the New Birth"
 
 ## Sermon 18. The Marks of the New Birth
 
-[[John]{.sc} iii. 8.]{.epi}[^p21-1]
+[[John]{.sc} 3:8.]{.epi}[^p21-1]
 
 *So is every one that is born of the Spirit.*
 
@@ -62,43 +62,43 @@ title: "Sermon 18. The Marks of the New Birth"
 
 [^p21-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 21-39. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p21-2]: Ed.: John iii. 5.
+[^p21-2]: Ed.: John 3:5.
 
-[^p21-3]: Ed.: John iii. 3.
+[^p21-3]: Ed.: John 3:3.
 
-[^p22-1]: Gal. iii. 26.
+[^p22-1]: Gal. 3:26.
 
-[^p22-2]: Ed.: John i. 12.
+[^p22-2]: Ed.: John 1:12.
 
 [^p22-3]: Tr.: "authority," "right."
 
 [^p22-4]: Ed.: 1797 reads "may."
 
-[^p22-5]: Ed.: John i. 12.
+[^p22-5]: Ed.: John 1:12.
 
-[^p22-6]: Ed.: John i. 13.
+[^p22-6]: Ed.: John 1:13.
 
-[^p22-7]: John i. 12, 13.
+[^p22-7]: John 1:12, 13.
 
-[^p22-8]: 1 John v. 1.
+[^p22-8]: 1 John 5:1.
 
 [^p22-9]: Ed.: A definition of faith Wesley also opposes elsewhere; the source of the wording has not been found.
 
-[^p22-10]: Ed.: Compare 2 Tim. iii. 16.
+[^p22-10]: Ed.: Compare 2 Tim. 3:16.
 
-[^p23-1]: Ed.: Rev. iii. 14.
+[^p23-1]: Ed.: Rev. 3:14.
 
-[^p23-2]: Ed.: John xvi. 28.
+[^p23-2]: Ed.: John 16:28.
 
-[^p23-3]: Ed.: Jude i. 6.
+[^p23-3]: Ed.: Jude 1:6.
 
 [^p23-4]: Ed.: *Homilies*, "Of the Salvation of Mankind," part 3, quoted freely.
 
 [^p23-5]: Ed.: 1797 reads "rejects."
 
-[^p23-6]: Ed.: Phil. iii. 3.
+[^p23-6]: Ed.: Phil. 3:3.
 
-[^p23-7]: Ed.: Compare Luke vii. 42.
+[^p23-7]: Ed.: Compare Luke 7:42.
 
 [^p23-8]: Ed.: 1797 reads "comes."
 
@@ -108,45 +108,45 @@ title: "Sermon 18. The Marks of the New Birth"
 
 [^p24-2]: Ed.: *Homilies*, "Of the Salvation of Mankind," part 3, quoted freely.
 
-[^p24-3]: Ed.: Heb. ix. 14. 1797 reads "from the dead works."
+[^p24-3]: Ed.: Heb. 9:14. 1797 reads "from the dead works."
 
-[^p24-4]: Ed.: Acts xv. 9.
+[^p24-4]: Ed.: Acts 15:9.
 
-[^p24-5]: Ed.: Rom. vi. 2.
+[^p24-5]: Ed.: Rom. 6:2.
 
-[^p24-6]: Ed.: Rom. vi. 6, 11.
+[^p24-6]: Ed.: Rom. 6:6, 11.
 
-[^p24-7]: Ed.: Rom. vi. 12.
+[^p24-7]: Ed.: Rom. 6:12.
 
-[^p24-8]: Ed.: Rom. vi. 14.
+[^p24-8]: Ed.: Rom. 6:14.
 
-[^p24-9]: Ed.: Rom. vi. 17.
+[^p24-9]: Ed.: Rom. 6:17.
 
-[^p25-1]: Rom. vi. 6, &c.
+[^p25-1]: Rom. 6:6, &c.
 
-[^p25-2]: Ed.: 1771 prints "Rom. i. 6" in this note by mistake. The passages quoted are Rom. vi. 2, 6, 11-14, 17, 18.
+[^p25-2]: Ed.: 1771 prints "Rom. i. 6" in this note by mistake. The passages quoted are Rom. 6:2, 6, 11-14, 17, 18.
 
-[^p25-3]: Ed.: 1 John iii. 1.
+[^p25-3]: Ed.: 1 John 3:1.
 
-[^p25-4]: Ed.: 1 John iii. 2.
+[^p25-4]: Ed.: 1 John 3:2.
 
-[^p25-5]: 1 John iii. 1, &c.
+[^p25-5]: 1 John 3:1, &c.
 
-[^p25-6]: Ed.: 1 John iii. 9.
+[^p25-6]: Ed.: 1 John 3:9.
 
-[^p25-7]: Ed.: Compare Rev. xxii. 18.
+[^p25-7]: Ed.: Compare Rev. 22:18.
 
-[^p25-8]: Ed.: Rev. xxii. 18.
+[^p25-8]: Ed.: Rev. 22:18.
 
-[^p25-9]: Tr.: "a scheme of error," from Eph. iv. 14. The ending of the first word is unclear in 1771.
+[^p25-9]: Tr.: "a scheme of error," from Eph. 4:14. The ending of the first word is unclear in 1771.
 
 [^p25-10]: Tr.: "the sleight of men," from the same verse.
 
-[^p26-1]: Ed.: Compare Mark vii. 13.
+[^p26-1]: Ed.: Compare Mark 7:13.
 
-[^p26-2]: Ed.: Rev. xxii. 19.
+[^p26-2]: Ed.: Rev. 22:19.
 
-[^p26-3]: Ed.: 1 John iii. 5.
+[^p26-3]: Ed.: 1 John 3:5.
 
 [^p26-4]: Ver. 6.
 
@@ -156,254 +156,254 @@ title: "Sermon 18. The Marks of the New Birth"
 
 [^p26-7]: Ver. 7.
 
-[^p26-8]: Ed.: 1 John iii. 7, 8.
+[^p26-8]: Ed.: 1 John 3:7, 8.
 
-[^p26-9]: Ed.: 1 John iii. 10.
+[^p26-9]: Ed.: 1 John 3:10.
 
 [^p27-1]: Ver. 18.
 
-[^p27-2]: Ed.: Rom. v. 1.
+[^p27-2]: Ed.: Rom. 5:1.
 
-[^p27-3]: Rom. v. 1.
+[^p27-3]: Rom. 5:1.
 
-[^p27-4]: Ed.: John xiv. 27.
+[^p27-4]: Ed.: John 14:27.
 
-[^p27-5]: John xiv. 27.
+[^p27-5]: John 14:27.
 
-[^p27-6]: Ch. xvi. 33.
+[^p27-6]: [Ch. 16:33.]{.iref to="John 16:33"}
 
-[^p27-7]: Ed.: Phil. iv. 7.
+[^p27-7]: Ed.: Phil. 4:7.
 
-[^p27-8]: Ed.: Matt. vii. 25.
+[^p27-8]: Ed.: Matt. 7:25.
 
-[^p27-9]: Ed.: Phil. iv. 7.
+[^p27-9]: Ed.: Phil. 4:7.
 
-[^p27-10]: Ed.: Phil. iv. 11.
+[^p27-10]: Ed.: Phil. 4:11.
 
 [^p27-11]: Ed.: The words recall Pope's *Essay on Man*, i. 294: "Whatever is, is right."
 
-[^p28-1]: Ed.: Ps. cxii. 7, *Prayer Book* version.
+[^p28-1]: Ed.: Ps. 112:7, *Prayer Book* version.
 
-[^p28-2]: 1 Pet. i. 3.
+[^p28-2]: 1 Pet. 1:3.
 
 [^p28-3]: Tr.: "a living hope."
 
-[^p28-4]: Ed.: 1 Pet. i. 15.
+[^p28-4]: Ed.: 1 Pet. 1:15.
 
 [^p28-5]: Ed.: 1771 prints "brethern" by mistake.
 
-[^p28-6]: Ed.: 1 John iii. 2.
+[^p28-6]: Ed.: 1 John 3:2.
 
-[^p28-7]: Ed.: 1 John iii. 3.
+[^p28-7]: Ed.: 1 John 3:3.
 
-[^p28-8]: Ed.: 2 Cor. i. 12.
+[^p28-8]: Ed.: 2 Cor. 1:12.
 
 [^p28-9]: Ed.: 1797 reads "but, secondly and chiefly, The testimony."
 
-[^p28-10]: Ed.: Rom. viii. 16.
+[^p28-10]: Ed.: Rom. 8:16.
 
-[^p28-11]: Ed.: Rom. viii. 17.
+[^p28-11]: Ed.: Rom. 8:17.
 
-[^p29-1]: Ed.: Rom. viii. 16.
+[^p29-1]: Ed.: Rom. 8:16.
 
-[^p29-2]: Ed.: Rom. viii. 17.
+[^p29-2]: Ed.: Rom. 8:17.
 
-[^p29-3]: Rom. viii. 16, 17.
+[^p29-3]: Rom. 8:16, 17.
 
-[^p29-4]: Ed.: Rom. viii. 14.
+[^p29-4]: Ed.: Rom. 8:14.
 
-[^p29-5]: Ed.: Rom. viii. 15.
+[^p29-5]: Ed.: Rom. 8:15.
 
-[^p29-6]: Ed.: Rom. viii. 16.
+[^p29-6]: Ed.: Rom. 8:16.
 
-[^p29-7]: Ed.: Rom. viii. 15.
+[^p29-7]: Ed.: Rom. 8:15.
 
-[^p30-1]: Ed.: 1 Cor. iv. 1.
+[^p30-1]: Ed.: 1 Cor. 4:1.
 
-[^p30-2]: Ed.: Eph. i. 13.
+[^p30-2]: Ed.: Eph. 1:13.
 
-[^p30-3]: Ed.: Rom. viii. 16.
+[^p30-3]: Ed.: Rom. 8:16.
 
-[^p30-4]: Ed.: Matt. v. 4.
+[^p30-4]: Ed.: Matt. 5:4.
 
-[^p30-5]: Ed.: Job xli. 22.
+[^p30-5]: Ed.: Job 41:22.
 
-[^p30-6]: Ed.: John xvi. 20, 21.
+[^p30-6]: Ed.: John 16:20, 21.
 
-[^p30-7]: Ed.: Eph. ii. 12.
+[^p30-7]: Ed.: Eph. 2:12.
 
-[^p30-8]: John xvi. 22.
+[^p30-8]: John 16:22.
 
-[^p30-9]: Ed.: Rom. v. 11.
+[^p30-9]: Ed.: Rom. 5:11.
 
-[^p31-1]: Ed.: Rom. v. 2.
+[^p31-1]: Ed.: Rom. 5:2.
 
-[^p31-2]: Rom. v. 11.
+[^p31-2]: Rom. 5:11.
 
-[^p31-3]: Ed.: 1 Pet. i. 3.
+[^p31-3]: Ed.: 1 Pet. 1:3.
 
-[^p31-4]: Ed.: 1 Pet. i. 6, 7.
+[^p31-4]: Ed.: 1 Pet. 1:6, 7.
 
-[^p31-5]: 1 Pet. i. 5, &c.
+[^p31-5]: 1 Pet. 1:5, &c.
 
-[^p31-6]: Ed.: Rev. ii. 17.
+[^p31-6]: Ed.: Rev. 2:17.
 
-[^p31-7]: Ed.: Job xv. 11.
+[^p31-7]: Ed.: Job 15:11.
 
-[^p31-8]: Ed.: Compare 2 Cor. i. 5.
+[^p31-8]: Ed.: Compare 2 Cor. 1:5.
 
-[^p31-9]: Ed.: Compare Job v. 22.
+[^p31-9]: Ed.: Compare Job 5:22.
 
-[^p31-10]: Ed.: Rev. i. 18.
+[^p31-10]: Ed.: Rev. 1:18.
 
-[^p31-11]: Ed.: Compare Rev. xx. 3, 14.
+[^p31-11]: Ed.: Compare Rev. 20:3, 14.
 
-[^p31-12]: Ed.: Rev. xxi. 3.
+[^p31-12]: Ed.: Rev. 21:3.
 
-[^p32-1]: Rev. xxi. 3, 4.
+[^p32-1]: Rev. 21:3, 4.
 
-[^p32-2]: Rom. v. 5.
+[^p32-2]: Rom. 5:5.
 
-[^p32-3]: Gal. iv. 8.
+[^p32-3]: Gal. 4:8.
 
-[^p32-4]: Ed.: So printed in 1771; the words are Gal. iv. 6.
+[^p32-4]: Ed.: So printed in 1771; the words are Gal. 4:6.
 
-[^p32-5]: 1 John v. 15.
+[^p32-5]: 1 John 5:15.
 
-[^p32-6]: Ed.: Gen. xv. 1.
+[^p32-6]: Ed.: Gen. 15:1.
 
-[^p32-7]: Ed.: Compare John iv. 34.
+[^p32-7]: Ed.: Compare John 4:34.
 
-[^p32-8]: Psal. lxiii. 5.
+[^p32-8]: Psal. 63:5.
 
-[^p32-9]: 1 John v. 1.
+[^p32-9]: 1 John 5:1.
 
-[^p32-10]: Ed.: Luke i. 47.
+[^p32-10]: Ed.: Luke 1:47.
 
-[^p32-11]: Ed.: Cant. v. 16.
+[^p32-11]: Ed.: Cant. 5:16.
 
-[^p32-12]: Ed.: Cant. v. 10.
+[^p32-12]: Ed.: Cant. 5:10.
 
-[^p33-1]: Cant. ii. 16.
+[^p33-1]: Cant. 2:16.
 
-[^p33-2]: Ed.: Ps. xlv. 2.
+[^p33-2]: Ed.: Ps. 45:2.
 
-[^p33-3]: Psal. xlv. 2.
+[^p33-3]: Psal. 45:2.
 
-[^p33-4]: Ed.: 1771 prints "presecuting" by mistake. Matt. v. 44.
+[^p33-4]: Ed.: 1771 prints "presecuting" by mistake. Matt. 5:44.
 
-[^p33-5]: Ed.: John xiii. 34.
+[^p33-5]: Ed.: John 13:34.
 
-[^p33-6]: Ed.: John xiii. 34; xv. 12.
+[^p33-6]: Ed.: John 13:34; 15:12.
 
-[^p33-7]: 1 John iii. 16.
+[^p33-7]: 1 John 3:16.
 
-[^p33-8]: Ed.: 1 John iii. 16.
+[^p33-8]: Ed.: 1 John 3:16.
 
-[^p33-9]: Ed.: 1 John iii. 14.
+[^p33-9]: Ed.: 1 John 3:14.
 
 [^p33-10]: Ver. 14.
 
-[^p33-11]: Ed.: 1 John iv. 13.
+[^p33-11]: Ed.: 1 John 4:13.
 
-[^p33-12]: Ch. iv. 13.
+[^p33-12]: [Ch. 4:13.]{.iref to="1 John 4:13"}
 
-[^p33-13]: 1 John iv. 7.
+[^p33-13]: 1 John 4:7.
 
 [^p33-14]: Ed.: 1771 prints "5." by mistake; the next paragraph is also numbered 5.
 
-[^p33-15]: 1 John v. 3.
+[^p33-15]: 1 John 5:3.
 
-[^p34-1]: Ed.: Matt. xxii. 38.
+[^p34-1]: Ed.: Matt. 22:38.
 
-[^p34-2]: Ed.: Tit. ii. 14.
+[^p34-2]: Ed.: Tit. 2:14.
 
-[^p34-3]: Ed.: Compare Matt. v. 6.
+[^p34-3]: Ed.: Compare Matt. 5:6.
 
-[^p34-4]: Ed.: 2 Cor. xii. 15.
+[^p34-4]: Ed.: 2 Cor. 12:15.
 
 [^p35-1]: Ed.: 1797 reads "What is it to."
 
-[^p35-2]: Ed.: 1 John iii. 9.
+[^p35-2]: Ed.: 1 John 3:9.
 
 [^p35-3]: Ed.: 1771 prints "though," a misprint corrected here.
 
-[^p35-4]: Ed.: Compare 2 Cor. i. 12; 1 Pet. iii. 16, 21.
+[^p35-4]: Ed.: Compare 2 Cor. 1:12; 1 Pet. 3:16, 21.
 
-[^p35-5]: Ed.: Compare Rom. viii. 16.
+[^p35-5]: Ed.: Compare Rom. 8:16.
 
 [^p35-6]: Ed.: 1797 reads "the rejoicing evermore."
 
-[^p35-7]: Ed.: Compare Rom. v. 11.
+[^p35-7]: Ed.: Compare Rom. 5:11.
 
-[^p35-8]: Ed.: 1 Thess. i. 3.
+[^p35-8]: Ed.: 1 Thess. 1:3.
 
-[^p35-9]: Ed.: Luke vi. 36.
+[^p35-9]: Ed.: Luke 6:36.
 
-[^p35-10]: Ed.: Luke vi. 36; Lev. xix. 2.
+[^p35-10]: Ed.: Luke 6:36; Lev. 19:2.
 
-[^p35-11]: Ed.: Matt. v. 48.
+[^p35-11]: Ed.: Matt. 5:48.
 
-[^p36-1]: Ed.: 1 Cor. ii. 12.
+[^p36-1]: Ed.: 1 Cor. 2:12.
 
-[^p36-2]: Ed.: 1 John iii. 19.
+[^p36-2]: Ed.: 1 John 3:19.
 
 [^p36-3]: Ed.: 1797 reads "But, what are you now?"
 
 [^p36-4]: Ed.: 1771 prints "me made," a misprint corrected here.
 
-[^p36-5]: Ed.: Col. ii. 11.
+[^p36-5]: Ed.: Col. 2:11.
 
-[^p36-6]: Ed.: Compare 1 Pet. iv. 14.
+[^p36-6]: Ed.: Compare 1 Pet. 4:14.
 
-[^p36-7]: Ed.: Compare Rom. ii. 25.
+[^p36-7]: Ed.: Compare Rom. 2:25.
 
 [^p36-8]: Ed.: 1797 reads "traitors."
 
-[^p36-9]: Ed.: John viii. 44.
+[^p36-9]: Ed.: John 8:44.
 
-[^p37-1]: Ed.: Heb. vi. 6.
+[^p37-1]: Ed.: Heb. 6:6.
 
-[^p37-2]: Ed.: Matt. xxiii. 33.
+[^p37-2]: Ed.: Matt. 23:33.
 
-[^p37-3]: Ed.: Eph. ii. 1.
+[^p37-3]: Ed.: Eph. 2:1.
 
-[^p37-4]: Ed.: Luke xvi. 15.
+[^p37-4]: Ed.: Luke 16:15.
 
 [^p37-5]: Ed.: The source of the phrase has not been found.
 
-[^p37-6]: Ed.: John viii. 7.
+[^p37-6]: Ed.: John 8:7.
 
-[^p37-7]: 1 John iii. 15.
+[^p37-7]: 1 John 3:15.
 
-[^p37-8]: Matt. v. 28.
+[^p37-8]: Matt. 5:28.
 
-[^p38-1]: Ed.: James iv. 4.
+[^p38-1]: Ed.: James 4:4.
 
-[^p38-2]: James iv. 4.
+[^p38-2]: James 4:4.
 
-[^p38-3]: Ed.: John vi. 26.
+[^p38-3]: Ed.: John 6:26.
 
-[^p38-4]: Ed.: John iii. 7.
+[^p38-4]: Ed.: John 3:7.
 
-[^p38-5]: Ed.: John iii. 3.
+[^p38-5]: Ed.: John 3:3.
 
-[^p38-6]: Ed.: Compare Isa. xxxvi. 6.
+[^p38-6]: Ed.: Compare Isa. 36:6.
 
 [^p38-7]: Ed.: *Book of Common Prayer*, Catechism: "a member of Christ, the child of God, and an inheritor of the kingdom of heaven."
 
 [^p38-8]: Ed.: Compare the Athanasian Creed: "without doubt he shall perish everlastingly."
 
-[^p38-9]: Ed.: John i. 12.
+[^p38-9]: Ed.: John 1:12.
 
-[^p38-10]: Ed.: Rom. viii. 15; Gal. iv. 6.
+[^p38-10]: Ed.: Rom. 8:15; Gal. 4:6.
 
-[^p39-1]: Ed.: Col. i. 14.
+[^p39-1]: Ed.: Col. 1:14.
 
-[^p39-2]: Ed.: 1 Pet. i. 3.
+[^p39-2]: Ed.: 1 Pet. 1:3.
 
-[^p39-3]: Ed.: 1 John iii. 3.
+[^p39-3]: Ed.: 1 John 3:3.
 
-[^p39-4]: Ed.: Compare Gal. iv. 6.
+[^p39-4]: Ed.: Compare Gal. 4:6.
 
-[^p39-5]: Ed.: 2 Cor. vii. 1.
+[^p39-5]: Ed.: 2 Cor. 7:1.

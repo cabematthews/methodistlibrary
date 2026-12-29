@@ -16,9 +16,9 @@ I\. [The following Theses seem to embody the true medium grounds, exhibiting the
 
 3\. In an intellectual sense, the native powers or faculties are aroused from their slumber and set to work, in the acquirement of knowledge, by the entrance of light through the medium of *external sensation.*
 
-4\. In a moral sense, our native powers or faculties are aroused from their slumber, and set to work, in the discernment between *right* and *wrong* by the illuminations of divine grave. [John i. 9]{.iref}; [James i. 17]{.iref}. Dr. Clarke says (see [Rom. ii. 16]{.iref}): “I know of no light in nature that is not kindled there by the grace of God. But I have no objection to this sense: ‘When the Gentiles, which have not the law, do by the influence of God upon their heart the things contained in the law, they are a law unto themselves;’ that light and influence serving instead of a divine revelation.”
+4\. In a moral sense, our native powers or faculties are aroused from their slumber, and set to work, in the discernment between *right* and *wrong* by the illuminations of divine grave. [John 1:9]{.iref}; [James 1:17]{.iref}. Dr. Clarke says (see [Rom. 2:16]{.iref}): “I know of no light in nature that is not kindled there by the grace of God. But I have no objection to this sense: ‘When the Gentiles, which have not the law, do by the influence of God upon their heart the things contained in the law, they are a law unto themselves;’ that light and influence serving instead of a divine revelation.”
 
-5\. The erroneous extreme of Locke’s system of sensationalism seems to be this—that it denies to the mind the power of acquiring any knowledge, the materials of which have not been originally derived through the medium of external sensation, ignoring the fact that man is possessed, in his native state, of a “moral sense” or an internal faculty of conscience, which, when aroused and enlightened by divine grace, enables him through the medium of internal consciousness to learn the distinction between *right* and *wrong,* so that all men are “without excuse.” [Rom. i. 20]{.iref}. The extreme of this system leads to materialism.
+5\. The erroneous extreme of Locke’s system of sensationalism seems to be this—that it denies to the mind the power of acquiring any knowledge, the materials of which have not been originally derived through the medium of external sensation, ignoring the fact that man is possessed, in his native state, of a “moral sense” or an internal faculty of conscience, which, when aroused and enlightened by divine grace, enables him through the medium of internal consciousness to learn the distinction between *right* and *wrong,* so that all men are “without excuse.” [Rom. 1:20]{.iref}. The extreme of this system leads to materialism.
 
 []{.pb n="745"}6\. The erroneous extreme of modern transcendentalism seems to be this: that it attributes entirely to *nature* the power of the “moral sense” to teach the distinction between right and wrong, giving to that *native power* the same ability, without supernatural aid, to learn the distinction between right and wrong that the intellect possesses to learn the distinction between black and white, sweet and bitter, straight and crooked, or two and four; thus ignoring the divine illuminations imparted to all men through the atonement of Christ and the influence of the Spirit. The extreme of this system leads to Pelagianism and rationalism.
 
@@ -46,7 +46,7 @@ In the above extract are found some things “hard to be understood,” []{.pb n
 
 Again, the writer under review says: “The affirmations of human reason are the highest authority to man.” Surely not the affirmations of *fallen, benighted, erring* human reason! If this poor *fallible* reason is *higher* “authority to man” than the *infallible* word of God, then why denounce the infidelity of France for dragging *the Bible* through the streets of Paris at the tail of an ass, and exalting *reason* to divine honors?
 
-But the author says: “*The voice of conscience is the voice of God!*” Here is eloquence, but is it truth? Surely, it cannot be that the voice of a depraved, perverted, uninformed, “evil,” or “seared” conscience, “*is the voice of God*”! Nor can it be that the “voice of conscience,” *generally,* “is the voice of God;” for men’s consciences *generally* are evil. Was the voice of Saul’s conscience “the voice of God,” while he was persecuting the Church and yet living “in all good conscience before God”? [Acts xxiii. 1]{.iref}.
+But the author says: “*The voice of conscience is the voice of God!*” Here is eloquence, but is it truth? Surely, it cannot be that the voice of a depraved, perverted, uninformed, “evil,” or “seared” conscience, “*is the voice of God*”! Nor can it be that the “voice of conscience,” *generally,* “is the voice of God;” for men’s consciences *generally* are evil. Was the voice of Saul’s conscience “the voice of God,” while he was persecuting the Church and yet living “in all good conscience before God”? [Acts 23:1]{.iref}.
 
 15\. While “the voice of conscience” is admitted to be *fallible,* and []{.pb n="748"}the revealed will of God *infallible,* it cannot in truth be asserted that “there can be no higher authority in morals” than “the voice of conscience.” While it is true that we cannot violate conscience without contracting guilt, it is not true that because we do not violate conscience we are therefore necessarily innocent.
 
@@ -96,7 +96,7 @@ Bentham founded moral obligation on “utility, or the greatest good of the grea
 
 Were there no other proof upon this subject than the preface to the Decalogue, in the twentieth chapter of Exodus, that were enough. “And God spake all these words, saying, I am the Lord thy God which have brought thee out of the land of Egypt, out of the house of bondage.”[^p754-1] Here, as the ground on which this law is issued and obedience to its precepts enjoined, we have directly specified the relation God sustains to his creatures. First, he is “the Lord” (or Jehovah)—this implies that he is the supreme Ruler of the universe; and next, “thy God”—this implies that he is the Creator of man, the Author and Preserver of his being. “Which have brought thee out of the land of Egypt, out of the house of bondage”[^p754-2]—this specifies the blessings of his special providence. No one can fail to perceive how expressly the relation God sustains to us is here set forth as the *ground* of our obligation to obedience.
 
-And it must be obvious to every Bible-reader that this accords with the general tenor of Scripture. Samuel said to the people of Israel, “Only fear the Lord, and serve him in truth with all your heart; for consider how great things he hath done for you.” [1 Sam. xii. 24]{.iref}[^p754-6].
+And it must be obvious to every Bible-reader that this accords with the general tenor of Scripture. Samuel said to the people of Israel, “Only fear the Lord, and serve him in truth with all your heart; for consider how great things he hath done for you.” [1 Sam. 12:24]{.iref}[^p754-6].
 
 That, according to the gospel scheme of morals, obligation grows out of our relation to God, is explicitly taught by St. Paul. He says: “Ye are not your own, for ye are bought with a price; *therefore* glorify God in your body and in your spirit, which are God’s.”[^p754-3] The conclusion from these passages from the prophet and from the apostle is, that as God “hath done great things for us”[^p754-4]—that is, in our creation, preservation, and redemption—and as we have been redeemed by the precious blood of Christ, *therefore* we are under obligations to “serve him in truth, with all our heart,” and to “glorify him in our body and in our spirit, which are God’s.”[^p754-5] Hence, moral obligation grows out of our relation to God; and as this relation to God can only be understood by us from his revealed will, we must rely upon that will as furnishing both the *ground* and the *criterion* of our obligations. In other words, the revelation of God teaches us “our duty, and the reasons for it.”
 
@@ -108,7 +108,7 @@ That the Scriptures themselves abundantly set forth the revealed will of God, bo
 
 Take an illustration from the patriarchal dispensation. When God so signally blessed Abraham, after the trial of his faith in the offering up of Isaac, what was specified as the *ground* on which that blessing was conferred? God said to Abraham: “In thy seed shall all the nations of the earth be blessed, *because thou hast obeyed my voice.*”[^p755-2] Here []{.pb n="756"}as obedience to God’s revealed will, was the ground of the reward, even so that revealed will must have been the ground of the obligation.
 
-As one illustration among thousands that might be adduced under the Mosaic dispensation, we refer to the words of the Prophet Samuel ([1 Sam. xv. 22]{.iref}): “Hath the Lord as great delight in burnt-offerings and sacrifices as in *obeying the voice of the Lord?* Behold, *to obey* is better than sacrifice.” If obedience be thus the crowning virtue, it must be because our obligations are thereby met; and if so, those obligations must be founded on the command.
+As one illustration among thousands that might be adduced under the Mosaic dispensation, we refer to the words of the Prophet Samuel ([1 Sam. 15:22]{.iref}): “Hath the Lord as great delight in burnt-offerings and sacrifices as in *obeying the voice of the Lord?* Behold, *to obey* is better than sacrifice.” If obedience be thus the crowning virtue, it must be because our obligations are thereby met; and if so, those obligations must be founded on the command.
 
 Let a single text from the New Testament suffice on this subject. Jesus said: “Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that *doeth the will* of my Father which is in heaven.”[^p756-1] Here the doing of the will of God (of course, the revealed will) is presented as the condition of the heavenly reward; consequently, that *will* must not only be the *criterion of duty,* but *the ground of obligation.*
 
@@ -148,29 +148,29 @@ How plain is this question when once we are ready to leave the philosophical spe
 
 :::
 
-[^p749-1]: Ed.: See [Gen. ii. 17]{.iref}.
+[^p749-1]: Ed.: See [Gen. 2:17]{.iref}.
 
-[^p752-1]: Ed.: [Acts xxvi. 9]{.iref}.
+[^p752-1]: Ed.: [Acts 26:9]{.iref}.
 
-[^p753-1]: Ed.: [1 Tim. i. 13]{.iref}.
+[^p753-1]: Ed.: [1 Tim. 1:13]{.iref}.
 
-[^p754-1]: Ed.: [Ex. xx. 1, 2]{.iref}.
+[^p754-1]: Ed.: [Ex. 20:1, 2]{.iref}.
 
-[^p754-2]: Ed.: [Ex. xx. 2]{.iref}.
+[^p754-2]: Ed.: [Ex. 20:2]{.iref}.
 
-[^p754-3]: Ed.: [1 Cor. vi. 19, 20]{.iref}.
+[^p754-3]: Ed.: [1 Cor. 6:19, 20]{.iref}.
 
-[^p754-4]: Ed.: [Ps. cxxvi. 3]{.iref}.
+[^p754-4]: Ed.: [Ps. 126:3]{.iref}.
 
-[^p754-5]: Ed.: See [1 Cor. vi. 20]{.iref}.
+[^p754-5]: Ed.: See [1 Cor. 6:20]{.iref}.
 
-[^p755-1]: Ed.: [Gen. iii. 11]{.iref}.
+[^p755-1]: Ed.: [Gen. 3:11]{.iref}.
 
-[^p755-2]: Ed.: [Gen. xxii. 18]{.iref}.
+[^p755-2]: Ed.: [Gen. 22:18]{.iref}.
 
-[^p756-1]: Ed.: [Matt. vii. 21]{.iref}.
+[^p756-1]: Ed.: [Matt. 7:21]{.iref}.
 
-[^p756-2]: Ed.: [Eccl. xii. 13]{.iref}.
+[^p756-2]: Ed.: [Eccl. 12:13]{.iref}.
 
 [^p745-1]: Ed.: This is broken or worn in the printed page.
 

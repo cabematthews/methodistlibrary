@@ -18,9 +18,9 @@ I\. [The Doctrine Defined.]{.sc}
 
 1\. *The Scriptures were inspired and confirmed by the miraculous agency of the Holy Spirit.*
 
-On this point, we refer to the following passages of the holy word:—[2 Pet. i. 21]{.iref}: “For the prophecy came not in old time by the will of man; but holy men of God spake *as they were moved by the Holy Ghost.*” [Acts xxviii. 25]{.iref}: “Well spake the Holy Ghost by Esaias the prophet unto our fathers.” [Acts i. 16]{.iref}: “This Scripture must needs have been fulfilled, which the Holy Ghost by the mouth of David spake before concerning Judas.” So far as the inspiration of the prophets is concerned, the above texts are conclusive.
+On this point, we refer to the following passages of the holy word:—[2 Pet. 1:21]{.iref}: “For the prophecy came not in old time by the will of man; but holy men of God spake *as they were moved by the Holy Ghost.*” [Acts 28:25]{.iref}: “Well spake the Holy Ghost by Esaias the prophet unto our fathers.” [Acts 1:16]{.iref}: “This Scripture must needs have been fulfilled, which the Holy Ghost by the mouth of David spake before concerning Judas.” So far as the inspiration of the prophets is concerned, the above texts are conclusive.
 
-In reference to the inspiration of the apostles, the following passages may be consulted:—[Matt. x. 19, 20]{.iref}: “When they deliver you up, take no thought how or what ye shall speak; *for it shall be given you in that same hour what ye shall speak.* For it is not ye that speak, *but the Spirit of your Father which speaketh in you.*” [John xiv. 26]{.iref}: “But the Comforter, which is the Holy Ghost, whom the Father will send in my name, *he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.*” [1 Cor. ii. 10, 12, 13]{.iref}: “But God hath revealed them unto us by his Spirit; for the Spirit searcheth all things, yea, the deep things of God.” “Now we have not received the Spirit of the world, but the Spirit which is of God; that we might know the things that are freely given to us of God. Which things we also speak, not in the words which man’s wisdom teacheth, but which *the Holy Ghost teacheth;* comparing spiritual things with spiritual.”
+In reference to the inspiration of the apostles, the following passages may be consulted:—[Matt. 10:19, 20]{.iref}: “When they deliver you up, take no thought how or what ye shall speak; *for it shall be given you in that same hour what ye shall speak.* For it is not ye that speak, *but the Spirit of your Father which speaketh in you.*” [John 14:26]{.iref}: “But the Comforter, which is the Holy Ghost, whom the Father will send in my name, *he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.*” [1 Cor. 2:10, 12, 13]{.iref}: “But God hath revealed them unto us by his Spirit; for the Spirit searcheth all things, yea, the deep things of God.” “Now we have not received the Spirit of the world, but the Spirit which is of God; that we might know the things that are freely given to us of God. Which things we also speak, not in the words which man’s wisdom teacheth, but which *the Holy Ghost teacheth;* comparing spiritual things with spiritual.”
 
 From the foregoing passages, it is evident that the apostles were immediately inspired, by the Holy Ghost, to make known the truths of the gospel as recorded in the New Testament. To qualify them for *the* []{.pb n="331"}great work assigned them, of publishing, and confirming by “signs and wonders, and divers miracles,” the truths of the gospel, they were supernaturally endued with the Holy Ghost on the day of Pentecost. Thus commissioned and prepared, they went forth, and spoke, “as the Spirit gave them utterance,”[^p331-1] the wonderful things of God, and were enabled to heal the sick, raise the dead, and perform many notable miracles, by the power of the Holy Ghost, and “in the name of Jesus of Nazareth.”
 
@@ -66,15 +66,15 @@ II\. [The Doctrine Proved.]{.sc} That there is a direct influence of the Spirit,
 
 1\. The Scriptures in numerous places speak of a divine influence being exercised over the minds of persons, which, from the circumstances of the case, must have been distinct from arguments and motives presented in words to the eye or the ear.
 
-[Prov. xxi. 1]{.iref}: “The king’s heart is in the hand of the Lord: as the rivers of water, *he turneth it* whithersoever he will.” [Ezra vi. 22]{.iref}: “For the Lord had made them joyful, and *turned the heart* of the king of Assyria unto them, to strengthen their hands in the work of the house of God, the God of Israel.” In these passages the Lord is represented as operating on the hearts of kings, when, according to the context, the influence must have been direct and distinct from written or spoken language.
+[Prov. 21:1]{.iref}: “The king’s heart is in the hand of the Lord: as the rivers of water, *he turneth it* whithersoever he will.” [Ezra 6:22]{.iref}: “For the Lord had made them joyful, and *turned the heart* of the king of Assyria unto them, to strengthen their hands in the work of the house of God, the God of Israel.” In these passages the Lord is represented as operating on the hearts of kings, when, according to the context, the influence must have been direct and distinct from written or spoken language.
 
-[Luke xxiv. 45]{.iref}: “Then *opened he their understanding,* that they *might understand* the Scriptures.” [Acts xvi. 14]{.iref}: “Whose *heart the Lord opened,* that she attended unto the things which were spoken of Paul.” Here the *understanding* and the *heart* are said to be *opened* by the Lord—not *by the Scriptures,* but that they “might understand the Scriptures,” and “attend unto the things which were spoken.” Consequently there must have been a divine influence, distinct from the mere word uttered or heard.
+[Luke 24:45]{.iref}: “Then *opened he their understanding,* that they *might understand* the Scriptures.” [Acts 16:14]{.iref}: “Whose *heart the Lord opened,* that she attended unto the things which were spoken of Paul.” Here the *understanding* and the *heart* are said to be *opened* by the Lord—not *by the Scriptures,* but that they “might understand the Scriptures,” and “attend unto the things which were spoken.” Consequently there must have been a divine influence, distinct from the mere word uttered or heard.
 
 2\. Prayer is presented in Scripture as efficacious in securing the influence of the Spirit.
 
-[Ps. cxix. 18]{.iref}: “Open thou mine eyes, that I may behold wondrous things out of thy law.” [Ps. li. 10]{.iref}: “Create in me a clean heart, O God, and renew a right spirit within me.” [Rom. x. 1]{.iref}: “Brethren, my heart’s desire and prayer to God for Israel is that they might be saved.” From these scriptures it is clear that both the prophet and the apostle offered prayer to God as though they expected a direct answer to their petitions. Now, upon the supposition that there is no influence of the Holy Spirit except through the word, it is wholly inconceivable []{.pb n="336"}how prayer can be of any avail in securing the blessings desired.
+[Ps. 119:18]{.iref}: “Open thou mine eyes, that I may behold wondrous things out of thy law.” [Ps. 51:10]{.iref}: “Create in me a clean heart, O God, and renew a right spirit within me.” [Rom. 10:1]{.iref}: “Brethren, my heart’s desire and prayer to God for Israel is that they might be saved.” From these scriptures it is clear that both the prophet and the apostle offered prayer to God as though they expected a direct answer to their petitions. Now, upon the supposition that there is no influence of the Holy Spirit except through the word, it is wholly inconceivable []{.pb n="336"}how prayer can be of any avail in securing the blessings desired.
 
-Again, in [Luke xi. 13]{.iref}, we read: “If ye then, being evil, know how to give good gifts unto your children, how much more shall your heavenly Father give the Holy Spirit to them that ask him.” Here is a general promise, restricted to no class of persons, or age, of the world. Upon the hypothesis that there is no direct influence of the Spirit, how can such language be consistently understood? Are we to expect the written word to be miraculously bestowed in answer to prayer? No one, surely, can so understand this promise; and yet, if we deny the direct influence of the Spirit, how else can it be interpreted?
+Again, in [Luke 11:13]{.iref}, we read: “If ye then, being evil, know how to give good gifts unto your children, how much more shall your heavenly Father give the Holy Spirit to them that ask him.” Here is a general promise, restricted to no class of persons, or age, of the world. Upon the hypothesis that there is no direct influence of the Spirit, how can such language be consistently understood? Are we to expect the written word to be miraculously bestowed in answer to prayer? No one, surely, can so understand this promise; and yet, if we deny the direct influence of the Spirit, how else can it be interpreted?
 
 3\. Again: if the Spirit of God operates only through the word, all idiots, infants, and pagans, who die without hearing that word, must perish everlastingly. We proved in a former chapter that all mankind are by nature totally depraved, and that a radical change of heart is essential to their admission into heaven. If, then, this change can only be effected through the medium of the word, or truth, of God, those who are incapable of hearing that word never can realize the change, and consequently must be doomed to inevitable destruction. From this consequence of the doctrine we oppose, there is no possible escape.
 
@@ -100,7 +100,7 @@ The Bible clearly teaches that, through the successive ages of the world, the mi
 
 1\. The *direct* influence of the Spirit, by *promise, extends to sinners.*
 
-God, by the mouth of his prophet, ([Joel ii. 28]{.iref},) declares, “And it shall come to pass afterward, that I will pour out my Spirit upon all flesh.” Here observe—
+God, by the mouth of his prophet, ([Joel 2:28]{.iref},) declares, “And it shall come to pass afterward, that I will pour out my Spirit upon all flesh.” Here observe—
 
 \(1) This influence of the Spirit is promised to sinners; for the terms are of the widest possible import—“all flesh.” Now, to pretend that sinners are not included in that phrase, is not to expound the sacred word, but most unceremoniously to push it aside.
 
@@ -108,7 +108,7 @@ God, by the mouth of his prophet, ([Joel ii. 28]{.iref},) declares, “And it sh
 
 []{.pb n="339"}Here, then, is positive proof that if the affusion of the Spirit at Pentecost was a fulfillment of Joel’s prophecy, so was the affusion of the Spirit on the Gentiles. The argument of the apostle is, that the Gentiles have received the same spiritual blessing; therefore they are entitled to the same Church privileges—the same reasoning would demonstrate that, as the blessings were similar, if one was a fulfillment of the words of the prophet, so was the other. Hence we perceive the plea for restricting the application of the prophet’s words cannot be sustained. He uses language of universal application; the apostle has not attempted, nor dare we attempt, to limit the application. The words still stand, and will continue to be fulfilled, as long as the gospel shall endure.
 
-As an additional proof that they are intended for universal application, throughout the entire dispensation of the gospel, we remark, that St. Paul quotes, in [Rom. x.]{.iref}, a part of the same prophecy of Joel, and uses it as a stereotyped truth, of universal application, “Whosoever shall call on the name of the Lord shall be saved.”[^p339-1]
+As an additional proof that they are intended for universal application, throughout the entire dispensation of the gospel, we remark, that St. Paul quotes, in [Rom. 10]{.iref}, a part of the same prophecy of Joel, and uses it as a stereotyped truth, of universal application, “Whosoever shall call on the name of the Lord shall be saved.”[^p339-1]
 
 But suppose us to admit, for the sake of argument, that Joel’s prophecy had its entire fulfillment on the day of Pentecost, will it then appear that the influence of the Spirit was not, in that prophecy, promised to sinners? The very reverse will be clearly apparent. To whom was Peter preaching on that occasion? Was it not to a congregation of wicked sinners, whom he directly charges with the crucifixion of the Lord? To this very congregation of sinners, Peter declares, “*The promise* is unto *you* and to *your children,* and to *all that are afar off,* even as many as the Lord our God shall call.”[^p339-2] What promise is this? Most evidently it at least *includes* the promise of the outpouring of the Spirit, which he had quoted from Joel. This argument cannot be evaded by saying that Peter only promised them the Holy Ghost on the condition of repentance and baptism; for it is admitted that the promise of the Holy Ghost as a Comforter cannot be claimed by the sinner, as such. Yet, that sinners had the promise of the Spirit’s influence, even before their repentance, in the prophecy of Joel, we have already proved; and that these very sinners were so affected by the operation of the Spirit as to be convicted of sin, and made to cry out, “Men and brethren, what shall we do?”[^p339-3] the context most plainly evinces.
 
@@ -116,13 +116,13 @@ Again, in the sixteenth chapter of John, our Saviour declares that when the Comf
 
 2\. *The Scriptures furnish instances in which the Spirit has operated directly on the minds of sinners.*
 
-In [Gen. vi. 3]{.iref}, we read: “And the Lord said, My Spirit shall not always strive with man, for that he also is flesh; yet his days shall be a hundred and twenty years.” Connect with this the language of Peter, in the third chapter of his first Epistle: “For Christ also hath once suffered for sins, the just for the unjust, that he might bring us to God, being put to death in the flesh, but quickened by the Spirit; by which also he went and preached unto the spirits in prison; which sometime were disobedient, when once the long-suffering of God waited in the days of Noah, while the ark was a preparing.”[^p340-2] Here it appears that for “one hundred and twenty years” the Spirit of God *strove with* that wicked people to lead them to repentance; but, as they resisted its influence, they were swept off by the flood.
+In [Gen. 6:3]{.iref}, we read: “And the Lord said, My Spirit shall not always strive with man, for that he also is flesh; yet his days shall be a hundred and twenty years.” Connect with this the language of Peter, in the third chapter of his first Epistle: “For Christ also hath once suffered for sins, the just for the unjust, that he might bring us to God, being put to death in the flesh, but quickened by the Spirit; by which also he went and preached unto the spirits in prison; which sometime were disobedient, when once the long-suffering of God waited in the days of Noah, while the ark was a preparing.”[^p340-2] Here it appears that for “one hundred and twenty years” the Spirit of God *strove with* that wicked people to lead them to repentance; but, as they resisted its influence, they were swept off by the flood.
 
 Christ is said to have “preached” to the antediluvians “by the Spirit.” Now, unless we admit that the Spirit directly operated on the minds of that ungodly race, how can these words be interpreted? To say that nothing is meant, but simply the preaching of Noah, is perfectly gratuitous. That Noah was a “preacher of righteousness,” and warned the people of the approaching deluge, and that he was inspired to do this by the Holy Spirit, is freely admitted; but here Christ is said to have preached to them, not through Noah, but “by the Spirit.” That Noah, while busily employed in the preparation of the ark, preached to every individual of the race then upon earth, cannot be proved, nor is it reasonable to be inferred. But to those “spirits” now “in prison,” without exception, “Christ preached by the Spirit.”
 
 Again, in reference to this, God said, “My Spirit shall not always strive with man”—that is, with the *entire race* then existing. Those who can explain these passages by reference merely to the personal ministry of Noah, without admitting the *direct* influence of the Spirit in addition to the mere words and arguments of Noah, may well be considered persons of easy faith. So far from founding their belief on a “Thus saith the Lord,” they shape it according to their own fancy, in direct contradiction to the written word.
 
-Again: that the Holy Spirit operated on the minds and hearts of the Jewish nation, through the successive ages of the Mosaic dispensation, is evident from [Acts vii. 51]{.iref}: “Ye stiffnecked, and uncircumcised in []{.pb n="341"}heart and ears, ye do always resist the Holy Ghost; as your fathers did, so do ye.”
+Again: that the Holy Spirit operated on the minds and hearts of the Jewish nation, through the successive ages of the Mosaic dispensation, is evident from [Acts 7:51]{.iref}: “Ye stiffnecked, and uncircumcised in []{.pb n="341"}heart and ears, ye do always resist the Holy Ghost; as your fathers did, so do ye.”
 
 Here the first martyr, in his last sermon to his incensed and wicked persecutors, charges them with “resisting the Holy Ghost,” which they could not have done had he not first operated upon them.
 
@@ -164,38 +164,38 @@ As an evidence of the wickedness of the Jews of former times, in thus “resisti
 
 :::
 
-[^p331-1]: Ed.: [Acts ii. 4]{.iref}.
+[^p331-1]: Ed.: [Acts 2:4]{.iref}.
 
-[^p331-2]: Ed.: [Rom. viii. 14]{.iref}.
+[^p331-2]: Ed.: [Rom. 8:14]{.iref}.
 
-[^p332-1]: Ed.: See [Luke i. 17]{.iref}.
+[^p332-1]: Ed.: See [Luke 1:17]{.iref}.
 
-[^p337-1]: Ed.: See [John vi. 63]{.iref}.
+[^p337-1]: Ed.: See [John 6:63]{.iref}.
 
-[^p337-2]: Ed.: See [John iii. 6]{.iref}.
+[^p337-2]: Ed.: See [John 3:6]{.iref}.
 
-[^p337-3]: Ed.: [2 Thess. ii. 13]{.iref}; [1 Pet. i. 2]{.iref}.
+[^p337-3]: Ed.: [2 Thess. 2:13]{.iref}; [1 Pet. 1:2]{.iref}.
 
-[^p337-4]: Ed.: See [Mark xvi. 15]{.iref}.
+[^p337-4]: Ed.: See [Mark 16:15]{.iref}.
 
-[^p337-5]: Ed.: [Matt. xxviii. 20]{.iref}.
+[^p337-5]: Ed.: [Matt. 28:20]{.iref}.
 
-[^p338-1]: Ed.: [Joel ii. 32]{.iref}.
+[^p338-1]: Ed.: [Joel 2:32]{.iref}.
 
-[^p338-2]: Ed.: [Acts ii. 16]{.iref}.
+[^p338-2]: Ed.: [Acts 2:16]{.iref}.
 
-[^p338-3]: Ed.: [Acts xi. 15]{.iref}.
+[^p338-3]: Ed.: [Acts 11:15]{.iref}.
 
-[^p339-1]: Ed.: [Acts ii. 21]{.iref}.
+[^p339-1]: Ed.: [Acts 2:21]{.iref}.
 
-[^p339-2]: Ed.: [Acts ii. 39]{.iref}.
+[^p339-2]: Ed.: [Acts 2:39]{.iref}.
 
-[^p339-3]: Ed.: [Acts ii. 37]{.iref}.
+[^p339-3]: Ed.: [Acts 2:37]{.iref}.
 
-[^p339-4]: Ed.: [John xvi. 8, 9]{.iref}.
+[^p339-4]: Ed.: [John 16:8, 9]{.iref}.
 
-[^p340-1]: Ed.: [John xvi. 9]{.iref}.
+[^p340-1]: Ed.: [John 16:9]{.iref}.
 
-[^p340-2]: Ed.: [1 Pet. iii. 18-20]{.iref}.
+[^p340-2]: Ed.: [1 Pet. 3:18-20]{.iref}.
 
-[^p341-1]: Ed.: See [Gal. v. 22, 23]{.iref}.
+[^p341-1]: Ed.: See [Gal. 5:22, 23]{.iref}.

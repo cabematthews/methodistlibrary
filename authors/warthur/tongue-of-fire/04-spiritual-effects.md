@@ -32,7 +32,7 @@ Eyesight is the necessary basis of what is called a painter’s or a poet’s ey
 
 Reason says, “It may be;” Scripture says, “It may be;” but a shrinking of the heart says, “It cannot be; we can never ‘be filled with all the fulness of God.’” When Paul had uttered that prayer, perhaps this same shrinking of heart had almost come over him: how does he meet it? Glancing down at his wonderful petition, and up at his Almighty King, he breaks out, “Now unto Him that is able to do exceeding abundantly above []{.pb n="51"}all that we ask or think, according to the power that worketh in us; unto him be glory in the Church by Christ Jesus throughout all ages, world without end. Amen.”[^p51-1] Yea, Amen, ten thousand thousand times. The words of this doxology had been holy and blessed in any connexion; but they are doubly blessed, closely following, as they do, the prayer, “That ye might be filled with all the fulness of God.” Nor should we forget that the power which Paul here adores is not some abstract and unmoved power of Deity, but “the power which *worketh in us.*” What is this power? The Holy Ghost,—“might by His Spirit in the inner man.”[^p51-2]
 
-What a labour of expression do we find in 2 Cor. ix. 8, when Paul wants to convey his own idea of the power of grace, as practically enabling men to do the will of God! “And God is able to make all grace abound toward you; that ye, always having all sufficiency in all things, may abound to every good work.” Here we have “abound” twice, and “all” four times, in one short sentence.[^p51-3][^p51-4] “Abound” means not only to fill, but to overflow. The double overflow, first of grace from God to us, then of the same grace from us to “every good work,” is a glorious comment on our []{.pb n="52"}Lord’s word: “He that believeth on Me, as the Scripture hath said, out of his belly shall flow rivers of living water. But this spake He of the Spirit which they that believe[^p52-1] on Him should receive: for the Holy Ghost was not yet given, because that Jesus was not yet glorified.”[^p52-2] The believer’s heart, in itself incapable of holy living, as a marble cistern of yielding a constant stream, is placed, like the cistern, in communication with an invisible source: the source constantly overflows into the cistern, and it again overflows. Happy the heart thus filled, thus overflowing with the Holy Spirit! Where is the fountain of these living waters,[^p52-3] that we may bring our hearts thither? “He showed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb.”[^p52-4] There is the fount, there the stream; the Spirit proceeding from the Father and the Son. To the throne of grace! to the mercy-seat! and you are at the fountain of all life. Nor[^p52-5] seek a scant supply at that source. “Be filled with the Spirit,” sounds in your ears; and, if you believe, not only will a well “spring up within”[^p52-6] you, but rivers shall flow out from you.
+What a labour of expression do we find in 2 Cor. 9:8, when Paul wants to convey his own idea of the power of grace, as practically enabling men to do the will of God! “And God is able to make all grace abound toward you; that ye, always having all sufficiency in all things, may abound to every good work.” Here we have “abound” twice, and “all” four times, in one short sentence.[^p51-3][^p51-4] “Abound” means not only to fill, but to overflow. The double overflow, first of grace from God to us, then of the same grace from us to “every good work,” is a glorious comment on our []{.pb n="52"}Lord’s word: “He that believeth on Me, as the Scripture hath said, out of his belly shall flow rivers of living water. But this spake He of the Spirit which they that believe[^p52-1] on Him should receive: for the Holy Ghost was not yet given, because that Jesus was not yet glorified.”[^p52-2] The believer’s heart, in itself incapable of holy living, as a marble cistern of yielding a constant stream, is placed, like the cistern, in communication with an invisible source: the source constantly overflows into the cistern, and it again overflows. Happy the heart thus filled, thus overflowing with the Holy Spirit! Where is the fountain of these living waters,[^p52-3] that we may bring our hearts thither? “He showed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb.”[^p52-4] There is the fount, there the stream; the Spirit proceeding from the Father and the Son. To the throne of grace! to the mercy-seat! and you are at the fountain of all life. Nor[^p52-5] seek a scant supply at that source. “Be filled with the Spirit,” sounds in your ears; and, if you believe, not only will a well “spring up within”[^p52-6] you, but rivers shall flow out from you.
 
 The Spirit, as replenishing the believer with actual virtues and practical holiness, is ever kept []{.pb n="53"}before our eye in the apostolic writings. “That ye might walk worthy of the Lord unto all pleasing, being fruitful in every good work, and increasing in the knowledge of God; strengthened with all might, according to His glorious power, unto all patience and long-suffering with joyfulness.”[^p53-1]
 
@@ -80,17 +80,17 @@ O for high examples of God’s moral “workmanship!” O for men instinct with 
 
 Do not even the good frequently speak as if we were not to look for such burning and shining lights? as if we must be content in our educated and intelligent age with a style of holiness more level and less startling? Do not many make up their minds never more to see men such as their fathers saw; men at whose prayer a wondrous power of God was ever ready to fall, whether upon two or three kneeling in a cabin, and wondering how the unlearned could find such wisdom, or on the great multitude, wondering how the learned could find such simplicity? Never more see such men! The Lord forbid! Return, O Power of the Pentecost, return to Thy people! Shed down Thy flame on many heads! To us, as to our fathers, and to those of the old time before them, give fulness of grace! Without Thee we can do nothing; but, filled with the Holy Ghost, the excellency of the power will be of Thee, O God! and not of us.
 
-[^p42-1]: Ed.: [Acts ii. 4]{.iref}.
+[^p42-1]: Ed.: [Acts 2:4]{.iref}.
 
-[^p42-2]: Ed.: [Luke i. 15]{.iref}.
+[^p42-2]: Ed.: [Luke 1:15]{.iref}.
 
-[^p43-1]: Ed.: See [Acts vi. 3]{.iref}.
+[^p43-1]: Ed.: See [Acts 6:3]{.iref}.
 
-[^p43-2]: Ed.: [Acts xi. 24]{.iref}.
+[^p43-2]: Ed.: [Acts 11:24]{.iref}.
 
-[^p43-3]: Ed.: See [Acts xi. 23]{.iref}.
+[^p43-3]: Ed.: See [Acts 11:23]{.iref}.
 
-[^p43-4]: Ed.: [Acts iv. 8]{.iref}.
+[^p43-4]: Ed.: [Acts 4:8]{.iref}.
 
 [^p43-5]: Ed.: 1885 reads “of.”
 
@@ -100,41 +100,41 @@ Do not even the good frequently speak as if we were not to look for such burning
 
 [^p44-2]: Ed.: 1859 reads “distressed they appealed.”
 
-[^p44-3]: Ed.: [Acts iv. 29]{.iref}.
+[^p44-3]: Ed.: [Acts 4:29]{.iref}.
 
-[^p44-4]: Ed.: [Acts iv. 31]{.iref}.
+[^p44-4]: Ed.: [Acts 4:31]{.iref}.
 
-[^p45-1]: Ed.: [John xvii. 14]{.iref}.
+[^p45-1]: Ed.: [John 17:14]{.iref}.
 
-[^p45-2]: John xiv. 17.
+[^p45-2]: John 14:17.
 
-[^p46-1]: Ed.: [John xiv. 16]{.iref}.
+[^p46-1]: Ed.: [John 14:16]{.iref}.
 
 [^p46-2]: Ed.: 1859 reads “spiritual.”
 
-[^p46-3]: Ed.: [Rom. viii. 9]{.iref}.
+[^p46-3]: Ed.: [Rom. 8:9]{.iref}.
 
-[^p47-1]: Ed.: [John xx. 22]{.iref}.
+[^p47-1]: Ed.: [John 20:22]{.iref}.
 
 [^p47-2]: Ed.: 1885 reads “then.”
 
-[^p47-3]: Ed.: [Eph. v. 18]{.iref}.
+[^p47-3]: Ed.: [Eph. 5:18]{.iref}.
 
-[^p48-1]: Ed.: See [Luke xiv. 17]{.iref}; [Rev. xxii. 1]{.iref}.
+[^p48-1]: Ed.: See [Luke 14:17]{.iref}; [Rev. 22:1]{.iref}.
 
-[^p48-2]: Ed.: See [Phil. iv. 7]{.iref}.
+[^p48-2]: Ed.: See [Phil. 4:7]{.iref}.
 
-[^p48-3]: Ed.: See [Col. i. 27]{.iref}.
+[^p48-3]: Ed.: See [Col. 1:27]{.iref}.
 
 [^p48-4]: Ed.: 1859 reads “dispelling.”
 
-[^p50-1]: Ed.: [Eph. iii. 19]{.iref}.
+[^p50-1]: Ed.: [Eph. 3:19]{.iref}.
 
-[^p50-2]: Ed.: [2 Cor. iv. 6]{.iref}.
+[^p50-2]: Ed.: [2 Cor. 4:6]{.iref}.
 
-[^p51-1]: Ed.: [Eph. iii. 20, 21]{.iref}.
+[^p51-1]: Ed.: [Eph. 3:20, 21]{.iref}.
 
-[^p51-2]: Ed.: [Eph. iii. 16]{.iref}.
+[^p51-2]: Ed.: [Eph. 3:16]{.iref}.
 
 [^p51-3]: In the Greek [πας]{lang=grc} occurs five times, the last being [παν ἐργον ἀγαθον]{lang=grc}, rendered, “*every* good work.”
 
@@ -142,31 +142,31 @@ Do not even the good frequently speak as if we were not to look for such burning
 
 [^p52-1]: Ed.: 1859 reads “believed.”
 
-[^p52-2]: Ed.: [John vii. 38, 39]{.iref}.
+[^p52-2]: Ed.: [John 7:38, 39]{.iref}.
 
 [^p52-3]: Ed.: For “The believer’s heart … these living waters” 1859 reads “You have seen a cistern of stone, incapable, in itself, of yielding one drop of water; but it was placed in connexion with an invisible spring. By a channel unseen, the fountain, unseen, overflowed into the cistern. It filled, it brimmed, it ran over. From the lip of that hard cistern the thirsty drew water, as if it had been itself a bountiful source. So is the breast of the believer, when in connexion with the unseen fountain of living water. Happy, thrice happy, that overflowing breast! Where is this fountain of living water.”
 
-[^p52-4]: Rev. xxii. 1.
+[^p52-4]: Rev. 22:1.
 
 [^p52-5]: Ed.: 1885 reads “Never.”
 
-[^p52-6]: Ed.: See [John iv. 14]{.iref}.
+[^p52-6]: Ed.: See [John 4:14]{.iref}.
 
-[^p53-1]: Ed.: [Col. i. 10, 11]{.iref}.
+[^p53-1]: Ed.: [Col. 1:10, 11]{.iref}.
 
 [^p53-2]: Ed.: 1885 begins a new section here: “II. The Human Spirit restored to its Original and Highest Fellowship.”
 
 [^p54-1]: Ed.: 1885 reads “this.”
 
-[^p54-2]: Ed.: [Psalm iv. 6]{.iref}.
+[^p54-2]: Ed.: [Psalm 4:6]{.iref}.
 
 [^p55-1]: Ed.: 1859 reads “delight.”
 
 [^p55-2]: Ed.: 1859 reads “ecstasy.”
 
-[^p55-3]: Ed.: [John xiv. 23]{.iref}.
+[^p55-3]: Ed.: [John 14:23]{.iref}.
 
-[^p56-1]: Ed.: [John xiv. 22]{.iref}.
+[^p56-1]: Ed.: [John 14:22]{.iref}.
 
 [^p56-2]: Ed.: 1859 reads “every.”
 
@@ -178,17 +178,17 @@ Do not even the good frequently speak as if we were not to look for such burning
 
 [^p58-1]: Ed.: For “learns to” 1859 reads “will.”
 
-[^p58-2]: Ed.: [Psalm iv. 4]{.iref}.
+[^p58-2]: Ed.: [Psalm 4:4]{.iref}.
 
 [^p59-1]: Ed.: 1885 begins a new section here: “III. The Nature of Man quickened by an Impartation of the Divine Nature.”
 
-[^p59-2]: Ed.: See [Acts vii. 48]{.iref}.
+[^p59-2]: Ed.: See [Acts 7:48]{.iref}.
 
-[^p60-1]: Ed.: [1 Cor. vi. 19]{.iref}.
+[^p60-1]: Ed.: [1 Cor. 6:19]{.iref}.
 
-[^p60-2]: Ed.: [1 Cor. vi. 20]{.iref}.
+[^p60-2]: Ed.: [1 Cor. 6:20]{.iref}.
 
-[^p60-3]: 1 Cor. iii. 16, &c.
+[^p60-3]: 1 Cor. 3:16, &c.
 
 [^p60-4]: Ed.: 1885 omits “parent.”
 
@@ -196,23 +196,23 @@ Do not even the good frequently speak as if we were not to look for such burning
 
 [^p60-6]: Ed.: 1885 omits “His spirit is … Spirit of God.”
 
-[^p60-7]: Ed.: See [Rom. viii. 11]{.iref}.
+[^p60-7]: Ed.: See [Rom. 8:11]{.iref}.
 
-[^p60-8]: Ed.: See [Gal. v. 25]{.iref}.
+[^p60-8]: Ed.: See [Gal. 5:25]{.iref}.
 
-[^p60-9]: Ed.: [Rom. viii. 4]{.iref}.
+[^p60-9]: Ed.: [Rom. 8:4]{.iref}.
 
-[^p61-1]: Rom. vi. 13.
+[^p61-1]: Rom. 6:13.
 
 [^p62-1]: Ed.: 1859 adds here a note by Arthur: “Written during the Crimean war.”
 
-[^p62-2]: Ed.: See [1 John iv. 15]{.iref}.
+[^p62-2]: Ed.: See [1 John 4:15]{.iref}.
 
 [^p62-3]: Ed.: For “his life is” 1885 reads “is his life.”
 
-[^p62-4]: Ed.: See [Matt. v. 16]{.iref}.
+[^p62-4]: Ed.: See [Matt. 5:16]{.iref}.
 
-[^p62-5]: Ed.: See [Eph. ii. 10]{.iref}.
+[^p62-5]: Ed.: See [Eph. 2:10]{.iref}.
 
 [^p63-1]: Ed.: 1885 begins a new section here: “IV. Examples of God’s Moral ‘Workmanship’.”
 
@@ -224,9 +224,9 @@ Do not even the good frequently speak as if we were not to look for such burning
 
 [^p64-2]: Ed.: 1885 reads “before.”
 
-[^p64-3]: Ed.: [1 Tim. iii. 16]{.iref}.
+[^p64-3]: Ed.: [1 Tim. 3:16]{.iref}.
 
-[^p64-4]: Ed.: [Acts iii. 15]{.iref}.
+[^p64-4]: Ed.: [Acts 3:15]{.iref}.
 
 [^p66-1]: Ed.: 1885 reads “addition.”
 

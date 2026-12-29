@@ -12,7 +12,7 @@ I\. The first of these [relations]{.sc} to which we call attention is that subsi
 
 1\. Its *propriety.*
 
-\(1) This relation dates its *origin* from the commencement of our race. Amid the peaceful bowers of paradise, when sin as yet had not disturbed the harmony or tarnished the beauty of the fair creation, when all was innocence, purity, and love, even *then,* “The Lord God said, It is not good that the man should be alone; I will make him an help meet for him.” [Gen. ii. 18]{.iref}.
+\(1) This relation dates its *origin* from the commencement of our race. Amid the peaceful bowers of paradise, when sin as yet had not disturbed the harmony or tarnished the beauty of the fair creation, when all was innocence, purity, and love, even *then,* “The Lord God said, It is not good that the man should be alone; I will make him an help meet for him.” [Gen. 2:18]{.iref}.
 
 Here, we behold the origin of this endearing relation, around which cluster the most sacred obligations and hallowed enjoyments of life. It is founded on the will and appointment of God, and is as much adapted to the nature of man as the rays of light to the eye. As this beautiful organ of the human body would be useless and unmeaning but for the light that falls upon it, so there are important faculties of our complex nature which can only be developed and exercised in connection with the conjugal relation.
 
@@ -34,7 +34,7 @@ When Eve was formed from the rib of Adam, it was said: “She shall be called wo
 
 And it is evident, from the teaching of Christ, that the occasional toleration, or rather *sufferance,* of polygamy, in the patriarchal age, was no repeal of the laws of the institution as given in the commencement.
 
-Our Saviour says, when interrogated by his disciples on the subject of divorce: “Have ye not read, that he which made them *at the beginning* made them male and female, and said, For this cause shall a man leave father and mother, and *shall cleave to his wife; and they twain shall be one flesh?* Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder. They say unto him, Why did Moses then command to give a writing of divorcement, and to put her away? He saith unto them, Moses, because of the hardness of your hearts, suffered you to put away your wives; but *from the beginning it was not so.* And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery; and whoso marrieth her which is put away doth commit adultery.” [Matt. xix. 4-9]{.iref}.
+Our Saviour says, when interrogated by his disciples on the subject of divorce: “Have ye not read, that he which made them *at the beginning* made them male and female, and said, For this cause shall a man leave father and mother, and *shall cleave to his wife; and they twain shall be one flesh?* Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder. They say unto him, Why did Moses then command to give a writing of divorcement, and to put her away? He saith unto them, Moses, because of the hardness of your hearts, suffered you to put away your wives; but *from the beginning it was not so.* And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery; and whoso marrieth her which is put away doth commit adultery.” [Matt. 19:4-9]{.iref}.
 
 The general tenor of Scripture in both Testaments is against polygamy. []{.pb n="828"}The marriage relation is constantly referred to by the terms *husband* and *wife,* each in the *singular.* One passage, in confirmation of this position, we present from the Old Testament: “Yet ye say, Wherefore? Because the Lord hath been witness between thee and the *wife* of thy youth, against whom thou hast[^p828-3] dealt treacherously; yet is *she* thy *companion,* and the *wife* of thy covenant. And did not he make *one* (one woman)? Yet had he the residue of the Spirit. And wherefore *one?*”[^p828-1] The answer is, “That he might seek a godly seed.”[^p828-2] Here the practice of polygamy is shown to be in explicit contravention of the original institution. And the *reason* on which the law is founded is referred to as relating to the character of the offspring, thus affirming the fact that polygamy tends to the deterioration of children.
 
@@ -48,7 +48,7 @@ In connection with the mutual fidelity and affection required by the law of God 
 
 []{.pb n="829"}\(2) But between *husband and wife* there are other obligations of kindred nature specified in Scripture. Thus it is the duty of the husband to be *the guardian, protector,* and *comforter* of his wife; and of the wife to *reverence, honor,* and *obey* her husband.
 
-These reciprocal duties are beautifully portrayed by St. Paul. He illustrates the endearing relation between husband and wife by the union between Christ and his Church. His language is: “Wives, submit yourselves unto your own husbands, as unto the Lord. For the husband is the head of the wife, even as Christ is the head of the Church; and he is the Saviour of the body. Therefore as the Church is subject unto Christ, so let the wives be to their own husbands in every thing. Husbands, love your wives, even as Christ also loved the Church, and gave himself for it.... So ought men to love their wives as their own bodies. He that loveth his wife loveth himself. For no man ever yet hated his own flesh; but nourisheth and cherisheth it, even as the Lord the Church.... For this cause shall a man leave his father and mother, and shall be joined unto his wife; and they two shall be one flesh.... Nevertheless, let every one of you in particular so love his wife, even as himself; and the wife see that she reverence her husband.” [Eph. v. 22-33]{.iref}.
+These reciprocal duties are beautifully portrayed by St. Paul. He illustrates the endearing relation between husband and wife by the union between Christ and his Church. His language is: “Wives, submit yourselves unto your own husbands, as unto the Lord. For the husband is the head of the wife, even as Christ is the head of the Church; and he is the Saviour of the body. Therefore as the Church is subject unto Christ, so let the wives be to their own husbands in every thing. Husbands, love your wives, even as Christ also loved the Church, and gave himself for it.... So ought men to love their wives as their own bodies. He that loveth his wife loveth himself. For no man ever yet hated his own flesh; but nourisheth and cherisheth it, even as the Lord the Church.... For this cause shall a man leave his father and mother, and shall be joined unto his wife; and they two shall be one flesh.... Nevertheless, let every one of you in particular so love his wife, even as himself; and the wife see that she reverence her husband.” [Eph. 5:22-33]{.iref}.
 
 Here the *husband* is taught to *love, nourish,* and *cherish* his wife as his own flesh, “even as Christ loved the Church, and gave himself for it.”[^p829-1] How intimate the relation, and how great the affection it enjoins!
 
@@ -84,14 +84,14 @@ But the *wife* is taught to *reverence* and be *submissive* to her husband; yea,
 
 :::
 
-[^p825-1]: Ed.: [Gen. ii. 23]{.iref}.
+[^p825-1]: Ed.: [Gen. 2:23]{.iref}.
 
-[^p825-2]: Ed.: [Gen. ii. 24]{.iref}.
+[^p825-2]: Ed.: [Gen. 2:24]{.iref}.
 
-[^p828-1]: Ed.: [Mal. ii. 14, 15]{.iref}.
+[^p828-1]: Ed.: [Mal. 2:14, 15]{.iref}.
 
-[^p828-2]: Ed.: [Mal. ii. 15]{.iref}.
+[^p828-2]: Ed.: [Mal. 2:15]{.iref}.
 
-[^p829-1]: Ed.: [Eph. v. 25]{.iref}.
+[^p829-1]: Ed.: [Eph. 5:25]{.iref}.
 
 [^p828-3]: Ed.: Printed “has.”

@@ -10,7 +10,7 @@ We proceed now to consider some of *the leading objections to the doctrine of ju
 
 I\. First, it is objected that the doctrine of justification *by faith only, is inconsistent with what the Scriptures teach in reference to justification by evangelical obedience.*
 
-That we may perceive the true force of this objection, we here observe, that the word justify is sometimes used in Scripture in relation to that sentence of acquittal or condemnation which shall be awarded to every man at the day of judgment. In this sense it is used by our Saviour in [Matt. xii. 37]{.iref}: “For by *thy words thou shalt be justified,* and by *thy words thou shalt be condemned.*” This justification is, in a certain sense, *by works;* for “words” in the text denote the *entire actions;* but this is not by the *merit* of works, but only implies that we are justified by the *evidence* of our works, or that we are to be rewarded, as the Scriptures repeatedly declare, “according to our works.” So that we remark, in reference to this justification, 1. It is not by works on the ground of merit, but only by the evidence or measure of works. 2. These works themselves are not contemplated in the abstract, but only as connected with, and growing out of, evangelical faith. 3. This justification is entirely a distinct and separate thing from the justification in question. The justification generally spoken of in the Scriptures, of which St. Paul treats so largely in the letters to the Romans and to the Galatians, and which we have presented as being by faith only, means pardon for the guilt of past sin bestowed upon the believer the moment he believes. Hence it is apparent that any thing affirmed in reference to justification at the day of judgment, can have no bearing on the subject in hand.
+That we may perceive the true force of this objection, we here observe, that the word justify is sometimes used in Scripture in relation to that sentence of acquittal or condemnation which shall be awarded to every man at the day of judgment. In this sense it is used by our Saviour in [Matt. 12:37]{.iref}: “For by *thy words thou shalt be justified,* and by *thy words thou shalt be condemned.*” This justification is, in a certain sense, *by works;* for “words” in the text denote the *entire actions;* but this is not by the *merit* of works, but only implies that we are justified by the *evidence* of our works, or that we are to be rewarded, as the Scriptures repeatedly declare, “according to our works.” So that we remark, in reference to this justification, 1. It is not by works on the ground of merit, but only by the evidence or measure of works. 2. These works themselves are not contemplated in the abstract, but only as connected with, and growing out of, evangelical faith. 3. This justification is entirely a distinct and separate thing from the justification in question. The justification generally spoken of in the Scriptures, of which St. Paul treats so largely in the letters to the Romans and to the Galatians, and which we have presented as being by faith only, means pardon for the guilt of past sin bestowed upon the believer the moment he believes. Hence it is apparent that any thing affirmed in reference to justification at the day of judgment, can have no bearing on the subject in hand.
 
 []{.pb n="408"}The scripture mainly relied upon in defense of justification by works of evangelical obedience, in opposition to justification by faith only, is the Epistle of St. James. To this we will for a few moments direct our attention.
 
@@ -36,7 +36,7 @@ If, by such as urge the above objection, the meaning be merely that baptism is a
 
 This much we would here premise, that, as we have already shown from numerous and explicit declarations of Scripture that faith is the absolute and indispensable condition of justification, and as we have also shown that to suppose two such conditions involves a contradiction, it will necessarily follow that, if the Scriptures do authorize the view of the objectors, as just defined, the book of God must be charged with self-contradiction. But we rejoice to believe that a brief examination of the Scriptures relied upon by the abettors of the objection in question, will discover to us that we need have no such apprehension.
 
-Those who make baptism the only appointed means of remission, rely almost exclusively upon the following passages:—[Acts ii. 38]{.iref}: “Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ, for the remission of sins; and ye shall receive the gift of the Holy Ghost.” [Acts xxii. 16]{.iref}: “And now, why tarriest thou? Arise, and be baptized, and wash away thy sins, calling on the name of the Lord.” [1 Peter iii. 21]{.iref}: “The like figure whereunto, even baptism, doth now save us, (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ.”
+Those who make baptism the only appointed means of remission, rely almost exclusively upon the following passages:—[Acts 2:38]{.iref}: “Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ, for the remission of sins; and ye shall receive the gift of the Holy Ghost.” [Acts 22:16]{.iref}: “And now, why tarriest thou? Arise, and be baptized, and wash away thy sins, calling on the name of the Lord.” [1 Peter 3:21]{.iref}: “The like figure whereunto, even baptism, doth now save us, (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ.”
 
 We think it will be admitted by all intelligent and candid persons, that when a passage of Scripture is susceptible of two different constructions, the one perfectly consistent with all other scriptures, and the other irreconcilable with a number of plain declarations of scripture, the former interpretation should be adopted. Taking this rule of interpretation, which we think none can oppose, as the basis of our reasoning, we proceed to consider the above texts.
 
@@ -52,9 +52,9 @@ Baptism is a sign or emblem of the cleansing of the soul, and all who faithfully
 
 But that faith was here connected with the use of the means, and that it, and not baptism, nor yet baptism and faith taken together, was the real condition through which the spiritual blessings promised was communicated, we are not left to conclude by mere inference. The same apostle who here gave the command to “repent and be baptized,” promising “remission of sins,” and “the gift of the Holy Ghost,” refers to this matter in the fifteenth chapter of The Acts, and testifies, (speaking of the Gentiles,) that God gave “them the Holy Ghost even as he did unto us, (the Jews,) and put no difference between us (Jews at Pentecost) and them, (the Gentiles,) *purifying their hearts by faith.*” Now, as justification, or “remission of sins,” is inseparably connected with []{.pb n="412"}the purification of the heart spoken of, we have the direct testimony of Peter himself, that these Jews at Pentecost were justified, not by baptism, but “by faith.”
 
-\(2) The same mode of explanation which we have above presented will equally apply to the next passage—the words of Ananias to Saul—[Acts xxii. 16]{.iref}: “Arise, and be baptized, and *wash away thy sins, calling on the name of the Lord.*” Here baptism is not alone, but is connected with “calling on the name of the Lord,” which is used here, as in the Scriptures frequently, as another expression for evangelical faith. This same person who was here commanded to “wash away his sins, calling on the name of the Lord,” affirms, in the tenth chapter to the Romans, that “whosoever shall *call on the name of the Lord, shall be saved.*”[^p412-1] It is beyond controversy that this implies *faith,* and therefore the passage in question, so far from disproving the doctrine of justification by faith, is no inconsiderable evidence in its favor.
+\(2) The same mode of explanation which we have above presented will equally apply to the next passage—the words of Ananias to Saul—[Acts 22:16]{.iref}: “Arise, and be baptized, and *wash away thy sins, calling on the name of the Lord.*” Here baptism is not alone, but is connected with “calling on the name of the Lord,” which is used here, as in the Scriptures frequently, as another expression for evangelical faith. This same person who was here commanded to “wash away his sins, calling on the name of the Lord,” affirms, in the tenth chapter to the Romans, that “whosoever shall *call on the name of the Lord, shall be saved.*”[^p412-1] It is beyond controversy that this implies *faith,* and therefore the passage in question, so far from disproving the doctrine of justification by faith, is no inconsiderable evidence in its favor.
 
-\(3) The last text we proposed to examine, in this connection, is [1 Peter iii. 21]{.iref}: “The like figure whereunto, even baptism, doth also now save us,” etc. Here it may be sufficient to observe that the apostle, as if by special design to guard us against the notion which we are now opposing, takes special pains, by the use of parenthesis, to define the sense in which he uses the word baptism. “Not the putting away of the *filth* of the flesh”—that is, it is not the external rite of washing the body with water that “saves us,” but it is “the answer of a good conscience toward God”—that is, it is the internal baptism, or purification of the heart by the Holy Spirit *through faith,* (which alone can impart a “good conscience,”) that “doth now save us.”
+\(3) The last text we proposed to examine, in this connection, is [1 Peter 3:21]{.iref}: “The like figure whereunto, even baptism, doth also now save us,” etc. Here it may be sufficient to observe that the apostle, as if by special design to guard us against the notion which we are now opposing, takes special pains, by the use of parenthesis, to define the sense in which he uses the word baptism. “Not the putting away of the *filth* of the flesh”—that is, it is not the external rite of washing the body with water that “saves us,” but it is “the answer of a good conscience toward God”—that is, it is the internal baptism, or purification of the heart by the Holy Spirit *through faith,* (which alone can impart a “good conscience,”) that “doth now save us.”
 
 We think, from what we have now presented, it will be manifest to the unprejudiced mind, that the texts adduced may be construed, without violence, in consistency with the doctrine of justification by faith only.
 
@@ -68,7 +68,7 @@ III\. We conclude the present chapter by presenting a few of the *difficulties* 
 
 4\. This scheme of justification is contrary to the Scripture history. Christ, when here upon earth, said to various individuals, “Thy sins are forgiven, go in peace and sin no more;” and to the thief on the cross, he said, “To-day shalt thou be with me in paradise.”[^p413-1] In these cases two things are certain: 1. There was real “remission of sins,” for so it is either undeniably implied, or expressly declared. 2. There was no baptism, nor any other work of obedience; but the simple exercise of faith. The language of the great Teacher was, “Be it according to thy faith;”[^p413-2] “Thy faith hath saved thee;”[^p413-3] or, “To-day shalt thou be with me in paradise.” There is not one word in reference to baptism. Indeed, it is undeniable that there was no such thing.
 
-Again: while Peter was preaching in the house of Cornelius, ([Acts x.]{.iref},) and declaring “that whosoever *believeth* in him shall receive remission of sins,” the Holy Ghost fell on the people, and they “magnified God.” Now, that this implies the renewing influence of the Spirit, as well as miraculous gifts, is evident from the fact that they were immediately admitted to Church-fellowship, not as having the promise of remission in baptism which was proposed, but they were recommended to baptism on the ground of what they had already received.
+Again: while Peter was preaching in the house of Cornelius, ([Acts 10]{.iref},) and declaring “that whosoever *believeth* in him shall receive remission of sins,” the Holy Ghost fell on the people, and they “magnified God.” Now, that this implies the renewing influence of the Spirit, as well as miraculous gifts, is evident from the fact that they were immediately admitted to Church-fellowship, not as having the promise of remission in baptism which was proposed, but they were recommended to baptism on the ground of what they had already received.
 
 If we say that they did not receive the “remission of sins” previous to baptism, then we admit that the Holy Ghost came upon them, and they were recommended by the apostle for Church-communion in consequence thereof, while they were in a state of guilt and condemnation; and, moreover, that Peter commanded them to be baptized, (although as Gentiles they, of all persons, the most needed full instruction,) without one word, so far as the narrative shows, on the subject of the “remission of sins,” as connected with that baptism. If we say that they received “remission of sins” previous to baptism, then the point in controversy is fairly surrendered.
 
@@ -124,30 +124,30 @@ We therefore close, by repeating, as the conclusion of this investigation, the f
 
 :::
 
-[^p408-1]: Ed.: See [James ii. 21]{.iref}.
+[^p408-1]: Ed.: See [James 2:21]{.iref}.
 
-[^p409-1]: Ed.: See [Gen. xv. 6]{.iref}.
+[^p409-1]: Ed.: See [Gen. 15:6]{.iref}.
 
-[^p409-2]: Ed.: [James ii. 24]{.iref}.
+[^p409-2]: Ed.: [James 2:24]{.iref}.
 
-[^p412-1]: Ed.: [Acts ii. 21]{.iref}.
+[^p412-1]: Ed.: [Acts 2:21]{.iref}.
 
-[^p413-1]: Ed.: [Luke xxiii. 43]{.iref}.
+[^p413-1]: Ed.: [Luke 23:43]{.iref}.
 
-[^p413-2]: Ed.: See [Matt. ix. 29]{.iref}.
+[^p413-2]: Ed.: See [Matt. 9:29]{.iref}.
 
-[^p413-3]: Ed.: [Luke vii. 50]{.iref}; [Luke xviii. 42]{.iref}.
+[^p413-3]: Ed.: [Luke 7:50]{.iref}; [Luke 18:42]{.iref}.
 
-[^p414-1]: Ed.: [Luke v. 20]{.iref}.
+[^p414-1]: Ed.: [Luke 5:20]{.iref}.
 
-[^p414-2]: Ed.: [Mark ii. 7]{.iref}; [Luke v. 21]{.iref}.
+[^p414-2]: Ed.: [Mark 2:7]{.iref}; [Luke 5:21]{.iref}.
 
-[^p414-3]: Ed.: [Rom. viii. 33]{.iref}.
+[^p414-3]: Ed.: [Rom. 8:33]{.iref}.
 
-[^p415-1]: Ed.: [Rom. iii. 28]{.iref}.
+[^p415-1]: Ed.: [Rom. 3:28]{.iref}.
 
-[^p415-2]: Ed.: [Mark xvi. 16]{.iref}.
+[^p415-2]: Ed.: [Mark 16:16]{.iref}.
 
-[^p415-3]: Ed.: [John iii. 18]{.iref}.
+[^p415-3]: Ed.: [John 3:18]{.iref}.
 
 [^p412-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.

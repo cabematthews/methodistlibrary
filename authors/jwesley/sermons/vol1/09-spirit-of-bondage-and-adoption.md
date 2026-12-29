@@ -6,7 +6,7 @@ title: "Sermon 9. The Spirit of Bondage and of Adoption"
 
 ## Sermon 9. The Spirit of Bondage and of Adoption
 
-[[Romans]{.sc} viii. 15.]{.epi}[^p172-1]
+[[Romans]{.sc} 8:15.]{.epi}[^p172-1]
 
 *Ye have not received the spirit of bondage again unto fear: but ye have received the Spirit of adoption, whereby we cry, Abba, Father.*[^p172-2]
 
@@ -66,7 +66,7 @@ Now because it highly imports us, to know what spirit we are of,[^p173-7] I shal
 
 []{#s9-3-4}4. Here end both the guilt and power of sin. He can now say, *I am crucified with Christ. Nevertheless I live: yet not I, but Christ liveth in me. And the life which I now live in the flesh,* even in this mortal body, *I live by faith in the Son of God, who loved me and gave himself for me.*[^p187-3] Here end remorse and sorrow of heart, and the anguish of a wounded spirit. *God turneth his heaviness into joy.*[^p187-4] He *made sore,* and now *his hands bind up.*[^p187-5] Here ends also that bondage unto fear; for *his heart standeth fast, believing in the Lord.*[^p187-6] He cannot fear any longer the wrath of God; for he knows it is now turned away from him, and looks upon him no more as an angry judge, but as a loving father. He cannot fear the devil, knowing he has *no power, except it be given him from above.*[^p187-7] He fears not hell, being an heir of the kingdom of heaven; consequently, he has no fear of death; by reason whereof he was in time past, for so many years *subject to bondage.*[^p187-8] Rather, knowing that *if the earthly house of this tabernacle be dissolved,*[^p187-9] he *hath a building of God, a house not made with hands, eternal in the heavens: He groaneth earnestly, desiring to be cloathed upon with that []{.pb n="188"}house which is from heaven.*[^p188-1] He groans to shake off this house of earth, that *mortality* may be *swallowed up of life:*[^p188-2] knowing that *God hath wrought him for the self same thing; who hath also given him the earnest of his Spirit.*[^p188-3]
 
-[]{#s9-3-5}5. And *where the Spirit of the Lord is, there is liberty;*[^p188-4] liberty not only from guilt and fear, but from sin, from that heaviest of all yokes, that basest of all bondage. His labour is not now in vain. The snare is broken and he is delivered.[^p188-5] He not only strives, but likewise prevails; he not only fights, but conquers also. *Henceforth he doth not serve sin* (chap. vi. ver. 6, *&c.) He is dead unto sin and alive unto God. Sin doth not*[^p188-6] now *reign,* even *in his mortal body,* nor doth he *obey it in the desires thereof.*[^p188-7] He does not *yield his members as instruments of unrighteousness unto sin, but as instruments of righteousness unto God.*[^p188-8] For *being now made free from sin, he is become the servant of righteousness.*[^p188-9]
+[]{#s9-3-5}5. And *where the Spirit of the Lord is, there is liberty;*[^p188-4] liberty not only from guilt and fear, but from sin, from that heaviest of all yokes, that basest of all bondage. His labour is not now in vain. The snare is broken and he is delivered.[^p188-5] He not only strives, but likewise prevails; he not only fights, but conquers also. *Henceforth he doth not serve sin* ([chap. 6, ver. 6]{.iref to="Rom. 6:6"}, *&c.) He is dead unto sin and alive unto God. Sin doth not*[^p188-6] now *reign,* even *in his mortal body,* nor doth he *obey it in the desires thereof.*[^p188-7] He does not *yield his members as instruments of unrighteousness unto sin, but as instruments of righteousness unto God.*[^p188-8] For *being now made free from sin, he is become the servant of righteousness.*[^p188-9]
 
 []{#s9-3-6}6. Thus *having peace with God, through our Lord Jesus Christ, rejoicing in hope of the glory of God,*[^p188-10] and having power over all sin, over every evil desire, and temper, and word, and work, he is a living witness of the *glorious liberty of the sons of God:*[^p188-11] all of whom, being partakers of *like precious faith,*[^p188-12] bear record with one voice, *We have received the Spirit of adoption, whereby we cry, Abba, Father!*[^p188-13]
 
@@ -94,353 +94,353 @@ But suppose there were added to all this, a deep conviction of sin, with much fe
 
 [^p172-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 172-194. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not.
 
-[^p172-2]: Ed.: Rom. viii. 15.
+[^p172-2]: Ed.: Rom. 8:15.
 
-[^p172-3]: Ed.: 1 Cor. xii. 13.
+[^p172-3]: Ed.: 1 Cor. 12:13.
 
-[^p172-4]: Ed.: Rom. viii. 15.
+[^p172-4]: Ed.: Rom. 8:15.
 
-[^p172-5]: Ed.: Gal. iv. 6; Rom. viii. 15.
+[^p172-5]: Ed.: Gal. 4:6; Rom. 8:15.
 
-[^p172-6]: Ed.: Mark xii. 34.
+[^p172-6]: Ed.: Mark 12:34.
 
-[^p173-1]: Ed.: Ps. x. 4.
+[^p173-1]: Ed.: Ps. 10:4.
 
-[^p173-2]: Ed.: Rom. iii. 18.
+[^p173-2]: Ed.: Rom. 3:18.
 
-[^p173-3]: Ed.: Compare Ezek. xvi. 6.
+[^p173-3]: Ed.: Compare Ezek. 16:6.
 
-[^p173-4]: Ed.: 1 Cor. ii. 14.
+[^p173-4]: Ed.: 1 Cor. 2:14.
 
-[^p173-5]: Ed.: Rom. vi. 14.
+[^p173-5]: Ed.: Rom. 6:14.
 
 [^p173-6]: Ed.: 1746 to 1769 omit "or."
 
-[^p173-7]: Ed.: Luke ix. 55.
+[^p173-7]: Ed.: Luke 9:55.
 
-[^p174-1]: Ed.: Eph. v. 14.
+[^p174-1]: Ed.: Eph. 5:14.
 
-[^p174-2]: Ed.: Compare Ps. xcvii. 2.
+[^p174-2]: Ed.: Compare Ps. 97:2.
 
-[^p174-3]: Ed.: Ps. xxiii. 4.
+[^p174-3]: Ed.: Ps. 23:4.
 
-[^p174-4]: Ed.: 1 Cor. viii. 2.
+[^p174-4]: Ed.: 1 Cor. 8:2.
 
-[^p174-5]: Ed.: Heb. xii. 14.
+[^p174-5]: Ed.: Heb. 12:14.
 
-[^p174-6]: Ed.: Col. iii. 3.
+[^p174-6]: Ed.: Col. 3:3.
 
-[^p174-7]: Ed.: Ps. x. 6 (Prayer Book version).
+[^p174-7]: Ed.: Ps. 10:6 (Prayer Book version).
 
-[^p175-1]: Ed.: James iii. 15.
+[^p175-1]: Ed.: James 3:15.
 
-[^p175-2]: Ed.: Ps. xiv. 1.
+[^p175-2]: Ed.: Ps. 14:1.
 
-[^p175-3]: Ed.: Isa. xl. 22.
+[^p175-3]: Ed.: Isa. 40:22.
 
-[^p175-4]: Ed.: Ps. cxiii. 6.
+[^p175-4]: Ed.: Ps. 113:6.
 
-[^p175-5]: Ed.: Matt. v. 17.
+[^p175-5]: Ed.: Matt. 5:17.
 
-[^p175-6]: Ed.: Compare Matt. i. 21.
+[^p175-6]: Ed.: Compare Matt. 1:21.
 
-[^p175-7]: Ed.: Matt. v. 18.
+[^p175-7]: Ed.: Matt. 5:18.
 
-[^p175-8]: Ed.: Matt. vii. 21.
+[^p175-8]: Ed.: Matt. 7:21.
 
-[^p176-1]: Ed.: 2 Cor. iv. 4.
+[^p176-1]: Ed.: 2 Cor. 4:4.
 
-[^p176-2]: Ed.: 2 Cor. iv. 4.
+[^p176-2]: Ed.: 2 Cor. 4:4.
 
-[^p176-3]: Ed.: 1 John ii. 16.
+[^p176-3]: Ed.: 1 John 2:16.
 
-[^p177-1]: Ed.: Luke xvi. 19.
+[^p177-1]: Ed.: Luke 16:19.
 
-[^p177-2]: Ed.: Ps. xlix. 18 (Prayer Book version).
+[^p177-2]: Ed.: Ps. 49:18 (Prayer Book version).
 
-[^p177-3]: Ed.: 1 Cor. x. 7.
+[^p177-3]: Ed.: 1 Cor. 10:7.
 
-[^p177-4]: Ed.: Eccles. vii. 16.
+[^p177-4]: Ed.: Eccles. 7:16.
 
-[^p177-5]: Ed.: James iii. 17.
+[^p177-5]: Ed.: James 3:17.
 
-[^p177-6]: Ed.: Phil. ii. 5.
+[^p177-6]: Ed.: Phil. 2:5.
 
-[^p177-7]: Ed.: John viii. 34.
+[^p177-7]: Ed.: John 8:34.
 
-[^p178-1]: Ed.: Prov. xxiv. 16. "Into sin" and "a day" are not in Scripture.
+[^p178-1]: Ed.: Prov. 24:16. "Into sin" and "a day" are not in Scripture.
 
-[^p178-2]: Ed.: Rom. viii. 21.
+[^p178-2]: Ed.: Rom. 8:21.
 
-[^p178-3]: Ed.: Heb. xii. 1.
+[^p178-3]: Ed.: Heb. 12:1.
 
-[^p178-4]: Ed.: 2 Tim. iii. 5.
+[^p178-4]: Ed.: 2 Tim. 3:5.
 
-[^p178-5]: Ed.: 1 Cor. ii. 4.
+[^p178-5]: Ed.: 1 Cor. 2:4.
 
-[^p178-6]: Ed.: Luke i. 79.
+[^p178-6]: Ed.: Luke 1:79.
 
 [^p179-1]: Ed.: 1771 and the earlier printings have no paragraph 2 under this head; the numbers go from 1 to 3.
 
-[^p179-2]: Ed.: Rev. xix. 20.
+[^p179-2]: Ed.: Rev. 19:20.
 
-[^p179-3]: Ed.: Heb. xii. 29.
+[^p179-3]: Ed.: Heb. 12:29.
 
-[^p179-4]: Ed.: Compare Deut. x. 17.
+[^p179-4]: Ed.: Compare Deut. 10:17.
 
-[^p179-5]: Ed.: Hab. i. 13.
+[^p179-5]: Ed.: Hab. 1:13.
 
-[^p179-6]: Ed.: Deut. vii. 10.
+[^p179-6]: Ed.: Deut. 7:10.
 
-[^p179-7]: Ed.: Heb. x. 31.
+[^p179-7]: Ed.: Heb. 10:31.
 
-[^p179-8]: Ed.: Ps. cxix. 96.
+[^p179-8]: Ed.: Ps. 119:96.
 
-[^p179-9]: Ed.: Ps. xix. 6.
+[^p179-9]: Ed.: Ps. 19:6.
 
-[^p179-10]: Ed.: Exod. xx. 13.
+[^p179-10]: Ed.: Exod. 20:13.
 
-[^p179-11]: Ed.: 1 John iii. 15.
+[^p179-11]: Ed.: 1 John 3:15.
 
-[^p179-12]: Ed.: Matt. v. 22.
+[^p179-12]: Ed.: Matt. 5:22.
 
-[^p179-13]: Ed.: Exod. xx. 14.
+[^p179-13]: Ed.: Exod. 20:14.
 
-[^p180-1]: Ed.: Matt. v. 28.
+[^p180-1]: Ed.: Matt. 5:28.
 
-[^p180-2]: Ed.: Heb. iv. 12.
+[^p180-2]: Ed.: Heb. 4:12.
 
-[^p180-3]: Ed.: Heb. ii. 3.
+[^p180-3]: Ed.: Heb. 2:3.
 
-[^p180-4]: Ed.: Heb. x. 29.
+[^p180-4]: Ed.: Heb. 10:29.
 
-[^p180-5]: Ed.: Heb. x. 29.
+[^p180-5]: Ed.: Heb. 10:29.
 
-[^p180-6]: Ed.: Heb. iv. 13.
+[^p180-6]: Ed.: Heb. 4:13.
 
-[^p180-7]: Ed.: Gen. iii. 7.
+[^p180-7]: Ed.: Gen. 3:7.
 
-[^p180-8]: Tr.: "laid open at the neck." Wesley draws on the word translated "opened" in Heb. iv. 13.
+[^p180-8]: Tr.: "laid open at the neck." Wesley draws on the word translated "opened" in Heb. 4:13.
 
-[^p180-9]: Ed.: Jer. xvii. 9.
+[^p180-9]: Ed.: Jer. 17:9.
 
-[^p180-10]: Ed.: Ps. xiv. 1.
+[^p180-10]: Ed.: Ps. 14:1.
 
-[^p180-11]: Ed.: Gen. vi. 5.
+[^p180-11]: Ed.: Gen. 6:5.
 
-[^p181-1]: Ed.: Matt. vii. 18.
+[^p181-1]: Ed.: Matt. 7:18.
 
-[^p181-2]: Ed.: Mark ix. 43.
+[^p181-2]: Ed.: Mark 9:43.
 
 [^p181-3]: Ed.: 1754 prints "of Body in Soul and Hell."
 
 [^p181-4]: Ed.: So pointed in 1771.
 
-[^p181-5]: Ed.: Matt. xii. 43.
+[^p181-5]: Ed.: Matt. 12:43.
 
-[^p182-1]: Ed.: Compare Matt. x. 28.
+[^p182-1]: Ed.: Compare Matt. 10:28.
 
-[^p182-2]: Ed.: Compare Lev. xxvi. 36.
+[^p182-2]: Ed.: Compare Lev. 26:36.
 
-[^p182-3]: Ed.: Isa. xxix. 9.
+[^p182-3]: Ed.: Isa. 29:9.
 
-[^p182-4]: Ed.: Job vii. 15.
+[^p182-4]: Ed.: Job 7:15.
 
-[^p182-5]: Ed.: Ps. xxxviii. 8 (Prayer Book version).
+[^p182-5]: Ed.: Ps. 38:8 (Prayer Book version).
 
-[^p182-6]: Ed.: Prov. xviii. 14.
+[^p182-6]: Ed.: Prov. 18:14.
 
-[^p182-7]: Ed.: Job xv. 16.
+[^p182-7]: Ed.: Job 15:16.
 
-[^p182-8]: Ed.: Heb. x. 29.
+[^p182-8]: Ed.: Heb. 10:29.
 
-[^p183-1]: Ed.: 2 Tim. ii. 26.
+[^p183-1]: Ed.: 2 Tim. 2:26.
 
-[^p183-2]: Ed.: Ps. cvii. 27.
+[^p183-2]: Ed.: Ps. 107:27.
 
-[^p183-3]: Ed.: Rom. vii. 24.
+[^p183-3]: Ed.: Rom. 7:24.
 
-[^p183-4]: Ed.: Rom. vii. 9.
+[^p183-4]: Ed.: Rom. 7:9.
 
-[^p183-5]: Ed.: Rom. vii. 9.
+[^p183-5]: Ed.: Rom. 7:9.
 
-[^p184-1]: Ed.: Rom. vii. 10, 11.
+[^p184-1]: Ed.: Rom. 7:10, 11.
 
 [^p184-2]: Ed.: *Book of Common Prayer*, Burial of the Dead.
 
-[^p184-3]: Ed.: Rom. vii. 12.
+[^p184-3]: Ed.: Rom. 7:12.
 
-[^p184-4]: Ed.: Rom. vii. 15.
+[^p184-4]: Ed.: Rom. 7:15.
 
-[^p184-5]: Ed.: Rom. vii. 18, 19.
+[^p184-5]: Ed.: Rom. 7:18, 19.
 
-[^p184-6]: Ed.: Rom. vii. 21.
+[^p184-6]: Ed.: Rom. 7:21.
 
-[^p184-7]: Ed.: Rom. vii. 22.
+[^p184-7]: Ed.: Rom. 7:22.
 
-[^p184-8]: Tr.: "the inward man," as Wesley says in the next words. Rom. vii. 22.
+[^p184-8]: Tr.: "the inward man," as Wesley says in the next words. Rom. 7:22.
 
-[^p184-9]: Ed.: Rom. vii. 23.
+[^p184-9]: Ed.: Rom. 7:23.
 
-[^p184-10]: Ed.: Rom. vii. 23.
+[^p184-10]: Ed.: Rom. 7:23.
 
-[^p185-1]: Ed.: Rom. vii. 23.
+[^p185-1]: Ed.: Rom. 7:23.
 
-[^p185-2]: Ed.: Rom. vii. 24.
+[^p185-2]: Ed.: Rom. 7:24.
 
-[^p185-3]: Tr.: "I myself." Rom. vii. 25.
+[^p185-3]: Tr.: "I myself." Rom. 7:25.
 
-[^p185-4]: Ed.: Rom. vii. 25.
+[^p185-4]: Ed.: Rom. 7:25.
 
-[^p185-5]: Ed.: Rom. vii. 25.
+[^p185-5]: Ed.: Rom. 7:25.
 
-[^p185-6]: Ed.: Rom. vii. 24.
+[^p185-6]: Ed.: Rom. 7:24.
 
-[^p185-7]: Ed.: Rom. vii. 25; the Authorized Version has "I thank God through Jesus Christ our Lord".
+[^p185-7]: Ed.: Rom. 7:25; the Authorized Version has "I thank God through Jesus Christ our Lord".
 
-[^p185-8]: Ed.: Rom. viii. 15.
+[^p185-8]: Ed.: Rom. 8:15.
 
-[^p186-1]: Ed.: Ps. cvii. 6.
+[^p186-1]: Ed.: Ps. 107:6.
 
-[^p186-2]: Ed.: Exod. xxxiii. 18.
+[^p186-2]: Ed.: Exod. 33:18.
 
-[^p186-3]: Ed.: Exod. xxxiii. 19.
+[^p186-3]: Ed.: Exod. 33:19.
 
-[^p186-4]: Ed.: Exod. xxxiv. 5.
+[^p186-4]: Ed.: Exod. 34:5.
 
-[^p186-5]: Ed.: Exod. xxxiv. 6, 7.
+[^p186-5]: Ed.: Exod. 34:6, 7.
 
-[^p186-6]: Ed.: Zech. xii. 10.
+[^p186-6]: Ed.: Zech. 12:10.
 
-[^p186-7]: Ed.: 2 Cor. iv. 6.
+[^p186-7]: Ed.: 2 Cor. 4:6.
 
-[^p186-8]: Ed.: 2 Cor. iv. 6.
+[^p186-8]: Ed.: 2 Cor. 4:6.
 
-[^p186-9]: Ed.: Heb. xi. 1.
+[^p186-9]: Ed.: Heb. 11:1.
 
-[^p186-10]: Ed.: 1 Cor. ii. 10.
+[^p186-10]: Ed.: 1 Cor. 2:10.
 
-[^p186-11]: Ed.: John xx. 28.
+[^p186-11]: Ed.: John 20:28.
 
-[^p186-12]: Ed.: 1 Pet. ii. 24.
+[^p186-12]: Ed.: 1 Pet. 2:24.
 
-[^p186-13]: Ed.: John i. 29.
+[^p186-13]: Ed.: John 1:29.
 
-[^p187-1]: Ed.: 2 Cor. v. 19, 21.
+[^p187-1]: Ed.: 2 Cor. 5:19, 21.
 
-[^p187-2]: Ed.: Heb. xiii. 20.
+[^p187-2]: Ed.: Heb. 13:20.
 
-[^p187-3]: Ed.: Gal. ii. 20.
+[^p187-3]: Ed.: Gal. 2:20.
 
-[^p187-4]: Ed.: Compare John xvi. 20.
+[^p187-4]: Ed.: Compare John 16:20.
 
-[^p187-5]: Ed.: Job v. 18.
+[^p187-5]: Ed.: Job 5:18.
 
-[^p187-6]: Ed.: Ps. cxii. 7 (Prayer Book version).
+[^p187-6]: Ed.: Ps. 112:7 (Prayer Book version).
 
-[^p187-7]: Ed.: John xix. 11.
+[^p187-7]: Ed.: John 19:11.
 
-[^p187-8]: Ed.: Heb. ii. 15.
+[^p187-8]: Ed.: Heb. 2:15.
 
-[^p187-9]: Ed.: 2 Cor. v. 1.
+[^p187-9]: Ed.: 2 Cor. 5:1.
 
-[^p188-1]: Ed.: 2 Cor. v. 1, 2.
+[^p188-1]: Ed.: 2 Cor. 5:1, 2.
 
-[^p188-2]: Ed.: 2 Cor. v. 4.
+[^p188-2]: Ed.: 2 Cor. 5:4.
 
-[^p188-3]: Ed.: 2 Cor. v. 5.
+[^p188-3]: Ed.: 2 Cor. 5:5.
 
-[^p188-4]: Ed.: 2 Cor. iii. 17.
+[^p188-4]: Ed.: 2 Cor. 3:17.
 
-[^p188-5]: Ed.: Ps. cxxiv. 7.
+[^p188-5]: Ed.: Ps. 124:7.
 
-[^p188-6]: Ed.: Rom. vi. 11.
+[^p188-6]: Ed.: Rom. 6:11.
 
-[^p188-7]: Ed.: Rom. vi. 12.
+[^p188-7]: Ed.: Rom. 6:12.
 
-[^p188-8]: Ed.: Rom. vi. 13.
+[^p188-8]: Ed.: Rom. 6:13.
 
-[^p188-9]: Ed.: Rom. vi. 18.
+[^p188-9]: Ed.: Rom. 6:18.
 
-[^p188-10]: Ed.: Rom. v. 1.
+[^p188-10]: Ed.: Rom. 5:1.
 
-[^p188-11]: Ed.: Rom. viii. 21.
+[^p188-11]: Ed.: Rom. 8:21.
 
-[^p188-12]: Ed.: 2 Pet. i. 1.
+[^p188-12]: Ed.: 2 Pet. 1:1.
 
-[^p188-13]: Ed.: Rom. viii. 15.
+[^p188-13]: Ed.: Rom. 8:15.
 
-[^p188-14]: Ed.: Phil. ii. 13.
+[^p188-14]: Ed.: Phil. 2:13.
 
-[^p189-1]: Ed.: Rom. v. 5.
+[^p189-1]: Ed.: Rom. 5:5.
 
-[^p189-2]: Ed.: 1 John ii. 16.
+[^p189-2]: Ed.: 1 John 2:16.
 
-[^p189-3]: Ed.: Titus ii. 14.
+[^p189-3]: Ed.: Titus 2:14.
 
-[^p189-4]: Ed.: 1 John v. 18.
+[^p189-4]: Ed.: 1 John 5:18.
 
-[^p190-1]: Ed.: Rom. viii. 37.
+[^p190-1]: Ed.: Rom. 8:37.
 
-[^p190-2]: Ed.: 2 Cor. xiii. 5.
+[^p190-2]: Ed.: 2 Cor. 13:5.
 
-[^p190-3]: Ed.: Jonah ii. 2.
+[^p190-3]: Ed.: Jonah 2:2.
 
-[^p191-1]: Ed.: 1 John iii. 8.
+[^p191-1]: Ed.: 1 John 3:8.
 
-[^p191-2]: Ed.: 1 Cor. ix. 25.
+[^p191-2]: Ed.: 1 Cor. 9:25.
 
-[^p191-3]: Ed.: Hosea vi. 3.
+[^p191-3]: Ed.: Hosea 6:3.
 
-[^p191-4]: Ed.: Jonah i. 6; Ps. lxix. 15.
+[^p191-4]: Ed.: Jonah 1:6; Ps. 69:15.
 
-[^p191-5]: Ed.: Rom. xii. 3.
+[^p191-5]: Ed.: Rom. 12:3.
 
-[^p192-1]: Ed.: Compare Micah v. 7.
+[^p192-1]: Ed.: Compare Micah 5:7.
 
-[^p192-2]: Ed.: Ps. ix. 20.
+[^p192-2]: Ed.: Ps. 9:20.
 
-[^p192-3]: Ed.: Matt. iii. 7.
+[^p192-3]: Ed.: Matt. 3:7.
 
-[^p192-4]: Ed.: 2 Pet. ii. 22.
+[^p192-4]: Ed.: 2 Pet. 2:22.
 
-[^p192-5]: Ed.: Ps. ciii. 14.
+[^p192-5]: Ed.: Ps. 103:14.
 
-[^p192-6]: Ed.: Compare Isa. lvii. 16.
+[^p192-6]: Ed.: Compare Isa. 57:16.
 
-[^p192-7]: Ed.: Luke i. 79.
+[^p192-7]: Ed.: Luke 1:79.
 
-[^p192-8]: Ed.: Ps. lxv. 2.
+[^p192-8]: Ed.: Ps. 65:2.
 
-[^p192-9]: Ed.: Heb. xi. 13.
+[^p192-9]: Ed.: Heb. 11:13.
 
-[^p192-10]: Ed.: Heb. xii. 1.
+[^p192-10]: Ed.: Heb. 12:1.
 
 [^p193-1]: Ed.: 1771 prints "benovelent."
 
-[^p194-1]: Ed.: Phil. iii. 14.
+[^p194-1]: Ed.: Phil. 3:14.
 
-[^p194-2]: Ed.: Luke xvi. 15.
+[^p194-2]: Ed.: Luke 16:15.
 
-[^p194-3]: Ed.: Compare Heb. xi. 40.
+[^p194-3]: Ed.: Compare Heb. 11:40.
 
-[^p194-4]: Ed.: James ii. 19.
+[^p194-4]: Ed.: James 2:19.
 
-[^p194-5]: Ed.: Mark xii. 30.
+[^p194-5]: Ed.: Mark 12:30.
 
-[^p194-6]: Ed.: 1 Thess. v. 17.
+[^p194-6]: Ed.: 1 Thess. 5:17.
 
-[^p194-7]: Ed.: 1 Thess. v. 18.
+[^p194-7]: Ed.: 1 Thess. 5:18.
 
-[^p194-8]: Ed.: Matt. vi. 10.
+[^p194-8]: Ed.: Matt. 6:10.
 
-[^p194-9]: Ed.: Rom. xii. 2.
+[^p194-9]: Ed.: Rom. 12:2.
 
-[^p194-10]: Ed.: Rom. xii. 1; Phil. iii. 16.
+[^p194-10]: Ed.: Rom. 12:1; Phil. 3:16.
 
-[^p194-11]: Ed.: Phil. iii. 13.
+[^p194-11]: Ed.: Phil. 3:13.
 
-[^p194-12]: Ed.: Heb. xiii. 21.
+[^p194-12]: Ed.: Heb. 13:21.
 
 [^p178-7]: Ed.: 1769 reads "fixes."
 

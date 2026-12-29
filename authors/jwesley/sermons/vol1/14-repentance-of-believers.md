@@ -6,7 +6,7 @@ title: "Sermon 14. The Repentance of Believers"
 
 ## Sermon 14. The Repentance of Believers
 
-[[Mark]{.sc} i. 15.]{.epi}[^p273-1]
+[[Mark]{.sc} 1:15.]{.epi}[^p273-1]
 
 *Repent and believe the gospel.*
 
@@ -62,7 +62,7 @@ But in what sense are we to repent and believe, after we are justified? This is 
 
 []{#s14-2-1}II. 1. In this sense, we are to *repent,* after we are justified. And till we do so, we can go no farther. For till we are sensible, of our disease, it admits of no cure. But supposing we do thus repent, then are we called to *believe the gospel.*
 
-[]{#s14-2-2}2. And this also is to be understood in a peculiar sense, different from that, wherein we believed in order to justification. Believe the *glad tidings of great salvation,*[^p288-1] which God hath prepared for all people. Believe that he who is *the brightness of his Father's glory, the express image of his person, is able to save unto the uttermost all that come unto God through him.*[^p288-2] He is able to save you from all the sin that still remains in your heart. He is able to save you from all the sin that cleaves to all your words and actions. He is able to save you from sins of omission, and []{.pb n="289"}to supply whatever is wanting in you. It is true, *this is impossible with man; but with God*[^p289-1]-Man *all things are possible.* For what can be too hard for him, who hath *all power in heaven and in earth?*[^p289-2] Indeed his bare power to do this, is not a sufficient foundation for our faith, that he *will* do it, that he will thus exert his power, unless he hath promised it. But this he has done: he has promised it over and over, in the strongest terms. He has given us these *exceeding great and precious promises,*[^p289-3] both in the Old and the New Testament. So we read in the law, in the most ancient part of the oracles of God, *The Lord thy God will circumcise thy heart, and the heart of thy seed, to love the Lord thy God, with all thy heart and with all thy soul,*[^p289-4] Deut. xxx. 6. So in the Psalms, *He shall redeem Israel*[^p289-5] (the Israel of God) *from all his sins,* so in the Prophet: *Then will I sprinkle clean water upon you and ye shall be clean: from all your filthiness and from all your idols will I cleanse you—And I will put my Spirit within you and ye shall keep my judgments and do them. I will also save you from all your uncleannesses,* Ezek. xxxvi. 25, &c. So likewise in the New Testament. *Blessed be the Lord God of Israel for he hath visited and redeemed his people. And hath raised up an horn of salvation for us—to perform the oath which he swore to our father Abraham, that he would grant unto us, that we being delivered out of the hands of our enemies, should serve him without fear, in holiness and righteousness []{.pb n="290"}before him, all the days of our life,* Luke i. 68, &c.
+[]{#s14-2-2}2. And this also is to be understood in a peculiar sense, different from that, wherein we believed in order to justification. Believe the *glad tidings of great salvation,*[^p288-1] which God hath prepared for all people. Believe that he who is *the brightness of his Father's glory, the express image of his person, is able to save unto the uttermost all that come unto God through him.*[^p288-2] He is able to save you from all the sin that still remains in your heart. He is able to save you from all the sin that cleaves to all your words and actions. He is able to save you from sins of omission, and []{.pb n="289"}to supply whatever is wanting in you. It is true, *this is impossible with man; but with God*[^p289-1]-Man *all things are possible.* For what can be too hard for him, who hath *all power in heaven and in earth?*[^p289-2] Indeed his bare power to do this, is not a sufficient foundation for our faith, that he *will* do it, that he will thus exert his power, unless he hath promised it. But this he has done: he has promised it over and over, in the strongest terms. He has given us these *exceeding great and precious promises,*[^p289-3] both in the Old and the New Testament. So we read in the law, in the most ancient part of the oracles of God, *The Lord thy God will circumcise thy heart, and the heart of thy seed, to love the Lord thy God, with all thy heart and with all thy soul,*[^p289-4] Deut. 30:6. So in the Psalms, *He shall redeem Israel*[^p289-5] (the Israel of God) *from all his sins,* so in the Prophet: *Then will I sprinkle clean water upon you and ye shall be clean: from all your filthiness and from all your idols will I cleanse you—And I will put my Spirit within you and ye shall keep my judgments and do them. I will also save you from all your uncleannesses,* Ezek. 36:25, &c. So likewise in the New Testament. *Blessed be the Lord God of Israel for he hath visited and redeemed his people. And hath raised up an horn of salvation for us—to perform the oath which he swore to our father Abraham, that he would grant unto us, that we being delivered out of the hands of our enemies, should serve him without fear, in holiness and righteousness []{.pb n="290"}before him, all the days of our life,* Luke 1:68, &c.
 
 []{#s14-2-3}3. You have therefore good reason to believe, he is not only able, but *willing* to do this, to *cleanse you from all your filthiness of flesh and spirit,*[^p290-1] to *save you from all your uncleannesses.*[^p290-2] This is the thing which you now long for: this is the faith which you now particularly need, namely, that the great Physician, the lover of my soul, is willing to *make me clean.*[^p290-3] But is he willing to do this to-morrow or to-day? Let him answer for himself. *To day, if ye will hear my voice, harden not your hearts.*[^p290-4] If you put it off till to-morrow, you *harden your hearts:* you refuse to *hear his voice.* Believe therefore that he is willing to save you *to-day.* He is willing to save you *now. Behold, now is the accepted time.*[^p290-5] He now saith, *Be thou clean!*[^p290-6] Only believe; and you also will immediately find, *all things are possible to him that believeth.*[^p290-7]
 
@@ -115,179 +115,179 @@ It is this repentance and the faith intimately connected with it, which are expr
 
 [^p273-2]: Ed.: 1767 and 1768 read "in the way of the kingdom."
 
-[^p273-3]: Ed.: Compare Heb. vi. 1.
+[^p273-3]: Ed.: Compare Heb. 6:1.
 
-[^p273-4]: Ed.: Compare Phil. iii. 14.
+[^p273-4]: Ed.: Compare Phil. 3:14.
 
-[^p274-1]: Ed.: Rom. xiv. 17.
+[^p274-1]: Ed.: Rom. 14:17.
 
-[^p274-2]: Ed.: Compare Heb. xii. 1.
+[^p274-2]: Ed.: Compare Heb. 12:1.
 
-[^p275-1]: Ed.: Compare 1 John v. 1.
+[^p275-1]: Ed.: Compare 1 John 5:1.
 
-[^p275-2]: Ed.: Compare 1 John iii. 9.
+[^p275-2]: Ed.: Compare 1 John 3:9.
 
-[^p275-3]: Ed.: Compare Heb. x. 35.
+[^p275-3]: Ed.: Compare Heb. 10:35.
 
-[^p275-4]: Ed.: Compare Rom. viii. 16.
+[^p275-4]: Ed.: Compare Rom. 8:16.
 
-[^p276-1]: Ed.: Matt. xxvi. 39.
+[^p276-1]: Ed.: Matt. 26:39.
 
-[^p277-1]: Ed.: Compare Isa. xxvi. 8; Ps. lxxiii. 25.
+[^p277-1]: Ed.: Compare Isa. 26:8; Ps. 73:25.
 
-[^p277-2]: Ed.: Compare 1 John ii. 16.
+[^p277-2]: Ed.: Compare 1 John 2:16.
 
-[^p277-3]: Ed.: Compare Rom. i. 25.
+[^p277-3]: Ed.: Compare Rom. 1:25.
 
-[^p277-4]: Ed.: Compare Deut. xiii. 6.
+[^p277-4]: Ed.: Compare Deut. 13:6.
 
-[^p277-5]: Ed.: Compare 2 Tim. iii. 4.
+[^p277-5]: Ed.: Compare 2 Tim. 3:4.
 
-[^p277-6]: Ed.: Compare Heb. vi. 5.
+[^p277-6]: Ed.: Compare Heb. 6:5.
 
-[^p278-1]: Ed.: 1 John ii. 16.
+[^p278-1]: Ed.: 1 John 2:16.
 
-[^p278-2]: Ed.: Compare John v. 41, 44.
+[^p278-2]: Ed.: Compare John 5:41, 44.
 
-[^p278-3]: Ed.: Compare Prov. xxix. 25.
+[^p278-3]: Ed.: Compare Prov. 29:25.
 
-[^p278-4]: Ed.: Compare Gal. vi. 14.
+[^p278-4]: Ed.: Compare Gal. 6:14.
 
-[^p278-5]: Ed.: 1 Cor. xiii. 5.
+[^p278-5]: Ed.: 1 Cor. 13:5.
 
-[^p278-6]: Ed.: 1 Tim. vi. 4.
+[^p278-6]: Ed.: 1 Tim. 6:4.
 
 [^p279-1]: Ed.: 1767 and 1768 read "excite us to any desire."
 
-[^p279-2]: Ed.: Compare Rom. xii. 21.
+[^p279-2]: Ed.: Compare Rom. 12:21.
 
 [^p279-3]: Tr.: "the love of money," as Wesley says.
 
-[^p279-4]: Ed.: 1 Tim. vi. 10.
+[^p279-4]: Ed.: 1 Tim. 6:10.
 
-[^p279-5]: Ed.: Compare 1 Tim. vi. 10.
+[^p279-5]: Ed.: Compare 1 Tim. 6:10.
 
 [^p279-6]: Tr.: "covetousness." Literally "having more," as Wesley says.
 
 [^p279-7]: Ed.: The editor has not found the source of this saying.
 
-[^p280-1]: Ed.: Compare Rom. vi. 14.
+[^p280-1]: Ed.: Compare Rom. 6:14.
 
-[^p280-2]: Ed.: Rom. iii. 24. 1767 reads "in Jesus Christ." 1768 agrees with 1771.
+[^p280-2]: Ed.: Rom. 3:24. 1767 reads "in Jesus Christ." 1768 agrees with 1771.
 
-[^p280-3]: Ed.: Compare 1 Cor. iii. 3.
+[^p280-3]: Ed.: Compare 1 Cor. 3:3.
 
-[^p280-4]: Ed.: Compare Hos. xi. 7.
+[^p280-4]: Ed.: Compare Hos. 11:7.
 
-[^p280-5]: Ed.: Compare Heb. iii. 12.
+[^p280-5]: Ed.: Compare Heb. 3:12.
 
-[^p281-1]: Ed.: Compare Matt. vii. 12.
+[^p281-1]: Ed.: Compare Matt. 7:12.
 
 [^p281-2]: Ed.: An old proverb, commonly quoted in Latin as "De mortuis nil nisi bonum," to which "the absent" has been added.
 
-[^p281-3]: Ed.: Compare Eph. iv. 30.
+[^p281-3]: Ed.: Compare Eph. 4:30.
 
-[^p281-4]: Ed.: Compare Matt. xii. 36.
+[^p281-4]: Ed.: Compare Matt. 12:36.
 
-[^p281-5]: Ed.: Compare Matt. xxvi. 41.
+[^p281-5]: Ed.: Compare Matt. 26:41.
 
-[^p281-6]: Ed.: Compare Col. iv. 6; Eph. iv. 29.
+[^p281-6]: Ed.: Compare Col. 4:6; Eph. 4:29.
 
-[^p282-1]: Ed.: Heb. xii. 2.
+[^p282-1]: Ed.: Heb. 12:2.
 
-[^p282-2]: Ed.: 1 Cor. x. 31.
+[^p282-2]: Ed.: 1 Cor. 10:31.
 
-[^p284-1]: Ed.: James iv. 17.
+[^p284-1]: Ed.: James 4:17.
 
 [^p284-2]: Ed.: James Ussher (1581-1656), Archbishop of Armagh. His biographers report words like these at his death. The source is given from memory.
 
 [^p284-3]: Ed.: Gaston de Renty (1611-1649). Wesley published an extract of his Life in 1741. The source and the date are given from memory, and the words have not been checked there.
 
-[^p284-4]: Ed.: Compare Job xl. 4; xlii. 6.
+[^p284-4]: Ed.: Compare Job 40:4; 42:6.
 
-[^p284-5]: Ed.: Job xlii. 6.
+[^p284-5]: Ed.: Job 42:6.
 
-[^p285-1]: Ed.: Compare Rom. viii. 1.
+[^p285-1]: Ed.: Compare Rom. 8:1.
 
 [^p285-2]: Ed.: 1768 reads "the power of the faith."
 
-[^p285-3]: Ed.: Compare Rom. i. 32.
+[^p285-3]: Ed.: Compare Rom. 1:32.
 
-[^p285-4]: Ed.: Compare 1 John ii. 1.
+[^p285-4]: Ed.: Compare 1 John 2:1.
 
 [^p286-1]: Ed.: 1767 and 1768 read "but is not."
 
-[^p286-2]: Ed.: Compare Rom. vi. 14.
+[^p286-2]: Ed.: Compare Rom. 6:14.
 
-[^p286-3]: Ed.: Compare Eph. ii. 8.
+[^p286-3]: Ed.: Compare Eph. 2:8.
 
-[^p287-1]: Ed.: Compare Rom. viii. 13.
+[^p287-1]: Ed.: Compare Rom. 8:13.
 
-[^p287-2]: Ed.: Compare Josh. xvii. 13.
+[^p287-2]: Ed.: Compare Josh. 17:13.
 
-[^p287-3]: Ed.: Charles Wesley, "Saviour of the sin-sick soul." The source is given from memory. Compare Matt. viii. 3.
+[^p287-3]: Ed.: Charles Wesley, "Saviour of the sin-sick soul." The source is given from memory. Compare Matt. 8:3.
 
-[^p288-1]: Ed.: Compare Luke ii. 10.
+[^p288-1]: Ed.: Compare Luke 2:10.
 
-[^p288-2]: Ed.: Compare Heb. i. 3; vii. 25.
+[^p288-2]: Ed.: Compare Heb. 1:3; 7:25.
 
-[^p289-1]: Ed.: Compare Matt. xix. 26.
+[^p289-1]: Ed.: Compare Matt. 19:26.
 
-[^p289-2]: Ed.: Compare Matt. xxviii. 18.
+[^p289-2]: Ed.: Compare Matt. 28:18.
 
-[^p289-3]: Ed.: 2 Pet. i. 4.
+[^p289-3]: Ed.: 2 Pet. 1:4.
 
-[^p289-4]: Ed.: Compare Mark xii. 30.
+[^p289-4]: Ed.: Compare Mark 12:30.
 
-[^p289-5]: Ed.: Ps. cxxx. 8.
+[^p289-5]: Ed.: Ps. 130:8.
 
-[^p290-1]: Ed.: Compare 2 Cor. vii. 1.
+[^p290-1]: Ed.: Compare 2 Cor. 7:1.
 
-[^p290-2]: Ed.: Ezek. xxxvi. 29.
+[^p290-2]: Ed.: Ezek. 36:29.
 
-[^p290-3]: Ed.: Compare Matt. viii. 2.
+[^p290-3]: Ed.: Compare Matt. 8:2.
 
-[^p290-4]: Ed.: Compare Heb. iii. 15.
+[^p290-4]: Ed.: Compare Heb. 3:15.
 
-[^p290-5]: Ed.: 2 Cor. vi. 2.
+[^p290-5]: Ed.: 2 Cor. 6:2.
 
-[^p290-6]: Ed.: Matt. viii. 3.
+[^p290-6]: Ed.: Matt. 8:3.
 
-[^p290-7]: Ed.: Mark ix. 23.
+[^p290-7]: Ed.: Mark 9:23.
 
-[^p290-8]: Ed.: Compare Gal. ii. 20.
+[^p290-8]: Ed.: Compare Gal. 2:20.
 
-[^p290-9]: Ed.: Compare 1 Pet. ii. 24.
+[^p290-9]: Ed.: Compare 1 Pet. 2:24.
 
-[^p290-10]: Ed.: Rom. i. 17.
+[^p290-10]: Ed.: Rom. 1:17.
 
 [^p291-1]: Ed.: The editor has not found the source of these lines. "Want" is "need."
 
-[^p291-2]: Ed.: Compare Isa. xii. 3.
+[^p291-2]: Ed.: Compare Isa. 12:3.
 
 [^p292-1]: Ed.: These words, and "prevent," "further" and "continual help," are from the collect "Prevent us, O Lord," in the *Book of Common Prayer.* "Prevent" is "go before." 1771 opens the first quotation and does not close it. The closing mark is supplied here after "help."
 
 [^p292-2]: Ed.: The first collect of the Communion service in the *Book of Common Prayer.*
 
-[^p292-3]: Ed.: Heb. iv. 16.
+[^p292-3]: Ed.: Heb. 4:16.
 
-[^p292-4]: Ed.: Phil. iv. 13.
+[^p292-4]: Ed.: Phil. 4:13.
 
-[^p293-1]: Ed.: Compare Mark xii. 30.
+[^p293-1]: Ed.: Compare Mark 12:30.
 
-[^p293-2]: Ed.: Compare Luke i. 75.
+[^p293-2]: Ed.: Compare Luke 1:75.
 
 [^p293-3]: Ed.: 1767 and 1768 read "But is by no means true."
 
-[^p293-4]: Ed.: Compare Matt. ix. 12.
+[^p293-4]: Ed.: Compare Matt. 9:12.
 
-[^p294-1]: Ed.: Compare Rom. viii. 7.
+[^p294-1]: Ed.: Compare Rom. 8:7.
 
-[^p294-2]: Ed.: 1 Pet. ii. 9.
+[^p294-2]: Ed.: 1 Pet. 2:9.
 
 [^p295-1]: Ed.: The editor has not found the source of these lines.
 
-[^p295-2]: Ed.: Compare Heb. x. 29. Wesley gives this rendering for "an unholy thing."
+[^p295-2]: Ed.: Compare Heb. 10:29. Wesley gives this rendering for "an unholy thing."
 
 [^p296-1]: Ed.: Charles Wesley, "Arise, my soul, arise." The source is given from memory. There the line is "For me to intercede."
 
@@ -295,4 +295,4 @@ It is this repentance and the faith intimately connected with it, which are expr
 
 [^p296-3]: Ed.: The editor has not found the source of the phrases quoted in this sentence.
 
-[^p297-1]: Ed.: Compare 2 Cor. x. 5.
+[^p297-1]: Ed.: Compare 2 Cor. 10:5.

@@ -53,42 +53,42 @@ It was now that the Scriptural meaning of []{.pb n="53"}the words, “The very G
 | Nor ever from thy Lord depart,
 | With him of every good possess’d.”[^p53-9]
 
-[^p45-1]: Ed.: John xvii. 15, 16.
+[^p45-1]: Ed.: John 17:15, 16.
 
 [^p45-2]: Ed.: From Charles Wesley’s hymn “Come, O my God, the promise seal.”
 
-[^p45-3]: Ed.: See Tit. ii. 14.
+[^p45-3]: Ed.: See Tit. 2:14.
 
-[^p46-1]: Ed.: See 1 Pet. ii. 9.
+[^p46-1]: Ed.: See 1 Pet. 2:9.
 
-[^p46-2]: Ed.: 1 Thess. iv. 3.
+[^p46-2]: Ed.: 1 Thess. 4:3.
 
-[^p46-3]: Ed.: 1 Thess. v. 23, 24.
+[^p46-3]: Ed.: 1 Thess. 5:23, 24.
 
-[^p46-4]: Ed.: Heb. xiii. 20.
+[^p46-4]: Ed.: Heb. 13:20.
 
-[^p47-1]: Ed.: See James i. 17.
+[^p47-1]: Ed.: See James 1:17.
 
 [^p50-1]: Ed.: In place of the words from “while if I neglect to testify” to here, the first edition (1843, p. 44) has: “which, by the disaffection of one member, might be materially injured, and this in reference to *myself,* as well as also the *whole body,* would *constitute duty,* and thus if any other member or members should be benefited, in the same ratio.”
 
-[^p51-1]: Ed.: Exod. xiv. 15.
+[^p51-1]: Ed.: Exod. 14:15.
 
-[^p51-2]: Ed.: Ps. xxxi. 5.
+[^p51-2]: Ed.: Ps. 31:5.
 
-[^p53-1]: Ed.: See 1 Thess. v. 23.
+[^p53-1]: Ed.: See 1 Thess. 5:23.
 
-[^p53-2]: Ed.: See Matt. vi. 10.
+[^p53-2]: Ed.: See Matt. 6:10.
 
-[^p53-3]: Ed.: See John xv. 19.
+[^p53-3]: Ed.: See John 15:19.
 
-[^p53-4]: Ed.: See Tit. ii. 14.
+[^p53-4]: Ed.: See Tit. 2:14.
 
-[^p53-5]: Ed.: See Heb. xi. 13; 1 Pet. ii. 11; Ps. xxxix. 12.
+[^p53-5]: Ed.: See Heb. 11:13; 1 Pet. 2:11; Ps. 39:12.
 
-[^p53-6]: Ed.: See Eph. ii. 19; Col. i. 12.
+[^p53-6]: Ed.: See Eph. 2:19; Col. 1:12.
 
 [^p53-7]: Ed.: From the hymn “If now I have acceptance found,” no. 355 in the *Collection of Hymns* of the Methodist Episcopal Church (1847).
 
-[^p53-8]: Ed.: See Rom. ix. 28.
+[^p53-8]: Ed.: See Rom. 9:28.
 
 [^p53-9]: Ed.: From Philip Doddridge’s hymn “O happy day that fixed my choice.”

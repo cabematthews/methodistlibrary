@@ -6,7 +6,7 @@ title: "Sermon 58. On Predestination"
 
 ## Sermon 58. On Predestination
 
-[[Romans]{.sc} viii. 29, 30.]{.epi}[^p75-1]
+[[Romans]{.sc} 8:29, 30.]{.epi}[^p75-1]
 
 *Whom he did foreknow, he did predestinate to be conformed to the image of his Son:—whom he did predestinate, them he also called: whom he called them he justified; and whom he justified, them he also glorified.*
 
@@ -50,92 +50,92 @@ O that men would praise the Lord for this his goodness![^p83-2] And that they wo
 
 [^p75-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 75-83; the title stands on a page of its own, p. 73. The number is that of Thomas Jackson's edition of the *Works* (1829). The text has been compared with the pamphlet of 1776 printed by William Pine, which is dated at the end, "Armagh, June 5, 1773."
 
-[^p75-2]: 1 Pet. iii. 15, 16.
+[^p75-2]: 1 Pet. 3:15, 16.
 
-[^p75-3]: Ed.: So 1788. The place is 2 Pet. iii. 15, 16.
+[^p75-3]: Ed.: So 1788. The place is 2 Pet. 3:15, 16.
 
 [^p75-4]: Ed.: 1776 has "them."
 
 [^p75-5]: Ed.: So 1788. The Authorized Version has "in them of these things."
 
-[^p75-6]: Ed.: 2 Pet. iii. 16.
+[^p75-6]: Ed.: 2 Pet. 3:16.
 
-[^p75-7]: Ed.: 2 Pet. iii. 16.
+[^p75-7]: Ed.: 2 Pet. 3:16.
 
-[^p75-8]: Ed.: 2 Pet. iii. 16.
+[^p75-8]: Ed.: 2 Pet. 3:16.
 
 [^p76-1]: Tr.: "From the chair," that is, with the authority of a pope.
 
 [^p76-2]: Ed.: The editor has not found the source of this line.
 
-[^p77-1]: Ed.: Compare 1 Cor. ii. 10, 11.
+[^p77-1]: Ed.: Compare 1 Cor. 2:10, 11.
 
-[^p78-1]: Ed.: Rom. viii. 29.
+[^p78-1]: Ed.: Rom. 8:29.
 
-[^p79-1]: Ed.: 1 Pet. i. 9.
+[^p79-1]: Ed.: 1 Pet. 1:9.
 
-[^p79-2]: Ed.: Mark xvi. 16.
+[^p79-2]: Ed.: Mark 16:16.
 
-[^p79-3]: Ed.: Rom. viii. 30.
+[^p79-3]: Ed.: Rom. 8:30.
 
-[^p79-4]: Ed.: Eph. i. 6.
+[^p79-4]: Ed.: Eph. 1:6.
 
-[^p79-5]: Ed.: Rom. iii. 24.
+[^p79-5]: Ed.: Rom. 3:24.
 
-[^p79-6]: Ed.: Rom. viii. 29.
+[^p79-6]: Ed.: Rom. 8:29.
 
-[^p79-7]: Ed.: Col. i. 12.
+[^p79-7]: Ed.: Col. 1:12.
 
-[^p79-8]: Ed.: Matt. xxv. 34.
+[^p79-8]: Ed.: Matt. 25:34.
 
-[^p79-9]: Ed.: Eph. i. 11.
+[^p79-9]: Ed.: Eph. 1:11.
 
-[^p80-1]: Ed.: Rev. xiv. 6.
+[^p80-1]: Ed.: Rev. 14:6.
 
-[^p80-2]: Ed.: Rev. v. 13.
+[^p80-2]: Ed.: Rev. 5:13.
 
-[^p80-3]: Ed.: Heb. xii. 14.
+[^p80-3]: Ed.: Heb. 12:14.
 
-[^p80-4]: Ed.: Heb. v. 9.
+[^p80-4]: Ed.: Heb. 5:9.
 
-[^p81-1]: Ed.: Compare Luke i. 6.
+[^p81-1]: Ed.: Compare Luke 1:6.
 
 [^p81-2]: Ed.: In the scan of 1788 the words "is the" have failed to print; they are supplied by the editor from the sense, and as Jackson's edition has them.
 
-[^p81-3]: Ed.: Rom. viii. 29.
+[^p81-3]: Ed.: Rom. 8:29.
 
-[^p81-4]: Ed.: Eph. i. 11.
+[^p81-4]: Ed.: Eph. 1:11.
 
-[^p81-5]: Tr.: "Purpose." See Rom. viii. 28; Eph. i. 11.
+[^p81-5]: Tr.: "Purpose." See Rom. 8:28; Eph. 1:11.
 
-[^p81-6]: Ed.: Mark xvi. 16.
+[^p81-6]: Ed.: Mark 16:16.
 
 [^p81-7]: Ed.: 1776 has "word."
 
-[^p81-8]: Ed.: Mark xvi. 16.
+[^p81-8]: Ed.: Mark 16:16.
 
-[^p81-9]: Ed.: Compare Acts xx. 26.
+[^p81-9]: Ed.: Compare Acts 20:26.
 
-[^p82-1]: Ed.: John v. 40.
+[^p82-1]: Ed.: John 5:40.
 
-[^p82-2]: Ed.: Acts iv. 12.
+[^p82-2]: Ed.: Acts 4:12.
 
-[^p82-3]: Ed.: Rom. iii. 4.
+[^p82-3]: Ed.: Rom. 3:4.
 
-[^p82-4]: Ed.: 1 Tim. ii. 4.
+[^p82-4]: Ed.: 1 Tim. 2:4.
 
-[^p82-5]: Ed.: James i. 17.
+[^p82-5]: Ed.: James 1:17.
 
-[^p82-6]: Ed.: Mal. iii. 6.
+[^p82-6]: Ed.: Mal. 3:6.
 
-[^p82-7]: Ed.: Compare Ps. ciii. 14.
+[^p82-7]: Ed.: Compare Ps. 103:14.
 
 [^p82-8]: Ed.: 1776 has not this "of."
 
-[^p82-9]: Ed.: Ps. l. 21.
+[^p82-9]: Ed.: Ps. 50:21.
 
-[^p83-1]: Ed.: Isa. lv. 9.
+[^p83-1]: Ed.: Isa. 55:9.
 
-[^p83-2]: Ed.: Compare Ps. cvii. 8.
+[^p83-2]: Ed.: Compare Ps. 107:8.
 
 [^p83-3]: Ed.: 1776 has "man."

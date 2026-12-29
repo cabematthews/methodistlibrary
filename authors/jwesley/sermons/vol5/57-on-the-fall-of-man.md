@@ -6,7 +6,7 @@ title: "Sermon 57. On the Fall of Man"
 
 ## Sermon 57. On the Fall of Man
 
-[[Genesis]{.sc} iii. 19.]{.epi}[^p59-1]
+[[Genesis]{.sc} 3:19.]{.epi}[^p59-1]
 
 *Dust thou art, and unto dust thou shalt return.*
 
@@ -35,7 +35,7 @@ And if this was the case, there is no absurdity in the assertion of a great man,
 
 []{#s57-2-2}2. Such was man, with regard to his corporeal part, as he came out of the hands of his Maker. But since he sinned, he is not only dust, but mortal, corruptible dust. And by sad experience we find, that this *corruptible body presses down the soul.*[^p64-6] It very frequently hinders the soul in its operations, and at best serves it very imperfectly. []{.pb n="65"}Yet the soul cannot dispense with its service, imperfect as it is. For an imbodied spirit cannot form one thought, but by the mediation, of its bodily organs. For thinking, is not (as many suppose,) the act of a pure spirit: but the act of a spirit connected with a body, and playing upon a set of material keys. It cannot possibly therefore make any better music, than the nature and state of its instruments allow it. Hence every disorder of the body, especially of the parts more immediately subservient to thinking, lay an almost insuperable bar, in the way of its thinking justly. Hence the maxim received in all ages, *Humanum est errare & nescire.*[^p65-1] Not ignorance alone (that belongs more or less to every *creature* in heaven and earth: seeing none is omniscient, none knoweth all things, save the *Creator)* but error is intailed on every child of man. Mistake as well as ignorance, is in our present state, inseparable from humanity. Every child of man is in a thousand mistakes, and is liable to fresh mistakes every moment. And a mistake in judgment may occasion a mistake in practice, yea, naturally leads thereto. I mistake, and possibly cannot avoid mistaking, the character of this or that man. I suppose him to be what he is not; to be better or worse than he really is. Upon this wrong supposition I behave wrong to him, that is, more or less affectionately than he deserves. And by the mistake which is occasioned by the defeat of[^p65-2] my bodily organs, I am naturally led so to do. Such is the present condition of human nature: of a mind dependent on a mortal body. Such is the state entailed on all human spirits, while connected with flesh and blood!
 
-[]{#s57-2-3}[]{.pb n="66"}3. *And unto dust thou shalt return.* How admirably well has the wise Creator, secured the execution of this sentence on all the offspring of Adam! It is true, He was pleased to make one exception, from this general rule, in a very early age of the world, in favour of an eminently righteous man. So we read (Gen. v. 23, 24,) After Enoch had *walked with God, three hundred, sixty and five years, he was not: for God took him.*[^p66-1] He exempted him from the sentence passed upon all flesh, and took him alive into heaven. Many ages after he was pleased to make a second exception; ordering the prophet Elijah to be taken up into heaven, in a chariot of fire:[^p66-2] very probably by a convoy of angels, assuming that appearance. And it is not unlikely, that he saw good to make a third exception, in the person of the beloved disciple. There is transmitted to us a particular account of the Apostle John's old age. But we have not any account of his death, and not the least intimation concerning it. Hence we may reasonably suppose, that he did not die, but that after he had finished his course, and *walked with God*[^p66-3] for about a hundred years, *the Lord took him,* as he did *Enoch:* not in so open and conspicuous a manner, as he did the prophet Elijah.
+[]{#s57-2-3}[]{.pb n="66"}3. *And unto dust thou shalt return.* How admirably well has the wise Creator, secured the execution of this sentence on all the offspring of Adam! It is true, He was pleased to make one exception, from this general rule, in a very early age of the world, in favour of an eminently righteous man. So we read (Gen. 5:23, 24,) After Enoch had *walked with God, three hundred, sixty and five years, he was not: for God took him.*[^p66-1] He exempted him from the sentence passed upon all flesh, and took him alive into heaven. Many ages after he was pleased to make a second exception; ordering the prophet Elijah to be taken up into heaven, in a chariot of fire:[^p66-2] very probably by a convoy of angels, assuming that appearance. And it is not unlikely, that he saw good to make a third exception, in the person of the beloved disciple. There is transmitted to us a particular account of the Apostle John's old age. But we have not any account of his death, and not the least intimation concerning it. Hence we may reasonably suppose, that he did not die, but that after he had finished his course, and *walked with God*[^p66-3] for about a hundred years, *the Lord took him,* as he did *Enoch:* not in so open and conspicuous a manner, as he did the prophet Elijah.
 
 []{#s57-2-4}4. But setting these rare[^p66-4] or three[^p66-5] instances aside, who has been able in the course of near six thousand years, to evade the execution of this sentence, passed on Adam and all his posterity? Be men ever so great masters of the art of healing, can they prevent or heal the gradual decays of nature? Can all their boasted skill heal old age, or hinder dust from returning to dust? Nay, who among the greatest masters of medicine has been able to add a century []{.pb n="67"}to his own years? Yea, or to protract his own life any considerable space beyond the common period? The days of man, for above three thousand years, from the time of Moses at least, have been fixt, by a middling computation, at threescore years and ten. How few are there that attain to fourscore years? Perhaps hardly one in five hundred. So little does the art of man avail against the appointment of God!
 
@@ -65,21 +65,21 @@ There was still wanting a creature of a higher rank, capable of wisdom and holin
 
 [^p59-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 59-72; the title stands on a page of its own, p. 57. The number is that of Thomas Jackson's edition of the *Works* (1829). The sermon was first printed in the *Arminian Magazine,* vol. V (1782), pp. 230-236 and 286-291, and the text has been compared with that printing. It is dated there at the end, "Bristol, March 13, 1782."
 
-[^p59-2]: Ed.: Ps. cxlv. 9, in the *Book of Common Prayer.*
+[^p59-2]: Ed.: Ps. 145:9, in the *Book of Common Prayer.*
 
 [^p59-3]: Ed.: 1782 has "his understanding would have been of no service. For he."
 
-[^p59-4]: Ed.: Rom. v. 12.
+[^p59-4]: Ed.: Rom. 5:12.
 
-[^p59-5]: Ed.: Rom. v. 12.
+[^p59-5]: Ed.: Rom. 5:12.
 
 [^p60-1]: Ed.: Compare Milton, *Paradise Lost* i. 26. 1782 has "men."
 
-[^p60-2]: Ed.: Gen. iii. 1.
+[^p60-2]: Ed.: Gen. 3:1.
 
 [^p60-3]: Ed.: 1782 has "knowing."
 
-[^p60-4]: Ed.: Gen. iii. 1.
+[^p60-4]: Ed.: Gen. 3:1.
 
 [^p60-5]: The late Dr. Nicholas Robinson.
 
@@ -87,65 +87,65 @@ There was still wanting a creature of a higher rank, capable of wisdom and holin
 
 [^p60-7]: Ed.: 1782 has "with that."
 
-[^p60-8]: Ed.: Gen. iii. 1.
+[^p60-8]: Ed.: Gen. 3:1.
 
 [^p61-1]: Ed.: 1782 has "But of the fruit of the tree which is."
 
-[^p61-2]: Ed.: Gen. iii. 2, 3.
+[^p61-2]: Ed.: Gen. 3:2, 3.
 
-[^p61-3]: Ed.: Gen. iii. 4, 5.
+[^p61-3]: Ed.: Gen. 3:4, 5.
 
-[^p61-4]: Ed.: 1 Tim. ii. 14.
+[^p61-4]: Ed.: 1 Tim. 2:14.
 
-[^p61-5]: Ed.: Gen. iii. 6.
+[^p61-5]: Ed.: Gen. 3:6.
 
 [^p61-6]: Ed.: Compare Milton, *Paradise Lost* ix. 998-999.
 
-[^p62-1]: Ed.: Gen. iii. 10.
+[^p62-1]: Ed.: Gen. 3:10.
 
-[^p62-2]: Ed.: Gen. iii. 8.
+[^p62-2]: Ed.: Gen. 3:8.
 
-[^p62-3]: Ed.: Compare Rom. i. 21.
+[^p62-3]: Ed.: Compare Rom. 1:21.
 
-[^p62-4]: Ed.: Gen. iii. 9.
+[^p62-4]: Ed.: Gen. 3:9.
 
-[^p62-5]: Ed.: Gen. iii. 10.
+[^p62-5]: Ed.: Gen. 3:10.
 
-[^p63-1]: Ed.: Gen. iii. 11.
+[^p63-1]: Ed.: Gen. 3:11.
 
-[^p63-2]: Ed.: Gen. iii. 12.
+[^p63-2]: Ed.: Gen. 3:12.
 
-[^p63-3]: Ed.: Gen. iii. 13.
+[^p63-3]: Ed.: Gen. 3:13.
 
 [^p63-4]: Ed.: 1782 has "above all."
 
-[^p63-5]: Ed.: Gen. iii. 14, 15.
+[^p63-5]: Ed.: Gen. 3:14, 15.
 
-[^p63-6]: Ed.: Gen. iii. 16.
+[^p63-6]: Ed.: Gen. 3:16.
 
-[^p63-7]: Ed.: Gen. iii. 16.
+[^p63-7]: Ed.: Gen. 3:16.
 
-[^p64-1]: Ed.: Gen. iii. 17, 18.
+[^p64-1]: Ed.: Gen. 3:17, 18.
 
 [^p64-2]: Ed.: 1782 has "or to."
 
-[^p64-3]: Ed.: Gen. iii. 18.
+[^p64-3]: Ed.: Gen. 3:18.
 
-[^p64-4]: Ed.: Gen. iii. 19.
+[^p64-4]: Ed.: Gen. 3:19.
 
-[^p64-5]: Ed.: Compare Ps. cxxxix. 14.
+[^p64-5]: Ed.: Compare Ps. 139:14.
 
-[^p64-6]: Ed.: Compare Wisd. ix. 15.
+[^p64-6]: Ed.: Compare Wisd. 9:15.
 
 [^p65-1]: Tr.: "To err and to be ignorant is human."
 
 [^p65-2]: Ed.: So 1788. Jackson's edition has "defect."
 
-[^p66-1]: Ed.: Gen. v. 24.
+[^p66-1]: Ed.: Gen. 5:24.
 
-[^p66-2]: Ed.: 2 Kings ii. 11.
+[^p66-2]: Ed.: 2 Kings 2:11.
 
-[^p66-3]: Ed.: Gen. v. 24.
+[^p66-3]: Ed.: Gen. 5:24.
 
 [^p66-4]: Ed.: 1782 has only "these rare instances."
 
@@ -163,58 +163,58 @@ There was still wanting a creature of a higher rank, capable of wisdom and holin
 
 [^p69-1]: Ed.: John Hutchinson (1674–1737). See the note on him in Sermon 56.
 
-[^p69-2]: Ed.: Gen. i. 2.
+[^p69-2]: Ed.: Gen. 1:2.
 
-[^p69-3]: Ed.: Gen. i. 3.
+[^p69-3]: Ed.: Gen. 1:3.
 
-[^p69-4]: Ed.: Gen. i. 12.
+[^p69-4]: Ed.: Gen. 1:12.
 
 [^p69-5]: Tr.: "A living creature holier than these, and more capable of a lofty mind, was still wanting." Compare Ovid, *Metamorphoses* i. 76-77.
 
 [^p69-6]: Tr.: "Man was born." Ovid, *Metamorphoses* i. 78.
 
-[^p69-7]: Ed.: Gen. i. 27.
+[^p69-7]: Ed.: Gen. 1:27.
 
-[^p70-1]: Ed.: 1 Cor. xv. 22.
+[^p70-1]: Ed.: 1 Cor. 15:22.
 
 [^p70-2]: Ed.: 1782 has "remorse, care."
 
 [^p70-3]: Ed.: 1788 misprints "his able."
 
-[^p71-1]: Ed.: John iii. 16; Gen. iii. 15.
+[^p71-1]: Ed.: John 3:16; Gen. 3:15.
 
-[^p71-2]: Ed.: 1 Pet. ii. 24.
+[^p71-2]: Ed.: 1 Pet. 2:24.
 
 [^p71-3]: Ed.: 1782 has "man."
 
-[^p71-4]: Ed.: 1 John ii. 1.
+[^p71-4]: Ed.: 1 John 2:1.
 
-[^p71-5]: Ed.: 1 Thess. iv. 8.
+[^p71-5]: Ed.: 1 Thess. 4:8.
 
-[^p71-6]: Ed.: Eph. i. 18.
+[^p71-6]: Ed.: Eph. 1:18.
 
-[^p71-7]: Ed.: Eph. iv. 24.
+[^p71-7]: Ed.: Eph. 4:24.
 
-[^p71-8]: Ed.: Rom. viii. 28.
+[^p71-8]: Ed.: Rom. 8:28.
 
-[^p71-9]: Ed.: Heb. xii. 10.
+[^p71-9]: Ed.: Heb. 12:10.
 
 [^p71-10]: Ed.: 1782 has "earth, and."
 
 [^p71-11]: Ed.: 1782 has "and all."
 
-[^p71-12]: Ed.: 1 Cor. xv. 22.
+[^p71-12]: Ed.: 1 Cor. 15:22.
 
 [^p71-13]: Ed.: 1788 misprints "judgmnt."
 
-[^p71-14]: Ed.: Rom. v. 18.
+[^p71-14]: Ed.: Rom. 5:18.
 
-[^p72-1]: Ed.: Rom. v. 20.
+[^p72-1]: Ed.: Rom. 5:20.
 
-[^p72-2]: Ed.: Rom. v. 15, 16.
+[^p72-2]: Ed.: Rom. 5:15, 16.
 
 [^p72-3]: Ed.: 1782 has "if Adam had not sinned. For if."
 
-[^p72-4]: Ed.: Phil. ii. 7.
+[^p72-4]: Ed.: Phil. 2:7.
 
 [^p72-5]: Ed.: From a hymn of Charles Wesley. 1788 has no closing quotation mark. The source is given from memory.

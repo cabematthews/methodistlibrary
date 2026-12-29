@@ -18,7 +18,7 @@ Here we perceive that the public worship of the Jews was neither wholly *liturgi
 
 \(1) Immediately after the passage of the Israelites over the Red Sea, they celebrated their wonderful deliverance in song, which must have been composed for the occasion, and set to music. Moses and the people sang together, and Miriam and her companions responded with the timbrel and the dance, using the chorus: “Sing ye to the Lord, for he hath triumphed gloriously; the horse and his rider hath he thrown into the sea.”[^p784-1]
 
-\(2) With the Jewish people, much of their public religious service was very minutely prescribed. The acts they were to perform, and the words they were to use, in various instances, were prearranged and definitely appointed. In the sixth chapter of Numbers, Aaron and his sons were informed what words they were to use in pronouncing a blessing upon the people: “The Lord spake unto Moses, saying,... On this wise ye shall bless the children of Israel, saying unto them, The Lord bless thee and keep thee; the Lord make his face shine upon thee, and be gracious unto thee; the Lord lift up his countenance upon thee, and give thee peace.”[^p784-2] At the expiation for uncertain murder, the elders were taught to say over the slain heifer a set form of words, thus: “Our hands have not shed this blood, neither have our eyes seen it. Be merciful, O Lord, unto thy people,” etc. [Deut. xxi. 7, 8]{.iref}.
+\(2) With the Jewish people, much of their public religious service was very minutely prescribed. The acts they were to perform, and the words they were to use, in various instances, were prearranged and definitely appointed. In the sixth chapter of Numbers, Aaron and his sons were informed what words they were to use in pronouncing a blessing upon the people: “The Lord spake unto Moses, saying,... On this wise ye shall bless the children of Israel, saying unto them, The Lord bless thee and keep thee; the Lord make his face shine upon thee, and be gracious unto thee; the Lord lift up his countenance upon thee, and give thee peace.”[^p784-2] At the expiation for uncertain murder, the elders were taught to say over the slain heifer a set form of words, thus: “Our hands have not shed this blood, neither have our eyes seen it. Be merciful, O Lord, unto thy people,” etc. [Deut. 21:7, 8]{.iref}.
 
 \(3) At the offering of the first-fruits, the Israelites were taught to return thanks to God in a set form of words, as prescribed in the twenty-sixth chapter of Deuteronomy.
 
@@ -50,13 +50,13 @@ That the worship conducted in the Jewish temple and synagogues, at the time of C
 
 Add to this the fact that our Saviour was a regular attendant on the Jewish services, that on all the great festival occasions he repaired to Jerusalem to worship, that Sabbath after Sabbath he filled his place in the synagogues, and that his watchful enemies, ever eager to find ground of accusation against him, never charged him with disrespect to the public services of religion. Now, if he had spoken against them, or refused to participate in them, on the ground that portions of those services were liturgical, would they have passed it by in silence? And if he regularly participated in them, without a single expression of disapprobation, did he not affix to that form of worship the seal of his approval? The hymn he sang at the institution of the Holy Supper, and his solemn exclamation on the cross, “My God, my God, why hast thou forsaken me?”[^p787-1] were both precomposed forms taken from the Psalms.
 
-The apostles were all brought up in the services of the Jewish religion; and, even after they had established the Christian Church, we find them, as well as many of the first Christians, continuing “daily with one accord in the temple.” [Acts ii. 46]{.iref}. St. Paul, after his conversion, “prayed in the temple,” as he had been accustomed to do; and, a quarter of a century after the crucifixion of our Lord, we find the same apostle going “up to Jerusalem to worship.” From all which we conclude that *forms of prayer are authorized by the teachings and example of Christ and his apostles.*
+The apostles were all brought up in the services of the Jewish religion; and, even after they had established the Christian Church, we find them, as well as many of the first Christians, continuing “daily with one accord in the temple.” [Acts 2:46]{.iref}. St. Paul, after his conversion, “prayed in the temple,” as he had been accustomed to do; and, a quarter of a century after the crucifixion of our Lord, we find the same apostle going “up to Jerusalem to worship.” From all which we conclude that *forms of prayer are authorized by the teachings and example of Christ and his apostles.*
 
 2\. But we next inquire, What can be said, from the New Testament testimony, in favor of *extemporaneous* worship? Having seen from the example of Christ and his apostles, as also from the fact that our Saviour taught his disciples a *form* of prayer, that worship performed in a precomposed liturgy is acceptable to God, are we therefore to conclude that *extemporaneous* worship, whether public or private, is either unauthorized or improper? Is there such contrariety between the two modes, that, if the one be authorized and proper, the other must necessarily be without authority and improper? Such has been the hasty conclusion and partisan position of too many. But is it scriptural? Suppose our Saviour did teach his disciples a *form* of prayer, does it thence follow that they are to be restricted to that, or any other, prearranged form?
 
 Are there not numerous examples of acceptable prayer recorded in the New Testament, when no set form was used? Look at the poor publican, smiting upon his breast, and crying, “God be merciful to me []{.pb n="788"}a sinner.”[^p788-1] Was *he* only repeating what he had memorized from a prayer-book? Look at Peter, crying, “Lord, save me.” Look at the two blind men, crying, “Have mercy on us, O Lord, thou Son of David.”[^p788-2] Were all these, and numerous other such examples that might be given,[^p788-6] precomposed prayers? Were they not rather the impromptu effusion of the heart? Our Saviour promised that the Father would “give the Holy Spirit to them that ask him;”[^p788-3] but did he give them a prescribed form of words in which to offer the prayer?
 
-Again, in that longest of our Lord’s prayers upon record ([John xvii.]{.iref}), from what prearranged liturgy did he derive the form? In that prayer-meeting, held by a hundred and twenty disciples in an upper chamber at Jerusalem, they prayed without a prearranged form ([Acts i. 14-24]{.iref}). When Paul instructed Timothy concerning the various classes of persons for whom prayers should be made, though manifestly referring to public worship in the Church, he never hinted that a set form of words should be used ([1 Tim. ii.]{.iref}); and in all his remarks concerning the praying of men and women, with their heads *covered* or *uncovered,* he gives no intimation concerning a set formula of words. The whole context shows, not only that these prayers were *public—in the Church*—but that they were *extemporaneous.* Again, in his affecting farewell interview with the Ephecian elders, when Paul “kneeled down and prayed with them all,”[^p788-4] no rational mind can believe that his prayer was taken from a liturgy.
+Again, in that longest of our Lord’s prayers upon record ([John 17]{.iref}), from what prearranged liturgy did he derive the form? In that prayer-meeting, held by a hundred and twenty disciples in an upper chamber at Jerusalem, they prayed without a prearranged form ([Acts 1:14-24]{.iref}). When Paul instructed Timothy concerning the various classes of persons for whom prayers should be made, though manifestly referring to public worship in the Church, he never hinted that a set form of words should be used ([1 Tim. 2]{.iref}); and in all his remarks concerning the praying of men and women, with their heads *covered* or *uncovered,* he gives no intimation concerning a set formula of words. The whole context shows, not only that these prayers were *public—in the Church*—but that they were *extemporaneous.* Again, in his affecting farewell interview with the Ephecian elders, when Paul “kneeled down and prayed with them all,”[^p788-4] no rational mind can believe that his prayer was taken from a liturgy.
 
 Now, we demand, Is it not undeniable, from the Scripture-view we have exhibited, that both liturgical and extemporaneous forms of worship are divinely authorized, and that, not only in reference to private devotion, but public service? And if so, what is the necessary inference—what is the conclusion, in view of Scripture, reason, expediency, Christian charity, common sense, and every consideration by which the Christian mind should be swayed—but that both modes are right and proper? A judicious combination of the two is better than the exclusive use of either.
 
@@ -106,35 +106,35 @@ The plain truth on the subject is, that the Scriptures abundantly authorize both
 
 :::
 
-[^p784-1]: Ed.: [Ex. xv. 21]{.iref}.
+[^p784-1]: Ed.: [Ex. 15:21]{.iref}.
 
-[^p784-2]: Ed.: [Num. vi. 22-26]{.iref}.
+[^p784-2]: Ed.: [Num. 6:22-26]{.iref}.
 
-[^p785-1]: Ed.: [2 Chron. xxix. 30]{.iref}.
+[^p785-1]: Ed.: [2 Chron. 29:30]{.iref}.
 
-[^p785-2]: Ed.: [2 Chron. vi. 13]{.iref}.
+[^p785-2]: Ed.: [2 Chron. 6:13]{.iref}.
 
-[^p786-1]: Ed.: [Luke xi. 1]{.iref}.
+[^p786-1]: Ed.: [Luke 11:1]{.iref}.
 
-[^p786-2]: Ed.: See [Luke xi. 2]{.iref}.
+[^p786-2]: Ed.: See [Luke 11:2]{.iref}.
 
-[^p786-3]: Ed.: [Matt. vi. 9]{.iref}.
+[^p786-3]: Ed.: [Matt. 6:9]{.iref}.
 
-[^p787-1]: Ed.: [Ps. xxii. 1]{.iref}; [Matt. xxvii. 46]{.iref}; [Mark xv. 34]{.iref}.
+[^p787-1]: Ed.: [Ps. 22:1]{.iref}; [Matt. 27:46]{.iref}; [Mark 15:34]{.iref}.
 
-[^p788-1]: Ed.: [Luke xviii. 13]{.iref}.
+[^p788-1]: Ed.: [Luke 18:13]{.iref}.
 
-[^p788-2]: Ed.: [Matt. xx. 30]{.iref}; [Matt. xx. 31]{.iref}.
+[^p788-2]: Ed.: [Matt. 20:30]{.iref}; [Matt. 20:31]{.iref}.
 
-[^p788-3]: Ed.: [Luke xi. 13]{.iref}.
+[^p788-3]: Ed.: [Luke 11:13]{.iref}.
 
-[^p788-4]: Ed.: [Acts xx. 36]{.iref}.
+[^p788-4]: Ed.: [Acts 20:36]{.iref}.
 
-[^p788-5]: Ed.: See [Gal. v. 1]{.iref}.
+[^p788-5]: Ed.: See [Gal. 5:1]{.iref}.
 
-[^p789-1]: Ed.: [Matt. xv. 9]{.iref}; [Mark vii. 7]{.iref}.
+[^p789-1]: Ed.: [Matt. 15:9]{.iref}; [Mark 7:7]{.iref}.
 
-[^p791-1]: Ed.: [John x. 16]{.iref}.
+[^p791-1]: Ed.: [John 10:16]{.iref}.
 
 [^p783-1]: Ed.: No comma can be seen here in the printed page. It is supplied.
 

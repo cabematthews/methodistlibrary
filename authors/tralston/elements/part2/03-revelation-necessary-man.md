@@ -94,14 +94,14 @@ Natural religion can show us our misery, and pierce our vitals with the sting of
 
 :::
 
-[^p556-1]: Ed.: See [Ps. c. 3]{.iref}.
+[^p556-1]: Ed.: See [Ps. 100:3]{.iref}.
 
-[^p559-1]: Ed.: [Matt. vii. 12]{.iref}.
+[^p559-1]: Ed.: [Matt. 7:12]{.iref}.
 
-[^p559-2]: Ed.: See [Mark xii. 33]{.iref}.
+[^p559-2]: Ed.: See [Mark 12:33]{.iref}.
 
-[^p561-1]: Ed.: [Prov. xxiv. 12]{.iref}.
+[^p561-1]: Ed.: [Prov. 24:12]{.iref}.
 
-[^p563-1]: Ed.: [John i. 29]{.iref}.
+[^p563-1]: Ed.: [John 1:29]{.iref}.
 
 [^p559-3]: Ed.: No full stop can be seen here in the printed page. It is supplied.

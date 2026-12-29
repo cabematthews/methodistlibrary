@@ -4,9 +4,11 @@ The same file is in cabematthews/wbpope and cabematthews/methodistlibrary (site/
 When one is changed, copy it to the other.
 
 What is found, wherever it stands (margin, running text, headings, tables, the author's notes):
-  "Rom. viii. 3, 4", "Romans viii.", "1 Cor. xv. 22; xvi. 1", "Jude 4", "the eighth chapter of Romans".
-What does not name its book ("verse 12", "chap. iii. 5") has to be marked in the text:
-  [verse 12]{.iref to="Rom. ix. 12"}      and to="" keeps something out of the index.
+  "Rom. 8:3, 4", "Romans 8", "1 Cor. 15:22; 16:1", "Jude 4", "the eighth chapter of Romans".
+The editions give chapters in Arabic numerals (see arabic.py). The printed books' Roman numerals,
+"Rom. viii. 3, 4", are understood too.
+What does not name its book ("verse 12", "chap. 3:5") has to be marked in the text:
+  [verse 12]{.iref to="Rom. 9:12"}        and to="" keeps something out of the index.
 In the editor's own notes only these count, and they are shown in square brackets: references marked
 {.iref}, any in a translation (Tr.:), and notes that hold nothing but references. A reference in
 quotation marks there is a misprint that the note corrects, and does not count.
@@ -21,19 +23,19 @@ BOOKS = [
     ("Deuteronomy", 34, "Deut"), ("Joshua", 24, "Josh"), ("Judges", 21, "Judg"), ("Ruth", 4, ""),
     ("1 Samuel", 31, "Sam"), ("2 Samuel", 24, "Sam"), ("1 Kings", 22, "Kgs"), ("2 Kings", 25, "Kgs"),
     ("1 Chronicles", 29, "Chron Chr"), ("2 Chronicles", 36, "Chron Chr"), ("Ezra", 10, "Ezr"), ("Nehemiah", 13, "Neh Nehem"),
-    ("Esther", 10, "Esth"), ("Job", 42, ""), ("Psalms", 150, "Ps Psalm Psa Pss"), ("Proverbs", 31, "Prov"),
-    ("Ecclesiastes", 12, "Eccles Eccl Ecc"), ("Song of Solomon", 8, "Cant Canticles Song"), ("Isaiah", 66, "Isa Isai Is"),
+    ("Esther", 10, "Esth"), ("Job", 42, ""), ("Psalms", 150, "Ps Psalm Psal Psa Pss"), ("Proverbs", 31, "Prov"),
+    ("Ecclesiastes", 12, "Eccles Eccl Ecc Ec"), ("Song of Solomon", 8, "Cant Canticles Song Song_of_Sol"), ("Isaiah", 66, "Isa Isai Is"),
     ("Jeremiah", 52, "Jer Jerem"), ("Lamentations", 5, "Lam"), ("Ezekiel", 48, "Ezek Eze"), ("Daniel", 12, "Dan"),
     ("Hosea", 14, "Hos"), ("Joel", 3, ""), ("Amos", 9, ""), ("Obadiah", 1, "Obad"), ("Jonah", 4, "Jon"),
     ("Micah", 7, "Mic"), ("Nahum", 3, "Nah"), ("Habakkuk", 3, "Hab"), ("Zephaniah", 3, "Zeph"), ("Haggai", 2, "Hagg Hag"),
     ("Zechariah", 14, "Zech Zach"), ("Malachi", 4, "Mal"),
-    ("Matthew", 28, "Matt Mat"), ("Mark", 16, ""), ("Luke", 24, "Lu Luk"), ("John", 21, "Jn Jno"), ("Acts", 28, "Act"),
+    ("Matthew", 28, "Matt Matth Mat"), ("Mark", 16, ""), ("Luke", 24, "Lu Luk"), ("John", 21, "Jn Jno"), ("Acts", 28, "Act"),
     ("Romans", 16, "Rom Ro"), ("1 Corinthians", 16, "Cor"), ("2 Corinthians", 13, "Cor"), ("Galatians", 6, "Gal"),
     ("Ephesians", 6, "Eph Ephes"), ("Philippians", 4, "Phil Philip"), ("Colossians", 4, "Col Coloss"),
     ("1 Thessalonians", 5, "Thess Thes"), ("2 Thessalonians", 3, "Thess Thes"), ("1 Timothy", 6, "Tim"), ("2 Timothy", 4, "Tim"),
-    ("Titus", 3, "Tit"), ("Philemon", 1, "Philem"), ("Hebrews", 13, "Heb Hebr"), ("James", 5, "Jas"), ("1 Peter", 5, "Pet"),
-    ("2 Peter", 3, "Pet"), ("1 John", 5, "Jn Jno"), ("2 John", 1, "Jn Jno"), ("3 John", 1, "Jn Jno"),
-    ("Jude", 1, ""), ("Revelation", 22, "Rev Apoc"),
+    ("Titus", 3, "Tit"), ("Philemon", 1, "Philem"), ("Hebrews", 13, "Heb Hebr"), ("James", 5, "Jas Jam"), ("1 Peter", 5, "Pet Pe"),
+    ("2 Peter", 3, "Pet Pe"), ("1 John", 5, "Jn Jno"), ("2 John", 1, "Jn Jno"), ("3 John", 1, "Jn Jno"),
+    ("Jude", 1, ""), ("Revelation", 22, "Rev Revelations Apoc Apocalypse"),
     ("Tobit", 14, "Tob"), ("Wisdom of Solomon", 19, "Wisdom Wisd Wis"), ("Ecclesiasticus (Sirach)", 51, "Ecclesiasticus Ecclus"),
     ("Baruch", 6, "Bar"), ("1 Maccabees", 16, "Macc"), ("2 Maccabees", 15, "Macc"),
     ("Judith", 16, ""), ("1 Esdras", 9, "Esd"), ("2 Esdras", 16, "Esd"),
@@ -43,7 +45,7 @@ FORMS = {}   # (number or "", form) -> index
 for i, (name, _, forms) in enumerate(BOOKS):
     n, base = (name[0], name[2:]) if name[0].isdigit() else ("", name.split(" (")[0])
     for form in [base, *forms.split()]:
-        FORMS[n, form] = i
+        FORMS[n, form.replace("_", " ")] = i
 NUMBERS = {"1": "1", "I": "1", "1st": "1", "First": "1", "first": "1", "2": "2", "II": "2", "2d": "2", "2nd": "2", "Second": "2",
            "second": "2", "3": "3", "III": "3", "3d": "3", "3rd": "3", "Third": "3", "third": "3"}
 UNITS = "first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth " \
@@ -58,16 +60,21 @@ ORDINALS |= {f"hundred and {k}": 100 + v for k, v in list(ORDINALS.items()) if v
 _num = r"(?:(?P<{0}num>[123]|I{{1,3}}|1st|2n?d|3r?d|[Ff]irst|[Ss]econd|[Tt]hird)\.?\s*(?:(?:[Ee]pistle|[Bb]ook) (?:to|of) (?:the )?)?)?"
 _forms = "|".join(sorted({re.escape(f) for _, f in FORMS}, key=len, reverse=True))
 _book = _num + rf"\b(?P<{{0}}book>{_forms})\b"
-_chapword = r"(?:[Cc]hap(?:ter|s)?\b\.?|ch\.|c\.(?=\s*[ivxl]))"
-_not_book = r"(?!\d|\s*(?:st|nd|rd|th|d)\b|\.?\s*(?:Sam|Kings|Kgs|Chr|Cor|Thes|Tim|Pet|John|Jn|Jno|Macc|Ep|Esd)|\s*[:.]\s?\d)"
+_chapword = r"(?:[Cc]hap(?:ter|s)?\b\.?|ch\.|c\.(?=\s*(?:[ivxl]|\d+:)))"
+_numbered = "Sam|Kings|Kgs|Chr|Cor|Thes|Tim|Pet|John|Jn|Jno|Macc|Ep|Esd"
+_not_book = r"(?!\d|\s*(?:st|nd|rd|th|d)\b|\.?\s*(?:" + _numbered + r")|\s*[:.]\s?\d)"
+_not_ordinal = r"\s*(?:st|nd|rd|th|d)\b"
 _dash = r"(?:---?|–|—|-|\bto\b)"
 _verses = (rf"(?P<vs>\d{{1,3}}(?!\d)(?:\s*(?:{_dash}|,\s*and\b|,|\band\b|&(?!c))\s*(?:[Vv]er(?:ses?|s)?\b\.?\s*)?\d{{1,3}}{_not_book})*)"
-           rf"(?:\s*{_dash}\s*(?P<ch2>[ivxlc]+)\.\s*(?P<vs2>\d{{1,3}}))?")
-_chapter = (rf"(?:(?P<ch>[ivxlc]+|[IVXLC]+(?=\.?,?\s*\d))\b(?:[.,:]*\s*\(?(?:[Vv]er(?:ses?|s)?\b\.?\s*)?{_verses}|\.?\s*{_dash}\s*(?P<chto>[ivxlc]+)\b)?"
-            rf"|(?P<ach>\d{{1,3}})\s?[:.]\s?(?P<avs>\d{{1,3}}(?!\d)(?:\s*(?:{_dash}|,)\s*\d{{1,3}}{_not_book})*))")
+           rf"(?:\s*{_dash}\s*(?P<ch2>[ivxlc]+\.|\d{{1,3}}:)\s*(?P<vs2>\d{{1,3}}))?")
+_ver = r"[Vv]er(?:ses?|s)?\b\.?\s*"
+_averses = re.sub(r"\?P<(\w+)>", r"?P<a\1>", _verses).replace(_not_book, _not_book.replace(r"[:.]\s?", ":"))
+_chapter = (rf"(?:(?P<ch>[ivxlc]+|[IVXLC]+(?=\.?,?\s*\d))\b(?:[.,:]*\s*\(?(?:{_ver})?{_verses}|\.?\s*{_dash}\s*(?P<chto>[ivxlc]+)\b)?"
+            rf"|(?P<ach>\d{{1,3}})(?!\d|{_not_ordinal}|\.?\s*(?:and\s+[123]\s+)?(?:{_numbered}))(?:(?::|[,.]*\s*\(?{_ver}){_averses}|\s*{_dash}\s*(?P<achto>\d{{1,3}})(?!\d|:\d|{_not_ordinal}|\.?\s*(?:{_numbered})))?)")
 FULL = re.compile(_book.format("") + rf"[.,]?\s*(?:{_chapword}\s*)?" + _chapter)
 ONE = re.compile(_book.format("") + rf"[.,]?\s*(?:[Vv]er(?:ses?|s)?\b\.?\s*)?(?P<one>\d{{1,2}}(?!\d)(?:\s*(?:{_dash}|,)\s*\d{{1,2}}{_not_book})*)")
 NEXT = re.compile(rf"[\s;,:.()\[\]]*(?:\b(?:and|or|with|also|compared? with|[Cc]omp(?:are|\.)|[Ss]ee|[Cc]f\.)\s*)*(?:{_chapword}\s*)?" + _chapter)
+LISTED = re.compile(rf"\s*;|[.,]?\s*{_book.format('')}")
 _ord = "|".join(sorted(ORDINALS, key=len, reverse=True))
 WORDS = re.compile(rf"\b(?P<ord>{_ord})(?: (?:chapter|Psalm))?(?: (?:of|to|in))(?: (?:the|St\.?|St\.? Paul's|his))?(?: (?:Epistle|Book|Gospel|Prophecy|prophecy|book|epistle)(?: (?:of|to|according to))?(?: (?:the|St\.?))?)? "
                    + _book.format("") + rf"(?!\s*[.,]?\s*[ivxlc]+\b)|\b(?P<psalm>{_ord}) Psalm\b", re.S)
@@ -85,6 +92,11 @@ def roman(r):
     return n
 
 
+def _number(n):
+    n = n.strip(".:")
+    return int(n) if n.isdigit() else roman(n)
+
+
 def _tidy(vs):
     vs = re.sub(r"\s*(?:[Vv]er(?:ses?|s)?\b\.?)\s*", " ", vs)
     vs = re.sub(r"\s*(?:---?|–|—|-|\bto\b)\s*", "–", vs)
@@ -96,14 +108,13 @@ def _reading(m, book):
     g = m.groupdict()
     if g.get("one"):
         ch, vs, more = 1, g["one"], ""
-    elif g["ach"]:
-        ch, vs, more = int(g["ach"]), g["avs"], ""
     else:
-        ch, vs, more = roman(g["ch"]), g["vs"], ""
-        if g["ch2"]:
-            more = f'–{roman(g["ch2"])}:{g["vs2"]}'
-        elif g["chto"]:
-            more = f'–{roman(g["chto"])}'
+        a = "a" if g["ach"] else ""
+        ch, vs, more = _number(g[a + "ch"]), g[a + "vs"], ""
+        if g[a + "ch2"]:
+            more = f'–{_number(g[a + "ch2"])}:{g[a + "vs2"]}'
+        elif g[a + "chto"]:
+            more = f'–{_number(g[a + "chto"])}'
     if BOOKS[book][1] == 1 and ch > 1 and not vs:   # "Jude iv."
         ch, vs = 1, str(ch)
     if not 1 <= ch <= BOOKS[book][1] or vs and not 1 <= int(re.match(r"\d+", vs).group()) <= 176:
@@ -118,47 +129,64 @@ def _named(m):
         n = ""
     if form == "Phil" and not n and "one" in m.groupdict():   # "Phil. 16"
         form = "Philem"
-    if form in ("Is", "Act", "Ex", "Song", "Bar", "Ro", "Lu Luk") and m.string[m.end("book"):m.end("book") + 1] not in (".", ","):
+    if form in ("Is", "Act", "Ex", "Ec", "Pe", "Jam", "Song", "Bar", "Ro", "Lu Luk") and m.string[m.end("book"):m.end("book") + 1] not in (".", ","):
         return None
     return FORMS.get((n, form))
 
 
-def find_refs(text, book=None):
-    """[(start, end, book, chapter, verse, label)] in a piece of text. With `book`, a reference
+def matches(text, book=None):
+    """[(match, book, (chapter, verse, label))] in a piece of text. With `book`, a reference
     at the start that names no book belongs to that one."""
     out, at = [], 0
     if book is not None:
         m = NEXT.match(text)
         r = m and _reading(m, book)
         if r:
-            out.append((m.start(), m.end(), book, *r))
+            out.append((m, book, r))
             at = m.end()
     while True:
-        if out and out[-1][1] == at:   # "Rom. v. 12; vi. 3", "and vii. 1"
+        if out and out[-1][0].end() == at:   # "Rom. 5:12; 6:3", "and 7:1"
             n = NEXT.match(text, at)
-            if n and (n.group("ch") or "") + (n.group("ach") or "") and (n.group("vs") or n.group("avs") or re.match(r"\W*(and |; ?|, ?|or )", text[at:])):
-                r = _reading(n, out[-1][2]) if n.group("ch") not in ("c", "l") or n.group("vs") else None
+            if n and (n["vs"] or n["avs"] or re.match(r"\W*(and |; ?|, ?|or )", text[at:])):
+                # a number alone is a chapter only after another chapter ("Rom. 5, 6") or in a list of passages ("Rom. 5:12; 6; 8:1"), or where the text says so
+                verse = n["ach"] and not n["avs"] and out[-1][2][1] and not re.search(_chapword + r"\s*$", text[at:n.start("ach")]) \
+                    and not (re.match(r"\W*;", text[at:]) and LISTED.match(text, n.end()))
+                verse = verse or n["ach"] and not n["avs"] and out[-1][0].re is WORDS
+                r = _reading(n, out[-1][1]) if not verse and (n["ch"] not in ("c", "l") or n["vs"]) else None
                 if r:
-                    out.append((n.start(), n.end(), out[-1][2], *r))
+                    out.append((n, out[-1][1], r))
                     at = n.end()
                     continue
         full, one, word = (rx.search(text, at) for rx in (FULL, ONE, WORDS))
         if one and (_named(one) is None or BOOKS[_named(one)][1] > 1):
             one = next((x for x in ONE.finditer(text, at) if _named(x) is not None and BOOKS[_named(x)][1] == 1), None)
+        if one and full and full.start() == one.start() and full["ach"] and not full["avs"] \
+                and (BOOKS[_named(full)][1] == 1 or not _reading(full, _named(full))):   # "Jude 3, 4", "Phil. 16"
+            full = None
         m = min((x for x in (full, one, word) if x), key=lambda x: x.start(), default=None)
         if m is None:
             return out
         if m is word:
             b = FORMS["", "Psalms"] if m.group("psalm") else _named(m)
             ch = ORDINALS[m.group("psalm") or m.group("ord")]
-            if b is not None and ch <= BOOKS[b][1]:
-                out.append((m.start(), m.end(), b, ch, 0, str(ch)))
+            r = (ch, 0, str(ch)) if b is not None and ch <= BOOKS[b][1] else None
         else:
             b = _named(m)
             r = _reading(m, b) if b is not None else None
-            if r:
-                out.append((m.start(), m.end(), b, *r))
-        at = m.end() if out and out[-1][0] == m.start() or m.group("book") is None else m.end("book")
+            if m is full and m["ach"] and not m["avs"] and not m["achto"] and text[m.end("book"):m.start("ach")].strip() == "." \
+                    and m["book"] == BOOKS[b][0].lstrip("123 ") and len(m["book"]) > 4 if b is not None else False:
+                r = None   # "the Christian Revelation. 5. Hence"
+        if r:
+            out.append((m, b, r))
+        if not r and m is not word and m["num"]:   # "§ 3. John 6:44": the number is not the book's
+            at = m.start("book")
+            continue
+        at = m.end() if r or m.group("book") is None else m.end("book")
+
+
+def find_refs(text, book=None):
+    """[(start, end, book, chapter, verse, label)] in a piece of text."""
+    return [(m.start(), m.end(), b, *r) for m, b, r in matches(text, book)]
 
 
 BLOCKS = ["p", "li", "td", "th", "dt", "dd", "figcaption", "h1", "h2", "h3", "h4", "h5", "h6"]

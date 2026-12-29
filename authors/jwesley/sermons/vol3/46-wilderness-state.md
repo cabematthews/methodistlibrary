@@ -6,7 +6,7 @@ title: "Sermon 46. The Wilderness State"
 
 ## Sermon 46. The Wilderness State
 
-[[John]{.sc} xvi. 22.]{.epi}[^p311-1]
+[[John]{.sc} 16:22.]{.epi}[^p311-1]
 
 *Ye now have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you.*[^p311-2]
 
@@ -70,13 +70,13 @@ title: "Sermon 46. The Wilderness State"
 
 []{#s46-3-7}7. Entirely different will be the manner of the cure, if the cause of the disease be not sin, but *ignorance.* It may be, ignorance of the meaning of scripture; perhaps occasioned by ignorant commentators; ignorant at least in this respect, however knowing or learned they may be in other particulars. And in this case, that ignorance must be removed, before we can remove []{.pb n="330"}the darkness arising from it. We must shew the true meaning of those texts, which have been misunderstood. My design does not permit me to consider all the passages of scripture which have been prest into this service. I shall just mention two or three, which are frequently brought to prove, that all believers must, sooner or later, *walk in darkness.*
 
-[]{#s46-3-8}8. One of these is *Isaiah* [l. 10.]{.iref to="Isa. l. 10"} *Who is among you that feareth the* Lord, *and obeyeth the voice of his servant, that walketh in darkness and hath no light? Let him trust in the name of the* Lord, *and stay upon his*[^p330-1] God. But how does it appear either from the text or context, that the person here spoke of[^p330-2] ever had light? One who is *convinced of sin, feareth the*[^p330-3] Lord *and obeyeth the voice of his servant.* And him we should advise, tho' he was still dark of soul, and had never seen the light of God's countenance, yet to *trust in the name of the* Lord, *and stay upon his*[^p330-4] God. This text therefore proves nothing less, than that[^p330-5] a believer in Christ “must sometimes *walk in darkness.*”
+[]{#s46-3-8}8. One of these is *Isaiah* [l. 10.]{.iref to="Isa. 50:10"} *Who is among you that feareth the* Lord, *and obeyeth the voice of his servant, that walketh in darkness and hath no light? Let him trust in the name of the* Lord, *and stay upon his*[^p330-1] God. But how does it appear either from the text or context, that the person here spoke of[^p330-2] ever had light? One who is *convinced of sin, feareth the*[^p330-3] Lord *and obeyeth the voice of his servant.* And him we should advise, tho' he was still dark of soul, and had never seen the light of God's countenance, yet to *trust in the name of the* Lord, *and stay upon his*[^p330-4] God. This text therefore proves nothing less, than that[^p330-5] a believer in Christ “must sometimes *walk in darkness.*”
 
-[]{#s46-3-9}9. Another text which has been supposed to speak the same doctrine, is *Hosea* [ii. 14.]{.iref to="Hosea ii. 14"} *I will allure her and bring her into the wilderness, and speak comfortably unto her.* Hence it has been inferred, that God will bring every believer *into the wilderness,* into a state of deadness and darkness. But it is certain, the text speaks no such thing. For 1. It does not appear, that it speaks []{.pb n="331"}of particular believers at all. It manifestly refers to the *Jewish* nation; and perhaps, to that only. But if it be applicable to particular persons, the plain meaning of it is this, I will draw him by love: I will next convince him of sin, and then comfort him by my pardoning mercy.
+[]{#s46-3-9}9. Another text which has been supposed to speak the same doctrine, is *Hosea* [2:14.]{.iref to="Hosea 2:14"} *I will allure her and bring her into the wilderness, and speak comfortably unto her.* Hence it has been inferred, that God will bring every believer *into the wilderness,* into a state of deadness and darkness. But it is certain, the text speaks no such thing. For 1. It does not appear, that it speaks []{.pb n="331"}of particular believers at all. It manifestly refers to the *Jewish* nation; and perhaps, to that only. But if it be applicable to particular persons, the plain meaning of it is this, I will draw him by love: I will next convince him of sin, and then comfort him by my pardoning mercy.
 
 []{#s46-3-10}10. A third scripture from whence the same inference has been drawn, is that above recited,[^p331-1] *Ye now have sorrow: but I will see you again; and your heart shall rejoice, and your joy no man taketh from you.*[^p331-2] This has been supposed to imply, That God would, after a time withdraw himself from all believers: and that they could not, till after they had thus sorrowed, have the joy which no man could take from them. But the whole context shews, that our Lord is here speaking personally to the apostles, and no others; and that he is speaking concerning those particular events, his own death and resurrection. *A little while,* says he, *and ye shall not see me,* namely, whilst I am in the grave: *And again, a little while, and ye shall see me,*[^p331-3] when I am risen from the dead. *Ye will weep and lament, and the world will rejoice: but your sorrow shall be turned into joy—Ye now have sorrow,*[^p331-4] because I am about to be taken from your head. *But I will see you again,* after my resurrection, *and your heart shall rejoice. And your joy* which I will then give you, *no man taketh from you.*[^p331-5] All this we know was literally fulfilled, in the []{.pb n="332"}particular case of the apostles. But no inference can be drawn from hence, with regard to God's dealings with believers in general.
 
-[]{#s46-3-11}11. A fourth text (to mention no more) which has been frequently cited, in proof of the same doctrine, is, 1 *Pet.* [iv. 12.]{.iref to="1 Pet. iv. 12"} *Beloved, think it not strange concerning the fiery trial which is to try you.* But this is full as foreign to the point as the preceding. The text, literally rendered, runs thus. *Beloved, wonder not at the burning, which is among you, which is for your trial.* Now however this may be accommodated to inward trials, in a secondary sense, yet primarily it doubtless refers to martyrdom, and the sufferings connected with it. Neither therefore is this text any thing at all to the purpose for which it is cited. And we may challenge all men to bring one text either from the Old or New Testament, which is any more to the purpose than this.
+[]{#s46-3-11}11. A fourth text (to mention no more) which has been frequently cited, in proof of the same doctrine, is, 1 *Pet.* [4:12.]{.iref to="1 Pet. 4:12"} *Beloved, think it not strange concerning the fiery trial which is to try you.* But this is full as foreign to the point as the preceding. The text, literally rendered, runs thus. *Beloved, wonder not at the burning, which is among you, which is for your trial.* Now however this may be accommodated to inward trials, in a secondary sense, yet primarily it doubtless refers to martyrdom, and the sufferings connected with it. Neither therefore is this text any thing at all to the purpose for which it is cited. And we may challenge all men to bring one text either from the Old or New Testament, which is any more to the purpose than this.
 
 []{#s46-3-12}12. “But is not darkness much more profitable for the soul than light? Is not the work of God in the heart, most swiftly and effectually carried on, during a state of inward suffering? Is not a believer more swiftly and throughly purified, by sorrow than by joy? By anguish and pain and distress and spiritual martyrdoms, than by continual peace?” So the *Mystics* teach: so it is written in their books; but not in *the oracles of*[^p332-1] God. The scripture no where says, that the absence []{.pb n="333"}of God best perfects his work in the heart! Rather his presence, and a clear communion with the Father and the Son. A strong consciousness of this will do more in an hour, than his absence in an age. Joy in the Holy Ghost will far more effectually purify the soul, than the want of that joy. And the peace of God is the best means of refining the soul from the dross of earthly affections. Away then with the idle conceit, that the kingdom of God is divided against itself:[^p333-1] that the peace of God and joy in the Holy Ghost are obstructive of righteousness: and that *we are saved* not *by faith,* but by unbelief; not by hope,[^p333-2] but by despair!
 
@@ -86,129 +86,129 @@ title: "Sermon 46. The Wilderness State"
 
 [^p311-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 311-335. The sermon was first printed in *Sermons on Several Occasions*, vol. IV (1760), and the text has been compared with two different printings of that volume, one by John Grabham alone and one by J. Grabham and W. Pine. Where they agree the notes call them simply "1760." Differences of wording are given in the notes.
 
-[^p311-2]: Ed.: John xvi. 22.
+[^p311-2]: Ed.: John 16:22.
 
-[^p311-3]: Ed.: Compare Exod. xiii. 3.
+[^p311-3]: Ed.: Compare Exod. 13:3.
 
-[^p311-4]: Ed.: Compare Ps. cvii. 4, 40.
+[^p311-4]: Ed.: Compare Ps. 107:4, 40.
 
-[^p311-5]: Ed.: Compare Rom. iii. 24.
+[^p311-5]: Ed.: Compare Rom. 3:24.
 
-[^p311-6]: Ed.: Compare Heb. iv. 9.
+[^p311-6]: Ed.: Compare Heb. 4:9.
 
-[^p311-7]: Ed.: Compare Deut. xxxii. 10.
+[^p311-7]: Ed.: Compare Deut. 32:10.
 
 [^p312-1]: Ed.: 1760 reads "And few of their brethren," which the sense seems to require.
 
-[^p312-2]: Ed.: Compare Heb. xi. 1.
+[^p312-2]: Ed.: Compare Heb. 11:1.
 
-[^p312-3]: Ed.: Compare 1 Cor. ii. 4.
+[^p312-3]: Ed.: Compare 1 Cor. 2:4.
 
-[^p312-4]: Ed.: Compare Gal. ii. 20.
+[^p312-4]: Ed.: Compare Gal. 2:20.
 
-[^p312-5]: Ed.: Compare 2 Cor. iv. 6.
+[^p312-5]: Ed.: Compare 2 Cor. 4:6.
 
-[^p312-6]: Ed.: Compare Heb. xi. 27.
+[^p312-6]: Ed.: Compare Heb. 11:27.
 
-[^p313-1]: Ed.: Compare Eph. i. 18; iv. 18.
+[^p313-1]: Ed.: Compare Eph. 1:18; 4:18.
 
-[^p313-2]: Ed.: Compare Rom. viii. 16.
+[^p313-2]: Ed.: Compare Rom. 8:16.
 
-[^p313-3]: Ed.: Compare Gal. iv. 6; Rom. viii. 15.
+[^p313-3]: Ed.: Compare Gal. 4:6; Rom. 8:15.
 
-[^p313-4]: Ed.: Job xiii. 15.
+[^p313-4]: Ed.: Job 13:15.
 
-[^p313-5]: Ed.: Compare Judg. xvi. 17, 19.
+[^p313-5]: Ed.: Compare Judg. 16:17, 19.
 
-[^p313-6]: Ed.: John xxi. 17.
+[^p313-6]: Ed.: John 21:17.
 
-[^p313-7]: Ed.: Compare Cant. i. 3; iv. 10.
+[^p313-7]: Ed.: Compare Cant. 1:3; 4:10.
 
-[^p313-8]: Ed.: Compare Isa. xxvi. 8.
+[^p313-8]: Ed.: Compare Isa. 26:8.
 
-[^p313-9]: Ed.: Compare Matt. xxiv. 12.
+[^p313-9]: Ed.: Compare Matt. 24:12.
 
-[^p313-10]: Ed.: Compare Col. iii. 12.
+[^p313-10]: Ed.: Compare Col. 3:12.
 
-[^p314-1]: Ed.: Compare Heb. v. 2.
+[^p314-1]: Ed.: Compare Heb. 5:2.
 
-[^p314-2]: Ed.: Compare 2 Tim. ii. 24, 25.
+[^p314-2]: Ed.: Compare 2 Tim. 2:24, 25.
 
-[^p314-3]: Ed.: Compare Ps. cxviii. 13.
+[^p314-3]: Ed.: Compare Ps. 118:13.
 
-[^p314-4]: Ed.: Compare 1 Pet. iii. 9.
+[^p314-4]: Ed.: Compare 1 Pet. 3:9.
 
-[^p314-5]: Ed.: Compare 1 Pet. i. 8; Rom. v. 2.
+[^p314-5]: Ed.: Compare 1 Pet. 1:8; Rom. 5:2.
 
-[^p314-6]: Ed.: Wisd. iii. 4.
+[^p314-6]: Ed.: Wisd. 3:4.
 
-[^p314-7]: Ed.: Compare Rom. v. 5.
+[^p314-7]: Ed.: Compare Rom. 5:5.
 
-[^p314-8]: Ed.: Compare Phil. iv. 7.
+[^p314-8]: Ed.: Compare Phil. 4:7.
 
-[^p315-1]: Ed.: Compare 1 John iv. 18.
+[^p315-1]: Ed.: Compare 1 John 4:18.
 
-[^p315-2]: Ed.: Compare Heb. ii. 15.
+[^p315-2]: Ed.: Compare Heb. 2:15.
 
-[^p315-3]: Ed.: Compare Heb. xii. 1.
+[^p315-3]: Ed.: Compare Heb. 12:1.
 
 [^p315-4]: Ed.: 1760 reads "the sin of his nature, his constitution, the sin of his education, or that of his profession."
 
-[^p315-5]: Ed.: Compare Lam. v. 16.
+[^p315-5]: Ed.: Compare Lam. 5:16.
 
-[^p316-1]: Ed.: Compare 1 Sam. iv. 21.
+[^p316-1]: Ed.: Compare 1 Sam. 4:21.
 
-[^p316-2]: Ed.: Compare Rom. xiv. 17.
+[^p316-2]: Ed.: Compare Rom. 14:17.
 
-[^p316-3]: Ed.: Compare Ps. xxxv. 27.
+[^p316-3]: Ed.: Compare Ps. 35:27.
 
-[^p316-4]: Ed.: Compare Lam. iii. 33.
+[^p316-4]: Ed.: Compare Lam. 3:33.
 
-[^p316-5]: Ed.: Compare 1 Thess. iv. 3.
+[^p316-5]: Ed.: Compare 1 Thess. 4:3.
 
-[^p316-6]: Ed.: Compare Rom. xiv. 17.
+[^p316-6]: Ed.: Compare Rom. 14:17.
 
-[^p316-7]: Ed.: Compare Rom. xi. 29.
+[^p316-7]: Ed.: Compare Rom. 11:29.
 
-[^p317-1]: Ed.: Compare Exod. x. 21.
+[^p317-1]: Ed.: Compare Exod. 10:21.
 
-[^p317-2]: Ed.: Compare Rom. ii. 4.
+[^p317-2]: Ed.: Compare Rom. 2:4.
 
-[^p317-3]: Ed.: Compare 1 Thess. v. 19.
+[^p317-3]: Ed.: Compare 1 Thess. 5:19.
 
-[^p318-1]: Ed.: Compare Lev. xix. 17.
+[^p318-1]: Ed.: Compare Lev. 19:17.
 
-[^p318-2]: Ed.: Compare Ps. cvi. 15.
+[^p318-2]: Ed.: Compare Ps. 106:15.
 
-[^p318-3]: Ed.: Compare 1 Tim. v. 22.
+[^p318-3]: Ed.: Compare 1 Tim. 5:22.
 
-[^p318-4]: Ed.: Compare Ezek. iii. 18.
+[^p318-4]: Ed.: Compare Ezek. 3:18.
 
-[^p318-5]: Ed.: Compare Eph. iv. 30.
+[^p318-5]: Ed.: Compare Eph. 4:30.
 
-[^p318-6]: Ed.: Compare Prov. xvi. 5.
+[^p318-6]: Ed.: Compare Prov. 16:5.
 
-[^p319-1]: Ed.: Compare Rom. xii. 3.
+[^p319-1]: Ed.: Compare Rom. 12:3.
 
-[^p319-2]: Ed.: Compare 1 Cor. iv. 7.
+[^p319-2]: Ed.: Compare 1 Cor. 4:7.
 
-[^p319-3]: Ed.: Compare James iv. 6; 1 Pet. v. 5.
+[^p319-3]: Ed.: Compare James 4:6; 1 Pet. 5:5.
 
-[^p319-4]: Ed.: James iii. 15. Where the English Bible has "sensual" Wesley gives "animal," as in his *Notes upon the New Testament*. That reference is given from memory.
+[^p319-4]: Ed.: James 3:15. Where the English Bible has "sensual" Wesley gives "animal," as in his *Notes upon the New Testament*. That reference is given from memory.
 
-[^p320-1]: Ed.: Compare 2 Tim. ii. 26.
+[^p320-1]: Ed.: Compare 2 Tim. 2:26.
 
-[^p320-2]: Ed.: Compare 1 Tim. vi. 9.
+[^p320-2]: Ed.: Compare 1 Tim. 6:9.
 
-[^p320-3]: Ed.: Compare Col. iii. 2.
+[^p320-3]: Ed.: Compare Col. 3:2.
 
-[^p320-4]: Ed.: Compare 2 Tim. i. 6.
+[^p320-4]: Ed.: Compare 2 Tim. 1:6.
 
-[^p320-5]: Ed.: Compare Luke xiii. 24. "Agonize" is the Greek word there translated "strive."
+[^p320-5]: Ed.: Compare Luke 13:24. "Agonize" is the Greek word there translated "strive."
 
-[^p320-6]: Ed.: Compare Matt. xi. 12.
+[^p320-6]: Ed.: Compare Matt. 11:12.
 
-[^p320-7]: Ed.: Compare Heb. xii. 3.
+[^p320-7]: Ed.: Compare Heb. 12:3.
 
 [^p321-1]: Ed.: 1760 (Grabham) reads "at length."
 
@@ -216,162 +216,162 @@ title: "Sermon 46. The Wilderness State"
 
 [^p322-1]: Ed.: 1760 reads "and to live by naked faith."
 
-[^p322-2]: Ed.: Compare 1 John i. 7.
+[^p322-2]: Ed.: Compare 1 John 1:7.
 
-[^p322-3]: Ed.: Compare 1 John i. 7.
+[^p322-3]: Ed.: Compare 1 John 1:7.
 
-[^p323-1]: Ed.: Compare Job xxix. 3.
+[^p323-1]: Ed.: Compare Job 29:3.
 
-[^p323-2]: Ed.: Compare Prov. xvi. 7.
+[^p323-2]: Ed.: Compare Prov. 16:7.
 
-[^p323-3]: Ed.: Compare Jer. xlii. 14.
+[^p323-3]: Ed.: Compare Jer. 42:14.
 
-[^p323-4]: Ed.: Compare Matt. vii. 25, 27.
+[^p323-4]: Ed.: Compare Matt. 7:25, 27.
 
-[^p323-5]: Ed.: Compare John xvi. 3.
+[^p323-5]: Ed.: Compare John 16:3.
 
-[^p323-6]: Ed.: Compare Isa. xxx. 28; xxxvii. 29.
+[^p323-6]: Ed.: Compare Isa. 30:28; 37:29.
 
-[^p323-7]: Ed.: Compare Gal. iv. 29.
+[^p323-7]: Ed.: Compare Gal. 4:29.
 
-[^p323-8]: Ed.: Compare Heb. xii. 15.
+[^p323-8]: Ed.: Compare Heb. 12:15.
 
-[^p323-9]: Ed.: Compare Eph. vi. 12.
+[^p323-9]: Ed.: Compare Eph. 6:12.
 
-[^p324-1]: Ed.: Compare Matt. xxiv. 50.
+[^p324-1]: Ed.: Compare Matt. 24:50.
 
 [^p324-2]: Ed.: The verse of which this is a line, or part of a line, has not been identified. 1771 prints an opening quotation mark before "fondly" as well.
 
-[^p324-3]: Ed.: Compare 2 Thess. i. 11.
+[^p324-3]: Ed.: Compare 2 Thess. 1:11.
 
 [^p324-4]: Ed.: 1760 reads "supposed to be not only."
 
-[^p324-5]: Ed.: Compare 2 Pet. ii. 9.
+[^p324-5]: Ed.: Compare 2 Pet. 2:9.
 
-[^p325-1]: Ed.: Compare John iii. 10.
+[^p325-1]: Ed.: Compare John 3:10.
 
-[^p325-2]: Ed.: Compare Matt. x. 28.
+[^p325-2]: Ed.: Compare Matt. 10:28.
 
-[^p325-3]: Ed.: Compare Ezek. xiii. 10, 11.
+[^p325-3]: Ed.: Compare Ezek. 13:10, 11.
 
-[^p325-4]: Ed.: Compare Heb. x. 29.
+[^p325-4]: Ed.: Compare Heb. 10:29.
 
-[^p326-1]: Ed.: Compare Eph. iv. 30.
+[^p326-1]: Ed.: Compare Eph. 4:30.
 
-[^p326-2]: Ed.: Compare Josh. vii. 13.
+[^p326-2]: Ed.: Compare Josh. 7:13.
 
-[^p326-3]: Ed.: Compare Isa. lv. 7; James iv. 8; Isa. i. 16.
+[^p326-3]: Ed.: Compare Isa. 55:7; James 4:8; Isa. 1:16.
 
-[^p326-4]: Ed.: Compare Isa. lviii. 10.
+[^p326-4]: Ed.: Compare Isa. 58:10.
 
-[^p326-5]: Ed.: Compare Isa. lv. 7.
+[^p326-5]: Ed.: Compare Isa. 55:7.
 
 [^p326-6]: Ed.: 1760 reads "If not, if you habitually."
 
-[^p326-7]: Ed.: Rev. iii. 2.
+[^p326-7]: Ed.: Rev. 3:2.
 
-[^p326-8]: Ed.: Compare Isa. lv. 3.
+[^p326-8]: Ed.: Compare Isa. 55:3.
 
-[^p326-9]: Ed.: Ps. xcv. 7; Heb. iii. 7.
+[^p326-9]: Ed.: Ps. 95:7; Heb. 3:7.
 
-[^p326-10]: Ed.: Compare Acts xxvi. 19.
+[^p326-10]: Ed.: Compare Acts 26:19.
 
-[^p327-1]: Ed.: Compare Matt. iii. 8.
+[^p327-1]: Ed.: Compare Matt. 3:8.
 
-[^p327-2]: Ed.: Compare Heb. xii. 15.
+[^p327-2]: Ed.: Compare Heb. 12:15.
 
-[^p327-3]: Ed.: Compare Heb. iii. 12.
+[^p327-3]: Ed.: Compare Heb. 3:12.
 
-[^p327-4]: Ed.: Compare Ps. xxxvi. 11.
+[^p327-4]: Ed.: Compare Ps. 36:11.
 
-[^p327-5]: Ed.: Compare Rom. xii. 3.
+[^p327-5]: Ed.: Compare Rom. 12:3.
 
-[^p327-6]: Ed.: Compare Hab. i. 16.
+[^p327-6]: Ed.: Compare Hab. 1:16.
 
-[^p327-7]: Ed.: Compare 1 Cor. iv. 7.
+[^p327-7]: Ed.: Compare 1 Cor. 4:7.
 
-[^p327-8]: Ed.: Compare Gal. vi. 14.
+[^p327-8]: Ed.: Compare Gal. 6:14.
 
-[^p327-9]: Ed.: Compare John xii. 43.
+[^p327-9]: Ed.: Compare John 12:43.
 
-[^p327-10]: Ed.: Compare 1 Pet. v. 6.
+[^p327-10]: Ed.: Compare 1 Pet. 5:6.
 
-[^p327-11]: Ed.: 1 Pet. v. 6.
+[^p327-11]: Ed.: 1 Pet. 5:6.
 
 [^p327-12]: Ed.: 1760 reads "Have you not forced."
 
-[^p327-13]: Ed.: Compare Ps. xxxvii. 1, *Prayer Book* version.
+[^p327-13]: Ed.: Compare Ps. 37:1, *Prayer Book* version.
 
-[^p328-1]: Ed.: Compare Isa. xl. 31.
+[^p328-1]: Ed.: Compare Isa. 40:31.
 
-[^p328-2]: Ed.: Compare Eph. iv. 32.
+[^p328-2]: Ed.: Compare Eph. 4:32.
 
-[^p328-3]: Ed.: Gal. vi. 7.
+[^p328-3]: Ed.: Gal. 6:7.
 
-[^p328-4]: Ed.: Compare Judg. xvi. 4-20.
+[^p328-4]: Ed.: Compare Judg. 16:4-20.
 
-[^p328-5]: Ed.: Compare Matt. v. 29.
+[^p328-5]: Ed.: Compare Matt. 5:29.
 
-[^p328-6]: Ed.: Compare Luke xiii. 24; Matt. xi. 12.
+[^p328-6]: Ed.: Compare Luke 13:24; Matt. 11:12.
 
-[^p328-7]: Ed.: Compare Isa. lii. 2.
+[^p328-7]: Ed.: Compare Isa. 52:2.
 
-[^p329-1]: Ed.: Compare Gen. xxxii. 24-29.
+[^p329-1]: Ed.: Compare Gen. 32:24-29.
 
-[^p329-2]: Ed.: Compare Col. iv. 2; Eph. vi. 18.
+[^p329-2]: Ed.: Compare Col. 4:2; Eph. 6:18.
 
-[^p329-3]: Ed.: Compare Rom. xiii. 11.
+[^p329-3]: Ed.: Compare Rom. 13:11.
 
-[^p329-4]: Ed.: Compare Ps. iv. 4, *Prayer Book* version, "commune with your own heart, and in your chamber, and be still."
+[^p329-4]: Ed.: Compare Ps. 4:4, *Prayer Book* version, "commune with your own heart, and in your chamber, and be still."
 
-[^p329-5]: Ed.: Compare Isa. iii. 8.
+[^p329-5]: Ed.: Compare Isa. 3:8.
 
-[^p329-6]: Ed.: Compare Heb. vi. 6.
+[^p329-6]: Ed.: Compare Heb. 6:6.
 
-[^p329-7]: Ed.: Compare Zech. xiii. 1.
+[^p329-7]: Ed.: Compare Zech. 13:1.
 
-[^p330-1]: Ed.: Isa. l. 10.
+[^p330-1]: Ed.: Isa. 50:10.
 
 [^p330-2]: Ed.: 1760 reads "spoken of."
 
-[^p330-3]: Ed.: Compare John viii. 46; xvi. 8.
+[^p330-3]: Ed.: Compare John 8:46; 16:8.
 
-[^p330-4]: Ed.: Isa. l. 10.
+[^p330-4]: Ed.: Isa. 50:10.
 
 [^p330-5]: Ed.: That is, proves anything rather than that.
 
 [^p331-1]: Ed.: The text of this sermon.
 
-[^p331-2]: Ed.: John xvi. 22.
+[^p331-2]: Ed.: John 16:22.
 
-[^p331-3]: Ed.: John xvi. 19, 16.
+[^p331-3]: Ed.: John 16:19, 16.
 
-[^p331-4]: Ed.: John xvi. 19, 20, 22.
+[^p331-4]: Ed.: John 16:19, 20, 22.
 
-[^p331-5]: Ed.: John xvi. 22.
+[^p331-5]: Ed.: John 16:22.
 
-[^p332-1]: Ed.: Rom. iii. 2.
+[^p332-1]: Ed.: Rom. 3:2.
 
-[^p333-1]: Ed.: Compare Matt. xii. 25, 26.
+[^p333-1]: Ed.: Compare Matt. 12:25, 26.
 
-[^p333-2]: Ed.: Compare Rom. viii. 24; Eph. ii. 8.
+[^p333-2]: Ed.: Compare Rom. 8:24; Eph. 2:8.
 
 [^p334-1]: Ed.: 1760 reads "preventing this is, Teach."
 
-[^p334-2]: Ed.: Compare 1 Pet. ii. 2.
+[^p334-2]: Ed.: Compare 1 Pet. 2:2.
 
-[^p334-3]: Ed.: Compare Eph. iv. 13.
+[^p334-3]: Ed.: Compare Eph. 4:13.
 
-[^p334-4]: Ed.: Compare Ps. cxlii. 2, *Prayer Book* version.
+[^p334-4]: Ed.: Compare Ps. 142:2, *Prayer Book* version.
 
-[^p334-5]: Ed.: Compare 2 Pet. i. 4.
+[^p334-5]: Ed.: Compare 2 Pet. 1:4.
 
-[^p334-6]: Ed.: Compare Ps. xxv. 6.
+[^p334-6]: Ed.: Compare Ps. 25:6.
 
-[^p334-7]: Ed.: Compare Ps. cxix. 140, *Prayer Book* version.
+[^p334-7]: Ed.: Compare Ps. 119:140, *Prayer Book* version.
 
-[^p334-8]: Ed.: Compare 1 John i. 7.
+[^p334-8]: Ed.: Compare 1 John 1:7.
 
-[^p335-1]: Ed.: Isa. lx. 1.
+[^p335-1]: Ed.: Isa. 60:1.
 
-[^p335-2]: Ed.: Compare Prov. iv. 18.
+[^p335-2]: Ed.: Compare Prov. 4:18.

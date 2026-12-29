@@ -50,7 +50,7 @@ It may be said, in general, that every thing which God has commanded, and which 
 
 ## § 6. Scriptural Examples Considered
 
-From the days of Clement to the present, the question has been discussed whether or not the good acts of the grateful Naaman, the repentant Ninevites, the pious Cornelius, and the Gentiles spoken of in [Rom. ii.]{.iref}, are to be considered as good works, pleasing and acceptable to God, inasmuch as those who performed them knew nothing of justification, or of faith in Christ, as its condition. It is not surprising that the question has generally been decided in their favor; it is surprising that any sensible man should have decided otherwise. The Scriptures say that these pious heathen were accepted of God, and that settles the question. God approves of every thing that is good in itself, and considers it a good work in him who performs it—whether he be Gentile, Jew, or Christian—as “the grace of Christ and the inspiration of his Spirit” are as “wide as the reach of Satan’s rage,” and co-extensive with the universal atonement. It was in reference to one of the cases adduced—that of Cornelius—that Peter said: “Of a truth, I perceive that God is no respecter of persons; but in every nation, he that feareth him, and worketh righteousness, is accepted of him.” ([Acts x. 34, 35.]{.iref}) And this chapter shows that though no good works “make men meet to receive grace, or, as the school authors say, deserve grace of congruity,” yet Cornelius’s fear of God, fasting, alms, and prayer, were “had in remembrance before God,”[^e132-1] and his improvement of preventing grace led to the bestowment of more grace, and resulted in his salvation. This is God’s method. It is absurd to speak of any merit on the part of man, whether of condignity or of congruity.
+From the days of Clement to the present, the question has been discussed whether or not the good acts of the grateful Naaman, the repentant Ninevites, the pious Cornelius, and the Gentiles spoken of in [Rom. 2]{.iref}, are to be considered as good works, pleasing and acceptable to God, inasmuch as those who performed them knew nothing of justification, or of faith in Christ, as its condition. It is not surprising that the question has generally been decided in their favor; it is surprising that any sensible man should have decided otherwise. The Scriptures say that these pious heathen were accepted of God, and that settles the question. God approves of every thing that is good in itself, and considers it a good work in him who performs it—whether he be Gentile, Jew, or Christian—as “the grace of Christ and the inspiration of his Spirit” are as “wide as the reach of Satan’s rage,” and co-extensive with the universal atonement. It was in reference to one of the cases adduced—that of Cornelius—that Peter said: “Of a truth, I perceive that God is no respecter of persons; but in every nation, he that feareth him, and worketh righteousness, is accepted of him.” ([Acts 10:34, 35.]{.iref}) And this chapter shows that though no good works “make men meet to receive grace, or, as the school authors say, deserve grace of congruity,” yet Cornelius’s fear of God, fasting, alms, and prayer, were “had in remembrance before God,”[^e132-1] and his improvement of preventing grace led to the bestowment of more grace, and resulted in his salvation. This is God’s method. It is absurd to speak of any merit on the part of man, whether of condignity or of congruity.
 
 > | Thou all our works in us hast wrought,
 > | Our good is all divine:
@@ -61,26 +61,26 @@ From the days of Clement to the present, the question has been discussed whether
 > | In whom we are and move and live—
 > | Our God is all in all!
 
-[^e129-1]: Ed.: See [Eph. iv. 21]{.iref}.
+[^e129-1]: Ed.: See [Eph. 4:21]{.iref}.
 
-[^e129-2]: Ed.: See [Acts xx. 27]{.iref}.
+[^e129-2]: Ed.: See [Acts 20:27]{.iref}.
 
-[^e130-1]: Ed.: [Eph. ii. 8]{.iref}.
+[^e130-1]: Ed.: [Eph. 2:8]{.iref}.
 
-[^e130-2]: Ed.: See [Rom. iii. 31]{.iref}.
+[^e130-2]: Ed.: See [Rom. 3:31]{.iref}.
 
-[^e130-3]: Ed.: [Gen. xviii. 25]{.iref}.
+[^e130-3]: Ed.: [Gen. 18:25]{.iref}.
 
-[^e130-4]: Ed.: See [Ps. li. 4; Rom. iii. 4]{.iref}.
+[^e130-4]: Ed.: See [Ps. 51:4; Rom. 3:4]{.iref}.
 
-[^e130-5]: Ed.: See [Heb. xiii. 16]{.iref}.
+[^e130-5]: Ed.: See [Heb. 13:16]{.iref}.
 
-[^e130-6]: Ed.: See [Gal. vi. 10]{.iref}.
+[^e130-6]: Ed.: See [Gal. 6:10]{.iref}.
 
-[^e130-7]: Ed.: See [John xv. 8]{.iref}.
+[^e130-7]: Ed.: See [John 15:8]{.iref}.
 
 [^p131-1]: “Wesley’s Sermons,” Vol. IV., pp. 123–125.
 
 [^e131-1]: Tr.: “Of congruity.”
 
-[^e132-1]: Ed.: See [Acts x. 31]{.iref}.
+[^e132-1]: Ed.: See [Acts 10:31]{.iref}.

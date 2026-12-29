@@ -83,40 +83,40 @@ succeeded, through the skill of my heavenly Pilot, in weathering out the storm. 
 
 [^p228-2]: Ed.: 2 John 9.
 
-[^p228-3]: Ed.: 2 Pet. i. 19.
+[^p228-3]: Ed.: 2 Pet. 1:19.
 
 [^p229-1]: Ed.: See the hymn “Jesus, thy loving Spirit alone,” no. 347 in the *Collection of Hymns* of the Methodist Episcopal Church (1847), which has “The land of rest from inbred sin.”
 
-[^p229-2]: Ed.: Heb. x. 19, 20.
+[^p229-2]: Ed.: Heb. 10:19, 20.
 
 [^p232-1]: Ed.: From Charles Wesley’s hymn “Father, I dare believe.”
 
-[^p233-1]: Ed.: Rom. x. 8.
+[^p233-1]: Ed.: Rom. 10:8.
 
-[^p233-2]: Ed.: 2 Cor. vii. 1.
+[^p233-2]: Ed.: 2 Cor. 7:1.
 
-[^p233-3]: Ed.: See Matt. xi. 12. The lines are from Charles Wesley’s hymn “Jesus, the conqueror, reigns.”
+[^p233-3]: Ed.: See Matt. 11:12. The lines are from Charles Wesley’s hymn “Jesus, the conqueror, reigns.”
 
 [^p233-4]: Ed.: From Charles Wesley’s hymn “Soldiers of Christ, arise.”
 
-[^p235-1]: Ed.: Luke xi. 5.
+[^p235-1]: Ed.: Luke 11:5.
 
-[^p236-1]: Ed.: Luke xi. 11.
+[^p236-1]: Ed.: Luke 11:11.
 
-[^p237-1]: Ed.: 2 Cor. vi. 17.
+[^p237-1]: Ed.: 2 Cor. 6:17.
 
 [^p238-1]: Ed.: From Charles Wesley’s hymn “Jesus, the conqueror, reigns.”
 
-[^p238-2]: Ed.: See 1 John v. 10.
+[^p238-2]: Ed.: See 1 John 5:10.
 
-[^p239-1]: Ed.: See Heb. xii. 14.
+[^p239-1]: Ed.: See Heb. 12:14.
 
-[^p239-2]: Ed.: 1 Pet. i. 16.
+[^p239-2]: Ed.: 1 Pet. 1:16.
 
-[^p240-1]: Ed.: Phil. iii. 15.
+[^p240-1]: Ed.: Phil. 3:15.
 
-[^p240-2]: Ed.: See Job xxvii. 5.
+[^p240-2]: Ed.: See Job 27:5.
 
-[^p240-3]: Ed.: See Rom. iv. 18. The line is from the hymn “Thou hidden God, for whom I groan,” no. 47 in the *Collection of Hymns* of the Methodist Episcopal Church (1847).
+[^p240-3]: Ed.: See Rom. 4:18. The line is from the hymn “Thou hidden God, for whom I groan,” no. 47 in the *Collection of Hymns* of the Methodist Episcopal Church (1847).
 
-[^p241-1]: Ed.: John xvii. 17.
+[^p241-1]: Ed.: John 17:17.

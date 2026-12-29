@@ -96,14 +96,14 @@ Some, allowing this, would push the matter further, in search of a more remote g
 
 [^p65-5]: Vide Chap. 3.
 
-[^e65-1]: Ed.: [Rom. i. 20]{.iref}.
+[^e65-1]: Ed.: [Rom. 1:20]{.iref}.
 
-[^e65-2]: Ed.: [Rom. i. 20]{.iref}.
+[^e65-2]: Ed.: [Rom. 1:20]{.iref}.
 
 [^p67-6]: Bishop [Warburton]{.sc} endeavours to prove by an elaborate argument in his “*Divine Legation,*” that in the *Greater* Mysteries the Divine Unity and the errors of polytheism were constantly taught. This, however, is most satisfactorily disproved by Dr. [Leland]{.sc}, in his “*Advantage and Necessity of a Divine Revelation;*” to both of which works the reader is referred for information as to those singular institutions—the heathen Mysteries.
 
 [^p68-7]: See Note B, at the end of the Chapter.
 
-[^e69-1]: Ed.: Compare [1 John v. 3]{.iref}: “his commandments are not grievous.”
+[^e69-1]: Ed.: Compare [1 John 5:3]{.iref}: “his commandments are not grievous.”
 
-[^e69-2]: Ed.: Compare [1 John v. 3]{.iref}: “his commandments are not grievous.”
+[^e69-2]: Ed.: Compare [1 John 5:3]{.iref}: “his commandments are not grievous.”

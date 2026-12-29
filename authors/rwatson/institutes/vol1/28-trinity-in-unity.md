@@ -16,7 +16,7 @@ The term *person* has been variously taken. It signifies, in ordinary language, 
 
 “The word *person,*” Howe remarks, “must not be taken to signify the same thing, when spoken of God and of ourselves;” that is, not *in all respects.* Nevertheless, it is the only word which can express the sense of those passages in which personal acts are unequivocally ascribed to each of the Divine subsistences in the Godhead. Perhaps, however, one may be allowed to doubt whether, *in all respects,* the term *person* may not be taken to signify “the same thing” in us and in God. It is true, as before observed, that three *persons* among men or angels would convey the idea of three different and separate beings; but it may be questioned whether this arises from any thing *necessarily* conveyed in the idea of *personality.* We have been accustomed to observe personality only in connexion with separate beings; but this separation seems to be but a circumstance connected with personality, and not any thing which arises out of personality itself. Dr. Waterland clearly defines the term *person,* as it must be understood in this controversy, to be “an intelligent agent, having the distinct characters I, [thou, he]{.sc}.” That one being should necessarily conclude one person *only,* is, however, what none can prove from the nature of things; and all that can be affirmed on the subject is, that it is so in fact among all intelligent creatures with which we are acquainted. Among them distinct persons are only seen in *separate beings:* But this separation of being is clearly an *accident* of personality; for the circumstance of separation forms no part of the idea of personality []{.pb n="504"}itself, which is confined to a capability of performing personal acts. In God, the distinct persons are represented as having a common foundation in *one being;* but this union also forms no part of the idea of personality, nor can be proved inconsistent with it. The manner of the union, it is granted, is incomprehensible; and so is Deity himself, and every essential attribute with which his nature is invested.
 
-It has been said that the term *person* is not used in Scripture; and some who believe the doctrine it expresses, have objected to its use. To such it may be sufficient to reply, that, provided that which is clearly stated in Scripture, be compendiously expressed by this term, and cannot so well be expressed except by an inconvenient periphrasis, it ought to be retained. They who believe such a distinction in the Godhead as amounts to a personal distinction, will not generally be disposed to surrender a word which keeps up the force of the scriptural idea; and they who do not, object not to the term, but to the doctrine which it conveys. It is not, however, so clear, that there is not Scripture warrant for the term itself. Our translators so concluded, when in Hebrews i. 3, they call the Son, “the express image” of the “*person*” of the Father. The original word is *hypostasis;* which was understood by the Greek Fathers to signify a person, though not, it is true, exclusively so used.[^p504-1] The sense of [Ὑποστασις]{lang=grc} in this passage must, however, be considered as fixed by the Apostle’s argument, by all who allow the Divinity of the Son of God. For the Son being called “the express image” of the Father, a *distinction* between the Son and the Father is thus unquestionably expressed; but if there be but one God, and the Son be Divine, the distinction here expressed cannot be a distinction of essence, and must therefore be a *personal* one. Not from the Father’s essence, but from the Father’s hypostasis or person, can he be distinguished. This seems sufficient to have warranted the use of *hypostasis* in the sense of *person* in the early Church, and to authorize the latter term in our own language. In fact, it was by the adoption of the two great theological terms, [Ὁμουσιος]{lang=grc} and [Ὑποστασις,]{lang=grc} that the early Church at length reared up impregnable barriers against the two leading heresies into which almost every modification of error []{.pb n="505"}as to the person of Christ may be resolved. The former, which is compounded of [Ὁμος]{lang=grc} *the same,* and [ουσια]{lang=grc} *substance,* stood opposed to the Arians, who denied that Christ was of the substance of the Father, that is, that he was truly God; the latter when fixed in the sense of *person,* resisted the Sabellian scheme, which allowed the Divinity of the Son and Spirit, but denied their proper personality.
+It has been said that the term *person* is not used in Scripture; and some who believe the doctrine it expresses, have objected to its use. To such it may be sufficient to reply, that, provided that which is clearly stated in Scripture, be compendiously expressed by this term, and cannot so well be expressed except by an inconvenient periphrasis, it ought to be retained. They who believe such a distinction in the Godhead as amounts to a personal distinction, will not generally be disposed to surrender a word which keeps up the force of the scriptural idea; and they who do not, object not to the term, but to the doctrine which it conveys. It is not, however, so clear, that there is not Scripture warrant for the term itself. Our translators so concluded, when in Hebrews 1:3, they call the Son, “the express image” of the “*person*” of the Father. The original word is *hypostasis;* which was understood by the Greek Fathers to signify a person, though not, it is true, exclusively so used.[^p504-1] The sense of [Ὑποστασις]{lang=grc} in this passage must, however, be considered as fixed by the Apostle’s argument, by all who allow the Divinity of the Son of God. For the Son being called “the express image” of the Father, a *distinction* between the Son and the Father is thus unquestionably expressed; but if there be but one God, and the Son be Divine, the distinction here expressed cannot be a distinction of essence, and must therefore be a *personal* one. Not from the Father’s essence, but from the Father’s hypostasis or person, can he be distinguished. This seems sufficient to have warranted the use of *hypostasis* in the sense of *person* in the early Church, and to authorize the latter term in our own language. In fact, it was by the adoption of the two great theological terms, [Ὁμουσιος]{lang=grc} and [Ὑποστασις,]{lang=grc} that the early Church at length reared up impregnable barriers against the two leading heresies into which almost every modification of error []{.pb n="505"}as to the person of Christ may be resolved. The former, which is compounded of [Ὁμος]{lang=grc} *the same,* and [ουσια]{lang=grc} *substance,* stood opposed to the Arians, who denied that Christ was of the substance of the Father, that is, that he was truly God; the latter when fixed in the sense of *person,* resisted the Sabellian scheme, which allowed the Divinity of the Son and Spirit, but denied their proper personality.
 
 Among the leading writers in defence of the Trinity, there are some shades of difference in opinion, as to what constitutes the *Unity* of the three Persons in the Godhead. Doddridge thus expresses these leading differences among the orthodox:—
 
@@ -60,7 +60,7 @@ But it is not only in this view that the denial of the Divinity of our Lord woul
 
 1\. The doctrine of satisfaction or atonement depends upon his Divinity; and it is, therefore, consistently denied by those who reject the former. So important, however, is the decision of this case, that the very terms of our salvation, and the ground of our hope, are affected by it.
 
-The Arians, now however nearly extinct, admitted the doctrine of atonement, though inconsistently, “No *creature* could *merit* from God, or do works of supererogation. If it be said that God might accept it as he pleased, it may be said upon the same principle, []{.pb n="514"}that he might accept the blood of bulls and of goats. Yet the Apostle tells us, that *it is not possible that the blood of bulls and of goats should take away sin;*[^e514-1] which words resolve the satisfaction, not merely into God’s free acceptance, but into the *intrinsic value* of the sacrifice.”[^p514-2] Hence the Scriptures so constantly connect the atonement with the character,—the very *Divinity* of the person suffering. It was *Jehovah* who was pierced; ([Zech. xii. 10;]{.iref})[^e514-4] *God* who purchased the Church with *his own blood,* ([Acts xx. 28.]{.iref}) It was [ὁ Δεσποτης,]{lang=grc} the *high Lord,* that bought us. ([2 Peter ii. 1.]{.iref}) It was the *Lord of glory* that was *crucified.* ([1 Cor. ii. 8.]{.iref})
+The Arians, now however nearly extinct, admitted the doctrine of atonement, though inconsistently, “No *creature* could *merit* from God, or do works of supererogation. If it be said that God might accept it as he pleased, it may be said upon the same principle, []{.pb n="514"}that he might accept the blood of bulls and of goats. Yet the Apostle tells us, that *it is not possible that the blood of bulls and of goats should take away sin;*[^e514-1] which words resolve the satisfaction, not merely into God’s free acceptance, but into the *intrinsic value* of the sacrifice.”[^p514-2] Hence the Scriptures so constantly connect the atonement with the character,—the very *Divinity* of the person suffering. It was *Jehovah* who was pierced; ([Zech. 12:10;]{.iref})[^e514-4] *God* who purchased the Church with *his own blood,* ([Acts 20:28.]{.iref}) It was [ὁ Δεσποτης,]{lang=grc} the *high Lord,* that bought us. ([2 Peter 2:1.]{.iref}) It was the *Lord of glory* that was *crucified.* ([1 Cor. 2:8.]{.iref})
 
 It is no small presumption of the impossibility of holding, with any support from the common sense of mankind, the doctrine of atonement with that of an inferior divinity, that these opinions have so uniformly slided down into a total denial of it; that by almost all persons, except those who have retained the pure faith of the Gospel, Christ is regarded as a man only; and that no atonement, in any sense, is allowed to have been made by his death. The terms, then, of human salvation are entirely different on one scheme and on the other; and with respect to their advocates, one is “under the *law,*” the other “under *grace;*”[^e514-2] one takes the cause of his own salvation into his own hands to manage it as he is able, and to plead with God, either that he is just, or that he may be justified by his own penitence and acts of obedient virtue; the other pleads the meritorious death and intercession of his Saviour, in his name and mediation makes his requests known unto God, and asks a justification by faith, and a renewal of heart by the Holy Ghost. One stands with all his offences before his Maker, and in his own person, without a mediator and advocate; the other avails himself of both. A question which involves such consequences, is surely not a speculative one; but deeply practical and vital, and must be found to be so in its final issue.
 
@@ -88,7 +88,7 @@ Mere difficulty in conceiving of what is wholly proper and peculiar to God, form
 
 [^e501-1]: Tr.: “God understanding himself, God understood by himself, and God loved by himself.”
 
-[^e501-2]: Ed.: [Job xxxviii. 2]{.iref}.
+[^e501-2]: Ed.: [Job 38:2]{.iref}.
 
 [^p502-7]: *Christian Religion.*
 
@@ -108,81 +108,81 @@ Mere difficulty in conceiving of what is wholly proper and peculiar to God, form
 
 [^e506-1]: Ed.: Jude 3.
 
-[^e506-2]: Ed.: [John xvii. 3]{.iref}.
+[^e506-2]: Ed.: [John 17:3]{.iref}.
 
 [^p507-4]: [Waterland]{.sc}.
 
-[^e507-1]: Ed.: [1 Cor. viii. 4]{.iref}.
+[^e507-1]: Ed.: [1 Cor. 8:4]{.iref}.
 
-[^p508-5]: St. Paul says, that *all Scripture is given by inspiration of God;* but Dr. Priestley tells us, that this signifies *nothing more,* than that the books were written by good men, with the best views and designs. \[Ed.: 2 Tim. iii. 16.\]
+[^p508-5]: St. Paul says, that *all Scripture is given by inspiration of God;* but Dr. Priestley tells us, that this signifies *nothing more,* than that the books were written by good men, with the best views and designs. \[Ed.: 2 Tim. 3:16.\]
 
 [^p508-6]: To this purpose, *Witsius,* who shows that there can be neither religion nor worship, unless the Trinity be acknowledged: “[*Nulla etiam religio est, nisi quis verum Deum colat; non colit verum Deum, sed cerebri sui figmentum, qui non adorat in æquali divinitatis majestate Patrem, Filium, et Spiritum Sanctum. I nunc, et doctrinam eam ad praxin inutilem esse clama, sine quâ nulla Fidei aut Pietatis Christianæ praxis esse potest.*]{lang=la}” \[Tr.: “There is, moreover, no religion, unless a man worship the true God; and he does not worship the true God, but a figment of his own brain, who does not adore, in equal majesty of divinity, the Father, the Son, and the Holy Spirit. Go now, and cry out that that doctrine is useless for practice, without which there can be no practice of Christian faith or piety.”\]
 
-[^e508-1]: Ed.: See [Col. i. 16]{.iref}; [Heb. ii. 10]{.iref}.
+[^e508-1]: Ed.: See [Col. 1:16]{.iref}; [Heb. 2:10]{.iref}.
 
-[^e509-1]: Ed.: [1 Pet. iv. 7]{.iref}.
+[^e509-1]: Ed.: [1 Pet. 4:7]{.iref}.
 
 [^p510-7]: [Norris]{.sc} *On Christian Prudence.*
 
-[^e510-1]: Ed.: [Mark xvi. 16]{.iref}.
+[^e510-1]: Ed.: [Mark 16:16]{.iref}.
 
-[^e510-2]: Ed.: [Rom. xvi. 26]{.iref}.
+[^e510-2]: Ed.: [Rom. 16:26]{.iref}.
 
-[^e511-1]: Ed.: See [Rom. iii. 27]{.iref}.
+[^e511-1]: Ed.: See [Rom. 3:27]{.iref}.
 
 [^p512-8]: [*Equidem rem attentius perpendenti liquebit, ex hypothesi sive Socinianâ sive Arianâ, Deum in hoc negotio amorem et dilectionem suam potius in ullum ipsum Filium, quam erga nos homines ostendisse. Quid enim? Is qui Christus dicitur, ex merâ Dei*]{lang=la} [ευδοκιᾳ]{lang=grc} [*et beneplacito in eam gratiam electus est, ut post brevem hîc in terris Deo præstitam obedientiam, ex puro puto homine juxta Socinistas, sive ex merâ et mutabili creaturâ, ut Ario-manitæ dicunt, Deus ipse fieret, ac divinos honores, non modò a nobis hominibus sed etiam ab ipsis angelis atque archangelis sibi tribuendos assequeretur, adeóque in alias creaturas omnes dominium atque imperium obtineret.*]{lang=la}—[Bull]{.sc}. *Jud. Eccl. Cathol.* \[Tr.: “To one who weighs the matter more attentively it will be clear, that on either the Socinian or the Arian hypothesis God has in this affair shown his love and affection rather toward the Son himself than toward us men. For what follows? He who is called Christ was chosen of the mere good pleasure of God to this favour, that after a brief obedience rendered to God here on earth, he should, from a mere man according to the Socinians, or from a mere and changeable creature, as the Arians say, become himself God, and obtain that divine honours should be paid him, not only by us men, but even by the very angels and archangels, and so hold dominion and rule over all other creatures.”\]
 
-[^e512-1]: Ed.: See [2 Cor. ix. 15]{.iref}.
+[^e512-1]: Ed.: See [2 Cor. 9:15]{.iref}.
 
-[^e512-2]: Ed.: Watson turns the words of [John iii. 16]{.iref}.
+[^e512-2]: Ed.: Watson turns the words of [John 3:16]{.iref}.
 
 [^p513-9]: [Waterland]{.sc}’s *Importance.*
 
 [^p513-1]: *Defence* of [Stillingfleet]{.sc}.
 
-[^e513-1]: Ed.: [Neh. ix. 5]{.iref}.
+[^e513-1]: Ed.: [Neh. 9:5]{.iref}.
 
-[^e513-2]: Ed.: See [John xvii. 5]{.iref}.
+[^e513-2]: Ed.: See [John 17:5]{.iref}.
 
-[^e513-3]: Ed.: See [Phil. ii. 7, 8]{.iref}, where the Authorized Version has “made himself of no reputation.”
+[^e513-3]: Ed.: See [Phil. 2:7, 8]{.iref}, where the Authorized Version has “made himself of no reputation.”
 
 [^e513-4]: Ed.: The full stop is wanting in the 1829 printing.
 
 [^p514-2]: [Waterland]{.sc}’s *Importance.*
 
-[^e514-1]: Ed.: [Heb. x. 4]{.iref}.
+[^e514-1]: Ed.: [Heb. 10:4]{.iref}.
 
-[^e514-2]: Ed.: See [Rom. vi. 14]{.iref}.
+[^e514-2]: Ed.: See [Rom. 6:14]{.iref}.
 
-[^e514-3]: Ed.: See [Rom. vii. 13]{.iref}.
+[^e514-3]: Ed.: See [Rom. 7:13]{.iref}.
 
 [^e514-4]: Ed.: “[Zech. xii. 11]{.iref}” in the 1829 printing; but the words, “they shall look upon me whom they have pierced,” are in verse 10.
 
-[^e515-1]: Ed.: [Rom. iii. 25]{.iref}.
+[^e515-1]: Ed.: [Rom. 3:25]{.iref}.
 
-[^e515-2]: Ed.: [Matt. xxii. 37]{.iref}.
+[^e515-2]: Ed.: [Matt. 22:37]{.iref}.
 
 [^e515-3]: Ed.: “interpetation” in the 1829 printing, a slip for “interpretation.”
 
-[^e516-1]: Ed.: [2 Cor. v. 14]{.iref}.
+[^e516-1]: Ed.: [2 Cor. 5:14]{.iref}.
 
-[^e516-2]: Ed.: [1 John iii. 16]{.iref}; the Authorized Version has “for the brethren.”
+[^e516-2]: Ed.: [1 John 3:16]{.iref}; the Authorized Version has “for the brethren.”
 
 [^p517-3]: Dr. [Graves]{.sc}’s *Scriptural Proofs of the Trinity.*
 
 [^p517-4]: [Sherlock]{.sc}’s *Vindication.*
 
-[^e517-1]: Ed.: [Acts vii. 59]{.iref}.
+[^e517-1]: Ed.: [Acts 7:59]{.iref}.
 
-[^e517-2]: Ed.: [Rev. v. 13]{.iref}.
+[^e517-2]: Ed.: [Rev. 5:13]{.iref}.
 
-[^e518-1]: Ed.: See [Jer. xliv. 4]{.iref}; [Deut. xii. 31]{.iref}.
+[^e518-1]: Ed.: See [Jer. 44:4]{.iref}; [Deut. 12:31]{.iref}.
 
-[^e518-2]: Ed.: [Exod. xx. 3]{.iref}.
+[^e518-2]: Ed.: [Exod. 20:3]{.iref}.
 
-[^e518-3]: Ed.: See [Mark xii. 30]{.iref}.
+[^e518-3]: Ed.: See [Mark 12:30]{.iref}.
 
-[^e519-1]: Ed.: [Matt. xxviii. 19]{.iref}.
+[^e519-1]: Ed.: [Matt. 28:19]{.iref}.
 
 [^p520-5]: [Οικονομια,]{lang=grc} [*quæ ipsi tribuitur,*]{lang=la} [θεολογιαν]{lang=grc} [*necessariò supponit, ipsumque omninò statuit. Quid enim? Messiam sive Christum prædicant sacræ nostræ literæ et credere nos profitemur omnes, qui sit animarum sospitator, qui nobis sit sapientia, justitia, sanctificatio et redemptio—qui preces suorum, ubivis sacro-sanctum ejus nomen invocantium, illicò exaudiat—qui ecclesiæ suæ per universum terrarum orbem disseminatæ, semper præstò sit—qui Deo Patri,*]{lang=la} [συνθρονος,]{lang=grc} [*et in eâdem sede collocatus sit—qui denique, in exitu mundi, immensâ gloriâ et majestate refulgens, angelis ministris stipatus, veniet orbem judicaturus, non modò facta omnia, sed et cordis secreta omnium quotquot fuere hominum in lucem proditurus, &c. Hæccine omnia in purum hominem, aut creaturam aliquam competere? Fidenter dico, qui ita sentiat, non modò contra Fidem, sed et rationem ipsam insanire.*]{lang=la}—[Bull]{.sc} *Judic. Eccl. Cath.* \[Tr.: The text above gives most of this. It opens: “The economy which is ascribed to him necessarily supposes, and altogether establishes, his Godhead.”\]
 
@@ -190,4 +190,4 @@ Mere difficulty in conceiving of what is wholly proper and peculiar to God, form
 
 [^p521-7]: [Horsley]{.sc}’s *Letters.*
 
-[^e521-1]: Ed.: See [John i. 3, 14]{.iref}.
+[^e521-1]: Ed.: See [John 1:3, 14]{.iref}.

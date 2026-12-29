@@ -6,7 +6,7 @@ title: "Sermon 52. The Reformation of Manners"
 
 ## Sermon 52. The Reformation of Manners[^p84-1]
 
-[[Psalm]{.sc} xciv. 16.]{.epi}[^p84-2]
+[[Psalm]{.sc} 94:16.]{.epi}[^p84-2]
 
 *Who will rise up with me against the wicked?*
 
@@ -69,7 +69,7 @@ And what more excellent, than to render to God, the honour due unto his name? To
 
 []{#s52-2-2}[]{.pb n="94"}2. How excellent is the design, to prevent in any degree, the dishonour done to his glorious name, the contempt which is poured on his authority, and the scandal brought upon our holy religion, by the gross, flagrant wickedness of those who are still called by the name of Christ? To stem in any degree the torrent of vice, to repress the floods of ungodliness, to remove in any measure those occasions of blaspheming the worthy name whereby we are called, is one of the noblest designs it can possibly enter into the heart of man to conceive.
 
-[]{#s52-2-3}3. And as this design thus evidently tends, to bring *glory to God in the highest,*[^p94-1] so it no less manifestly conduces, to the establishing *peace upon earth.* For as all sin directly tends, both to destroy our peace with God, by setting him at open defiance, to banish peace from our own breasts, and to set every man's sword against his neighbour: so whatever prevents or removes sin, does in the same degree promote peace, both peace in our own soul, peace with God, and peace with one another. Such are the genuine fruits of this design, even in the present world. But why should we confine our views to the narrow bounds of time and space? Rather pass over these into eternity. And what fruit of it shall we find there? Let the apostle speak: *Brethren, if one of you err from the truth, and one convert him* (not to this or that opinion, but to God!) *let him know, that he who converteth a sinner from []{.pb n="95"}the error of his way, shall save a soul from death, and hide a multitude of sins,* Jam. v. 19, 20.
+[]{#s52-2-3}3. And as this design thus evidently tends, to bring *glory to God in the highest,*[^p94-1] so it no less manifestly conduces, to the establishing *peace upon earth.* For as all sin directly tends, both to destroy our peace with God, by setting him at open defiance, to banish peace from our own breasts, and to set every man's sword against his neighbour: so whatever prevents or removes sin, does in the same degree promote peace, both peace in our own soul, peace with God, and peace with one another. Such are the genuine fruits of this design, even in the present world. But why should we confine our views to the narrow bounds of time and space? Rather pass over these into eternity. And what fruit of it shall we find there? Let the apostle speak: *Brethren, if one of you err from the truth, and one convert him* (not to this or that opinion, but to God!) *let him know, that he who converteth a sinner from []{.pb n="95"}the error of his way, shall save a soul from death, and hide a multitude of sins,* Jam. 5:19, 20.
 
 []{#s52-2-4}4. Nor is it to individuals only, whether those who betray others into sin, or those that are liable to be betrayed and destroyed by them, that the benefit of this design redounds, but to the whole community whereof we are members. For is it not a sure observation, *righteousness exalteth a nation?*[^p95-1] And is it not as sure on the other hand, that *sin is a reproach* to any *people?* Yea, and bringeth down the curse of God upon them? So far therefore as righteousness in any branch is promoted, so far is the national interest advanced. So far as sin, especially open sin is restrained, the curse and reproach are removed from us. Whoever therefore they are that labour herein, they are general benefactors. They are the truest friends of their king and country. And in the same proportion as their design takes place, there can be no doubt, but God will give national prosperity, in accomplishment of his faithful word, *Them that honour me, I will honour.*[^p95-2]
 
@@ -162,29 +162,29 @@ N. B. After this Society had subscribed several years, and done unspeakable good
 
 [^p84-2]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 84-115. The sermon was first printed by itself in 1763, and the text has been compared with that pamphlet. Differences of wording are given in the notes. 1771 prints no title under the number of the sermon. The title here is that of Thomas Jackson's edition of the *Works* (vol. VI, London, 1829). This sermon is not one of the forty-four.
 
-[^p85-1]: Ed.: Compare 1 John iii. 8.
+[^p85-1]: Ed.: Compare 1 John 3:8.
 
-[^p86-1]: Ed.: Compare Gal. v. 24.
+[^p86-1]: Ed.: Compare Gal. 5:24.
 
-[^p86-2]: Ed.: Compare Ps. xciv. 16.
+[^p86-2]: Ed.: Compare Ps. 94:16.
 
-[^p86-3]: Ed.: Compare Mal. iii. 16.
+[^p86-3]: Ed.: Compare Mal. 3:16.
 
-[^p86-4]: Ed.: Compare Isa. lix. 19.
+[^p86-4]: Ed.: Compare Isa. 59:19.
 
-[^p86-5]: Ed.: Compare Ps. xviii. 4.
+[^p86-5]: Ed.: Compare Ps. 18:4.
 
-[^p87-1]: Ed.: Compare 2 Pet. iii. 11.
+[^p87-1]: Ed.: Compare 2 Pet. 3:11.
 
 [^p87-2]: Ed.: Sir John Fielding (1721-1780), the blind magistrate at Bow Street, half-brother of the novelist Henry Fielding.
 
-[^p89-1]: Ed.: Compare Ps. lxviii. 30, in the *Book of Common Prayer.*
+[^p89-1]: Ed.: Compare Ps. 68:30, in the *Book of Common Prayer.*
 
 [^p91-1]: Ed.: The editor has not found the source of this line.
 
 [^p91-2]: Ed.: The Magdalen Hospital in London, "for the reception of penitent prostitutes," opened in 1758.
 
-[^p92-1]: Ed.: Compare 2 Pet. i. 3.
+[^p92-1]: Ed.: Compare 2 Pet. 1:3.
 
 [^p92-2]: Ed.: 1771 prints "swering."
 
@@ -194,69 +194,69 @@ N. B. After this Society had subscribed several years, and done unspeakable good
 
 [^p93-1]: Ed.: Milton, *Paradise Lost,* vi. 143, altered. Milton has "there be who faith / Prefer, and piety to God."
 
-[^p93-2]: Ed.: Compare Ps. lviii. 11.
+[^p93-2]: Ed.: Compare Ps. 58:11.
 
-[^p94-1]: Ed.: Luke ii. 14.
+[^p94-1]: Ed.: Luke 2:14.
 
-[^p95-1]: Ed.: Prov. xiv. 34.
+[^p95-1]: Ed.: Prov. 14:34.
 
-[^p95-2]: Ed.: 1 Sam. ii. 30.
+[^p95-2]: Ed.: 1 Sam. 2:30.
 
 [^p96-1]: Ed.: 1763 reads "no such officers."
 
 [^p96-2]: Ed.: 1771 and 1763 both number this paragraph 9.
 
-[^p96-3]: Ed.: Compare Mark x. 27.
+[^p96-3]: Ed.: Compare Mark 10:27.
 
-[^p97-1]: Ed.: Compare 1 Sam. xiv. 6.
+[^p97-1]: Ed.: Compare 1 Sam. 14:6.
 
-[^p97-2]: Ed.: Compare Prov. xxi. 30.
+[^p97-2]: Ed.: Compare Prov. 21:30.
 
-[^p97-3]: Ed.: Rom. xiii. 4.
+[^p97-3]: Ed.: Rom. 13:4.
 
-[^p97-4]: Ed.: Compare Rom. xiii. 3.
+[^p97-4]: Ed.: Compare Rom. 13:3.
 
-[^p98-1]: Ed.: Acts xxvi. 18.
+[^p98-1]: Ed.: Acts 26:18.
 
-[^p100-1]: Ed.: Ps. l. 16, 17, in the *Book of Common Prayer.*
+[^p100-1]: Ed.: Ps. 50:16, 17, in the *Book of Common Prayer.*
 
-[^p101-1]: Ed.: Compare Matt. vii. 5.
+[^p101-1]: Ed.: Compare Matt. 7:5.
 
-[^p101-2]: Ed.: Heb. xi. 1.
+[^p101-2]: Ed.: Heb. 11:1.
 
-[^p101-3]: Ed.: Compare 2 Cor. iv. 18.
+[^p101-3]: Ed.: Compare 2 Cor. 4:18.
 
-[^p101-4]: Ed.: Compare 1 Cor. xiii. 2.
+[^p101-4]: Ed.: Compare 1 Cor. 13:2.
 
-[^p101-5]: Ed.: Compare Heb. xi. 34.
+[^p101-5]: Ed.: Compare Heb. 11:34.
 
-[^p101-6]: Ed.: Compare Josh. xxiii. 10.
+[^p101-6]: Ed.: Compare Josh. 23:10.
 
-[^p101-7]: Ed.: Compare 2 Cor. i. 9.
+[^p101-7]: Ed.: Compare 2 Cor. 1:9.
 
-[^p101-8]: Ed.: Compare Gal. i. 16.
+[^p101-8]: Ed.: Compare Gal. 1:16.
 
 [^p102-1]: Ed.: The editor has not found the source of these lines. They are in the manner of Charles Wesley.
 
-[^p102-2]: Ed.: Compare Gen. xvi. 12.
+[^p102-2]: Ed.: Compare Gen. 16:12.
 
-[^p102-3]: Ed.: Compare 2 Tim. iii. 12.
+[^p102-3]: Ed.: Compare 2 Tim. 3:12.
 
-[^p102-4]: Ed.: 1 Pet. v. 8.
+[^p102-4]: Ed.: 1 Pet. 5:8.
 
-[^p103-1]: Ed.: Compare Heb. x. 36.
+[^p103-1]: Ed.: Compare Heb. 10:36.
 
-[^p103-2]: Ed.: Compare Heb. x. 23.
+[^p103-2]: Ed.: Compare Heb. 10:23.
 
-[^p103-3]: Ed.: Compare James i. 8.
+[^p103-3]: Ed.: Compare James 1:8.
 
-[^p103-4]: Ed.: Compare Luke ix. 62.
+[^p103-4]: Ed.: Compare Luke 9:62.
 
-[^p103-5]: Ed.: Compare Mark iv. 17.
+[^p103-5]: Ed.: Compare Mark 4:17.
 
-[^p103-6]: Ed.: Compare Rom. v. 5.
+[^p103-6]: Ed.: Compare Rom. 5:5.
 
-[^p103-7]: Ed.: 1 John iv. 19.
+[^p103-7]: Ed.: 1 John 4:19.
 
 [^p103-8]: Ed.: 1771 prints "truth, and and soberness."
 
@@ -264,128 +264,128 @@ N. B. After this Society had subscribed several years, and done unspeakable good
 
 [^p104-2]: Ed.: Charles Wesley, "Talk with us, Lord, thyself reveal," altered. The source is given from memory.
 
-[^p104-3]: Ed.: Compare Matt. xxii. 39.
+[^p104-3]: Ed.: Compare Matt. 22:39.
 
-[^p104-4]: Ed.: Compare 2 Cor. v. 14.
+[^p104-4]: Ed.: Compare 2 Cor. 5:14.
 
-[^p104-5]: Ed.: Compare John xiii. 34.
+[^p104-5]: Ed.: Compare John 13:34.
 
-[^p104-6]: Ed.: Compare Heb. ii. 9.
+[^p104-6]: Ed.: Compare Heb. 2:9.
 
-[^p104-7]: Ed.: Compare 1 John iii. 16.
+[^p104-7]: Ed.: Compare 1 John 3:16.
 
 [^p104-8]: Ed.: The editor has not found the source of these lines.
 
-[^p104-9]: Ed.: Compare 1 Cor. xiii. 7, 8.
+[^p104-9]: Ed.: Compare 1 Cor. 13:7, 8.
 
-[^p104-10]: Ed.: 1 Cor. xiii. 4.
+[^p104-10]: Ed.: 1 Cor. 13:4.
 
-[^p105-1]: Ed.: Compare Luke xviii. 9.
+[^p105-1]: Ed.: Compare Luke 18:9.
 
-[^p105-2]: Ed.: James iv. 6; 1 Pet. v. 5.
+[^p105-2]: Ed.: James 4:6; 1 Pet. 5:5.
 
-[^p105-3]: Ed.: Compare Ps. lxxiv. 13, in the *Book of Common Prayer.*
+[^p105-3]: Ed.: Compare Ps. 74:13, in the *Book of Common Prayer.*
 
-[^p105-4]: Ed.: Compare Phil. ii. 13.
+[^p105-4]: Ed.: Compare Phil. 2:13.
 
-[^p105-5]: Ed.: James i. 20.
+[^p105-5]: Ed.: James 1:20.
 
-[^p105-6]: Ed.: Compare Matt. xi. 29.
+[^p105-6]: Ed.: Compare Matt. 11:29.
 
-[^p105-7]: Ed.: Compare Eph. iv. 1, 2.
+[^p105-7]: Ed.: Compare Eph. 4:1, 2.
 
-[^p105-8]: Ed.: Compare 2 Tim. ii. 24.
+[^p105-8]: Ed.: Compare 2 Tim. 2:24.
 
-[^p106-1]: Ed.: Compare Heb. v. 2.
+[^p106-1]: Ed.: Compare Heb. 5:2.
 
-[^p106-2]: Ed.: Compare 2 Tim. ii. 25, 26.
+[^p106-2]: Ed.: Compare 2 Tim. 2:25, 26.
 
-[^p106-3]: Ed.: Compare Matt. vi. 22, 23.
+[^p106-3]: Ed.: Compare Matt. 6:22, 23.
 
-[^p107-1]: Ed.: Compare Eph. vi. 16.
+[^p107-1]: Ed.: Compare Eph. 6:16.
 
-[^p107-2]: Ed.: Compare 1 Cor. xvi. 14.
+[^p107-2]: Ed.: Compare 1 Cor. 16:14.
 
-[^p107-3]: Ed.: Compare 1 Pet. v. 5.
+[^p107-3]: Ed.: Compare 1 Pet. 5:5.
 
-[^p107-4]: Ed.: Compare Col. iii. 12.
+[^p107-4]: Ed.: Compare Col. 3:12.
 
-[^p107-5]: Ed.: Compare Rom. xii. 21.
+[^p107-5]: Ed.: Compare Rom. 12:21.
 
-[^p107-6]: Ed.: Compare Rom. xii. 12.
+[^p107-6]: Ed.: Compare Rom. 12:12.
 
-[^p108-1]: Ed.: Compare Rom. iii. 8.
+[^p108-1]: Ed.: Compare Rom. 3:8.
 
-[^p108-2]: Ed.: Compare Eph. iv. 25.
+[^p108-2]: Ed.: Compare Eph. 4:25.
 
-[^p108-3]: Ed.: 1763 reads "simplicity and godly sincerity." Compare 2 Cor. i. 12; iv. 2.
+[^p108-3]: Ed.: 1763 reads "simplicity and godly sincerity." Compare 2 Cor. 1:12; 4:2.
 
-[^p108-4]: Ed.: Compare James iii. 17.
+[^p108-4]: Ed.: Compare James 3:17.
 
-[^p108-5]: Ed.: Compare Matt. x. 16.
+[^p108-5]: Ed.: Compare Matt. 10:16.
 
-[^p110-1]: Ed.: Compare 2 Tim. ii. 21.
+[^p110-1]: Ed.: Compare 2 Tim. 2:21.
 
-[^p110-2]: Ed.: Compare Col. iii. 23.
+[^p110-2]: Ed.: Compare Col. 3:23.
 
-[^p110-3]: Ed.: Compare Luke xxi. 36.
+[^p110-3]: Ed.: Compare Luke 21:36.
 
 [^p111-1]: Ed.: A proverbial saying about what a good surgeon needs.
 
-[^p111-2]: Ed.: Compare 1 Pet. ii. 12.
+[^p111-2]: Ed.: Compare 1 Pet. 2:12.
 
-[^p111-3]: Ed.: Acts v. 39.
+[^p111-3]: Ed.: Acts 5:39.
 
-[^p111-4]: Ed.: Compare Gal. vi. 10.
+[^p111-4]: Ed.: Compare Gal. 6:10.
 
-[^p112-1]: Ed.: Compare Judg. v. 23.
+[^p112-1]: Ed.: Compare Judg. 5:23.
 
-[^p112-2]: Ed.: Compare Col. iii. 12.
+[^p112-2]: Ed.: Compare Col. 3:12.
 
-[^p112-3]: Ed.: Prov. xxix. 25.
+[^p112-3]: Ed.: Prov. 29:25.
 
-[^p113-1]: Ed.: Compare Wisd. v. 1.
+[^p113-1]: Ed.: Compare Wisd. 5:1.
 
-[^p113-2]: Ed.: Compare Ps. lxxviii. 9, in the *Book of Common Prayer.*
+[^p113-2]: Ed.: Compare Ps. 78:9, in the *Book of Common Prayer.*
 
-[^p113-3]: Ed.: Compare Phil. iv. 13.
+[^p113-3]: Ed.: Compare Phil. 4:13.
 
-[^p113-4]: Ed.: Mark ix. 23.
+[^p113-4]: Ed.: Mark 9:23.
 
 [^p113-5]: Ed.: 1763 reads "knowing they that."
 
-[^p113-6]: Ed.: Compare 2 Tim. ii. 12.
+[^p113-6]: Ed.: Compare 2 Tim. 2:12.
 
-[^p113-7]: Ed.: Compare Matt. vii. 14.
+[^p113-7]: Ed.: Compare Matt. 7:14.
 
-[^p113-8]: Ed.: Compare Ps. xliv. 14, in the *Book of Common Prayer.*
+[^p113-8]: Ed.: Compare Ps. 44:14, in the *Book of Common Prayer.*
 
-[^p113-9]: Ed.: Compare Matt. v. 11.
+[^p113-9]: Ed.: Compare Matt. 5:11.
 
-[^p113-10]: Ed.: Ps. ciii. 19.
+[^p113-10]: Ed.: Ps. 103:19.
 
-[^p114-1]: Ed.: Compare Matt. x. 30.
+[^p114-1]: Ed.: Compare Matt. 10:30.
 
-[^p114-2]: Ed.: John xviii. 11.
+[^p114-2]: Ed.: John 18:11.
 
-[^p114-3]: Ed.: Compare 1 Pet. iv. 14.
+[^p114-3]: Ed.: Compare 1 Pet. 4:14.
 
-[^p114-4]: Ed.: Compare Matt. xix. 5.
+[^p114-4]: Ed.: Compare Matt. 19:5.
 
-[^p114-5]: Ed.: Compare Matt. x. 37.
+[^p114-5]: Ed.: Compare Matt. 10:37.
 
-[^p114-6]: Ed.: Compare Matt. ix. 13.
+[^p114-6]: Ed.: Compare Matt. 9:13.
 
-[^p115-1]: Ed.: Compare Isa. xliii. 2.
+[^p115-1]: Ed.: Compare Isa. 43:2.
 
 [^p115-2]: Ed.: Compare Philem. 15.
 
-[^p115-3]: Ed.: Compare Acts xxvi. 19.
+[^p115-3]: Ed.: Compare Acts 26:19.
 
-[^p115-4]: Ed.: Compare Matt. vi. 34.
+[^p115-4]: Ed.: Compare Matt. 6:34.
 
-[^p115-5]: Ed.: Compare 1 Pet. v. 7.
+[^p115-5]: Ed.: Compare 1 Pet. 5:7.
 
-[^p115-6]: Ed.: Compare 1 Pet. iv. 19.
+[^p115-6]: Ed.: Compare 1 Pet. 4:19.
 
 [^p115-7]: Ed.: This note is not in 1763. In its place that pamphlet has a form by which money could be left to the Society by will, and the names of those who received subscriptions.

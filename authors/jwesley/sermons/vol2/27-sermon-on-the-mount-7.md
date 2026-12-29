@@ -6,7 +6,7 @@ title: "Sermon 27. Upon Our Lord's Sermon on the Mount, Discourse VII"
 
 ## Sermon 27. Upon Our Lord's Sermon on the Mount: Discourse VII
 
-[[Matt.]{.sc} vi. 16, 17, 18.]{.epi}[^p248-1]
+[[Matt.]{.sc} 6:16, 17, 18.]{.epi}[^p248-1]
 
 *Moreover when ye fast, be not as the hypocrites, of a sad countenance, for they disfigure their faces, that they may appear unto men to fast. Verily I say unto you, they have their reward.*[^p248-2]
 
@@ -50,7 +50,7 @@ And, first, men who are under strong emotions of mind, who are affected with any
 
 Nay, many times they whose minds are deeply engaged, are impatient of any interruption, and even loath their needful food, as diverting their thoughts, from what they desire should engross their whole attention. Even as *Saul,* when on the occasion mentioned before, he had *fallen all along upon the earth and there was no strength in him,*[^p256-11] yet *said, I will not eat,* till *his servants, together with the woman compelled him.*[^p256-12]
 
-[]{#s27-2-2}2. Here then is the natural ground of fasting. One who is under deep affliction, overwhelmed with sorrow for sin, and a strong apprehension of the wrath of God, would without any rule, without knowing or considering, whether it were a command of God or not, *forget to eat his[^p256-13] []{.pb n="257"}bread,* abstain not only from pleasant, but even from needful food. Like St. *Paul,* who after he was *led into* Damascus, *was three days without sight, and neither did eat nor drink,*[^p257-1] [Acts ix. 9.]{.iref}
+[]{#s27-2-2}2. Here then is the natural ground of fasting. One who is under deep affliction, overwhelmed with sorrow for sin, and a strong apprehension of the wrath of God, would without any rule, without knowing or considering, whether it were a command of God or not, *forget to eat his[^p256-13] []{.pb n="257"}bread,* abstain not only from pleasant, but even from needful food. Like St. *Paul,* who after he was *led into* Damascus, *was three days without sight, and neither did eat nor drink,*[^p257-1] [Acts 9:9.]{.iref}
 
 Yea, when the storm rose high, when *an horrible dread overwhelmed*[^p257-2] one who had been without God in the world;[^p257-3] his soul would *loath all manner of meat;*[^p257-4] it would be unpleasing and irksom to him. He would be impatient of any thing that should interrupt his ceaseless cry, Lord *save! or I perish.*[^p257-5]
 
@@ -70,15 +70,15 @@ How strongly is this exprest by our church, in the first part of the homily on f
 
 How powerful a means this is, to avert the wrath of God, we may learn from the remarkable instance of *Ahab. There was none like* him, *who did sell himself;* wholly give himself up, like a slave bought with money, *to work wickedness.*[^p260-3] Yet when he *rent his cloaths and put sackcloth upon his flesh and fasted, and went softly: the []{.pb n="261"}word of the*[^p261-1] Lord *came to* Elijah,[^p261-2] *saying, Seest thou how* Ahab *humbleth himself before me? Because he humbleth himself before me, I will not bring the evil in his days.*[^p261-3]
 
-It was for this end, to avert the wrath of God, that *Daniel* sought God, *with fasting and sackcloth and ashes.*[^p261-4] This appears from the whole tenor of his prayer, particularly from the solemn conclusion of it. *O* Lord, *according to all thy righteousnesses* (or mercies) *let thy anger be turned away from thy holy mountain—Hear the prayer of thy servant, and cause thy face to shine upon thy sanctuary that is desolate.—O*[^p261-5] Lord, *hear! O* Lord, *forgive: O* Lord, *hearken and do, for thine own sake,* [Dan. ix. 3, 16, *&c.*]{.iref}
+It was for this end, to avert the wrath of God, that *Daniel* sought God, *with fasting and sackcloth and ashes.*[^p261-4] This appears from the whole tenor of his prayer, particularly from the solemn conclusion of it. *O* Lord, *according to all thy righteousnesses* (or mercies) *let thy anger be turned away from thy holy mountain—Hear the prayer of thy servant, and cause thy face to shine upon thy sanctuary that is desolate.—O*[^p261-5] Lord, *hear! O* Lord, *forgive: O* Lord, *hearken and do, for thine own sake,* [Dan. 9:3, 16, *&c.*]{.iref}
 
-[]{#s27-2-8}8. But it is not only from the people of God that we learn, when his anger is moved, to seek him by fasting and prayer; but even from the Heathens. When *Jonah* had declared, *Yet forty days and*[^p261-6] Nineveh *shall be destroyed, the people of* Nineveh *proclaimed a fast, and put on sackcloth from the greatest of them unto the least. For the king of*[^p261-7] Nineveh *arose from his throne, and laid his robe from him, and covered him with sackcloth, and sat in ashes. And he caused it to be proclaimed and published through*[^p261-8] Nineveh, *Let neither man nor beast, herd nor flock, taste any thing. Let them not feed, nor drink water.*[^p261-9] (Not that the beast had sinned, or could repent: but that by their example man might be admonished, considering that for his sin, the anger of God was hanging over all creatures.) *Who can tell, []{.pb n="262"}if* God *will turn and repent, and turn away from his fierce anger, that we perish not?*[^p262-1]—And their labour was not in vain. The fierce anger of God was turned away from them. God *saw their works,* (the fruits of that repentance and faith, which he had wrought in them by his prophet;) *and* God *repented of the evil that he had said he would do unto them: and he did it not,*[^p262-2] [Jon. 3, 4, *&c.*]{.iref to="Jonah iii. 4"}
+[]{#s27-2-8}8. But it is not only from the people of God that we learn, when his anger is moved, to seek him by fasting and prayer; but even from the Heathens. When *Jonah* had declared, *Yet forty days and*[^p261-6] Nineveh *shall be destroyed, the people of* Nineveh *proclaimed a fast, and put on sackcloth from the greatest of them unto the least. For the king of*[^p261-7] Nineveh *arose from his throne, and laid his robe from him, and covered him with sackcloth, and sat in ashes. And he caused it to be proclaimed and published through*[^p261-8] Nineveh, *Let neither man nor beast, herd nor flock, taste any thing. Let them not feed, nor drink water.*[^p261-9] (Not that the beast had sinned, or could repent: but that by their example man might be admonished, considering that for his sin, the anger of God was hanging over all creatures.) *Who can tell, []{.pb n="262"}if* God *will turn and repent, and turn away from his fierce anger, that we perish not?*[^p262-1]—And their labour was not in vain. The fierce anger of God was turned away from them. God *saw their works,* (the fruits of that repentance and faith, which he had wrought in them by his prophet;) *and* God *repented of the evil that he had said he would do unto them: and he did it not,*[^p262-2] [Jon. 3, 4, *&c.*]{.iref to="Jonah 3:4"}
 
 []{#s27-2-9}9. And it is a means not only of turning away the wrath of God, but also of obtaining whatever blessings we stand in need of. So when the other tribes were smitten before the *Benjamites, all the children of Israel went up unto the house of the* Lord, *and wept and fasted that day until even;*[^p262-3] and then the Lord said, *Go up again; for to-morrow I will deliver them into thine hand.*[^p262-4] So *Samuel gathered all Israel together, when they were in bondage to the Philistines, and they fasted on that day before the* Lord: and when *the Philistines drew near to battle against Israel, the*[^p262-5] Lord *thundered upon them with a great thunder, and discomfited them, and they were smitten before Israel.*[^p262-6] So *Ezra; I proclaimed a fast at the river Ahava, that we might afflict ourselves before our*[^p262-7] God, *to seek of him a right way for us, and for our little ones—and he was entreated of us.*[^p262-8][^p262-9] So *Nehemiah; I fasted and prayed before the*[^p262-10] God *of heaven, and said, Prosper, I pray thee, []{.pb n="263"}thy servant this day, and grant him mercy in the sight of this man.*[^p263-1] And God granted him mercy in the sight of the king.
 
-[]{#s27-2-10}10. In like manner, the apostles always joined fasting with prayer, when they desired the blessing of God, on any important undertaking. Thus we read, *Acts* xiii. *There were in the church that was at*[^p263-2] Antioch *certain prophets and teachers—As they ministered to the* Lord *and fasted,* (doubtless for direction in this very affair) *the Holy Ghost said, Separate me* Barnabas *and* Saul, *for the work whereunto I have called them. And when they had*[^p263-3] (a second time) *fasted and prayed, and laid their hands on them, they sent them away,* [ver. 1, 2, 3.]{.iref to="Acts xiii. 1, 2, 3"}
+[]{#s27-2-10}10. In like manner, the apostles always joined fasting with prayer, when they desired the blessing of God, on any important undertaking. Thus we read, *Acts* 13. *There were in the church that was at*[^p263-2] Antioch *certain prophets and teachers—As they ministered to the* Lord *and fasted,* (doubtless for direction in this very affair) *the Holy Ghost said, Separate me* Barnabas *and* Saul, *for the work whereunto I have called them. And when they had*[^p263-3] (a second time) *fasted and prayed, and laid their hands on them, they sent them away,* [ver. 1, 2, 3.]{.iref to="Acts 13:1, 2, 3"}
 
-Thus also *Paul* and *Barnabas* themselves, as we read in the following chapter, when they *returned again to* Lystra, Iconium *and* Antioch, *confirmed the souls of the disciples;*[^p263-4] and *when they had ordained them elders in every church, and had prayed with fasting, commended them to the* Lord, [ver. 23.]{.iref to="Acts xiv. 23"}
+Thus also *Paul* and *Barnabas* themselves, as we read in the following chapter, when they *returned again to* Lystra, Iconium *and* Antioch, *confirmed the souls of the disciples;*[^p263-4] and *when they had ordained them elders in every church, and had prayed with fasting, commended them to the* Lord, [ver. 23.]{.iref to="Acts 14:23"}
 
 Yea, that blessings are to be obtained in the use of this means, which are no otherwise attainable, our Lord expresly declares in his answer to his disciples asking, *Why could not we cast him out? Jesus said unto them, Because of your unbelief; for verily I say unto you, if ye have faith as a grain of mustard-seed, ye shall say unto this mountain, remove hence to yonder place, []{.pb n="264"}and it shall remove, and nothing shall be impossible unto you. Howbeit, this kind*[^p264-1] (of devils) *goeth not out, but by prayer and fasting:*[^p264-2] these being the appointed means of attaining that faith, whereby the very devils are subject unto you.
 
@@ -130,7 +130,7 @@ Let us beware of mocking God, of turning our fast as well as our prayer[^p272-3]
 
 But at these solemn seasons, we may even in great weakness of body, avoid that other extreme, for which God condemns those who of old expostulated with him for not accepting their fasts. *Wherefore have we fasted, say they, and thou seest not?—Behold in the day of your fast, you find pleasure,*[^p274-1] saith the Lord—If we cannot wholly abstain, we may at least abstain from pleasant food; and then we shall not seek his face in vain.
 
-[]{#s27-4-5}5. But let us take care to afflict our souls as well as our bodies. Let every season either of public or private fasting, be a season of exercising all those holy affections, which are implied in a broken and contrite heart.[^p274-2] Let it be a season of devout mourning, of godly sorrow for sin: such a sorrow as that of the *Corinthians,* concerning which the apostle saith, *I rejoice, not that ye were made sorry, but that ye sorrowed to repentance. For ye were made sorry after a godly manner, that ye might receive damage by us in nothing.[^p274-3] For godly sorrow*[^p274-4] ([ἡ κατὰ Θεὸν λύπη·]{lang=grc}[^p274-5]) the sorrow which is according to God, which is a []{.pb n="275"}precious gift of his Spirit, lifting the soul to God from whom it flows) *worketh repentance to salvation, not to be repented of.*[^p275-1] Yea, and let our sorrowing after a godly sort, work in us the same inward and outward repentance; the same entire change of heart, renewed after the image of God, in righteousness and true holiness;[^p275-2] and the same change of life, till we are holy as he is holy in all manner of conversation.[^p275-3] Let it work in us the same *carefulness,* to be found in him, without spot and blameless;[^p275-4] the same *clearing of ourselves,* by our lives rather than words, by our abstaining from all appearance of evil;[^p275-5] the same *indignation,* vehement abhorrence of every sin; the same *fear* of our own deceitful hearts; the same *desire* to be in all things conformed to the holy and acceptable will of God;[^p275-6] the same *zeal* for whatever may be a means of his glory, and of our growth in the knowledge of our Lord *Jesus Christ:*[^p275-7] and the same *revenge* against *Satan* and all his works, against all filthiness both of flesh and spirit,[^p275-8] [2 *Cor.* vii. 9, &c.]{.iref}
+[]{#s27-4-5}5. But let us take care to afflict our souls as well as our bodies. Let every season either of public or private fasting, be a season of exercising all those holy affections, which are implied in a broken and contrite heart.[^p274-2] Let it be a season of devout mourning, of godly sorrow for sin: such a sorrow as that of the *Corinthians,* concerning which the apostle saith, *I rejoice, not that ye were made sorry, but that ye sorrowed to repentance. For ye were made sorry after a godly manner, that ye might receive damage by us in nothing.[^p274-3] For godly sorrow*[^p274-4] ([ἡ κατὰ Θεὸν λύπη·]{lang=grc}[^p274-5]) the sorrow which is according to God, which is a []{.pb n="275"}precious gift of his Spirit, lifting the soul to God from whom it flows) *worketh repentance to salvation, not to be repented of.*[^p275-1] Yea, and let our sorrowing after a godly sort, work in us the same inward and outward repentance; the same entire change of heart, renewed after the image of God, in righteousness and true holiness;[^p275-2] and the same change of life, till we are holy as he is holy in all manner of conversation.[^p275-3] Let it work in us the same *carefulness,* to be found in him, without spot and blameless;[^p275-4] the same *clearing of ourselves,* by our lives rather than words, by our abstaining from all appearance of evil;[^p275-5] the same *indignation,* vehement abhorrence of every sin; the same *fear* of our own deceitful hearts; the same *desire* to be in all things conformed to the holy and acceptable will of God;[^p275-6] the same *zeal* for whatever may be a means of his glory, and of our growth in the knowledge of our Lord *Jesus Christ:*[^p275-7] and the same *revenge* against *Satan* and all his works, against all filthiness both of flesh and spirit,[^p275-8] [2 *Cor.* 7:9, &c.]{.iref}
 
 []{#s27-4-6}6. And with fasting let us always join fervent prayer, pouring out our whole souls before God, confessing our sins with all their aggravations, humbling ourselves under his mighty hand,[^p275-9] laying open before him all our wants, all our guiltiness and helplessness. This is a season for enlarging our prayers, both in behalf of ourselves and of our brethren. Let us now bewail the sins of our people, and cry aloud for the city of our []{.pb n="276"}God: that the Lord may build up *Zion,* and cause his face to shine on her desolations.[^p276-1] Thus we may observe the men of God in ancient times always joined prayer and fasting together. Thus the apostles in all the instances cited above: and thus our Lord joins them in the discourse before us.
 
@@ -138,320 +138,320 @@ But at these solemn seasons, we may even in great weakness of body, avoid that o
 
 [^p248-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 248-277. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p248-2]: Ed.: Matt. vi. 16, 2.
+[^p248-2]: Ed.: Matt. 6:16, 2.
 
-[^p248-3]: Ed.: Matt. vi. 17.
+[^p248-3]: Ed.: Matt. 6:17.
 
-[^p248-4]: Ed.: Matt. vi. 18, 6.
+[^p248-4]: Ed.: Matt. 6:18, 6.
 
-[^p248-5]: Ed.: Compare Matt. xix. 6. 1797 reads "hath joined."
+[^p248-5]: Ed.: Compare Matt. 19:6. 1797 reads "hath joined."
 
-[^p248-6]: Ed.: 2 Cor. ii. 11.
+[^p248-6]: Ed.: 2 Cor. 2:11.
 
-[^p248-7]: Ed.: Rom. x. 2.
+[^p248-7]: Ed.: Rom. 10:2.
 
-[^p249-1]: Ed.: Compare Rom. x. 5.
+[^p249-1]: Ed.: Compare Rom. 10:5.
 
-[^p249-2]: Ed.: Phil. iii. 9.
+[^p249-2]: Ed.: Phil. 3:9.
 
-[^p249-3]: Ed.: James iv. 11.
+[^p249-3]: Ed.: James 4:11.
 
-[^p249-4]: Ed.: Rom. iii. 24.
+[^p249-4]: Ed.: Rom. 3:24.
 
-[^p249-5]: Ed.: Rom. iii. 24.
+[^p249-5]: Ed.: Rom. 3:24.
 
-[^p252-1]: Ed.: Compare 1 Cor. x. 20.
+[^p252-1]: Ed.: Compare 1 Cor. 10:20.
 
-[^p252-2]: Ed.: 1797 reads "their manner," as in 1 Kings xviii. 28.
+[^p252-2]: Ed.: 1797 reads "their manner," as in 1 Kings 18:28.
 
-[^p252-3]: 1 Kings xviii. 28.
+[^p252-3]: 1 Kings 18:28.
 
-[^p252-4]: Ed.: Luke ix. 56.
+[^p252-4]: Ed.: Luke 9:56.
 
-[^p252-5]: Ed.: Exod. xxxiv. 28; 1 Kings xix. 8; Matt. iv. 2.
+[^p252-5]: Ed.: Exod. 34:28; 1 Kings 19:8; Matt. 4:2.
 
 [^p252-6]: Tr.: "half-fasts." The word is in Tertullian, *On Fasting,* chap. 13.
 
 [^p252-7]: Ed.: So printed in 1771, for "sixth."
 
-[^p253-1]: Ed.: Dan. i. 8.
+[^p253-1]: Ed.: Dan. 1:8.
 
-[^p253-2]: Ed.: Dan. i. 5.
+[^p253-2]: Ed.: Dan. 1:5.
 
-[^p253-3]: Daniel iv. 5, &c.
+[^p253-3]: Daniel 4:5, &c.
 
-[^p253-4]: Ed.: So printed in 1771; the passage is Dan. i. 5-12.
+[^p253-4]: Ed.: So printed in 1771; the passage is Dan. 1:5-12.
 
-[^p254-1]: Ed.: Lev. xxiii. 27, 28.
+[^p254-1]: Ed.: Lev. 23:27, 28.
 
-[^p254-2]: Ed.: Lev. xxiii. 29.
+[^p254-2]: Ed.: Lev. 23:29.
 
-[^p254-3]: Lev. xxiii. 26, &c.
+[^p254-3]: Lev. 23:26, &c.
 
-[^p254-4]: Zech. viii. 19.
+[^p254-4]: Zech. 8:19.
 
 [^p254-5]: Tr.: "in the whole inhabited world," as Wesley goes on to translate. In 1771 the last word is misprinted.
 
 [^p254-6]: Ed.: The mark that opens this quotation is not closed in 1771. The list follows the table of "Days of Fasting, or Abstinence" in the *Book of Common Prayer.*
 
-[^p255-1]: Ed.: 2 Chron. xx. 1, 3.
+[^p255-1]: Ed.: 2 Chron. 20:1, 3.
 
-[^p255-2]: 2 Chron. xx. 1, 3.
+[^p255-2]: 2 Chron. 20:1, 3.
 
-[^p255-3]: Ed.: Jer. xxxvi. 9.
+[^p255-3]: Ed.: Jer. 36:9.
 
-[^p255-4]: Jer. xxxvi. 9.
+[^p255-4]: Jer. 36:9.
 
-[^p255-5]: Ed.: Compare Ps. xxxix. 1.
+[^p255-5]: Ed.: Compare Ps. 39:1.
 
-[^p255-6]: Ed.: Compare Mic. vi. 8.
+[^p255-6]: Ed.: Compare Mic. 6:8.
 
-[^p255-7]: Ed.: Ps. cii. 4, *Prayer Book* version.
+[^p255-7]: Ed.: Ps. 102:4, *Prayer Book* version.
 
 [^p256-1]: Ed.: So printed in 1771, for "for the"; 1797 reads "for."
 
-[^p256-2]: Ed.: 1 Sam. xxviii. 15.
+[^p256-2]: Ed.: 1 Sam. 28:15.
 
-[^p256-3]: 1 Sam. xxviii. 15, 20.
+[^p256-3]: 1 Sam. 28:15, 20.
 
-[^p256-4]: Ed.: Acts xxvii. 20.
+[^p256-4]: Ed.: Acts 27:20.
 
-[^p256-5]: Acts xxvii. 33.
+[^p256-5]: Acts 27:33.
 
 [^p256-6]: Ed.: The words "when no small tempest lay upon them" are from verse 20.
 
-[^p256-7]: Ed.: 2 Sam. i. 4.
+[^p256-7]: Ed.: 2 Sam. 1:4.
 
-[^p256-8]: Ed.: 2 Sam. i. 12.
+[^p256-8]: Ed.: 2 Sam. 1:12.
 
-[^p256-9]: 2 Sam. i. 12.
+[^p256-9]: 2 Sam. 1:12.
 
 [^p256-10]: Ed.: Wesley quotes from verse 4 as well.
 
-[^p256-11]: Ed.: 1 Sam. xxviii. 20.
+[^p256-11]: Ed.: 1 Sam. 28:20.
 
-[^p256-12]: Ed.: 1 Sam. xxviii. 20, 23.
+[^p256-12]: Ed.: 1 Sam. 28:20, 23.
 
-[^p256-13]: Ed.: Ps. cii. 4, *Prayer Book* version.
+[^p256-13]: Ed.: Ps. 102:4, *Prayer Book* version.
 
 [^p257-1]: Ed.: 1797 reads "did neither eat nor drink."
 
-[^p257-2]: Ed.: Ps. lv. 5, *Prayer Book* version.
+[^p257-2]: Ed.: Ps. 55:5, *Prayer Book* version.
 
-[^p257-3]: Ed.: Eph. ii. 12.
+[^p257-3]: Ed.: Eph. 2:12.
 
-[^p257-4]: Ed.: Compare Ps. cvii. 18, *Prayer Book* version.
+[^p257-4]: Ed.: Compare Ps. 107:18, *Prayer Book* version.
 
-[^p257-5]: Ed.: Compare Matt. viii. 25.
+[^p257-5]: Ed.: Compare Matt. 8:25.
 
 [^p257-6]: Ed.: *Homilies,* Book II., "Of Good Works. And first of Fasting," part 1. The words have not been checked against a copy of the *Homilies.*
 
-[^p258-1]: Ed.: Compare Ezek. xvi. 49 for "fulness of bread."
+[^p258-1]: Ed.: Compare Ezek. 16:49 for "fulness of bread."
 
-[^p259-1]: Ed.: Ps. xlix. 12.
+[^p259-1]: Ed.: Ps. 49:12.
 
-[^p259-2]: Ed.: Compare Ps. cxxxi. 3, *Prayer Book* version.
+[^p259-2]: Ed.: Compare Ps. 131:3, *Prayer Book* version.
 
-[^p259-3]: Ed.: Compare 1 Tim. vi. 9.
+[^p259-3]: Ed.: Compare 1 Tim. 6:9.
 
-[^p259-4]: Ed.: Compare Ps. lxix. 23, *Prayer Book* version.
+[^p259-4]: Ed.: Compare Ps. 69:23, *Prayer Book* version.
 
-[^p259-5]: Ed.: Ps. lxix. 10.
+[^p259-5]: Ed.: Ps. 69:10.
 
-[^p259-6]: Ed.: Ps. lxix. 10.
+[^p259-6]: Ed.: Ps. 69:10.
 
-[^p259-7]: Ed.: 2 Cor. vii. 11.
+[^p259-7]: Ed.: 2 Cor. 7:11.
 
-[^p260-1]: Ed.: Compare 2 Cor. xii. 2.
+[^p260-1]: Ed.: Compare 2 Cor. 12:2.
 
-[^p260-2]: Ed.: Compare Rom. ix. 18.
+[^p260-2]: Ed.: Compare Rom. 9:18.
 
-[^p260-3]: Ed.: 1 Kings xxi. 25.
+[^p260-3]: Ed.: 1 Kings 21:25.
 
-[^p261-1]: Ed.: 1 Kings xxi. 27.
+[^p261-1]: Ed.: 1 Kings 21:27.
 
 [^p261-2]: Ed.: The number of this page is misprinted 161 in 1771.
 
-[^p261-3]: Ed.: 1 Kings xxi. 27-29.
+[^p261-3]: Ed.: 1 Kings 21:27-29.
 
-[^p261-4]: Ed.: Dan. ix. 3.
+[^p261-4]: Ed.: Dan. 9:3.
 
-[^p261-5]: Ed.: Dan. ix. 16, 17.
+[^p261-5]: Ed.: Dan. 9:16, 17.
 
-[^p261-6]: Ed.: Jonah iii. 4.
+[^p261-6]: Ed.: Jonah 3:4.
 
-[^p261-7]: Ed.: Jonah iii. 5.
+[^p261-7]: Ed.: Jonah 3:5.
 
-[^p261-8]: Ed.: Jonah iii. 6, 7.
+[^p261-8]: Ed.: Jonah 3:6, 7.
 
-[^p261-9]: Ed.: Jonah iii. 7.
+[^p261-9]: Ed.: Jonah 3:7.
 
-[^p262-1]: Ed.: Jonah iii. 9.
+[^p262-1]: Ed.: Jonah 3:9.
 
-[^p262-2]: Ed.: Jonah iii. 4-10.
+[^p262-2]: Ed.: Jonah 3:4-10.
 
-[^p262-3]: Ed.: Judg. xx. 26.
+[^p262-3]: Ed.: Judg. 20:26.
 
-[^p262-4]: Judg. xx. 26, &c.
+[^p262-4]: Judg. 20:26, &c.
 
-[^p262-5]: Ed.: 1 Sam. vii. 10.
+[^p262-5]: Ed.: 1 Sam. 7:10.
 
-[^p262-6]: 1 Sam. vii. 6, &c.
+[^p262-6]: 1 Sam. 7:6, &c.
 
-[^p262-7]: Ed.: Ezra viii. 21.
+[^p262-7]: Ed.: Ezra 8:21.
 
-[^p262-8]: Ezra viii. 21.
+[^p262-8]: Ezra 8:21.
 
 [^p262-9]: Ed.: The last words are from verse 23.
 
-[^p262-10]: Ed.: Neh. i. 4.
+[^p262-10]: Ed.: Neh. 1:4.
 
-[^p263-1]: Nehem. i. 4, 11.
+[^p263-1]: Nehem. 1:4, 11.
 
-[^p263-2]: Ed.: Acts xiii. 1.
+[^p263-2]: Ed.: Acts 13:1.
 
-[^p263-3]: Ed.: Acts xiii. 2.
+[^p263-3]: Ed.: Acts 13:2.
 
-[^p263-4]: Ed.: Acts xiv. 22.
+[^p263-4]: Ed.: Acts 14:22.
 
-[^p264-1]: Ed.: Mark ix. 28; Matt. xvii. 20.
+[^p264-1]: Ed.: Mark 9:28; Matt. 17:20.
 
-[^p264-2]: Matt. xvii. 19, &c.
+[^p264-2]: Matt. 17:19, &c.
 
-[^p264-3]: Ed.: Joel ii. 12.
+[^p264-3]: Ed.: Joel 2:12.
 
-[^p264-4]: Ed.: Joel ii. 14, 15.
+[^p264-4]: Ed.: Joel 2:14, 15.
 
-[^p264-5]: Joel ii. 12, &c.
+[^p264-5]: Joel 2:12, &c.
 
-[^p265-1]: Ed.: Joel ii. 25.
+[^p265-1]: Ed.: Joel 2:25.
 
-[^p265-2]: Ed.: Joel ii. 26.
+[^p265-2]: Ed.: Joel 2:26.
 
-[^p265-3]: Ed.: Joel ii. 27.
+[^p265-3]: Ed.: Joel 2:27.
 
-[^p265-4]: Ed.: Joel ii. 26-29.
+[^p265-4]: Ed.: Joel 2:26-29.
 
-[^p265-5]: Ed.: 2 Cor. xi. 27.
+[^p265-5]: Ed.: 2 Cor. 11:27.
 
-[^p265-6]: Ed.: Compare Matt. x. 42.
+[^p265-6]: Ed.: Compare Matt. 10:42.
 
-[^p266-1]: Ed.: Matt. vi. 6, 18.
+[^p266-1]: Ed.: Matt. 6:6, 18.
 
-[^p266-2]: Ed.: Compare Matt. xxiii. 23.
+[^p266-2]: Ed.: Compare Matt. 23:23.
 
-[^p267-1]: Ed.: Compare 1 Tim. vi. 9.
+[^p267-1]: Ed.: Compare 1 Tim. 6:9.
 
-[^p267-2]: Ed.: Matt. xxiii. 23.
+[^p267-2]: Ed.: Matt. 23:23.
 
-[^p267-3]: Ed.: Luke xxiv. 49.
+[^p267-3]: Ed.: Luke 24:49.
 
-[^p268-1]: Ed.: Matt. vi. 6, 18.
+[^p268-1]: Ed.: Matt. 6:6, 18.
 
-[^p268-2]: Ed.: Ps. lxxiii. 14, *Prayer Book* version. 1797 reads "generations."
+[^p268-2]: Ed.: Ps. 73:14, *Prayer Book* version. 1797 reads "generations."
 
-[^p268-3]: Ed.: Compare Eccles. v. 8.
+[^p268-3]: Ed.: Compare Eccles. 5:8.
 
-[^p269-1]: Ed.: Compare Acts vi. 3.
+[^p269-1]: Ed.: Compare Acts 6:3.
 
-[^p269-2]: Ed.: 1 John ii. 20, 27. 1797 reads "teaching them all things."
+[^p269-2]: Ed.: 1 John 2:20, 27. 1797 reads "teaching them all things."
 
-[^p269-3]: Ed.: 2 Cor. vi. 4, 5, 7.
+[^p269-3]: Ed.: 2 Cor. 6:4, 5, 7.
 
-[^p269-4]: Ed.: Compare Matt. ix. 15.
+[^p269-4]: Ed.: Compare Matt. 9:15.
 
-[^p269-5]: Ed.: Compare Matt. ix. 38.
+[^p269-5]: Ed.: Compare Matt. 9:38.
 
-[^p269-6]: Ed.: Compare Col. iii. 2.
+[^p269-6]: Ed.: Compare Col. 3:2.
 
-[^p270-1]: Ed.: Compare Ps. lv. 5, *Prayer Book* version.
+[^p270-1]: Ed.: Compare Ps. 55:5, *Prayer Book* version.
 
-[^p270-2]: Ed.: Ps. xl. 2, *Prayer Book* version.
+[^p270-2]: Ed.: Ps. 40:2, *Prayer Book* version.
 
-[^p270-3]: Ed.: Ps. xxi. 2, *Prayer Book* version.
+[^p270-3]: Ed.: Ps. 21:2, *Prayer Book* version.
 
-[^p270-4]: Ed.: Jonah iii. 7.
+[^p270-4]: Ed.: Jonah 3:7.
 
-[^p270-5]: Ed.: Jonah iii. 7, 8.
+[^p270-5]: Ed.: Jonah 3:7, 8.
 
-[^p271-1]: Ed.: Lev. xxiii. 29.
+[^p271-1]: Ed.: Lev. 23:29.
 
-[^p271-2]: Ed.: Lev. xxiii. 29.
+[^p271-2]: Ed.: Lev. 23:29.
 
 [^p271-3]: Ed.: The editor has not found the source of these words.
 
-[^p272-1]: Ed.: Compare Col. iii. 2.
+[^p272-1]: Ed.: Compare Col. 3:2.
 
-[^p272-2]: Ed.: 2 Pet. i. 4.
+[^p272-2]: Ed.: 2 Pet. 1:4.
 
 [^p272-3]: Ed.: 1797 reads "prayers."
 
-[^p272-4]: Ed.: Compare Prov. xxviii. 9.
+[^p272-4]: Ed.: Compare Prov. 28:9.
 
-[^p272-5]: Ed.: Matt. vi. 16.
+[^p272-5]: Ed.: Matt. 6:16.
 
-[^p272-6]: Ed.: Matt. vi. 2.
+[^p272-6]: Ed.: Matt. 6:2.
 
-[^p272-7]: Ed.: Matt. vi. 17.
+[^p272-7]: Ed.: Matt. 6:17.
 
-[^p272-8]: Ed.: Matt. vi. 18.
+[^p272-8]: Ed.: Matt. 6:18.
 
-[^p273-1]: Ed.: Matt. vi. 18, 6.
+[^p273-1]: Ed.: Matt. 6:18, 6.
 
-[^p273-2]: Ed.: Rom. x. 3.
+[^p273-2]: Ed.: Rom. 10:3.
 
-[^p273-3]: Ed.: Rom. iv. 4.
+[^p273-3]: Ed.: Rom. 4:4.
 
-[^p273-4]: Ed.: Isa. lviii. 5.
+[^p273-4]: Ed.: Isa. 58:5.
 
-[^p273-5]: Ed.: Isa. lviii. 5.
+[^p273-5]: Ed.: Isa. 58:5.
 
-[^p273-6]: Ed.: Compare Ps. cxxvii. 3, *Prayer Book* version.
+[^p273-6]: Ed.: Compare Ps. 127:3, *Prayer Book* version.
 
-[^p273-7]: Ed.: Compare John vi. 63.
+[^p273-7]: Ed.: Compare John 6:63.
 
-[^p274-1]: Ed.: Isa. lviii. 3.
+[^p274-1]: Ed.: Isa. 58:3.
 
-[^p274-2]: Ed.: Ps. li. 17.
+[^p274-2]: Ed.: Ps. 51:17.
 
-[^p274-3]: Ed.: 2 Cor. vii. 9.
+[^p274-3]: Ed.: 2 Cor. 7:9.
 
-[^p274-4]: Ed.: 2 Cor. vii. 9.
+[^p274-4]: Ed.: 2 Cor. 7:9.
 
-[^p274-5]: Tr.: "the sorrow according to God," as Wesley goes on to translate; 2 Cor. vii. 10.
+[^p274-5]: Tr.: "the sorrow according to God," as Wesley goes on to translate; 2 Cor. 7:10.
 
-[^p275-1]: Ed.: 2 Cor. vii. 10.
+[^p275-1]: Ed.: 2 Cor. 7:10.
 
-[^p275-2]: Ed.: Eph. iv. 24; Col. iii. 10.
+[^p275-2]: Ed.: Eph. 4:24; Col. 3:10.
 
-[^p275-3]: Ed.: 1 Pet. i. 15.
+[^p275-3]: Ed.: 1 Pet. 1:15.
 
-[^p275-4]: Ed.: 2 Pet. iii. 14.
+[^p275-4]: Ed.: 2 Pet. 3:14.
 
-[^p275-5]: Ed.: 1 Thess. v. 22.
+[^p275-5]: Ed.: 1 Thess. 5:22.
 
-[^p275-6]: Ed.: Compare Rom. xii. 2.
+[^p275-6]: Ed.: Compare Rom. 12:2.
 
-[^p275-7]: Ed.: 2 Pet. iii. 18.
+[^p275-7]: Ed.: 2 Pet. 3:18.
 
-[^p275-8]: Ed.: 2 Cor. vii. 1.
+[^p275-8]: Ed.: 2 Cor. 7:1.
 
-[^p275-9]: Ed.: Compare 1 Pet. v. 6.
+[^p275-9]: Ed.: Compare 1 Pet. 5:6.
 
-[^p276-1]: Ed.: Compare Ps. cii. 16; Dan. ix. 17.
+[^p276-1]: Ed.: Compare Ps. 102:16; Dan. 9:17.
 
-[^p276-2]: Ed.: Heb. xiii. 16.
+[^p276-2]: Ed.: Heb. 13:16.
 
-[^p276-3]: Ed.: Acts x. 4.
+[^p276-3]: Ed.: Acts 10:4.
 
-[^p276-4]: Acts x. 4, &c.
+[^p276-4]: Acts 10:4, &c.
 
 [^p276-5]: Ed.: 1797 reads "to loose the bands of wickedness, to undo the heavy burdens, and to let."
 
-[^p276-6]: Ed.: Isa. lviii. 6, 7, 8.
+[^p276-6]: Ed.: Isa. 58:6, 7, 8.
 
-[^p276-7]: Ed.: Isa. lviii. 9.
+[^p276-7]: Ed.: Isa. 58:9.
 
-[^p277-1]: Ed.: Isa. lviii. 10.
+[^p277-1]: Ed.: Isa. 58:10.
 
-[^p277-2]: Isaiah lviii. 6, &c.
+[^p277-2]: Isaiah 58:6, &c.

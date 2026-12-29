@@ -30,57 +30,57 @@ Already had He proclaimed Himself King, and marked out the ministers and army, t
 
 “In Jerusalem, and in all Judea, and in Samaria, and to [the uttermost part of the earth]{.sc}!” This word is on His lips; they are steadily watching Him: He lifts His hands, He pronounces His blessing; and in the act,[^p10-3] lo, His body, which they know “has flesh and bones”[^p10-4] like their own, begins []{.pb n="11"}to rise! No wing, no hand, no chariot of fire! Upward[^p11-1] it moves by its own power; and in that single action commands the homage of earth: for our globe has no law so universal and irreversible as that whereby it binds down all ponderous bodies to its surface. Here this law gives way, and thereby the whole mass of the globe yields to the power of Christ. The placid movement of that body, up from the surface of earth into the heights of the sky, is an open act of sovereignty over the highest physical law; whereby Christ “manifested forth His glory,”[^p11-2] as Lord and Maker of all physical laws. His proclamation of kingship is thus acknowledged by earth with its highest homage.[^p11-3] Now the heaven adds its homage, stoops in luminous cloud, and robes Him for His enthronement. The everlasting doors lift up their heads. The King of Glory enters in. The First-begotten from the dead, the Prince of the Kings of the earth, sits down with the Father on His throne; and from Him receives the word, “Thy throne, O God, is for ever and ever; a sceptre of righteousness is the sceptre of Thy kingdom!”[^p11-4] And again, “Let all the angels of God worship Him.”[^p11-5] Within the veil they worship the Lamb; and down they speed to His followers, and tell them that they need not gaze. As they have seen Him go, so shall they see Him come, even in the []{.pb n="12"}clouds, to judge that world, of which and of its Princes He is King.[^p12-1] Thus triply is His kingship owned. Earth permits Him to rise, heaven bows, the angels add their testimony. All things own Him. Unbelief is now impossible. Doubt vanishes away. His word shall not pass unfulfilled. The baptism of fire is at hand.
 
-[^p1-1]: John i. 20.
+[^p1-1]: John 1:20.
 
-[^p1-2]: Luke iii. 16.
+[^p1-2]: Luke 3:16.
 
-[^p1-3]: Ed.: [Gen. xv. 8]{.iref}.
+[^p1-3]: Ed.: [Gen. 15:8]{.iref}.
 
-[^p2-1]: Gen. xv. 17.
+[^p2-1]: Gen. 15:17.
 
-[^p2-2]: Ed.: [Isa. iv. 5]{.iref}.
+[^p2-2]: Ed.: [Isa. 4:5]{.iref}.
 
-[^p2-3]: Ed.: [Psalm lxxvii. 10]{.iref}.
+[^p2-3]: Ed.: [Psalm 77:10]{.iref}.
 
 [^p2-4]: Ed.: 1885 begins a new section here: “II. The Life of the Only-begotten Son of God.”
 
-[^p3-1]: Ed.: [Matt. xvii. 5]{.iref}.
+[^p3-1]: Ed.: [Matt. 17:5]{.iref}.
 
-[^p3-2]: Ed.: [John i. 33]{.iref}.
+[^p3-2]: Ed.: [John 1:33]{.iref}.
 
-[^p3-3]: Ed.: [John i. 29]{.iref}.
+[^p3-3]: Ed.: [John 1:29]{.iref}.
 
-[^p3-4]: Ed.: [John vii. 46]{.iref}.
+[^p3-4]: Ed.: [John 7:46]{.iref}.
 
-[^p4-1]: John xiv. 17.
+[^p4-1]: John 14:17.
 
-[^p4-2]: Ed.: [John xvi. 7]{.iref}.
+[^p4-2]: Ed.: [John 16:7]{.iref}.
 
 [^p5-1]: Ed.: 1859 reads “shed.”
 
-[^p5-2]: Ed.: [John xvi. 16]{.iref}.
+[^p5-2]: Ed.: [John 16:16]{.iref}.
 
 [^p5-3]: Ed.: 1885 omits “strongly.”
 
 [^p5-4]: Ed.: 1885 reads “than even that of His own countenance.”
 
-[^p6-1]: Ed.: [John xx. 22]{.iref}.
+[^p6-1]: Ed.: [John 20:22]{.iref}.
 
-[^p6-2]: Ed.: [Luke xxiv. 49]{.iref}.
+[^p6-2]: Ed.: [Luke 24:49]{.iref}.
 
-[^p6-3]: Acts i. 6.
+[^p6-3]: Acts 1:6.
 
 [^p6-4]: Ed.: 1859 omits “had.”
 
-[^p7-1]: Ed.: [Luke xxiv. 47, 48]{.iref}.
+[^p7-1]: Ed.: [Luke 24:47, 48]{.iref}.
 
 [^p7-2]: Ed.: 1859 adds here, “This was what from the beginning He had proclaimed as the ‘Gospel of the kingdom.’”
 
 [^p7-3]: Ed.: For “the Father’s designs were” 1885 reads “What were the Father’s designs.”
 
-[^p7-4]: Acts i. 7.
+[^p7-4]: Acts 1:7.
 
-[^p7-5]: Ed.: [Acts i. 8]{.iref}.
+[^p7-5]: Ed.: [Acts 1:8]{.iref}.
 
 [^p7-6]: Ed.: 1885 reads “part.”
 
@@ -90,30 +90,30 @@ Already had He proclaimed Himself King, and marked out the ministers and army, t
 
 [^p8-3]: Ed.: 1885 reads “Jews.”
 
-[^p8-4]: Ed.: [Rom. xiv. 17]{.iref}.
+[^p8-4]: Ed.: [Rom. 14:17]{.iref}.
 
 [^p8-5]: Ed.: 1856 prints “Josuah;” 1885 corrects it.
 
-[^p9-1]: Ed.: [Acts i. 5]{.iref}.
+[^p9-1]: Ed.: [Acts 1:5]{.iref}.
 
 [^p9-2]: Ed.: 1859 reads “extent of the kingdom Baptizing.”
 
-[^p10-1]: Matt. xxviii. 19, 20.
+[^p10-1]: Matt. 28:19, 20.
 
-[^p10-2]: Acts i. 8.
+[^p10-2]: Acts 1:8.
 
-[^p10-3]: Luke xxiv. 50.
+[^p10-3]: Luke 24:50.
 
-[^p10-4]: Ed.: See [Luke xxiv. 39]{.iref}.
+[^p10-4]: Ed.: See [Luke 24:39]{.iref}.
 
 [^p11-1]: Ed.: 1859 reads “Upwards.”
 
-[^p11-2]: Ed.: [John ii. 11]{.iref}.
+[^p11-2]: Ed.: [John 2:11]{.iref}.
 
 [^p11-3]: Ed.: 1859 reads “obedience.”
 
-[^p11-4]: Ed.: [Heb. i. 8]{.iref}.
+[^p11-4]: Ed.: [Heb. 1:8]{.iref}.
 
-[^p11-5]: Ed.: [Heb. i. 6]{.iref}.
+[^p11-5]: Ed.: [Heb. 1:6]{.iref}.
 
 [^p12-1]: Ed.: For “Princes He is King” 1859 reads “Kings He is Prince.”

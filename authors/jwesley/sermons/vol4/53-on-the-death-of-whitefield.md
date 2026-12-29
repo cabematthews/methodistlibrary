@@ -6,7 +6,7 @@ title: "Sermon 53. On the Death of the Rev. Mr. George Whitefield"
 
 ## Sermon 53. On the Death of the Rev. Mr. George Whitefield[^p116-1]
 
-[[Numb.]{.sc} xxiii. 10.]{.epi}[^p116-2]
+[[Numb.]{.sc} 23:10.]{.epi}[^p116-2]
 
 *Let me die the death of the righteous, and let my last end be like his!*
 
@@ -147,33 +147,33 @@ An [Hymn]{.sc}.[^p142-9]
 
 [^p116-2]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 116-143. The sermon was first printed by itself in 1770, and the text has been compared with two printings of that year. Differences of wording are given in the notes. 1771 prints no title under the number of the sermon. The title here is that of Thomas Jackson's edition of the *Works* (vol. VI, London, 1829). This sermon is not one of the forty-four.
 
-[^p116-3]: Ed.: Job iii. 17.
+[^p116-3]: Ed.: Job 3:17.
 
-[^p116-4]: Ed.: Compare 1 Cor. iv. 15.
+[^p116-4]: Ed.: Compare 1 Cor. 4:15.
 
-[^p117-1]: Ed.: Heb. xiii. 7, 8.
+[^p117-1]: Ed.: Heb. 13:7, 8.
 
-[^p118-1]: Ed.: John iii. 7.
+[^p118-1]: Ed.: John 3:7.
 
-[^p118-2]: Ed.: Compare Rom. viii. 15.
+[^p118-2]: Ed.: Compare Rom. 8:15.
 
-[^p118-3]: Ed.: Compare Col. i. 13, in the margin of the Authorized Version.
+[^p118-3]: Ed.: Compare Col. 1:13, in the margin of the Authorized Version.
 
 [^p119-1]: Ed.: 1771 and both printings of 1770 have "goal," a common slip for "gaol."
 
 [^p120-1]: Ed.: Compare Jude 20.
 
-[^p120-2]: Ed.: Luke x. 37.
+[^p120-2]: Ed.: Luke 10:37.
 
 [^p121-1]: Ed.: 1770 leaves out "often."
 
-[^p121-2]: Ed.: Compare 2 Tim. iv. 5.
+[^p121-2]: Ed.: Compare 2 Tim. 4:5.
 
 [^p124-1]: Ed.: 1770 reads "fetch the orphans."
 
-[^p124-2]: Ed.: Compare Phil. iv. 6.
+[^p124-2]: Ed.: Compare Phil. 4:6.
 
-[^p124-3]: Ed.: Compare Ps. cxlvii. 9, in the *Book of Common Prayer.*
+[^p124-3]: Ed.: Compare Ps. 147:9, in the *Book of Common Prayer.*
 
 [^p126-1]: Ed.: 1770 reads "count me worthy."
 
@@ -187,126 +187,126 @@ An [Hymn]{.sc}.[^p142-9]
 
 [^p129-2]: Ed.: 1770 reads "a tender and delicate constitution."
 
-[^p129-3]: Ed.: Compare 2 Cor. v. 11.
+[^p129-3]: Ed.: Compare 2 Cor. 5:11.
 
 [^p130-1]: Ed.: 1770 reads "speak at all," which the sense requires.
 
-[^p131-1]: Ed.: Compare James iii. 15.
+[^p131-1]: Ed.: Compare James 3:15.
 
-[^p132-1]: Ed.: Compare 1 Tim. v. 1, 2.
+[^p132-1]: Ed.: Compare 1 Tim. 5:1, 2.
 
 [^p132-2]: Ed.: 1770 reads "as far removed," which the sense requires.
 
-[^p132-3]: Ed.: 2 Cor. iii. 12.
+[^p132-3]: Ed.: 2 Cor. 3:12.
 
-[^p132-4]: Ed.: Compare 2 Cor. iv. 2.
+[^p132-4]: Ed.: Compare 2 Cor. 4:2.
 
-[^p132-5]: Ed.: Compare Heb. xiii. 6.
+[^p132-5]: Ed.: Compare Heb. 13:6.
 
 [^p132-6]: Ed.: The editor has not found the source of this line.
 
-[^p132-7]: Ed.: James iii. 17.
+[^p132-7]: Ed.: James 3:17.
 
-[^p133-1]: Ed.: The editor has not found the source of these lines. Compare Jer. i. 18.
+[^p133-1]: Ed.: The editor has not found the source of these lines. Compare Jer. 1:18.
 
-[^p133-2]: Ed.: Col. ii. 12.
+[^p133-2]: Ed.: Col. 2:12.
 
-[^p133-3]: Ed.: Compare 1 Pet. i. 3, 4.
+[^p133-3]: Ed.: Compare 1 Pet. 1:3, 4.
 
-[^p133-4]: Ed.: Compare Rom. v. 5.
+[^p133-4]: Ed.: Compare Rom. 5:5.
 
-[^p134-1]: Ed.: Compare Jer. ix. 1.
+[^p134-1]: Ed.: Compare Jer. 9:1.
 
-[^p134-2]: Ed.: Compare Acts xxvi. 18.
+[^p134-2]: Ed.: Compare Acts 26:18.
 
-[^p134-3]: Ed.: Compare 1 Cor. xiv. 11.
+[^p134-3]: Ed.: Compare 1 Cor. 14:11.
 
 [^p135-1]: Ed.: Jude 3.
 
-[^p136-1]: Ed.: Compare Eph. ii. 1.
+[^p136-1]: Ed.: Compare Eph. 2:1.
 
-[^p136-2]: Ed.: Compare Eph. ii. 3.
+[^p136-2]: Ed.: Compare Eph. 2:3.
 
-[^p136-3]: Ed.: Rom. iii. 19.
+[^p136-3]: Ed.: Rom. 3:19.
 
-[^p136-4]: Ed.: Job xiv. 4.
+[^p136-4]: Ed.: Job 14:4.
 
-[^p136-5]: Ed.: Compare Eph. ii. 9.
+[^p136-5]: Ed.: Compare Eph. 2:9.
 
-[^p137-1]: Ed.: Rom. iii. 28.
+[^p137-1]: Ed.: Rom. 3:28.
 
-[^p137-2]: Ed.: Compare John i. 12, 13.
+[^p137-2]: Ed.: Compare John 1:12, 13.
 
-[^p137-3]: Ed.: Compare John iii. 3.
+[^p137-3]: Ed.: Compare John 3:3.
 
-[^p137-4]: Ed.: John iii. 6, 8.
+[^p137-4]: Ed.: John 3:6, 8.
 
-[^p137-5]: Ed.: Compare Luke xvii. 21.
+[^p137-5]: Ed.: Compare Luke 17:21.
 
-[^p137-6]: Ed.: Compare Rom. xiv. 17.
+[^p137-6]: Ed.: Compare Rom. 14:17.
 
-[^p137-7]: Ed.: Compare Phil. ii. 5.
+[^p137-7]: Ed.: Compare Phil. 2:5.
 
-[^p137-8]: Ed.: Compare 1 John ii. 6.
+[^p137-8]: Ed.: Compare 1 John 2:6.
 
-[^p137-9]: Ed.: 1 Pet. i. 15.
+[^p137-9]: Ed.: 1 Pet. 1:15.
 
-[^p137-10]: Ed.: 1 Cor. i. 31.
+[^p137-10]: Ed.: 1 Cor. 1:31.
 
-[^p137-11]: Ed.: Compare Eph. vi. 10.
+[^p137-11]: Ed.: Compare Eph. 6:10.
 
-[^p138-1]: Ed.: Compare 1 Tim. vi. 20.
+[^p138-1]: Ed.: Compare 1 Tim. 6:20.
 
-[^p138-2]: Ed.: Compare Matt. xxiv. 35.
+[^p138-2]: Ed.: Compare Matt. 24:35.
 
-[^p138-3]: Ed.: Compare James i. 5.
+[^p138-3]: Ed.: Compare James 1:5.
 
-[^p138-4]: Ed.: Compare Rom. xii. 9.
+[^p138-4]: Ed.: Compare Rom. 12:9.
 
-[^p139-1]: Ed.: Compare Acts x. 35.
+[^p139-1]: Ed.: Compare Acts 10:35.
 
-[^p139-2]: Ed.: Compare Heb. vi. 5.
+[^p139-2]: Ed.: Compare Heb. 6:5.
 
-[^p140-1]: Ed.: Compare 2 Cor. xii. 15.
+[^p140-1]: Ed.: Compare 2 Cor. 12:15.
 
-[^p140-2]: Ed.: Compare 1 John iii. 16.
+[^p140-2]: Ed.: Compare 1 John 3:16.
 
-[^p140-3]: Ed.: Compare 2 Tim. ii. 26.
+[^p140-3]: Ed.: Compare 2 Tim. 2:26.
 
-[^p141-1]: Ed.: Compare 1 Cor. xiii. 4-7. "Not rash or hasty" is close to Wesley's own rendering in his *Notes on the New Testament.*
+[^p141-1]: Ed.: Compare 1 Cor. 13:4-7. "Not rash or hasty" is close to Wesley's own rendering in his *Notes on the New Testament.*
 
-[^p141-2]: Ed.: Compare Phil. i. 8.
+[^p141-2]: Ed.: Compare Phil. 1:8.
 
 [^p141-3]: Ed.: Compare Tertullian, *Apology,* 39, where the heathen say, "See how they love one another."
 
-[^p141-4]: Ed.: Compare 2 Sam. ii. 26.
+[^p141-4]: Ed.: Compare 2 Sam. 2:26.
 
-[^p141-5]: Ed.: Compare 2 Sam. ii. 28.
+[^p141-5]: Ed.: Compare 2 Sam. 2:28.
 
-[^p141-6]: Ed.: Compare Heb. xi. 4.
+[^p141-6]: Ed.: Compare Heb. 11:4.
 
-[^p141-7]: Ed.: Compare 1 Cor. xi. 1.
+[^p141-7]: Ed.: Compare 1 Cor. 11:1.
 
-[^p141-8]: Ed.: Compare Isa. ii. 4.
+[^p141-8]: Ed.: Compare Isa. 2:4.
 
-[^p141-9]: Ed.: Compare Col. iii. 12, 13; Eph. iv. 2.
+[^p141-9]: Ed.: Compare Col. 3:12, 13; Eph. 4:2.
 
-[^p142-1]: Ed.: Compare Gal. v. 15.
+[^p142-1]: Ed.: Compare Gal. 5:15.
 
-[^p142-2]: Ed.: Eph. iv. 3.
+[^p142-2]: Ed.: Eph. 4:3.
 
-[^p142-3]: Ed.: 2 Kings ii. 14.
+[^p142-3]: Ed.: 2 Kings 2:14.
 
-[^p142-4]: Ed.: Compare 2 Kings ii. 15.
+[^p142-4]: Ed.: Compare 2 Kings 2:15.
 
-[^p142-5]: Ed.: Compare 1 Kings xviii. 24.
+[^p142-5]: Ed.: Compare 1 Kings 18:24.
 
-[^p142-6]: Ed.: Compare Cant. viii. 6.
+[^p142-6]: Ed.: Compare Cant. 8:6.
 
-[^p142-7]: Ed.: Compare Eph. iv. 31.
+[^p142-7]: Ed.: Compare Eph. 4:31.
 
-[^p142-8]: Ed.: Compare Eph. iv. 32.
+[^p142-8]: Ed.: Compare Eph. 4:32.
 
 [^p142-9]: Ed.: By Charles Wesley. The source is given from memory.
 
-[^p143-1]: Ed.: 1771 prints "savation" in the line above. Compare Rev. vii. 10.
+[^p143-1]: Ed.: 1771 prints "savation" in the line above. Compare Rev. 7:10.

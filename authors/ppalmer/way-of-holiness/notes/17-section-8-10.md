@@ -59,22 +59,22 @@ The Holy Spirit directed the effort, and her young heart apprehends, in a manner
 
 [^p258-1]: Ed.: This heading is not in the book, where Section VIII runs on from p. 115 to the end without a break. It is divided here where the author’s Contents begins a new group of topics; the title is the first topic of that group.
 
-[^p259-1]: Ed.: 2 Tim. i. 12.
+[^p259-1]: Ed.: 2 Tim. 1:12.
 
 [^p259-2]: Ed.: The closing quotation mark is not in the printing of 1845.
 
-[^p260-1]: Ed.: See 1 Cor. xv. 57.
+[^p260-1]: Ed.: See 1 Cor. 15:57.
 
 [^p261-1]: Ed.: See Charles Wesley’s hymn “Come, O thou Traveller unknown.”
 
-[^p261-2]: Ed.: Ps. cxlv. 19.
+[^p261-2]: Ed.: Ps. 145:19.
 
-[^p261-3]: Ed.: See 1 Cor. iii. 22.
+[^p261-3]: Ed.: See 1 Cor. 3:22.
 
-[^p261-4]: Ed.: See John xv. 7.
+[^p261-4]: Ed.: See John 15:7.
 
-[^p262-1]: Ed.: Isa. viii. 20.
+[^p262-1]: Ed.: Isa. 8:20.
 
 [^p263-1]: Ed.: The closing quotation mark is not in the printing of 1845. It is supplied where the words seem to end.
 
-[^p263-2]: Ed.: Job xviii. 14.
+[^p263-2]: Ed.: Job 18:14.

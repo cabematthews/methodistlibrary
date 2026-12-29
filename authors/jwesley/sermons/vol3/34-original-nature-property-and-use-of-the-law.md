@@ -6,15 +6,15 @@ title: "Sermon 34. The Original, Nature, Property and Use of the Law"
 
 ## Sermon 34. The Original, Nature, Property and Use of the Law
 
-[[Rom.]{.sc} vii. 12.]{.epi}[^p53-1]
+[[Rom.]{.sc} 7:12.]{.epi}[^p53-1]
 
 *Wherefore the law is holy, and the commandment holy and just and good.*[^p53-2]
 
 []{#s34-0-1}1. Perhaps there are few subjects within the whole compass of religion, so little understood as this. The reader of this epistle is usually told, by *the law,* St. *Paul* means *the Jewish law:* and so apprehending himself to have no concern therewith, passes on without farther thought about it. Indeed some are not satisfied with this account: but observing the epistle is directed to the *Romans,* thence infer, that the apostle in the beginning of this chapter, alludes to the old *Roman law.* But as they have no more concern with this, than with the *ceremonial law* of *Moses,* so they spend not much thought, on what they suppose is occasionally mentioned, barely to illustrate another thing.
 
-[]{#s34-0-2}2. But a careful observer of the apostle's discourse, will not be content with these slight explications of it. And the more he weighs the []{.pb n="54"}words, the more convinced he will be that St. *Paul* by *the law* mentioned in this chapter, does not mean either the ancient law of *Rome,* or the ceremonial law of *Moses.* This will clearly appear to all who attentively consider the tenor of his discourse. He begins the chapter, *Know ye not, brethren (for I speak to them that know the law,*[^p54-1] to them who have been instructed therein from their youth) *That the law hath dominion over a man, as long as he liveth?* [ver. 1.]{.iref to="Rom. vii. 1"} (What the law of *Rome* only, or the *ceremonial* law? No surely; but the *moral* law) *For,* to give a plain instance, *the woman that hath an husband, is bound by the*[^p54-2] (moral) *law to her husband as long as he liveth. But if her husband be dead, she is loosed from the law of her husband,* [ver. 2.]{.iref to="Rom. vii. 2"} *So then, if while her husband liveth, she be married to another man, she shall be called an adulteress: but if her husband be dead, she is free from that law, so that she is no adulteress, tho' she be married to another man.* [ver. 3.]{.iref to="Rom. vii. 3"} From this particular instance the apostle proceeds to draw that general conclusion. *Wherefore, my brethren,* by a plain parity of reason, *ye also are become dead to the law,*[^p54-3] the whole *Mosaic* institution, *by the body of Christ* offered for you, and bringing you under a new dispensation: *that ye should* without any blame *be married to another, even to him who is raised from the dead,* and hath thereby given proof of his authority to make the change, *that ye should bring forth fruit unto God.* [ver. 4.]{.iref to="Rom. vii. 4"} And this we []{.pb n="55"}can do now, whereas before we could not: *For when we were in the flesh,*[^p55-1] under the power of the flesh, that is, of corrupt nature, (which was necessarily the case till we knew the power of Christ's resurrection) *the motions of sin, which were by the law,*[^p55-2] which were shewn and inflamed by the *Mosaic* law, not conquered, *did work in our members,* broke out various ways, *to bring forth fruit unto death.* [ver. 5.]{.iref to="Rom. vii. 5"} *But now we are delivered from the law,*[^p55-3] from that whole moral as well as ceremonial oeconomy; *that being dead whereby we were held:* that intire institution being now as it were dead, and having no more authority over us, than the husband when dead hath over his wife: *that we should serve him* who died for us and rose again; *in newness of spirit,* in a new spiritual dispensation, *and not in the oldness of the letter,* [ver. 6.]{.iref to="Rom. vii. 6"} with a bare outward service, according to the letter of the *Mosaic* institution.
+[]{#s34-0-2}2. But a careful observer of the apostle's discourse, will not be content with these slight explications of it. And the more he weighs the []{.pb n="54"}words, the more convinced he will be that St. *Paul* by *the law* mentioned in this chapter, does not mean either the ancient law of *Rome,* or the ceremonial law of *Moses.* This will clearly appear to all who attentively consider the tenor of his discourse. He begins the chapter, *Know ye not, brethren (for I speak to them that know the law,*[^p54-1] to them who have been instructed therein from their youth) *That the law hath dominion over a man, as long as he liveth?* [ver. 1.]{.iref to="Rom. 7:1"} (What the law of *Rome* only, or the *ceremonial* law? No surely; but the *moral* law) *For,* to give a plain instance, *the woman that hath an husband, is bound by the*[^p54-2] (moral) *law to her husband as long as he liveth. But if her husband be dead, she is loosed from the law of her husband,* [ver. 2.]{.iref to="Rom. 7:2"} *So then, if while her husband liveth, she be married to another man, she shall be called an adulteress: but if her husband be dead, she is free from that law, so that she is no adulteress, tho' she be married to another man.* [ver. 3.]{.iref to="Rom. 7:3"} From this particular instance the apostle proceeds to draw that general conclusion. *Wherefore, my brethren,* by a plain parity of reason, *ye also are become dead to the law,*[^p54-3] the whole *Mosaic* institution, *by the body of Christ* offered for you, and bringing you under a new dispensation: *that ye should* without any blame *be married to another, even to him who is raised from the dead,* and hath thereby given proof of his authority to make the change, *that ye should bring forth fruit unto God.* [ver. 4.]{.iref to="Rom. 7:4"} And this we []{.pb n="55"}can do now, whereas before we could not: *For when we were in the flesh,*[^p55-1] under the power of the flesh, that is, of corrupt nature, (which was necessarily the case till we knew the power of Christ's resurrection) *the motions of sin, which were by the law,*[^p55-2] which were shewn and inflamed by the *Mosaic* law, not conquered, *did work in our members,* broke out various ways, *to bring forth fruit unto death.* [ver. 5.]{.iref to="Rom. 7:5"} *But now we are delivered from the law,*[^p55-3] from that whole moral as well as ceremonial oeconomy; *that being dead whereby we were held:* that intire institution being now as it were dead, and having no more authority over us, than the husband when dead hath over his wife: *that we should serve him* who died for us and rose again; *in newness of spirit,* in a new spiritual dispensation, *and not in the oldness of the letter,* [ver. 6.]{.iref to="Rom. 7:6"} with a bare outward service, according to the letter of the *Mosaic* institution.
 
-[]{#s34-0-3}3. The apostle having gone thus far, in proving that the Christian had set aside the Jewish dispensation, and that the moral law itself, tho' it could never pass away, yet stood on a different foundation from what it did before, now stops to propose and answer an objection. *What shall we say then? Is the law sin?*[^p55-4] So some might infer from a misapprehension of those words, *the motions of sin which were by the law. God forbid!*[^p55-5] saith the apostle, that we should say so. Nay, the law is an irreconcileable enemy to sin; []{.pb n="56"}searching it out wherever it is. *I had not known sin but by the law. I had not known lust,*[^p56-1] evil desire to be sin, *except the law had said, thou shalt not covet,* [ver. 7.]{.iref to="Rom. vii. 7"} After opening this farther into the four following verses,[^p56-2] he subjoins this general conclusion, with regard more especially to the moral law, from which the preceding instance was taken: *Wherefore the law is holy, and the commandment holy and just and good.*[^p56-3]
+[]{#s34-0-3}3. The apostle having gone thus far, in proving that the Christian had set aside the Jewish dispensation, and that the moral law itself, tho' it could never pass away, yet stood on a different foundation from what it did before, now stops to propose and answer an objection. *What shall we say then? Is the law sin?*[^p55-4] So some might infer from a misapprehension of those words, *the motions of sin which were by the law. God forbid!*[^p55-5] saith the apostle, that we should say so. Nay, the law is an irreconcileable enemy to sin; []{.pb n="56"}searching it out wherever it is. *I had not known sin but by the law. I had not known lust,*[^p56-1] evil desire to be sin, *except the law had said, thou shalt not covet,* [ver. 7.]{.iref to="Rom. 7:7"} After opening this farther into the four following verses,[^p56-2] he subjoins this general conclusion, with regard more especially to the moral law, from which the preceding instance was taken: *Wherefore the law is holy, and the commandment holy and just and good.*[^p56-3]
 
 []{#s34-0-4}4. In order to explain and inforce these deep words, so little regarded, because so little understood, I shall endeavour to shew, first, the original of this law, secondly, the nature thereof; thirdly, the properties, that it is *holy and just and good,*[^p56-4] and fourthly, the uses of it.
 
@@ -28,11 +28,11 @@ title: "Sermon 34. The Original, Nature, Property and Use of the Law"
 
 []{#s34-1-5}5. And this he shewed not only to our first parents, but likewise to all their posterity, by *that true light which enlightens every man that cometh into the world.*[^p58-7] But notwithstanding this light, all flesh had in process of time *corrupted their way before him:*[^p58-8] till he chose out of mankind a peculiar people, to whom he gave a more perfect knowledge of his law. And the heads []{.pb n="59"}of this, because they were slow of understanding, he wrote on two tables of stone;[^p59-1] which he commanded the fathers to teach their children,[^p59-2] thro' all succeeding generations.
 
-[]{#s34-1-6}6. And thus it is, that the law of God is now made known to them that know not God.[^p59-3] They hear, with the hearing of the ear,[^p59-4] the things that were written aforetime for our instruction.[^p59-5] But this does not suffice. They cannot by this means comprehend the height and depth and length and breadth thereof. God[^p59-6] alone can reveal this by his Spirit. And so he does to all that truly believe, in consequence of that gracious promise, made to all the Israel of God:[^p59-7] *Behold, the days come, saith the Lord, that I will make a new covenant with the house of Israel. And this shall be the covenant that I will make, I will put my law in their inward parts, and write it in their hearts, and I will be their*[^p59-8] God, *and they shall be my people.* [Jer. xxxi. 31, *&c.*]{.iref}
+[]{#s34-1-6}6. And thus it is, that the law of God is now made known to them that know not God.[^p59-3] They hear, with the hearing of the ear,[^p59-4] the things that were written aforetime for our instruction.[^p59-5] But this does not suffice. They cannot by this means comprehend the height and depth and length and breadth thereof. God[^p59-6] alone can reveal this by his Spirit. And so he does to all that truly believe, in consequence of that gracious promise, made to all the Israel of God:[^p59-7] *Behold, the days come, saith the Lord, that I will make a new covenant with the house of Israel. And this shall be the covenant that I will make, I will put my law in their inward parts, and write it in their hearts, and I will be their*[^p59-8] God, *and they shall be my people.* [Jer. 31:31, *&c.*]{.iref}
 
 []{#s34-2-1}II. 1. The nature of that law which was originally given to angels in heaven, and man in paradise, and which God has so mercifully promised to write afresh, in the hearts of all true believers, was the second thing I proposed to shew. In order to which I would first observe, that altho' *the law* and *the commandment* are sometimes differently taken, (the commandment meaning but a part of the law) yet in the text []{.pb n="60"}they are used as equivalent terms, implying one and the same thing. But we cannot understand here, either by one or the other, the ceremonial law. 'Tis not the ceremonial law, whereof the apostle says, in the words above recited, *I had not known sin but by the law:* this is too plain to need a proof. Neither is it the ceremonial law which saith, in the words immediately subjoined, *Thou shalt not covet.*[^p60-1] Therefore the ceremonial law, has no place in the present question.
 
-[]{#s34-2-2}2. Neither can we understand by the law mentioned in the text, the *Mosaic* dispensation. 'Tis true, the word is sometimes so understood: as when the apostle says, speaking to the *Galatians,* ([c. iii. v. 17.]{.iref to="Gal. iii. 17"}) *The covenant which was confirmed before* (namely with *Abraham* the father of the faithful) *the law,* i. e. the *Mosaic* dispensation, *which was four hundred and thirty years after, cannot disannul.* But it cannot be understood so in the text; for the apostle never bestows, so high commendations as these upon that imperfect and shadowy dispensation. He no where affirms, the *Mosaic* to be a *spiritual* law: or, that it is *holy and just and good.*[^p60-2] Neither is it true, that God will *write* that law *in the* hearts of them whose *iniquities he remembers no more.*[^p60-3] It remains, that *the law,* eminently so termed, is no other than the moral law. 
+[]{#s34-2-2}2. Neither can we understand by the law mentioned in the text, the *Mosaic* dispensation. 'Tis true, the word is sometimes so understood: as when the apostle says, speaking to the *Galatians,* ([c. 3, [v. 17.]{.as-printed}]{.iref to="Gal. 3:17"}) *The covenant which was confirmed before* (namely with *Abraham* the father of the faithful) *the law,* i. e. the *Mosaic* dispensation, *which was four hundred and thirty years after, cannot disannul.* But it cannot be understood so in the text; for the apostle never bestows, so high commendations as these upon that imperfect and shadowy dispensation. He no where affirms, the *Mosaic* to be a *spiritual* law: or, that it is *holy and just and good.*[^p60-2] Neither is it true, that God will *write* that law *in the* hearts of them whose *iniquities he remembers no more.*[^p60-3] It remains, that *the law,* eminently so termed, is no other than the moral law. 
 
 []{#s34-2-3}[]{.pb n="61"}3. Now this law is an incorruptible picture of the high and holy one that inhabiteth eternity.[^p61-1] It is he whom in his essence no man hath seen or can see,[^p61-2] made visible to men and angels. It is the face of God unveiled: God manifested to his creatures as they are able to bear it: manifested to give and not to destroy life; that they may see God and live.[^p61-3] It is the heart of God disclosed to man. Yea, in some sense we may apply to this law, what the apostle says of his Son, it is [ἀπαύγασμα τῆς δόξης, καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ·]{lang=grc}[^p61-4] *The streaming forth* or out-beaming *of his glory, the express image of his person.*
 
@@ -44,11 +44,11 @@ title: "Sermon 34. The Original, Nature, Property and Use of the Law"
 
 []{#s34-3-1}III. 1. Such is the nature of the ever blessed law of God. I am, in the third place, to shew the properties of it: not all; for that would exceed the wisdom of an angel. But those only which are mentioned in the text. These are []{.pb n="63"}three: *It is holy, just and good.* And first, *The law is holy.*[^p63-1]
 
-[]{#s34-3-2}2. In this expression the apostle does not appear to speak of its effects; but rather of its nature: as St. *James* speaking of the same thing under another name, says, *The wisdom from above* (which is no other than this law, written on our heart)[^p63-2] *is first pure,* [chap. iii. 17.]{.iref to="James iii. 17"} [ἁγνὴ,]{lang=grc}[^p63-3] chaste, spotless, internally, and essentially holy. And consequently, when it is transcribed into the life, as well as the soul, (it is as the same apostle terms it,) [chap. i. 27.]{.iref to="James i. 27"} [θρησκεία καθαρὰ καὶ ἀμίαντος.]{lang=grc}[^p63-4] *Pure religion and undefiled;* or, the pure, clean, unpolluted worship of God.
+[]{#s34-3-2}2. In this expression the apostle does not appear to speak of its effects; but rather of its nature: as St. *James* speaking of the same thing under another name, says, *The wisdom from above* (which is no other than this law, written on our heart)[^p63-2] *is first pure,* [chap. 3:17.]{.iref to="James 3:17"} [ἁγνὴ,]{lang=grc}[^p63-3] chaste, spotless, internally, and essentially holy. And consequently, when it is transcribed into the life, as well as the soul, (it is as the same apostle terms it,) [chap. 1:27.]{.iref to="James 1:27"} [θρησκεία καθαρὰ καὶ ἀμίαντος.]{lang=grc}[^p63-4] *Pure religion and undefiled;* or, the pure, clean, unpolluted worship of God.
 
 []{#s34-3-3}3. It is indeed, in the highest degree, pure, chaste, clean, holy. Otherwise it could not be the immediate offspring, and much less the express resemblance of God, who is essential holiness. It is pure from all sin, clean and unspotted from any touch of evil. It is a chaste virgin, incapable of any defilement, of any mixture with that which is unclean or unholy. It has no fellowship with sin of any kind. For *what communion hath light with darkness?*[^p63-5] As sin is in its very nature enmity to God, so his law is enmity to sin.
 
-Therefore it is, that the apostle rejects with such abhorrence, that blasphemous supposition, that *the law* of God *is* either *sin* itself, or the cause of sin. God *forbid,* that we should suppose, it is the cause of sin, because it is the discoverer []{.pb n="64"}of it: because it detects the hidden things of darkness,[^p64-1] and drags them out into open day. 'Tis true, by this means, (as the apostle observes, [ver. 13.]{.iref to="Rom. vii. 13"}) *sin appears to be sin.* All its disguises are torn away, and it appears in its native deformity. 'Tis true likewise, that *sin by the commandment becomes exceeding sinful.*[^p64-2] Being now committed against light and knowledge, being stript even of the poor plea of ignorance, it loses its excuse as well as disguise, and becomes far more odious both to God and man. Yea, and it is true, that *sin worketh death by that which is good,*[^p64-3] which in itself is pure and holy. When it is dragged out to light, it rages the more: when it is restrained, it bursts out with greater violence. Thus the apostle, (speaking in the person of one, who was convinced of sin, but not yet delivered from it) *sin taking occasion by the commandment,* detecting and endeavouring to restrain it, disdained the restraint, and so much the more *wrought in me all manner of concupiscence,* [ver. 8.]{.iref to="Rom. vii. 8"} All manner of foolish and hurtful desire,[^p64-4] which that commandment sought to restrain. Thus *when the commandment came, sin revived,* [ver. 9.]{.iref to="Rom. vii. 9"} It fretted and raged the more. But this is no stain on the commandment. Though it is abused it cannot be defiled. This only proves, that *the heart* of man *is desperately wicked.*[^p64-5] But *the law* of God is *holy* still.
+Therefore it is, that the apostle rejects with such abhorrence, that blasphemous supposition, that *the law* of God *is* either *sin* itself, or the cause of sin. God *forbid,* that we should suppose, it is the cause of sin, because it is the discoverer []{.pb n="64"}of it: because it detects the hidden things of darkness,[^p64-1] and drags them out into open day. 'Tis true, by this means, (as the apostle observes, [ver. 13.]{.iref to="Rom. 7:13"}) *sin appears to be sin.* All its disguises are torn away, and it appears in its native deformity. 'Tis true likewise, that *sin by the commandment becomes exceeding sinful.*[^p64-2] Being now committed against light and knowledge, being stript even of the poor plea of ignorance, it loses its excuse as well as disguise, and becomes far more odious both to God and man. Yea, and it is true, that *sin worketh death by that which is good,*[^p64-3] which in itself is pure and holy. When it is dragged out to light, it rages the more: when it is restrained, it bursts out with greater violence. Thus the apostle, (speaking in the person of one, who was convinced of sin, but not yet delivered from it) *sin taking occasion by the commandment,* detecting and endeavouring to restrain it, disdained the restraint, and so much the more *wrought in me all manner of concupiscence,* [ver. 8.]{.iref to="Rom. 7:8"} All manner of foolish and hurtful desire,[^p64-4] which that commandment sought to restrain. Thus *when the commandment came, sin revived,* [ver. 9.]{.iref to="Rom. 7:9"} It fretted and raged the more. But this is no stain on the commandment. Though it is abused it cannot be defiled. This only proves, that *the heart* of man *is desperately wicked.*[^p64-5] But *the law* of God is *holy* still.
 
 []{#s34-3-5}[]{.pb n="65"}5. And it is, secondly, *just.* It renders to all their due. It prescribes exactly what is right, precisely what ought to be done, said or thought both with regard to the author of our being, with regard to ourselves, and with regard to every creature which he has made. It is adapted in all respects to the nature of things, of the whole universe and every individual. It is suited to all the circumstances of each, and to all their mutual relations, whether such as have existed from the beginning, or such as commenced in any following period. It is exactly agreeable to the fitnesses of things, whether essential or accidental. It clashes with none of these in any degree; nor is ever unconnected with them. If the word be taken in that sense, there is nothing *arbitrary* in the law of God. Altho' still the whole and every part thereof, is totally dependent upon his will: so that *thy will be done,*[^p65-1] is the supreme, universal law both in earth and heaven.
 
@@ -86,7 +86,7 @@ I am afraid this great and important truth is little understood, not only by the
 
 []{#s34-4-4}4. \* Allowing then that every believer has done with the law, as it means the *Jewish* ceremonial law, or the entire *Mosaic* dispensation []{.pb n="72"}(for these *Christ hath taken out of the way)*[^p72-1] yea, allowing we have done with the moral law, as a means of procuring our justification (for we are *justified freely by his grace, thro' the redemption that is in Jesus).*[^p72-2] Yet in another sense, we have not done with this law. For it is still of unspeakable use, first, in convincing us of the sin that yet remains both in our hearts and lives, and thereby keeping us close to Christ, that his blood may cleanse us[^p72-3] every moment; secondly, in deriving strength from our head into his living members, whereby he impowers them to do what his law commands; and thirdly, in confirming our hope of whatsoever it commands, and we have not yet attained, of receiving grace upon grace,[^p72-4] till we are in actual possession of the fulness of his promises.
 
-[]{#s34-4-5}5. How clearly does this agree with the experience of every true believer! While he cries out, *O what love have I unto thy law! All the day long is my study in it;*[^p72-5] he sees daily in that divine mirror, more and more of his own sinfulness. He sees more and more clearly, that he is still a sinner in all things; that neither his heart nor his ways are right before God. And that every moment sends him to Christ. This shews him the meaning of what is written, *Thou shalt make a plate of pure gold, and grave upon it, Holiness to the Lord. And it shall be upon Aaron's forehead* (the type of our great high-[]{.pb n="73"}priest) *that Aaron may bear the iniquities of the holy things, which the children of Israel shall hallow, in all their holy gifts:* (so far are our prayers or holy things from atoning for the rest of our sin!) *And it shall be always upon his forehead, that they may be accepted before the Lord.* [Exod. xxviii. 36, 38.]{.iref}
+[]{#s34-4-5}5. How clearly does this agree with the experience of every true believer! While he cries out, *O what love have I unto thy law! All the day long is my study in it;*[^p72-5] he sees daily in that divine mirror, more and more of his own sinfulness. He sees more and more clearly, that he is still a sinner in all things; that neither his heart nor his ways are right before God. And that every moment sends him to Christ. This shews him the meaning of what is written, *Thou shalt make a plate of pure gold, and grave upon it, Holiness to the Lord. And it shall be upon Aaron's forehead* (the type of our great high-[]{.pb n="73"}priest) *that Aaron may bear the iniquities of the holy things, which the children of Israel shall hallow, in all their holy gifts:* (so far are our prayers or holy things from atoning for the rest of our sin!) *And it shall be always upon his forehead, that they may be accepted before the Lord.* [Exod. 28:36, 38.]{.iref}
 
 []{#s34-4-6}6. To explain this by a single instance. The law says, *Thou shalt not kill,*[^p73-1] and hereby (as our Lord teaches) forbids not only outward acts, but every unkind word or thought. Now the more I look into this perfect law, the more I feel how far I come short of it: and the more I feel this, the more I feel my need of his blood to atone for all my sin: and of his Spirit to purify my heart, and make me *perfect and entire, lacking nothing.*[^p73-2]
 
@@ -100,103 +100,103 @@ I am afraid this great and important truth is little understood, not only by the
 
 [^p53-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 53-76. The sermon was first printed in *Sermons on Several Occasions*, vol. III (1750), and the text has been compared with that volume. Differences of wording are given in the notes.
 
-[^p53-2]: Ed.: Rom. vii. 12.
+[^p53-2]: Ed.: Rom. 7:12.
 
-[^p54-1]: Ed.: Rom. vii. 1.
+[^p54-1]: Ed.: Rom. 7:1.
 
-[^p54-2]: Ed.: Rom. vii. 2.
+[^p54-2]: Ed.: Rom. 7:2.
 
-[^p54-3]: Ed.: Rom. vii. 4.
+[^p54-3]: Ed.: Rom. 7:4.
 
-[^p55-1]: Ed.: Rom. vii. 5.
+[^p55-1]: Ed.: Rom. 7:5.
 
-[^p55-2]: Ed.: Rom. vii. 5.
+[^p55-2]: Ed.: Rom. 7:5.
 
-[^p55-3]: Ed.: Rom. vii. 6.
+[^p55-3]: Ed.: Rom. 7:6.
 
-[^p55-4]: Ed.: Rom. vii. 7.
+[^p55-4]: Ed.: Rom. 7:7.
 
-[^p55-5]: Ed.: Rom. vii. 5.
+[^p55-5]: Ed.: Rom. 7:5.
 
-[^p56-1]: Ed.: Rom. vii. 7.
+[^p56-1]: Ed.: Rom. 7:7.
 
 [^p56-2]: Ed.: 1750 reads "in the four."
 
-[^p56-3]: Ed.: Rom. vii. 12.
+[^p56-3]: Ed.: Rom. 7:12.
 
-[^p56-4]: Ed.: Rom. vii. 12.
+[^p56-4]: Ed.: Rom. 7:12.
 
-[^p56-5]: Ed.: Compare Eph. i. 4.
+[^p56-5]: Ed.: Compare Eph. 1:4.
 
-[^p56-6]: Ed.: Job xxxviii. 7.
+[^p56-6]: Ed.: Job 38:7.
 
-[^p57-1]: Ed.: Compare Gen. ii. 7.
+[^p57-1]: Ed.: Compare Gen. 2:7.
 
-[^p57-2]: Ed.: Compare Exod. xxxi. 18; 2 Cor. iii. 3.
+[^p57-2]: Ed.: Compare Exod. 31:18; 2 Cor. 3:3.
 
-[^p58-1]: Ed.: Ps. xc. 2, *Prayer Book* version.
+[^p58-1]: Ed.: Ps. 90:2, *Prayer Book* version.
 
-[^p58-2]: Ed.: Compare Eph. i. 18; iv. 18.
+[^p58-2]: Ed.: Compare Eph. 1:18; 4:18.
 
-[^p58-3]: Ed.: Eph. iv. 18.
+[^p58-3]: Ed.: Eph. 4:18.
 
-[^p58-4]: Ed.: Compare Job x. 3.
+[^p58-4]: Ed.: Compare Job 10:3.
 
-[^p58-5]: Ed.: Col. i. 13, as Wesley renders it in his *Explanatory Notes*.
+[^p58-5]: Ed.: Col. 1:13, as Wesley renders it in his *Explanatory Notes*.
 
-[^p58-6]: Ed.: Mic. vi. 8.
+[^p58-6]: Ed.: Mic. 6:8.
 
-[^p58-7]: Ed.: Compare John i. 9.
+[^p58-7]: Ed.: Compare John 1:9.
 
-[^p58-8]: Ed.: Compare Gen. vi. 12.
+[^p58-8]: Ed.: Compare Gen. 6:12.
 
-[^p59-1]: Ed.: Deut. iv. 13.
+[^p59-1]: Ed.: Deut. 4:13.
 
-[^p59-2]: Ed.: Compare Ps. lxxviii. 5.
+[^p59-2]: Ed.: Compare Ps. 78:5.
 
-[^p59-3]: Ed.: 1 Thess. iv. 5.
+[^p59-3]: Ed.: 1 Thess. 4:5.
 
-[^p59-4]: Ed.: Job xlii. 5.
+[^p59-4]: Ed.: Job 42:5.
 
-[^p59-5]: Ed.: Compare Rom. xv. 4.
+[^p59-5]: Ed.: Compare Rom. 15:4.
 
-[^p59-6]: Ed.: Compare Eph. iii. 18.
+[^p59-6]: Ed.: Compare Eph. 3:18.
 
-[^p59-7]: Ed.: Gal. vi. 16.
+[^p59-7]: Ed.: Gal. 6:16.
 
-[^p59-8]: Ed.: Jer. xxxi. 31, 33.
+[^p59-8]: Ed.: Jer. 31:31, 33.
 
-[^p60-1]: Ed.: Rom. vii. 7.
+[^p60-1]: Ed.: Rom. 7:7.
 
-[^p60-2]: Ed.: Rom. vii. 12.
+[^p60-2]: Ed.: Rom. 7:12.
 
-[^p60-3]: Ed.: Compare Heb. viii. 10, 12.
+[^p60-3]: Ed.: Compare Heb. 8:10, 12.
 
-[^p61-1]: Ed.: Isa. lvii. 15.
+[^p61-1]: Ed.: Isa. 57:15.
 
-[^p61-2]: Ed.: 1 Tim. vi. 16.
+[^p61-2]: Ed.: 1 Tim. 6:16.
 
-[^p61-3]: Ed.: Compare Exod. xxxiii. 20.
+[^p61-3]: Ed.: Compare Exod. 33:20.
 
-[^p61-4]: Tr.: "the brightness of his glory, and the express image of his person"; Heb. i. 3. Wesley translates it himself in the next words.
+[^p61-4]: Tr.: "the brightness of his glory, and the express image of his person"; Heb. 1:3. Wesley translates it himself in the next words.
 
 [^p61-5]: Ed.: The saying goes back to Plato, *Phaedrus* 250D, and is quoted by Cicero, *De Officiis*, i. 5. The reference is given from memory.
 
-[^p61-6]: Ed.: Compare 2 Cor. iii. 18.
+[^p61-6]: Ed.: Compare 2 Cor. 3:18.
 
-[^p62-1]: Ed.: 1 Cor. ii. 10.
+[^p62-1]: Ed.: 1 Cor. 2:10.
 
-[^p62-2]: Ed.: 1 Cor. xiii. 9.
+[^p62-2]: Ed.: 1 Cor. 13:9.
 
-[^p62-3]: Ed.: Job xxxvii. 19.
+[^p62-3]: Ed.: Job 37:19.
 
-[^p62-4]: Ed.: Compare Job iv. 19.
+[^p62-4]: Ed.: Compare Job 4:19.
 
-[^p62-5]: Ed.: 1 Cor. xiii. 11.
+[^p62-5]: Ed.: 1 Cor. 13:11.
 
-[^p62-6]: Ed.: 1 Cor. xiii. 9.
+[^p62-6]: Ed.: 1 Cor. 13:9.
 
-[^p63-1]: Ed.: Rom. vii. 12.
+[^p63-1]: Ed.: Rom. 7:12.
 
 [^p63-2]: Ed.: 1750 reads "in our heart."
 
@@ -204,152 +204,152 @@ I am afraid this great and important truth is little understood, not only by the
 
 [^p63-4]: Tr.: "religion pure and undefiled."
 
-[^p63-5]: Ed.: 2 Cor. vi. 14.
+[^p63-5]: Ed.: 2 Cor. 6:14.
 
-[^p64-1]: Ed.: 1 Cor. iv. 5.
+[^p64-1]: Ed.: 1 Cor. 4:5.
 
-[^p64-2]: Ed.: Rom. vii. 13.
+[^p64-2]: Ed.: Rom. 7:13.
 
-[^p64-3]: Ed.: Rom. vii. 13.
+[^p64-3]: Ed.: Rom. 7:13.
 
-[^p64-4]: Ed.: Compare 1 Tim. vi. 9.
+[^p64-4]: Ed.: Compare 1 Tim. 6:9.
 
-[^p64-5]: Ed.: Jer. xvii. 9.
+[^p64-5]: Ed.: Jer. 17:9.
 
-[^p65-1]: Ed.: Matt. vi. 10.
+[^p65-1]: Ed.: Matt. 6:10.
 
-[^p66-1]: Ed.: Rev. iv. 11.
+[^p66-1]: Ed.: Rev. 4:11.
 
-[^p67-1]: Ed.: Rom. iii. 23.
+[^p67-1]: Ed.: Rom. 3:23.
 
-[^p67-2]: Ed.: Compare 2 Pet. ii. 5; Jude 14.
+[^p67-2]: Ed.: Compare 2 Pet. 2:5; Jude 14.
 
-[^p67-3]: Ed.: Compare James ii. 23.
+[^p67-3]: Ed.: Compare James 2:23.
 
-[^p67-4]: Ed.: Compare Isa. lx. 2.
+[^p67-4]: Ed.: Compare Isa. 60:2.
 
-[^p67-5]: Ed.: Compare Acts vii. 38.
+[^p67-5]: Ed.: Compare Acts 7:38.
 
-[^p67-6]: Ed.: Compare Gal. iv. 4.
+[^p67-6]: Ed.: Compare Gal. 4:4.
 
-[^p67-7]: Ed.: Compare Matt. v. 17.
+[^p67-7]: Ed.: Compare Matt. 5:17.
 
-[^p68-1]: Ed.: Compare 1 Cor. xv. 25.
+[^p68-1]: Ed.: Compare 1 Cor. 15:25.
 
-[^p68-2]: Ed.: 1 Cor. xv. 24, 28.
+[^p68-2]: Ed.: 1 Cor. 15:24, 28.
 
-[^p68-3]: Ed.: Compare Ps. xix. 10.
+[^p68-3]: Ed.: Compare Ps. 19:10.
 
-[^p68-4]: Ed.: Phil. iv. 8.
+[^p68-4]: Ed.: Phil. 4:8.
 
-[^p68-5]: Ed.: Compare Col. ii. 3.
+[^p68-5]: Ed.: Compare Col. 2:3.
 
-[^p68-6]: Ed.: Compare Matt. xii. 33.
+[^p68-6]: Ed.: Compare Matt. 12:33.
 
-[^p68-7]: Ed.: Compare Isa. xxxii. 17.
+[^p68-7]: Ed.: Compare Isa. 32:17.
 
-[^p68-8]: Ed.: Compare Phil. iv. 7.
+[^p68-8]: Ed.: Compare Phil. 4:7.
 
-[^p68-9]: Ed.: Compare 2 Cor. i. 12.
+[^p68-9]: Ed.: Compare 2 Cor. 1:12.
 
-[^p68-10]: Ed.: Eph. i. 14.
+[^p68-10]: Ed.: Eph. 1:14.
 
-[^p68-11]: Ed.: Eph. i. 14.
+[^p68-11]: Ed.: Eph. 1:14.
 
-[^p68-12]: Ed.: Compare 1 Tim. iii. 16.
+[^p68-12]: Ed.: Compare 1 Tim. 3:16.
 
-[^p68-13]: Ed.: Eph. iv. 30.
+[^p68-13]: Ed.: Eph. 4:30.
 
-[^p69-1]: Ed.: Mal. iii. 17.
+[^p69-1]: Ed.: Mal. 3:17.
 
-[^p69-2]: Ed.: 1 Pet. v. 4.
+[^p69-2]: Ed.: 1 Pet. 5:4.
 
-[^p69-3]: Ed.: Compare John xvi. 8.
+[^p69-3]: Ed.: Compare John 16:8.
 
-[^p69-4]: Ed.: Compare John iii. 36.
+[^p69-4]: Ed.: Compare John 3:36.
 
-[^p69-5]: Ed.: 2 Cor. v. 19.
+[^p69-5]: Ed.: 2 Cor. 5:19.
 
-[^p69-6]: Ed.: Compare Jer. xxiii. 29.
+[^p69-6]: Ed.: Compare Jer. 23:29.
 
-[^p69-7]: Tr.: "living and active," or, as Wesley goes on to say, "full of life and energy"; Heb. iv. 12.
+[^p69-7]: Tr.: "living and active," or, as Wesley goes on to say, "full of life and energy"; Heb. 4:12.
 
-[^p69-8]: Ed.: Heb. iv. 12.
+[^p69-8]: Ed.: Heb. 4:12.
 
-[^p69-9]: Ed.: Heb. iv. 12.
+[^p69-9]: Ed.: Heb. 4:12.
 
-[^p70-1]: Ed.: Compare Gen. iii. 7.
+[^p70-1]: Ed.: Compare Gen. 3:7.
 
-[^p70-2]: Ed.: Compare Rev. iii. 17.
+[^p70-2]: Ed.: Compare Rev. 3:17.
 
-[^p70-3]: Ed.: Compare Luke vii. 42.
+[^p70-3]: Ed.: Compare Luke 7:42.
 
-[^p70-4]: Ed.: Rom. iii. 19.
+[^p70-4]: Ed.: Rom. 3:19.
 
-[^p70-5]: Ed.: Compare 1 Tim. v. 6.
+[^p70-5]: Ed.: Compare 1 Tim. 5:6.
 
-[^p70-6]: Ed.: Eph. ii. 1.
+[^p70-6]: Ed.: Eph. 2:1.
 
-[^p70-7]: Ed.: Compare Gal. iii. 24.
+[^p70-7]: Ed.: Compare Gal. 3:24.
 
-[^p70-8]: Ed.: Phil. iii. 3.
+[^p70-8]: Ed.: Phil. 3:3.
 
-[^p70-9]: Ed.: Compare Isa. xxxvi. 6.
+[^p70-9]: Ed.: Compare Isa. 36:6.
 
-[^p70-10]: Ed.: Compare Job x. 1.
+[^p70-10]: Ed.: Compare Job 10:1.
 
 [^p70-11]: Ed.: Charles Wesley, from the hymn "Jesu, the sinner's Friend, to Thee" (*Hymns and Sacred Poems*, 1739). The source is given from memory.
 
-[^p71-1]: Ed.: Rom. x. 4.
+[^p71-1]: Ed.: Rom. 10:4.
 
 [^p71-2]: Ed.: Charles Wesley, from the hymn "Blest be the dear uniting love" (*Hymns and Sacred Poems*, 1742). The source is given from memory.
 
-[^p72-1]: Ed.: Compare Col. ii. 14.
+[^p72-1]: Ed.: Compare Col. 2:14.
 
-[^p72-2]: Ed.: Rom. iii. 24.
+[^p72-2]: Ed.: Rom. 3:24.
 
-[^p72-3]: Ed.: Compare 1 John i. 7.
+[^p72-3]: Ed.: Compare 1 John 1:7.
 
-[^p72-4]: Ed.: Compare John i. 16.
+[^p72-4]: Ed.: Compare John 1:16.
 
-[^p72-5]: Ed.: Ps. cxix. 97, *Prayer Book* version.
+[^p72-5]: Ed.: Ps. 119:97, *Prayer Book* version.
 
-[^p73-1]: Ed.: Exod. xx. 13; compare Matt. v. 21, 22.
+[^p73-1]: Ed.: Exod. 20:13; compare Matt. 5:21, 22.
 
-[^p73-2]: Ed.: Compare James i. 4.
+[^p73-2]: Ed.: Compare James 1:4.
 
-[^p73-3]: Ed.: Heb. iii. 12.
+[^p73-3]: Ed.: Heb. 3:12.
 
-[^p73-4]: Ed.: Ps. cxix. 127, *Prayer Book* version.
+[^p73-4]: Ed.: Ps. 119:127, *Prayer Book* version.
 
-[^p74-1]: Ed.: Compare James iv. 11.
+[^p74-1]: Ed.: Compare James 4:11.
 
-[^p74-2]: Ed.: James iv. 11.
+[^p74-2]: Ed.: James 4:11.
 
 [^p74-3]: Ed.: 1771 misprints the number of this paragraph "2."
 
-[^p74-4]: Ed.: Rom. vii. 12.
+[^p74-4]: Ed.: Rom. 7:12.
 
-[^p74-5]: Ed.: Compare Prov. iii. 3.
+[^p74-5]: Ed.: Compare Prov. 3:3.
 
-[^p75-1]: Ed.: Compare Prov. iii. 3.
+[^p75-1]: Ed.: Compare Prov. 3:3.
 
-[^p75-2]: Ed.: Rom. viii. 4.
+[^p75-2]: Ed.: Rom. 8:4.
 
-[^p75-3]: Ed.: Eph. iii. 19.
+[^p75-3]: Ed.: Eph. 3:19.
 
-[^p75-4]: Ed.: Compare Jer. xxxi. 33.
+[^p75-4]: Ed.: Compare Jer. 31:33.
 
-[^p75-5]: Ed.: Gal. v. 1.
+[^p75-5]: Ed.: Gal. 5:1.
 
-[^p75-6]: Ed.: Compare Mark xii. 30.
+[^p75-6]: Ed.: Compare Mark 12:30.
 
 [^p75-7]: Ed.: Compare the second collect at Morning Prayer: "whose service is perfect freedom."
 
-[^p75-8]: Ed.: Compare Luke i. 6.
+[^p75-8]: Ed.: Compare Luke 1:6.
 
-[^p75-9]: Ed.: Gal. v. 1.
+[^p75-9]: Ed.: Gal. 5:1.
 
-[^p76-1]: Ed.: Compare Heb. xii. 2.
+[^p76-1]: Ed.: Compare Heb. 12:2.
 
-[^p76-2]: Ed.: James i. 25.
+[^p76-2]: Ed.: James 1:25.

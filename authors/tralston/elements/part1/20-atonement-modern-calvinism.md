@@ -146,7 +146,7 @@ It is only necessary for us particularly to inquire for the sense in which they 
 
 [^p249-1]: Ed.: The text prints “entiled.”
 
-[^p257-1]: Ed.: See [John iii. 19]{.iref}.
+[^p257-1]: Ed.: See [John 3:19]{.iref}.
 
 [^p249-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

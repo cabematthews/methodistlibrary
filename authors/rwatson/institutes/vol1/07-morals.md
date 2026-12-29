@@ -56,11 +56,11 @@ Nor can the force of the argument in favour of the necessity of a direct revelat
 
 [^p56-5]: Moral. l. 4, c. 11.
 
-[^e56-1]: Tr.: “Against nature.” Compare Rom. i. 26.
+[^e56-1]: Tr.: “Against nature.” Compare Rom. 1:26.
 
 [^e56-2]: Ed.: Cicero, De Off. iii. 19. Watson translates in the words before the quotation.
 
-[^e56-3]: Ed.: [Exod. xx. 14]{.iref}.
+[^e56-3]: Ed.: [Exod. 20:14]{.iref}.
 
 [^p57-6]: Terence says of simple fornication, “*Non est scelus, adolescentulum scortari flagitium est.*” \[Tr.: “It is not a crime, it is no disgrace, for a young man to visit a harlot.” So the sense requires; as the words stand, *flagitium est* has lost its negative. Terence (Adelphi, 101–2) has *non est flagitium, mihi crede, adulescentulum scortari*, “it is no disgrace, believe me, for a young man to visit a harlot.”\] The Spartans, through a principle in the institutions of Lycurgus, which controlled their ancient opinions on this subject, in certain prescribed cases allowed adultery in the wife; and Plutarch, in his Life of Lycurgus, mentioning these laws, commends them as being made [φυσικως και πολιτικως,]{lang=grc} “according to nature and polity.” Callicratides, the Pythagorean, tells the wife that she must bear with her husband’s irregularities, since the *law* allows this to the man and not to the woman. Plutarch speaks to the same purpose in several places of his writings. On the other hand, some of the philosophers condemned adultery; and, in many places, it was punished in the woman with death, in the man with infamy. Still, however, the same vacillation of judgment, and the same limitations, of what they sometimes confess to be the ancient rule and custom, may be observed throughout; but as far as the authority of philosophers went, it was chiefly on the side of vicious practice. .
 
@@ -68,6 +68,6 @@ Nor can the force of the argument in favour of the necessity of a direct revelat
 
 [^p58-8]: “It is the business of all,” says Sir John Shore, “from the Ryot to the Dewan, to conceal and deceive. The simplest matters of fact are designedly covered with a veil, which no human understanding can penetrate.” The prevalence of perjury is so universal, as to involve the Judges in extreme perplexity. “The honest men,” says Mr. Strachey, “as well as the rogues, are perjured. Even where the real facts are sufficient to convict the offender, the witnesses against him must add others, often notoriously false, or utterly incredible, such as in Europe would wholly invalidate their testimony.”
 
-[^e58-1]: Ed.: [Eph. iv. 25]{.iref}; compare [Zech. viii. 16]{.iref}.
+[^e58-1]: Ed.: [Eph. 4:25]{.iref}; compare [Zech. 8:16]{.iref}.
 
-[^e58-2]: Ed.: [Rev. xxii. 15]{.iref}.
+[^e58-2]: Ed.: [Rev. 22:15]{.iref}.

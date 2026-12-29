@@ -6,7 +6,7 @@ title: "Sermon 6. The Righteousness of Faith"
 
 ## Sermon 6. The Righteousness of Faith
 
-[[Rom.]{.sc} x. 5, 6, 7, 8.]{.epi}[^p115-1]
+[[Rom.]{.sc} 10:5, 6, 7, 8.]{.epi}[^p115-1]
 
 Moses *describeth the righteousness which is of the law, that the man which doeth those things shall live by them.*[^p115-2]
 
@@ -16,7 +16,7 @@ Moses *describeth the righteousness which is of the law, that the man which doet
 
 *But what saith it? The word is nigh thee, even in thy mouth and in thy heart; that is the word of faith, which we preach.*[^p115-5]
 
-[]{#s6-0-1}1. The apostle does not here oppose the covenant given by *Moses,* to the covenant given by Christ. If we ever imagined this, it was for want of observing, that the latter, as well as the former part of these words, were spoken by *Moses* himself, to the people of *Israel,* and that, concerning the covenant which then was. *(Deut.* xxx. 11, 12, 14.) But it is the covenant of *grace,* which God through []{.pb n="116"}Christ hath established with men in all ages (as well before, and under the *Jewish* dispensation, as since God was manifest in the flesh)[^p116-1] which St. *Paul* here opposes to the covenant of *works,* made with *Adam* while in paradise; but commonly supposed to be the only covenant which God had made with man, particularly by those *Jews* of whom the apostle writes.
+[]{#s6-0-1}1. The apostle does not here oppose the covenant given by *Moses,* to the covenant given by Christ. If we ever imagined this, it was for want of observing, that the latter, as well as the former part of these words, were spoken by *Moses* himself, to the people of *Israel,* and that, concerning the covenant which then was. *(Deut.* 30:11, 12, 14.) But it is the covenant of *grace,* which God through []{.pb n="116"}Christ hath established with men in all ages (as well before, and under the *Jewish* dispensation, as since God was manifest in the flesh)[^p116-1] which St. *Paul* here opposes to the covenant of *works,* made with *Adam* while in paradise; but commonly supposed to be the only covenant which God had made with man, particularly by those *Jews* of whom the apostle writes.
 
 []{#s6-0-2}2. Of these it was that he so affectionately speaks, in the beginning of this chapter. *My heart's desire and prayer to God for Israel is, that they may be saved. For I bear them record, that they have a zeal for God, but not according to knowledge. For they being ignorant of God's righteousness* (of the justification that flows from his mere grace and mercy, freely forgiving our sins through the Son of his love, through the redemption which is in Jesus) *and seeking to establish their own righteousness,*[^p116-2] (their own holiness, antecedent to faith in *him that justifieth the ungodly,*[^p116-3] as the ground of their pardon and acceptance) *have not submitted themselves unto the righteousness of God,*[^p116-4] and consequently seek death in the error of their life.[^p116-5]
 
@@ -95,247 +95,247 @@ Above all, how long wilt thou forget, that whatsoever thou dost, or whatsoever t
 
 [^p115-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 115-134. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not.
 
-[^p115-2]: Ed.: Rom. x. 5.
+[^p115-2]: Ed.: Rom. 10:5.
 
-[^p115-3]: Ed.: Rom. x. 6.
+[^p115-3]: Ed.: Rom. 10:6.
 
-[^p115-4]: Ed.: Rom. x. 7.
+[^p115-4]: Ed.: Rom. 10:7.
 
-[^p115-5]: Ed.: Rom. x. 8.
+[^p115-5]: Ed.: Rom. 10:8.
 
-[^p116-1]: Ed.: 1 Tim. iii. 16.
+[^p116-1]: Ed.: 1 Tim. 3:16.
 
-[^p116-2]: Ed.: Rom. x. 3.
+[^p116-2]: Ed.: Rom. 10:3.
 
-[^p116-3]: Ed.: Rom. iv. 5.
+[^p116-3]: Ed.: Rom. 4:5.
 
-[^p116-4]: Ed.: Rom. x. 3.
+[^p116-4]: Ed.: Rom. 10:3.
 
-[^p116-5]: Ed.: Wisdom i. 12.
+[^p116-5]: Ed.: Wisdom 1:12.
 
-[^p116-6]: Ed.: Rom. x. 4.
+[^p116-6]: Ed.: Rom. 10:4.
 
 [^p116-7]: Ed.: *Book of Common Prayer*, prayer of consecration at the Lord's Supper.
 
-[^p117-1]: Ed.: Luke x. 28.
+[^p117-1]: Ed.: Luke 10:28.
 
-[^p117-2]: Ed.: Heb. viii. 6.
+[^p117-2]: Ed.: Heb. 8:6.
 
-[^p117-3]: Ed.: Rom. x. 3.
+[^p117-3]: Ed.: Rom. 10:3.
 
-[^p117-4]: Ed.: Rom. x. 3.
+[^p117-4]: Ed.: Rom. 10:3.
 
-[^p117-5]: Ed.: Rom. x. 5.
+[^p117-5]: Ed.: Rom. 10:5.
 
-[^p118-1]: Ed.: James i. 4.
+[^p118-1]: Ed.: James 1:4.
 
-[^p118-2]: Ed.: 1 Pet. i. 15.
+[^p118-2]: Ed.: 1 Pet. 1:15.
 
-[^p118-3]: Ed.: 1 John iii. 3.
+[^p118-3]: Ed.: 1 John 3:3.
 
-[^p118-4]: Ed.: Matt. v. 48.
+[^p118-4]: Ed.: Matt. 5:48.
 
-[^p118-5]: Ed.: Mark xii. 30.
+[^p118-5]: Ed.: Mark 12:30.
 
-[^p118-6]: Ed.: 1 John iv. 16.
+[^p118-6]: Ed.: 1 John 4:16.
 
 [^p119-1]: Ed.: So spelled in 1771; the earlier printings have "Tittle," as 1771 itself has in II. 2.
 
-[^p119-2]: Ed.: Gen. ii. 7.
+[^p119-2]: Ed.: Gen. 2:7.
 
-[^p120-1]: Ed.: Phil. iii. 14.
+[^p120-1]: Ed.: Phil. 3:14.
 
-[^p120-2]: Ed.: Ps. ciii. 1.
+[^p120-2]: Ed.: Ps. 103:1.
 
-[^p120-3]: Ed.: Luke x. 28.
+[^p120-3]: Ed.: Luke 10:28.
 
-[^p120-4]: Ed.: 2 Cor. v. 1.
+[^p120-4]: Ed.: 2 Cor. 5:1.
 
-[^p120-5]: Ed.: Rom. x. 6.
+[^p120-5]: Ed.: Rom. 10:6.
 
-[^p120-6]: Ed.: Rom. x. 7.
+[^p120-6]: Ed.: Rom. 10:7.
 
-[^p120-7]: Ed.: Rom. x. 8.
+[^p120-7]: Ed.: Rom. 10:8.
 
-[^p120-8]: Ed.: Rom. x. 8.
+[^p120-8]: Ed.: Rom. 10:8.
 
-[^p121-1]: Gen. iii. 15.
+[^p121-1]: Gen. 3:15.
 
-[^p121-2]: Gen. xxii. 15, 18.
+[^p121-2]: Gen. 22:15, 18.
 
-[^p121-3]: Ed.: Gen. xxvi. 4.
+[^p121-3]: Ed.: Gen. 26:4.
 
-[^p121-4]: Ed.: 2 Tim. i. 10.
+[^p121-4]: Ed.: 2 Tim. 1:10.
 
-[^p121-5]: Ed.: Rom. x. 7.
+[^p121-5]: Ed.: Rom. 10:7.
 
-[^p121-6]: Ed.: Rom. viii. 11.
+[^p121-6]: Ed.: Rom. 8:11.
 
-[^p122-1]: Ed.: Rom. iv. 5.
+[^p122-1]: Ed.: Rom. 4:5.
 
-[^p122-2]: Gen. xv. 6.
+[^p122-2]: Gen. 15:6.
 
-[^p122-3]: Rom. iv. 11.
+[^p122-3]: Rom. 4:11.
 
-[^p122-4]: Ed.: Gen. xv. 6; Rom. iv. 11, 23.
+[^p122-4]: Ed.: Gen. 15:6; Rom. 4:11, 23.
 
-[^p122-5]: Ed.: Rom. iv. 24.
+[^p122-5]: Ed.: Rom. 4:24.
 
-[^p122-6]: Ed.: Rom. iv. 24.
+[^p122-6]: Ed.: Rom. 4:24.
 
 [^p122-7]: Ver. 23, 24, 25.
 
-[^p122-8]: Ed.: Rom. iv. 25.
+[^p122-8]: Ed.: Rom. 4:25.
 
-[^p122-9]: Ed.: Acts xvi. 31.
+[^p122-9]: Ed.: Acts 16:31.
 
-[^p122-10]: Ed.: The words turn round Gen. ii. 17, "in the day that thou eatest thereof thou shalt surely die."
+[^p122-10]: Ed.: The words turn round Gen. 2:17, "in the day that thou eatest thereof thou shalt surely die."
 
-[^p122-11]: Ed.: Ps. xxx. 5 (Prayer Book version).
+[^p122-11]: Ed.: Ps. 30:5 (Prayer Book version).
 
-[^p123-1]: Ed.: Rev. xx. 6.
+[^p123-1]: Ed.: Rev. 20:6.
 
-[^p123-2]: Ed.: 2 Tim. ii. 11, 12.
+[^p123-2]: Ed.: 2 Tim. 2:11, 12.
 
-[^p123-3]: Ed.: Rom. x. 8.
+[^p123-3]: Ed.: Rom. 10:8.
 
-[^p123-4]: Ed.: Rom. x. 8.
+[^p123-4]: Ed.: Rom. 10:8.
 
-[^p123-5]: Ed.: Rom. x. 9.
+[^p123-5]: Ed.: Rom. 10:9.
 
-[^p123-6]: Ed.: Acts iii. 15.
+[^p123-6]: Ed.: Acts 3:15.
 
-[^p123-7]: Ed.: Rom. x. 9.
+[^p123-7]: Ed.: Rom. 10:9.
 
-[^p123-8]: Ed.: John iii. 36.
+[^p123-8]: Ed.: John 3:36.
 
-[^p124-1]: Ed.: 1 John ii. 2.
+[^p124-1]: Ed.: 1 John 2:2.
 
 [^p124-2]: Ed.: *Book of Common Prayer*, Publick Baptism of Infants: "all men are conceived and born in sin".
 
-[^p125-1]: Ed.: Heb. x. 22.
+[^p125-1]: Ed.: Heb. 10:22.
 
-[^p125-2]: Ed.: Ps. xxxiii. 9.
+[^p125-2]: Ed.: Ps. 33:9.
 
-[^p125-3]: Ed.: Mark v. 36.
+[^p125-3]: Ed.: Mark 5:36.
 
-[^p125-4]: Ed.: Rom. iii. 26.
+[^p125-4]: Ed.: Rom. 3:26.
 
 [^p125-5]: Ed.: The paragraph has no number of its own in 1771.
 
-[^p125-6]: Ed.: Matt. vii. 26.
+[^p125-6]: Ed.: Matt. 7:26.
 
-[^p126-1]: Ed.: Phil. iii. 9.
+[^p126-1]: Ed.: Phil. 3:9.
 
-[^p126-2]: Ed.: Eph. iv. 29, where the Authorized Version has "that it may minister grace unto the hearers".
+[^p126-2]: Ed.: Eph. 4:29, where the Authorized Version has "that it may minister grace unto the hearers".
 
-[^p126-3]: Ed.: 1 Cor. x. 31.
+[^p126-3]: Ed.: 1 Cor. 10:31.
 
-[^p126-4]: Ed.: 1 Cor. x. 31.
+[^p126-4]: Ed.: 1 Cor. 10:31.
 
-[^p126-5]: Ed.: Zech. xiv. 20.
+[^p126-5]: Ed.: Zech. 14:20.
 
-[^p126-6]: Ed.: Deut. xiii. 3.
+[^p126-6]: Ed.: Deut. 13:3.
 
-[^p127-1]: Ed.: 1 Thess. v. 17, 18.
+[^p127-1]: Ed.: 1 Thess. 5:17, 18.
 
 [^p127-2]: Ed.: 1754 and 1769 read "which is."
 
-[^p127-3]: Ed.: Ps. cxxx. 3 (Prayer Book version).
+[^p127-3]: Ed.: Ps. 130:3 (Prayer Book version).
 
-[^p127-4]: Ed.: Ps. cxliii. 2.
+[^p127-4]: Ed.: Ps. 143:2.
 
-[^p127-5]: Ed.: James ii. 10.
+[^p127-5]: Ed.: James 2:10.
 
-[^p128-1]: Ed.: Heb. x. 27.
+[^p128-1]: Ed.: Heb. 10:27.
 
-[^p128-2]: Ed.: Ps. li. 5 (Prayer Book version).
+[^p128-2]: Ed.: Ps. 51:5 (Prayer Book version).
 
-[^p128-3]: Ed.: Ps. li. 5.
+[^p128-3]: Ed.: Ps. 51:5.
 
-[^p128-4]: Ed.: James iii. 15.
+[^p128-4]: Ed.: James 3:15.
 
-[^p128-5]: Ed.: Ps. xiv. 1.
+[^p128-5]: Ed.: Ps. 14:1.
 
-[^p128-6]: Ed.: Rom. vii. 18.
+[^p128-6]: Ed.: Rom. 7:18.
 
-[^p128-7]: Ed.: Ps. xl. 12.
+[^p128-7]: Ed.: Ps. 40:12.
 
-[^p128-8]: Ed.: Phil. iii. 9.
+[^p128-8]: Ed.: Phil. 3:9.
 
 [^p128-9]: Ed.: That is, to waive it.
 
-[^p129-1]: Ed.: 2 Tim. iii. 4.
+[^p129-1]: Ed.: 2 Tim. 3:4.
 
-[^p129-2]: Ed.: Hab. i. 13.
+[^p129-2]: Ed.: Hab. 1:13.
 
-[^p129-3]: Ed.: Rom. ii. 8.
+[^p129-3]: Ed.: Rom. 2:8.
 
-[^p129-4]: Ed.: Rom. vi. 23.
+[^p129-4]: Ed.: Rom. 6:23.
 
-[^p130-1]: Ed.: Rom. iv. 13.
+[^p130-1]: Ed.: Rom. 4:13.
 
 [^p130-2]: Ed.: An old form of "chosen."
 
-[^p130-3]: Ed.: Eccles. viii. 4; Job ix. 12.
+[^p130-3]: Ed.: Eccles. 8:4; Job 9:12.
 
-[^p130-4]: Ed.: Eccles. vi. 10.
+[^p130-4]: Ed.: Eccles. 6:10.
 
-[^p130-5]: Ed.: Ps. ciii. 19.
+[^p130-5]: Ed.: Ps. 103:19.
 
-[^p130-6]: Ed.: 1 Sam. iii. 18.
+[^p130-6]: Ed.: 1 Sam. 3:18.
 
-[^p131-1]: Ed.: Ps. lxiii. 3.
+[^p131-1]: Ed.: Ps. 63:3.
 
-[^p131-2]: Ed.: Compare Ps. xiv. 3.
+[^p131-2]: Ed.: Compare Ps. 14:3.
 
-[^p131-3]: Ed.: Rom. x. 3.
+[^p131-3]: Ed.: Rom. 10:3.
 
-[^p131-4]: Ed.: Acts xvi. 31.
+[^p131-4]: Ed.: Acts 16:31.
 
 [^p132-1]: Ed.: The number 2 is wanting before this paragraph in 1771.
 
 [^p132-2]: Ed.: So printed in 1771; read "hands."
 
-[^p132-3]: Ed.: Luke xiv. 17.
+[^p132-3]: Ed.: Luke 14:17.
 
-[^p132-4]: Ed.: Acts xxii. 16.
+[^p132-4]: Ed.: Acts 22:16.
 
-[^p132-5]: Ed.: Zech. xiii. 1.
+[^p132-5]: Ed.: Zech. 13:1.
 
-[^p132-6]: Ed.: Rev. vii. 14.
+[^p132-6]: Ed.: Rev. 7:14.
 
-[^p132-7]: Ed.: Ps. li. 7.
+[^p132-7]: Ed.: Ps. 51:7.
 
-[^p132-8]: Ed.: Luke vii. 47.
+[^p132-8]: Ed.: Luke 7:47.
 
-[^p132-9]: Ed.: Heb. xii. 2; John xi. 36.
+[^p132-9]: Ed.: Heb. 12:2; John 11:36.
 
 [^p133-1]: Ed.: From the hymn "Behold the Saviour of mankind," by Samuel Wesley, father of John Wesley.
 
 [^p133-2]: Ed.: 1771 prints "thy head he waters," a misprint corrected here from the earlier printings.
 
-[^p133-3]: Ed.: Jer. ix. 1.
+[^p133-3]: Ed.: Jer. 9:1.
 
 [^p133-4]: Ed.: 1771 does not print the mark that should close this speech; it is supplied here.
 
-[^p133-5]: Ed.: Matt. xxiv. 48.
+[^p133-5]: Ed.: Matt. 24:48.
 
-[^p133-6]: Ed.: Luke i. 78.
+[^p133-6]: Ed.: Luke 1:78.
 
-[^p133-7]: Ed.: Matt. xxiv. 33.
+[^p133-7]: Ed.: Matt. 24:33.
 
-[^p133-8]: Ed.: Lam. iii. 22.
+[^p133-8]: Ed.: Lam. 3:22.
 
-[^p134-1]: Ed.: Gal. ii. 20.
+[^p134-1]: Ed.: Gal. 2:20.
 
-[^p134-2]: Ed.: 2 Cor. i. 9.
+[^p134-2]: Ed.: 2 Cor. 1:9.
 
-[^p134-3]: Ed.: Acts xvi. 31.
+[^p134-3]: Ed.: Acts 16:31.
 
-[^p134-4]: Ed.: Deut. xxxii. 43.
+[^p134-4]: Ed.: Deut. 32:43.
 
-[^p134-5]: Ed.: Heb. viii. 12.
+[^p134-5]: Ed.: Heb. 8:12.
 
 [^p123-9]: Ed.: 1769 reads "we."
 

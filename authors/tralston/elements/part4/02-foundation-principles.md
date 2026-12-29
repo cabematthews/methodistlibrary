@@ -22,7 +22,7 @@ Having now premised some of the radical and general principles pertaining to hum
 
 The *Christian Church* must be either a *divine* or *human* institution. A divine institution, according to the principles laid down, derives its authority from the appointment of *God*—a human institution from the appointment of *man.* It should not, however, be overlooked, that an institution may be *divine* in some respects, and *human* in other respects; but the distinction is obvious. So far as it originates in the appointment of God, or has been prescribed by his authority, it is *divine;* but so far as any thing pertaining to it has been left to the judgment and discretion of uninspired man, it is *human.*
 
-It may be said, with propriety, that the *State* and *family* are, to a certain extent, divine institutions; for the one originates in the express []{.pb n="862"}appointment of God, and the other is *of God;* for it is written: “There is no power but of God. The powers that be are ordained of God.” [Rom. xiii. 1]{.iref}. Therefore it is true, whether we speak of the institution of the Church, the State, or the family, the same principle applies in precisely the same way. Just so far only as they originate in the appointment or by the authority of God, to the same extent are they divine institutions.
+It may be said, with propriety, that the *State* and *family* are, to a certain extent, divine institutions; for the one originates in the express []{.pb n="862"}appointment of God, and the other is *of God;* for it is written: “There is no power but of God. The powers that be are ordained of God.” [Rom. 13:1]{.iref}. Therefore it is true, whether we speak of the institution of the Church, the State, or the family, the same principle applies in precisely the same way. Just so far only as they originate in the appointment or by the authority of God, to the same extent are they divine institutions.
 
 That the Christian Church is a *divine* institution, in a high and important sense of the word, is admitted by all Christians. Every thing essential to its constitution is founded upon the appointment of God. We are not, however, to infer from this, that every thing should be excerpted from the Church which God has not expressly appointed. To say that God has prescribed *nothing* in reference to the institution and organization of the Church, is to deny that it is a divine institution at all; but to contend that nothing may be connected with its organization except what God has expressly appointed, is a position unwarranted by the word of God—nor is it maintained by any denomination of Christians.
 
@@ -64,12 +64,12 @@ As Jesus Christ is thus invested with the supreme authority of Heaven, it necess
 
 :::
 
-[^p863-1]: Ed.: See [Heb. viii. 5]{.iref}.
+[^p863-1]: Ed.: See [Heb. 8:5]{.iref}.
 
-[^p864-1]: Ed.: [Isa. lxi. 1]{.iref}.
+[^p864-1]: Ed.: [Isa. 61:1]{.iref}.
 
-[^p864-2]: Ed.: [Matt. xxviii. 18]{.iref}.
+[^p864-2]: Ed.: [Matt. 28:18]{.iref}.
 
-[^p864-3]: Ed.: [John xiv. 10]{.iref}.
+[^p864-3]: Ed.: [John 14:10]{.iref}.
 
 [^p863-2]: Ed.: No comma can be seen here in the printed page. It is supplied.

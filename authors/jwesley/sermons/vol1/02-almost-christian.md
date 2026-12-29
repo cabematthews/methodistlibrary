@@ -6,7 +6,7 @@ title: "Sermon 2. The Almost Christian"
 
 ## Sermon 2. The Almost Christian
 
-[[Acts]{.sc} xxvi. 28.]{.epi}[^p32-1][^p32-2]
+[[Acts]{.sc} 26:28.]{.epi}[^p32-1][^p32-2]
 
 *Almost thou persuadest* me *to be a Christian.*[^p32-3]
 
@@ -79,41 +79,41 @@ III.) 3. There is yet one thing more that may be separately considered, tho' it 
 
 [^p32-2]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 32-45. It has been compared with a separate printing of 1744 and with *Sermons on Several Occasions*, vol. I, in the editions of 1746, 1754 and 1769. "1744 to 1769" in these notes means that all four agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not.
 
-[^p32-3]: Ed.: Acts xxvi. 28.
+[^p32-3]: Ed.: Acts 26:28.
 
 [^p32-4]: Ed.: The rest of the phrase, "a Christian," is left to be understood; the earlier printings have the same.
 
 [^p34-1]: Ed.: 1744 to 1769 read "from all Detraction."
 
-[^p34-2]: Ed.: Eph. v. 4.
+[^p34-2]: Ed.: Eph. 5:4.
 
-[^p34-3]: Tr.: "ready wit," the word translated "jesting" in Eph. v. 4. The breathing and accent, unclear in 1771, are given in the usual form. Aristotle counts it a virtue in the *Nicomachean Ethics*, iv. 8.
+[^p34-3]: Tr.: "ready wit," the word translated "jesting" in Eph. 5:4. The breathing and accent, unclear in 1771, are given in the usual form. Aristotle counts it a virtue in the *Nicomachean Ethics*, iv. 8.
 
-[^p34-4]: Ed.: Eph. iv. 29.
+[^p34-4]: Ed.: Eph. 4:29.
 
-[^p34-5]: Ed.: Eph. iv. 30.
+[^p34-5]: Ed.: Eph. 4:30.
 
-[^p34-6]: Ed.: Eph. v. 18.
+[^p34-6]: Ed.: Eph. 5:18.
 
-[^p35-1]: Ed.: Compare Tobit iv. 15; Matt. vii. 12.
+[^p35-1]: Ed.: Compare Tobit 4:15; Matt. 7:12.
 
 [^p35-2]: Ed.: 1744 to 1769 read "with all his Might."
 
-[^p35-3]: Ed.: Eccles. ix. 10.
+[^p35-3]: Ed.: Eccles. 9:10.
 
-[^p35-4]: Ed.: Rom. xii. 11.
+[^p35-4]: Ed.: Rom. 12:11.
 
-[^p35-5]: Ed.: Gal. vi. 10.
+[^p35-5]: Ed.: Gal. 6:10.
 
-[^p35-6]: Ed.: Zech. xiii. 1.
+[^p35-6]: Ed.: Zech. 13:1.
 
-[^p35-7]: Ed.: Titus ii. 10.
+[^p35-7]: Ed.: Titus 2:10.
 
-[^p35-8]: Ed.: Heb. x. 25.
+[^p35-8]: Ed.: Heb. 10:25.
 
-[^p36-1]: Ed.: 2 Tim. iii. 5.
+[^p36-1]: Ed.: 2 Tim. 3:5.
 
-[^p36-2]: Ed.: Luke xviii. 13.
+[^p36-2]: Ed.: Luke 18:13.
 
 [^p37-1]: Good men avoid sin from the love of virtue; Wicked men avoid sin from a fear of punishment.
 
@@ -123,73 +123,73 @@ III.) 3. There is yet one thing more that may be separately considered, tho' it 
 
 [^p37-4]: Ed.: Horace, *Epistles* I. xvi. 48; literally, "You shall not feed the crows on a cross."
 
-[^p37-5]: Ed.: Compare Matt. vi. 2.
+[^p37-5]: Ed.: Compare Matt. 6:2.
 
-[^p38-1]: Ed.: Compare 2 Cor. vii. 4.
+[^p38-1]: Ed.: Compare 2 Cor. 7:4.
 
-[^p38-2]: Ed.: 2 Cor. xii. 13.
+[^p38-2]: Ed.: 2 Cor. 12:13.
 
-[^p39-1]: Ed.: Acts xxiv. 16.
+[^p39-1]: Ed.: Acts 24:16.
 
-[^p39-2]: Ed.: Eph. v. 16.
+[^p39-2]: Ed.: Eph. 5:16.
 
-[^p39-3]: Ed.: 1 Tim. vi. 12.
+[^p39-3]: Ed.: 1 Tim. 6:12.
 
-[^p39-4]: Ed.: Rom. ix. 1.
+[^p39-4]: Ed.: Rom. 9:1.
 
-[^p39-5]: Ed.: Mark xii. 30.
+[^p39-5]: Ed.: Mark 12:30.
 
 [^p39-6]: Ed.: 1744 to 1769 read "Such a Love of God is this."
 
-[^p39-7]: Ed.: Luke i. 47.
+[^p39-7]: Ed.: Luke 1:47.
 
-[^p39-8]: Ed.: Ps. xxxvii. 4.
+[^p39-8]: Ed.: Ps. 37:4.
 
-[^p39-9]: Ed.: 1 Thess. v. 18.
+[^p39-9]: Ed.: 1 Thess. 5:18.
 
-[^p39-10]: Ed.: Isa. xxvi. 8.
+[^p39-10]: Ed.: Isa. 26:8.
 
-[^p40-1]: Ed.: Ps. lxxiii. 25.
+[^p40-1]: Ed.: Ps. 73:25.
 
-[^p40-2]: Ed.: Gal. vi. 14.
+[^p40-2]: Ed.: Gal. 6:14.
 
-[^p40-3]: Ed.: 1 John ii. 16.
+[^p40-3]: Ed.: 1 John 2:16.
 
-[^p40-4]: Ed.: 1 Cor. xiii. 4.
+[^p40-4]: Ed.: 1 Cor. 13:4.
 
 [^p40-5]: Ed.: 1744 and 1746 read the same; 1754 and 1769 read "dwelleth."
 
-[^p40-6]: Ed.: 1 John iv. 16.
+[^p40-6]: Ed.: 1 John 4:16.
 
-[^p40-7]: Ed.: Mark xii. 31.
+[^p40-7]: Ed.: Mark 12:31.
 
-[^p40-8]: Ed.: Num. xvi. 22; Heb. xii. 9.
+[^p40-8]: Ed.: Num. 16:22; Heb. 12:9.
 
-[^p40-9]: Ed.: Eph. v. 2.
+[^p40-9]: Ed.: Eph. 5:2.
 
-[^p40-10]: Ed.: 1 Cor. xiii. 4.
+[^p40-10]: Ed.: 1 Cor. 13:4.
 
-[^p40-11]: Ed.: 1 Cor. xiii. 5.
+[^p40-11]: Ed.: 1 Cor. 13:5.
 
-[^p40-12]: Ed.: 1 Cor. ix. 22.
+[^p40-12]: Ed.: 1 Cor. 9:22.
 
-[^p40-13]: Ed.: 1 Cor. xiii. 5.
+[^p40-13]: Ed.: 1 Cor. 13:5.
 
-[^p40-14]: Ed.: 1 Cor. xiii. 5, where the Authorized Version has "is not easily provoked".
+[^p40-14]: Ed.: 1 Cor. 13:5, where the Authorized Version has "is not easily provoked".
 
 [^p41-1]: Ed.: 1744 to 1769 read "is not made perfect in Love."
 
-[^p41-2]: Ed.: 1 Cor. xiii. 5.
+[^p41-2]: Ed.: 1 Cor. 13:5.
 
-[^p41-3]: Ed.: 1 Cor. xiii. 6.
+[^p41-3]: Ed.: 1 Cor. 13:6.
 
-[^p41-4]: Ed.: 1 Cor. xiii. 7.
+[^p41-4]: Ed.: 1 Cor. 13:7.
 
-[^p41-5]: Ed.: 1 John v. 1; John i. 12.
+[^p41-5]: Ed.: 1 John 5:1; John 1:12.
 
-[^p41-6]: Ed.: 1 John v. 4.
+[^p41-6]: Ed.: 1 John 5:4.
 
-[^p41-7]: Ed.: John iii. 36; John v. 24.
+[^p41-7]: Ed.: John 3:36; John 5:24.
 
 [^p41-8]: Homily on the salvation of man.
 
@@ -199,48 +199,48 @@ III.) 3. There is yet one thing more that may be separately considered, tho' it 
 
 [^p41-11]: Ed.: 1744 to 1769 read "all Kind."
 
-[^p42-1]: Ed.: Acts xv. 9.
+[^p42-1]: Ed.: Acts 15:9.
 
-[^p42-2]: Ed.: 1 John i. 9.
+[^p42-2]: Ed.: 1 John 1:9.
 
-[^p42-3]: Ed.: 2 Cor. vii. 1.
+[^p42-3]: Ed.: 2 Cor. 7:1.
 
-[^p43-1]: Ed.: Gal. v. 6.
+[^p43-1]: Ed.: Gal. 5:6.
 
-[^p43-2]: Ed.: Prov. xv. 11.
+[^p43-2]: Ed.: Prov. 15:11.
 
-[^p43-3]: Ed.: Col. iii. 17.
+[^p43-3]: Ed.: Col. 3:17.
 
-[^p44-1]: Ed.: 1 Pet. ii. 5.
+[^p44-1]: Ed.: 1 Pet. 2:5.
 
-[^p44-2]: Ed.: 1 John iv. 21.
+[^p44-2]: Ed.: 1 John 4:21.
 
-[^p44-3]: Ed.: Gal. ii. 20.
+[^p44-3]: Ed.: Gal. 2:20.
 
-[^p44-4]: Ed.: Compare Micah vii. 19.
+[^p44-4]: Ed.: Compare Micah 7:19.
 
-[^p44-5]: Ed.: Col. ii. 14.
+[^p44-5]: Ed.: Col. 2:14.
 
-[^p44-6]: Ed.: Eph. i. 7; Col. i. 14.
+[^p44-6]: Ed.: Eph. 1:7; Col. 1:14.
 
-[^p44-7]: Ed.: Rom. viii. 16.
+[^p44-7]: Ed.: Rom. 8:16.
 
-[^p45-1]: Ed.: Matt. xxvi. 24.
+[^p45-1]: Ed.: Matt. 26:24.
 
-[^p45-2]: Ed.: Isa. lv. 6.
+[^p45-2]: Ed.: Isa. 55:6.
 
-[^p45-3]: Ed.: Exod. xxxiv. 6, 7.
+[^p45-3]: Ed.: Exod. 34:6, 7.
 
-[^p45-4]: Ed.: Rom. v. 6.
+[^p45-4]: Ed.: Rom. 5:6.
 
-[^p45-5]: Ed.: 2 Tim. i. 12.
+[^p45-5]: Ed.: 2 Tim. 1:12.
 
-[^p45-6]: Ed.: John xx. 28.
+[^p45-6]: Ed.: John 20:28.
 
-[^p45-7]: Ed.: Luke xviii. 1.
+[^p45-7]: Ed.: Luke 18:1.
 
-[^p45-8]: Ed.: John xxi. 17.
+[^p45-8]: Ed.: John 21:17.
 
-[^p45-9]: Ed.: Rom. iii. 24; v. 1, 2, 5.
+[^p45-9]: Ed.: Rom. 3:24; 5:1, 2, 5.
 
 [^p39-11]: Ed.: 1769 leaves out "to."

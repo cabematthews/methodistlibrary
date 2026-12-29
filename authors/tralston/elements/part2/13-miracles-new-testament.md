@@ -90,21 +90,21 @@ But we ask, where, among all the considerations that can influence the rational 
 
 :::
 
-[^p637-1]: Ed.: See [John ix. 7]{.iref}.
+[^p637-1]: Ed.: See [John 9:7]{.iref}.
 
-[^p637-2]: Ed.: [Luke vii. 14, 15]{.iref}.
+[^p637-2]: Ed.: [Luke 7:14, 15]{.iref}.
 
-[^p639-1]: Ed.: [1 Cor. xv. 14]{.iref}.
+[^p639-1]: Ed.: [1 Cor. 15:14]{.iref}.
 
-[^p640-1]: Ed.: [Matt. xxviii. 13]{.iref}.
+[^p640-1]: Ed.: [Matt. 28:13]{.iref}.
 
-[^p643-1]: Ed.: See [Matt. xviii. 16]{.iref}.
+[^p643-1]: Ed.: See [Matt. 18:16]{.iref}.
 
-[^p643-2]: Ed.: [Luke xxiv. 35]{.iref}.
+[^p643-2]: Ed.: [Luke 24:35]{.iref}.
 
-[^p643-3]: Ed.: See [Acts i. 3]{.iref}.
+[^p643-3]: Ed.: See [Acts 1:3]{.iref}.
 
-[^p643-4]: Ed.: [1 Cor. xv. 8]{.iref}.
+[^p643-4]: Ed.: [1 Cor. 15:8]{.iref}.
 
 [^p637-3]: Ed.: Printed “arise?.”
 

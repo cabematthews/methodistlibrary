@@ -20,6 +20,6 @@ New-York: published by G. Lane & C. B. Tippett, 200 Mulberry-street. J. Collord,
 
 [The Author.]{.sc}
 
-[^p3-1]: Ed.: See 2 Tim. iii. 15.
+[^p3-1]: Ed.: See 2 Tim. 3:15.
 
-[^p3-2]: Ed.: See 2 Pet. i. 11.
+[^p3-2]: Ed.: See 2 Pet. 1:11.

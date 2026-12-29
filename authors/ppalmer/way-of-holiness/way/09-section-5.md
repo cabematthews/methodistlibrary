@@ -50,30 +50,30 @@ She now came to the decision that if called to live *peculiarly* the life of fai
 
 [^p33-1]: Ed.: From Charles Wesley’s hymn “God of eternal truth and grace.”
 
-[^p33-2]: Ed.: 1 Pet. i. 16.
+[^p33-2]: Ed.: 1 Pet. 1:16.
 
-[^p34-1]: Ed.: See 1 Cor. iv. 7.
+[^p34-1]: Ed.: See 1 Cor. 4:7.
 
-[^p34-2]: Ed.: See James i. 17.
+[^p34-2]: Ed.: See James 1:17.
 
-[^p34-3]: Ed.: Job i. 21.
+[^p34-3]: Ed.: Job 1:21.
 
 [^p35-1]: Ed.: From the hymn “O why did I my Saviour leave,” no. 97 in the *Collection of Hymns* of the Methodist Episcopal Church (1847), where the first line has “when God I see.”
 
-[^p35-2]: Ed.: 2 Cor. i. 9.
+[^p35-2]: Ed.: 2 Cor. 1:9.
 
 [^p35-3]: Ed.: From Charles Wesley’s hymn “Father, to thee my soul I lift.”
 
-[^p36-1]: Ed.: 2 Cor. vi. 2.
+[^p36-1]: Ed.: 2 Cor. 6:2.
 
-[^p36-2]: Ed.: 2 Cor. vi. 17.
+[^p36-2]: Ed.: 2 Cor. 6:17.
 
 [^p37-1]: Ed.: The closing quotation mark is not in the printing of 1845.
 
-[^p38-1]: Ed.: Rom. i. 17.
+[^p38-1]: Ed.: Rom. 1:17.
 
-[^p39-1]: Ed.: See Heb. xi. 8.
+[^p39-1]: Ed.: See Heb. 11:8.
 
-[^p39-2]: Ed.: Gen. xvii. 1.
+[^p39-2]: Ed.: Gen. 17:1.
 
-[^p39-3]: Ed.: Eph. vi. 16.
+[^p39-3]: Ed.: Eph. 6:16.

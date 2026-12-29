@@ -10,9 +10,9 @@ title: "Chapter X. Our Duty to Our Neighbor—Its General Principles Considered"
 
 Agreeably to our Lord’s comment on the moral law, our duty to God, which we have already considered, was embraced in the *first* of the two tables of stone, and our duty to our neighbor in the *second.* The former is all fulfilled in *loving God supremely;* the latter in *loving our neighbor as ourselves.*
 
-To the latter branch of this duty, or to the second table of the Decalogue, we now call attention. In our Saviour’s epitomized presentation of the moral law, the six commandments of the second table are all comprised in this sentence, “Thou shalt love thy neighbor as thyself;” and also in our Saviour’s golden rule ([Matt. vii. 12]{.iref}).
+To the latter branch of this duty, or to the second table of the Decalogue, we now call attention. In our Saviour’s epitomized presentation of the moral law, the six commandments of the second table are all comprised in this sentence, “Thou shalt love thy neighbor as thyself;” and also in our Saviour’s golden rule ([Matt. 7:12]{.iref}).
 
-St. Paul comments on the moral law in perfect accordance with our Saviour’s teachings. He says: “He that loveth another hath fulfilled the law. For this, Thou shalt not commit adultery, Thou shalt not kill, Thou shalt not steal, Thou shalt not bear false witness, Thou shalt not covet; and if there be any other commandment, it is briefly comprehended in this saying, namely, Thou shalt love thy neighbor as thyself. Love worketh no ill to his neighbor; therefore love is the fulfilling of the law.” [Rom. xiii. 8-10]{.iref}.
+St. Paul comments on the moral law in perfect accordance with our Saviour’s teachings. He says: “He that loveth another hath fulfilled the law. For this, Thou shalt not commit adultery, Thou shalt not kill, Thou shalt not steal, Thou shalt not bear false witness, Thou shalt not covet; and if there be any other commandment, it is briefly comprehended in this saying, namely, Thou shalt love thy neighbor as thyself. Love worketh no ill to his neighbor; therefore love is the fulfilling of the law.” [Rom. 13:8-10]{.iref}.
 
 Thus it appears that all moral obligation—our duty to God, ourselves, and others—is comprised in one word—[Love]{.sc}. Here is the grand center and source whence all duty is derived—love to God and love to man. How sublimely simple and comprehensive is this comment of Christ; and how beautiful the illustration of St. Paul! In considering []{.pb n="816"}this moral code, so far as it relates to *our love to our neighbor,* two things are to be noticed—
 
@@ -24,7 +24,7 @@ In this chapter we will consider *the general principles embraced.*
 
 These are all comprised in the six commandments of the second table; and no more simple and correct method of analyzing and illustrating the subject can be adopted than to consider each of these commandments separately.
 
-I\. The *fifth* commandment—the *first* in the second table—reads thus: “Honor thy father and thy mother; that thy days may be long upon the land which the Lord thy God giveth thee.” [Ex. xx. 12]{.iref}.
+I\. The *fifth* commandment—the *first* in the second table—reads thus: “Honor thy father and thy mother; that thy days may be long upon the land which the Lord thy God giveth thee.” [Ex. 20:12]{.iref}.
 
 Although this commandment only specifies the duty of children to parents, yet, according to its scope and bearing, it should be understood as covering the whole ground, not only of the obligation of children to parents, and of parents to children, but of inferiors to superiors, and of superiors to inferiors. As the general duty here enjoined will be particularly considered under our next general division, to avoid repetition, we omit its discussion here.
 
@@ -32,7 +32,7 @@ II\. The sixth commandment is, “Thou shalt not kill.”
 
 1\. This commandment *forbids* the taking of life—either our own, or that of our fellow-creatures—except in case of *public justice* by process of law, necessary *self-defense,* or *justifiable war* lawfully waged.
 
-In reference to the first exception here specified, there can be little controversy. All will admit that, for a capital offense, the law of the land may rightfully take the life of the criminal. This is only carrying out the ancient precept delivered to Noah and his family: “Whoso sheddeth man’s blood, by man shall his blood be shed.” [Gen. ix. 6]{.iref}.
+In reference to the first exception here specified, there can be little controversy. All will admit that, for a capital offense, the law of the land may rightfully take the life of the criminal. This is only carrying out the ancient precept delivered to Noah and his family: “Whoso sheddeth man’s blood, by man shall his blood be shed.” [Gen. 9:6]{.iref}.
 
 It must also be understood that *treason,* because it is of the essence of murder, and necessarily leads to its commission, is here constructively embraced as a crime included with murder, and may rightfully be involved in the same penalty of forfeiture of life.
 
@@ -42,7 +42,7 @@ In a case of this kind, the State itself is the offender in the sight of Heaven,
 
 2\. That *self-defense,* when our own lives are attacked or in imminent danger, is a duty, there can be no question. The law of nature dictates it. Nor is it inconsistent with the duty of “loving our neighbor as ourselves.” Yet even the plea of self-defense cannot justify us in taking the life of another person unless that self-defense be strictly necessary, and not brought about by our own willful act. If we have voluntarily brought the difficulty or danger upon ourselves, or if we can see a way of escape from it by any other means, we cannot, without guilt, save ourselves by destroying others.
 
-3\. It is generally conceded that the taking of life in *war* is not murder. St. Paul says: “Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God. Whosoever therefore resisteth the power, resisteth the ordinance of God.”[^p817-1] [Rom. xiii. 1, 2]{.iref}.
+3\. It is generally conceded that the taking of life in *war* is not murder. St. Paul says: “Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God. Whosoever therefore resisteth the power, resisteth the ordinance of God.”[^p817-1] [Rom. 13:1, 2]{.iref}.
 
 Human governments, then, are the ordinance of God—not, however,[^p817-2] in such sense that God sanctions all their principles or measures. They are frequently cruel, unjust, and vicious. As such, God may tolerate, but he cannot sanction or approve them. Yet that human governments should exist, notwithstanding their imperfections, is according to the divine will, and that, as a general rule, they should be treated with respect and submission, is also a maxim of revelation; but as, in the nature of things, human governments in the present state of the world cannot be maintained without war, it necessarily follows that war is sometimes justifiable; and if so, then the taking of life in war, according to the rules of honorable warfare, is not a violation of this commandment.
 
@@ -76,11 +76,11 @@ Again, the reason assigned in Scripture rendering the crime of taking human life
 
 Under this head may be embraced—*sinful anger, hatred or malice, revenge, strife, excess*—in relation to food, drink, or labor—*unnecessary exposure of our own life or that of others,* and the *neglect of the necessary means of preserving life,* under any circumstances.
 
-\(1) *Sinful Anger.*—As the indulgence in *this* often results in murder, it is forbidden by this commandment. Although it cannot be supposed that the pure and holy nature of God is susceptible of anger, as a perturbing or agitating passion, in the sense in which this emotion often exists in man, yet, as in his nature he is immovably opposed to sin, this fixed opposition—this holy disapprobation and hatred of sin, and determination to punish the sinner—are expressed in Scripture by the term “anger;” hence we read, “God is *angry* with the wicked every day.”[^p820-2] From this fact we may rationally infer that *anger* is not, under all circumstances, sinful; but that, in the sense in which it is commonly indulged, it is sinful, and in direct antagonism to the great law of love in which the essence of Christianity is embraced, is clearly set forth in the Bible. St. Paul says: “Let all bitterness, and *wrath,* and *anger,* and clamor, be put away from you, with all *malice.*” [Eph. iv. 31]{.iref}. In the same apostle’s enumeration of “the works of the flesh,”[^p820-3] he embraces []{.pb n="821"}not only “murders,” but also *strife, variance, hatred,* and *wrath.* And St. John testifies: “Whosoever hateth his brother is a murderer.” [1 John iii. 15]{.iref}. Anger, if permitted to carry us beyond a calm and holy indignation against sin, or if allowed a permanent lodgment in the heart, becomes sinful and pernicious, destroying the peace of him who indulges in it, and divesting him of that amiability of temper and behavior which is essential to the Christian character.
+\(1) *Sinful Anger.*—As the indulgence in *this* often results in murder, it is forbidden by this commandment. Although it cannot be supposed that the pure and holy nature of God is susceptible of anger, as a perturbing or agitating passion, in the sense in which this emotion often exists in man, yet, as in his nature he is immovably opposed to sin, this fixed opposition—this holy disapprobation and hatred of sin, and determination to punish the sinner—are expressed in Scripture by the term “anger;” hence we read, “God is *angry* with the wicked every day.”[^p820-2] From this fact we may rationally infer that *anger* is not, under all circumstances, sinful; but that, in the sense in which it is commonly indulged, it is sinful, and in direct antagonism to the great law of love in which the essence of Christianity is embraced, is clearly set forth in the Bible. St. Paul says: “Let all bitterness, and *wrath,* and *anger,* and clamor, be put away from you, with all *malice.*” [Eph. 4:31]{.iref}. In the same apostle’s enumeration of “the works of the flesh,”[^p820-3] he embraces []{.pb n="821"}not only “murders,” but also *strife, variance, hatred,* and *wrath.* And St. John testifies: “Whosoever hateth his brother is a murderer.” [1 John 3:15]{.iref}. Anger, if permitted to carry us beyond a calm and holy indignation against sin, or if allowed a permanent lodgment in the heart, becomes sinful and pernicious, destroying the peace of him who indulges in it, and divesting him of that amiability of temper and behavior which is essential to the Christian character.
 
-\(2) *Revenge* is also interdicted by this law. St. Paul says: “Recompense to no man evil for evil.... Dearly beloved, avenge not yourselves, but rather give place unto wrath; for it is written, Vengeance is mine; I will repay, saith the Lord. Therefore if thine enemy hunger, feed him; if he thirst, give him drink; for in so doing thou shalt heap coals of fire on his head. Be not overcome of evil, but overcome evil with good.” [Romans xii. 17, 19-21]{.iref}. How attractive, how sublime, are the mild precepts of the gospel, when contrasted with the selfishness and cruelty of human philosophy! Lord, endue us with that mind “which was also in Christ Jesus”![^p821-1]
+\(2) *Revenge* is also interdicted by this law. St. Paul says: “Recompense to no man evil for evil.... Dearly beloved, avenge not yourselves, but rather give place unto wrath; for it is written, Vengeance is mine; I will repay, saith the Lord. Therefore if thine enemy hunger, feed him; if he thirst, give him drink; for in so doing thou shalt heap coals of fire on his head. Be not overcome of evil, but overcome evil with good.” [Romans 12:17, 19-21]{.iref}. How attractive, how sublime, are the mild precepts of the gospel, when contrasted with the selfishness and cruelty of human philosophy! Lord, endue us with that mind “which was also in Christ Jesus”![^p821-1]
 
-\(3) *Strife, contention, disputation,* and *quarreling,* originating in an unholy temper, and conducted in a vainglorious or ambitious spirit, are forbidden by this law, and are inconsistent with Christian character, and hurtful to society. “Follow *peace* with all men” ([Heb. xii. 14]{.iref}) is the gospel rule. And again: “Do all things without *murmurings* and *disputings.*” [Phil. ii. 14]{.iref}. Again: “Let nothing be done through *strife* or vainglory.” [Phil. ii. 3]{.iref}. St. Paul also ([2 Cor. xii. 20]{.iref}) speaks in condemnation of “envyings, *wraths, strifes,* backbitings, whisperings, *swellings, tumults,*” showing that all such things are uncongenial to the spirit of Christianity.
+\(3) *Strife, contention, disputation,* and *quarreling,* originating in an unholy temper, and conducted in a vainglorious or ambitious spirit, are forbidden by this law, and are inconsistent with Christian character, and hurtful to society. “Follow *peace* with all men” ([Heb. 12:14]{.iref}) is the gospel rule. And again: “Do all things without *murmurings* and *disputings.*” [Phil. 2:14]{.iref}. Again: “Let nothing be done through *strife* or vainglory.” [Phil. 2:3]{.iref}. St. Paul also ([2 Cor. 12:20]{.iref}) speaks in condemnation of “envyings, *wraths, strifes,* backbitings, whisperings, *swellings, tumults,*” showing that all such things are uncongenial to the spirit of Christianity.
 
 \(4) In a word, this commandment prohibits all *injurious excess* tending to the enervation or destruction of the health, vigor, and activity of our bodily powers or mental faculties. This not only interdicts all drunkenness and dissipation, in the common acceptation of the term, but also excess in the use of food, in labor, in recreation, or amusement, or whatever would tend to impair the constitution, or deprive us of the possession of *mens sana in corpore sano*—a sound mind in a healthy body.
 
@@ -96,7 +96,7 @@ Under the head of *theft,* as the term is here used, much more is implied than t
 
 But as the divine law penetrates more deeply, and scrutinizes more closely, than civil statutes can do, having cognizance of the secret thought as well as the overt act, it is understood here not only to forbid the crime of *theft,* in its literal, civil acceptation, but also *robbery,* the receiving of stolen property, knowing it to be such, all fraudulent dealing—using false weights and measures, removing landmarks, injustice or unfaithfulness in contracts between man and man, any breach of trust, any act of oppression, extortion, bribery, unjust and vexatious litigation, trespassing upon property, engrossing commodities so as to enhance the price, gaming, or any other method of taking from others their property or possessions, without due and adequate compensation for the same. How full and comprehensive is the law of God as here exhibited; and with what simplicity and beauty is it expressed by our Saviour in his golden rule of “doing to others as we would that they should do unto us”!
 
-It may be a question of some doubt whether the crime of *slander* more properly falls under the condemnation of *this* or the *next* commandment, which prohibits false testimony. It seems clearly condemned by both precepts. As it speaks falsely against our neighbor, it is “bearing false witness,” and is condemned by the *ninth* commandment; but as it thereby *steals* away his *good name,* which is “rather to be chosen than great riches,”[^p822-2] it properly comes under the head of *theft.* It is written: “Whoso privily *slandereth* his neighbor, him will I cut off.” [Ps. ci. 5]{.iref}. In describing wicked apostates who were to come, St. Paul gives it as one of their characteristics, that they will be found “speaking *lies* in hypocrisy.” [1 Tim. iv. 2]{.iref}. And he says to the Ephesians []{.pb n="823"}(iv. 31): “Let all evil speaking be put away from you.” In describing the atrocities of the unconverted pagans, he characterizes them as “backbiters.” [Rom. i. 30]{.iref}. The crime of slander has been forcibly described in the familiar lines of the poet—
+It may be a question of some doubt whether the crime of *slander* more properly falls under the condemnation of *this* or the *next* commandment, which prohibits false testimony. It seems clearly condemned by both precepts. As it speaks falsely against our neighbor, it is “bearing false witness,” and is condemned by the *ninth* commandment; but as it thereby *steals* away his *good name,* which is “rather to be chosen than great riches,”[^p822-2] it properly comes under the head of *theft.* It is written: “Whoso privily *slandereth* his neighbor, him will I cut off.” [Ps. 101:5]{.iref}. In describing wicked apostates who were to come, St. Paul gives it as one of their characteristics, that they will be found “speaking *lies* in hypocrisy.” [1 Tim. 4:2]{.iref}. And he says to the Ephesians []{.pb n="823"}(iv. 31): “Let all evil speaking be put away from you.” In describing the atrocities of the unconverted pagans, he characterizes them as “backbiters.” [Rom. 1:30]{.iref}. The crime of slander has been forcibly described in the familiar lines of the poet—
 
 | “Good name in man or woman
 | Is the immediate jewel of their souls;[^p823-4]
@@ -115,7 +115,7 @@ This duty forbids, not only testifying falsely against our neighbor when called 
 
 VI\. “[Thou shalt not covet thy neighbor’s house, thou shalt not covet thy neighbor’s wife, nor his man-servant, nor his maid-servant, nor his ox, nor his ass, nor any thing that is thy neighbor’s.]{.sc}”[^p823-2]
 
-This commandment is directly opposed to that *love of the world* which is represented by St. John as inconsistent with the love of God. “If any man love the world,” saith the apostle, “the love of the Father is not in him.” [1 John ii. 15]{.iref}. To *covet,* is *earnestly to desire* or long after an object, that we may possess and enjoy it. It may be taken in a good sense, as in the passage, “Covet earnestly the best gifts;”[^p823-3] but when it has for its object the property of our neighbor, and amounts to a desire unlawfully to possess that which belongs to another, it is founded in practical injustice, and is one of the most widely-extended and pernicious []{.pb n="824"}sins. It is at the root of nearly all dishonesty and fraud. Indeed, it comprehends “the love of money,” which, the apostle teaches, “is the root of all evil.” [1 Tim. vi. 10]{.iref}. As an eminent author has said: “This is a most excellent moral precept, the observance of which will prevent all public crimes; for he who feels the force of the law that prohibits the inordinate desire of any thing that is the property of another, can never make a breach in the peace of society by an act of wrong to any of even its feeblest members.” “Lord have mercy upon us, and write all these thy laws in our hearts, we beseech thee.”
+This commandment is directly opposed to that *love of the world* which is represented by St. John as inconsistent with the love of God. “If any man love the world,” saith the apostle, “the love of the Father is not in him.” [1 John 2:15]{.iref}. To *covet,* is *earnestly to desire* or long after an object, that we may possess and enjoy it. It may be taken in a good sense, as in the passage, “Covet earnestly the best gifts;”[^p823-3] but when it has for its object the property of our neighbor, and amounts to a desire unlawfully to possess that which belongs to another, it is founded in practical injustice, and is one of the most widely-extended and pernicious []{.pb n="824"}sins. It is at the root of nearly all dishonesty and fraud. Indeed, it comprehends “the love of money,” which, the apostle teaches, “is the root of all evil.” [1 Tim. 6:10]{.iref}. As an eminent author has said: “This is a most excellent moral precept, the observance of which will prevent all public crimes; for he who feels the force of the law that prohibits the inordinate desire of any thing that is the property of another, can never make a breach in the peace of society by an act of wrong to any of even its feeblest members.” “Lord have mercy upon us, and write all these thy laws in our hearts, we beseech thee.”
 
 ::: questions
 
@@ -147,25 +147,25 @@ This commandment is directly opposed to that *love of the world* which is repres
 
 :::
 
-[^p819-1]: Ed.: [Matt. xix. 18]{.iref}.
+[^p819-1]: Ed.: [Matt. 19:18]{.iref}.
 
-[^p820-1]: Ed.: See [Gen. i. 27]{.iref}.
+[^p820-1]: Ed.: See [Gen. 1:27]{.iref}.
 
-[^p820-2]: Ed.: [Ps. vii. 11]{.iref}.
+[^p820-2]: Ed.: [Ps. 7:11]{.iref}.
 
-[^p820-3]: Ed.: [Gal. v. 19]{.iref}.
+[^p820-3]: Ed.: [Gal. 5:19]{.iref}.
 
-[^p821-1]: Ed.: [Phil. ii. 5]{.iref}.
+[^p821-1]: Ed.: [Phil. 2:5]{.iref}.
 
-[^p822-1]: Ed.: [Ex. xx. 14]{.iref}; [Matt. v. 27]{.iref}; [Matt. xix. 18]{.iref}; [Rom. xiii. 9]{.iref}.
+[^p822-1]: Ed.: [Ex. 20:14]{.iref}; [Matt. 5:27]{.iref}; [Matt. 19:18]{.iref}; [Rom. 13:9]{.iref}.
 
-[^p822-2]: Ed.: [Prov. xxii. 1]{.iref}.
+[^p822-2]: Ed.: [Prov. 22:1]{.iref}.
 
-[^p823-1]: Ed.: [Ex. xx. 16]{.iref}.
+[^p823-1]: Ed.: [Ex. 20:16]{.iref}.
 
-[^p823-2]: Ed.: See [Ex. xx. 17]{.iref}.
+[^p823-2]: Ed.: See [Ex. 20:17]{.iref}.
 
-[^p823-3]: Ed.: [1 Cor. xii. 31]{.iref}.
+[^p823-3]: Ed.: [1 Cor. 12:31]{.iref}.
 
 [^p817-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

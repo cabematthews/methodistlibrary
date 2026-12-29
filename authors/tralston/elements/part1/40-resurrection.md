@@ -32,21 +32,21 @@ II\. We proceed, next, to the consideration of the *Scripture proof* of the resu
 
 That, amid his deep affliction, holy Job was comforted by this pleasing doctrine, we learn from the following exclamation: “For I know []{.pb n="499"}that my Redeemer liveth, and that he shall stand at the latter day upon the earth; and though after my skin worms destroy this body, yet in my flesh shall I see God: whom I shall see for myself, and mine eyes shall behold, and not another; though my reins be consumed within me.”[^p499-1]
 
-In [Isaiah xxvi. 19]{.iref}, that evangelical prophet speaks in the following animated strain: “Thy dead men shall live, together with my dead body shall they arise. Awake and sing, ye that dwell in dust; for thy dew is as the dew of herbs, and the earth shall cast out the dead.”
+In [Isaiah 26:19]{.iref}, that evangelical prophet speaks in the following animated strain: “Thy dead men shall live, together with my dead body shall they arise. Awake and sing, ye that dwell in dust; for thy dew is as the dew of herbs, and the earth shall cast out the dead.”
 
-In [Daniel xii. 2]{.iref}, we read: “And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.” “I will ransom them from the power of the grave; I will redeem them from death. O death, I will be thy plagues! O grave, I will be thy destruction!”[^p499-2] [Hosea xiii. 14]{.iref}.
+In [Daniel 12:2]{.iref}, we read: “And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.” “I will ransom them from the power of the grave; I will redeem them from death. O death, I will be thy plagues! O grave, I will be thy destruction!”[^p499-2] [Hosea 13:14]{.iref}.
 
 These passages from the Old Testament are sufficient to show that the saints of God, under the former comparatively dark dispensation, guided by inspiration, looked beyond this vale of tears to the unfolding glories of the resurrection morn.
 
 2\. We proceed, in the next place, to *that more complete exhibition of the doctrine contained in the New Testament.*
 
-In [Matt. xxii. 23, 32]{.iref}, we are presented with an account of the “Sadducees, who say that there is no resurrection,” coming to Jesus, and questioning him on the subject. In his answer are the following words:
+In [Matt. 22:23, 32]{.iref}, we are presented with an account of the “Sadducees, who say that there is no resurrection,” coming to Jesus, and questioning him on the subject. In his answer are the following words:
 
-“But as touching the resurrection of the dead, have ye not read that which was spoken unto you by God, saying, I am the God of Abraham, and the God of Isaac, and the God of Jacob? God is not the God of the dead, but of the living.”[^p499-3] These words are quoted from [Exodus iii. 6, 16]{.iref}, and were spoken three hundred years after the death of Abraham; and, as our Lord declares, they were spoken “touching the resurrection of the dead.”[^p499-4] In [John v. 28, 29]{.iref}, we read: “Marvel not at this; for the hour is coming in the which all that are in the graves shall hear his voice, and shall come forth; they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of damnation.”
+“But as touching the resurrection of the dead, have ye not read that which was spoken unto you by God, saying, I am the God of Abraham, and the God of Isaac, and the God of Jacob? God is not the God of the dead, but of the living.”[^p499-3] These words are quoted from [Exodus 3:6, 16]{.iref}, and were spoken three hundred years after the death of Abraham; and, as our Lord declares, they were spoken “touching the resurrection of the dead.”[^p499-4] In [John 5:28, 29]{.iref}, we read: “Marvel not at this; for the hour is coming in the which all that are in the graves shall hear his voice, and shall come forth; they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of damnation.”
 
-In [Phil. iii. 20, 21]{.iref}, we read these words: “For our conversation is in heaven; from whence also we look for the Saviour, the Lord Jesus Christ; who shall change our vile body, that it may be fashioned like unto his glorious body, according to the working whereby he is able even to subdue all things unto himself.” In [1 Thess. iv. 14-18]{.iref}, we read: “For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him. For this we say []{.pb n="500"}unto you by the word of the Lord, that we which are alive, and remain unto the coming of the Lord, shall not prevent them which are asleep. For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God; and the dead in Christ shall rise first: then we which are alive and remain, shall be caught up together with them in the clouds to meet the Lord in the air; and so shall we ever be with the Lord. Wherefore comfort one another with these words.” In [Rev. xx. 12, 13]{.iref}, we read: “And I saw the dead, small and great, stand before God; and the books were opened; and another book was opened, which is the book of life; and the dead were judged out of those things which were written in the books, according to their works. And the sea gave up the dead which were in it; and death and hell delivered up the dead which were in them; and they were judged every man according to their works.”
+In [Phil. 3:20, 21]{.iref}, we read these words: “For our conversation is in heaven; from whence also we look for the Saviour, the Lord Jesus Christ; who shall change our vile body, that it may be fashioned like unto his glorious body, according to the working whereby he is able even to subdue all things unto himself.” In [1 Thess. 4:14-18]{.iref}, we read: “For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him. For this we say []{.pb n="500"}unto you by the word of the Lord, that we which are alive, and remain unto the coming of the Lord, shall not prevent them which are asleep. For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God; and the dead in Christ shall rise first: then we which are alive and remain, shall be caught up together with them in the clouds to meet the Lord in the air; and so shall we ever be with the Lord. Wherefore comfort one another with these words.” In [Rev. 20:12, 13]{.iref}, we read: “And I saw the dead, small and great, stand before God; and the books were opened; and another book was opened, which is the book of life; and the dead were judged out of those things which were written in the books, according to their works. And the sea gave up the dead which were in it; and death and hell delivered up the dead which were in them; and they were judged every man according to their works.”
 
-In [1 Cor. xv. 12]{.iref}, we have the doctrine of the resurrection argued and illustrated at length, and the resurrection of Christ appealed to by the apostle, in confirmation of the same. As this is the most direct discussion of the subject contained in the Scriptures, we present it entire, from the twelfth verse to the end of the chapter, as follows:
+In [1 Cor. 15:12]{.iref}, we have the doctrine of the resurrection argued and illustrated at length, and the resurrection of Christ appealed to by the apostle, in confirmation of the same. As this is the most direct discussion of the subject contained in the Scriptures, we present it entire, from the twelfth verse to the end of the chapter, as follows:
 
 “Now if Christ be preached that he rose from the dead, how say some among you that there is no resurrection of the dead? But if there be no resurrection of the dead, then is Christ not risen; and if Christ be not risen, then is our preaching vain, and your faith is also vain. Yea, and we are found false witnesses of God; because we have testified of God that he raised up Christ: whom he raised not up, if so be that the dead rise not. For if the dead rise not, then is not Christ raised; and if Christ be not raised, your faith is vain; ye are yet in your sins. Then they also which are fallen asleep in Christ are perished. If in this life only, we have hope in Christ, we are of all men most miserable. But now is Christ risen from the dead, and become the first-fruits of them that slept. For since by man came death, by man came also the resurrection of the dead. For as in Adam all die, even so in Christ shall all be made alive. But every man in his own order: Christ the first-fruits; afterward they that are Christ’s at his coming. Then cometh the end, when he shall have delivered up the kingdom of God, even the Father; when he shall have put down all rule, and all authority, and power. For he must reign till he hath put all enemies under his feet. The last enemy that shall be destroyed is death. For he hath put all things under his feet. But when he saith all things are put under him, it is manifest that he is excepted which did put all things under him. []{.pb n="501"}And when all things shall be subdued unto him, then shall the Son also himself be subject unto him that put all things under him, that God may be all in all. Else what shall they do, which are baptized for the dead, if the dead rise not at all? why are they then baptized for the dead? And why stand we in jeopardy every hour? I protest by your rejoicing which I have in Christ Jesus our Lord, I die daily. If after the manner of men I have fought with beasts at Ephesus, what advantageth it me, if the dead rise not? let us eat and drink; for to-morrow we die. Be not deceived: evil communications corrupt good manners. Awake to righteousness, and sin not; for some have not the knowledge of God.[^p501-1] I speak this to your shame. But some man will say, How are the dead raised up? and with what body do they come? Thou fool, that which thou sowest is not quickened except it die; and that which thou sowest, thou sowest not that body that shall be, but bare grain; it may chance of wheat, or of some other grain; but God giveth it a body as it hath pleased him, and to every seed his own body. All flesh is not the same flesh; but there is one kind of flesh of men, another flesh of beasts, another of fishes, and another of birds. There are also celestial bodies, and bodies terrestrial; but the glory of the celestial is one, and the glory of the terrestrial is another. There is one glory of the sun, and another glory of the moon, and another glory of the stars; for one star differeth from another star in glory. So also is the resurrection of the dead. It is sown in corruption, it is raised in incorruption: it is sown in dishonor, it is raised in glory: it is sown in weakness, it is raised in power: it is sown a natural body, it is raised a spiritual body. There is a natural body, and there is a spiritual body. And so it is written, the first man Adam was made a living soul; the last Adam was made a quickening spirit. Howbeit, that was not first which is spiritual, but that which is natural; and afterward that which is spiritual. The first man is of the earth, earthy: the second man is the Lord from heaven. As is the earthy, such are they also that are earthy; and as is the heavenly, such are they also that are heavenly. And as we have borne the image of the earthy, we shall also bear the image of the heavenly. Now this I say, brethren, that flesh and blood cannot inherit the kingdom of God; neither doth corruption inherit incorruption. Behold, I show you a mystery; we shall not all sleep, but we shall all be changed, in a moment, in the twinkling of an eye, at the last trump; for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed. For this corruptible must put on incorruption, and this mortal must put on immortality. So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought []{.pb n="502"}to pass the saying that is written, Death is swallowed up in victory. O death, where is thy sting? O grave, where is thy victory? The sting of death is sin; and the strength of sin is the law. But thanks be to God, which giveth us the victory, through our Lord Jesus Christ. Therefore, my beloved brethren, be ye steadfast, unmovable, always abounding in the work of the Lord, forasmuch as ye know that your labor is not in vain in the Lord.”
 
@@ -122,51 +122,51 @@ In conclusion, we would ask, What brighter hope can we, as Christians, desire, t
 
 :::
 
-[^p496-1]: Ed.: [Acts xxvi. 8]{.iref}.
+[^p496-1]: Ed.: [Acts 26:8]{.iref}.
 
-[^p499-1]: Ed.: [Job xix. 25-27]{.iref}.
+[^p499-1]: Ed.: [Job 19:25-27]{.iref}.
 
-[^p499-2]: Ed.: [Hos. xiii. 14]{.iref}.
+[^p499-2]: Ed.: [Hos. 13:14]{.iref}.
 
-[^p499-3]: Ed.: [Matt. xxii. 31, 32]{.iref}.
+[^p499-3]: Ed.: [Matt. 22:31, 32]{.iref}.
 
-[^p499-4]: Ed.: [Matt. xxii. 31]{.iref}; [Acts xxiv. 21]{.iref}.
+[^p499-4]: Ed.: [Matt. 22:31]{.iref}; [Acts 24:21]{.iref}.
 
-[^p502-1]: Ed.: [1 Cor. xv. 35]{.iref}.
+[^p502-1]: Ed.: [1 Cor. 15:35]{.iref}.
 
-[^p502-2]: Ed.: [Phil. iii. 21]{.iref}.
+[^p502-2]: Ed.: [Phil. 3:21]{.iref}.
 
-[^p503-1]: Ed.: [1 John iii. 2]{.iref}.
+[^p503-1]: Ed.: [1 John 3:2]{.iref}.
 
-[^p503-2]: Ed.: [Rev. vii. 16]{.iref}.
+[^p503-2]: Ed.: [Rev. 7:16]{.iref}.
 
-[^p503-3]: Ed.: [Rev. xxi. 4]{.iref}.
+[^p503-3]: Ed.: [Rev. 21:4]{.iref}.
 
-[^p503-4]: Ed.: [Matt. xvii. 2]{.iref}.
+[^p503-4]: Ed.: [Matt. 17:2]{.iref}.
 
-[^p503-5]: Ed.: [Matt. xvii. 4]{.iref}.
+[^p503-5]: Ed.: [Matt. 17:4]{.iref}.
 
-[^p504-1]: Ed.: [1 Cor. xv. 52]{.iref}.
+[^p504-1]: Ed.: [1 Cor. 15:52]{.iref}.
 
-[^p504-2]: Ed.: [1 Thess. iv. 17]{.iref}.
+[^p504-2]: Ed.: [1 Thess. 4:17]{.iref}.
 
-[^p504-3]: Ed.: [John xi. 24]{.iref}.
+[^p504-3]: Ed.: [John 11:24]{.iref}.
 
-[^p504-4]: Ed.: See [Matt. xxiv. 44]{.iref}.
+[^p504-4]: Ed.: See [Matt. 24:44]{.iref}.
 
-[^p505-1]: Ed.: [Heb. xi. 10]{.iref}.
+[^p505-1]: Ed.: [Heb. 11:10]{.iref}.
 
-[^p505-2]: Ed.: See [Heb. xi. 26]{.iref}.
+[^p505-2]: Ed.: See [Heb. 11:26]{.iref}.
 
-[^p505-3]: Ed.: [Heb. xi. 36-38]{.iref}.
+[^p505-3]: Ed.: [Heb. 11:36-38]{.iref}.
 
-[^p505-4]: Ed.: See [Acts xvii. 18]{.iref}.
+[^p505-4]: Ed.: See [Acts 17:18]{.iref}.
 
-[^p505-5]: Ed.: [1 Cor. xv. 55]{.iref}.
+[^p505-5]: Ed.: [1 Cor. 15:55]{.iref}.
 
-[^p505-6]: Ed.: [John xi. 23]{.iref}.
+[^p505-6]: Ed.: [John 11:23]{.iref}.
 
-[^p506-1]: Ed.: See [1 Cor. xv. 57]{.iref}.
+[^p506-1]: Ed.: See [1 Cor. 15:57]{.iref}.
 
 [^p501-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

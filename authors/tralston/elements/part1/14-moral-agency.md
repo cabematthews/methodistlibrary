@@ -134,9 +134,9 @@ So, without least impulse or shadow of fate,
 
 \(2) In the next place, *the Scriptures everywhere address man as being capable of choosing;* as possessing a control over his own volitions, []{.pb n="173"}and as being *held* responsible for the proper exercise of that control.
 
-In [Deut. xxx. 19]{.iref}, we read: “I call heaven and earth to record this day against you, that I have set before you *life* and death, blessing and cursing; therefore *choose* life, that both thou and thy seed may live.” And in Joshua xxiv. 15: “*Choose* you this day whom ye will serve.”[^p173-1] Now, to *choose* is to *determine or fix the will;* but men are here called upon to choose for themselves, which, upon the supposition that their will is, in all cases, fixed necessarily by antecedent causes beyond their control, is nothing better than solemn mockery.
+In [Deut. 30:19]{.iref}, we read: “I call heaven and earth to record this day against you, that I have set before you *life* and death, blessing and cursing; therefore *choose* life, that both thou and thy seed may live.” And in Joshua 24:15: “*Choose* you this day whom ye will serve.”[^p173-1] Now, to *choose* is to *determine or fix the will;* but men are here called upon to choose for themselves, which, upon the supposition that their will is, in all cases, fixed necessarily by antecedent causes beyond their control, is nothing better than solemn mockery.
 
-Our Saviour, in [Matt. xxiii. 37]{.iref}, complains of the Jews: “How often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye *would not!*” Again, in [John v. 40]{.iref}, our Lord says: “Ye *will not* come to me, that ye might have life.”
+Our Saviour, in [Matt. 23:37]{.iref}, complains of the Jews: “How often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye *would not!*” Again, in [John 5:40]{.iref}, our Lord says: “Ye *will not* come to me, that ye might have life.”
 
 These, and numerous other passages of a similar import, refer expressly to the will of men as being under their own control. And to put the matter beyond dispute, men are here not only held responsible for the character of their *will,* but they are actually represented as justly punishable on that account. In the instance of Christ lamenting over Jerusalem, and complaining, “How often would I have gathered,” etc., “and ye *would* not,” the punishment is announced in the words which immediately follow: “Behold your house is left unto you desolate.”[^p173-2] Now, the question is, can the Saviour of the world, in terms of the deepest solemnity, upbraid men for the obstinacy of their wills, and denounce against them the severest punishment for the same, if the whole matter is determined by necessity, and no more under their control than the revolutions of the planets? According to the notion of President Edwards and others, the *will* is as necessarily fixed by antecedent causes as any effect whatever is by its appropriate cause. If so, the agency of man can have no influence in determining his *will,* and consequently he cannot in justice be held accountable and punishable for the same. But as we have shown the Scriptures hold man accountable and punishable for his will, consequently it cannot be determined by necessity, but must be, in the true sense, dependent on man’s own proper agency.
 
@@ -212,11 +212,11 @@ According to this, we may talk as we may about free agency, the liberty of the w
 
 :::
 
-[^p172-1]: Ed.: [Gen. ii. 17]{.iref}.
+[^p172-1]: Ed.: [Gen. 2:17]{.iref}.
 
-[^p173-1]: Ed.: [Josh. xxiv. 15]{.iref}.
+[^p173-1]: Ed.: [Josh. 24:15]{.iref}.
 
-[^p173-2]: Ed.: [Matt. xxiii. 38]{.iref}; [Luke xiii. 35]{.iref}.
+[^p173-2]: Ed.: [Matt. 23:38]{.iref}; [Luke 13:35]{.iref}.
 
 [^p176-1]: Ed.: The text prints “admited.”
 

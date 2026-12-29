@@ -38,7 +38,7 @@ With the above general definition of justification before us, we now proceed to 
 
 1\. We will show from the Scriptures that *justification means pardon, or the remission of sin.*
 
-This will appear from the following scriptures:—[Acts xiii. 38, 39]{.iref}: “Be it known unto you therefore, men and brethren, that through this man is preached unto you *the forgiveness of sins;* and by him all that believe are *justified* from all things, from which ye could not be justified by the law of Moses.” [Rom. iii. 25, 26]{.iref}: “Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness *for the remission of sins* that are past, through the forbearance of God; to declare, I say, at this time, his righteousness, that he might be just, and *the justifier* of him which believeth in Jesus.” [Rom. iv. 5-8]{.iref}: “But to him that worketh not, but believeth on him that *justifieth the ungodly,* his faith is counted for righteousness; even as David describeth the blessedness of the man unto whom God imputeth righteousness without works, saying, Blessed are they whose *iniquities are forgiven,* and whose *sins are covered:* blessed is the man to whom the Lord will not impute sin.”
+This will appear from the following scriptures:—[Acts 13:38, 39]{.iref}: “Be it known unto you therefore, men and brethren, that through this man is preached unto you *the forgiveness of sins;* and by him all that believe are *justified* from all things, from which ye could not be justified by the law of Moses.” [Rom. 3:25, 26]{.iref}: “Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness *for the remission of sins* that are past, through the forbearance of God; to declare, I say, at this time, his righteousness, that he might be just, and *the justifier* of him which believeth in Jesus.” [Rom. 4:5-8]{.iref}: “But to him that worketh not, but believeth on him that *justifieth the ungodly,* his faith is counted for righteousness; even as David describeth the blessedness of the man unto whom God imputeth righteousness without works, saying, Blessed are they whose *iniquities are forgiven,* and whose *sins are covered:* blessed is the man to whom the Lord will not impute sin.”
 
 []{.pb n="370"}In these quotations, “justification,” “the forgiveness of sins,” “the remission of sins,” and the “non-imputation of sin,” are all used as convertible terms—exegetical of each other; hence, in Scripture language, they are generally synonymous. This leading position here established, will be found to extend throughout the New Testament, wherever the subject of justification is presented, and bearing it in mind will tend greatly to facilitate the investigation.
 
@@ -104,11 +104,11 @@ By no fiction of law can we suppose that God ever looks upon sin as not being si
 
 :::
 
-[^p367-1]: Ed.: [Acts xvi. 30]{.iref}.
+[^p367-1]: Ed.: [Acts 16:30]{.iref}.
 
-[^p368-1]: Ed.: See [Rom. iii. 26]{.iref}.
+[^p368-1]: Ed.: See [Rom. 3:26]{.iref}.
 
-[^p370-1]: Ed.: [Gal. v. 6]{.iref}.
+[^p370-1]: Ed.: [Gal. 5:6]{.iref}.
 
 [^p371-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

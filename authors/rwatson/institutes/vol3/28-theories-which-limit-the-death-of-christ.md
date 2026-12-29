@@ -66,13 +66,13 @@ In support of their notion, that the penalty attached to original sin is eternal
 
 For, 1. Supposing that the whole human race were under condemnation in their sense, this will not account for the punishment of those who reject the Gospel. Their rejecting the Gospel is represented in Scripture as the sole cause of their *condemnation,* and never merely as an aggravating cause, as though they were under an *irreversible* previous sentence of death, and that this refusal of the Gospel only heightened a previously certain and inevitable punishment. An aggravated cause of condemnation it is; but for this reason, that it is the rejection of a *remedy,* and an abuse of mercy, neither of which could have any place in a previously fixed condition of reprobation. If, therefore, it is true that “[this]{.sc} is the condemnation, that light is come into the world, and men love darkness rather than light,”[^e135-1] we must conclude, that the previous state of condemnation was not irremediable and unalterable, or this circumstance, the rejection “of *the light,*” or revelation of mercy in the Gospel, could not be their condemnation.
 
-2\. Leaving the meaning of the Apostle in Romans v. out of our consideration for a moment, the Scriptures never place the final condemnation of men upon the ground of Adam’s offence, and their connexion with him. [Actual]{.sc} sin forms the ground of every reproving charge, of every commination, and, beyond all doubt, of the condemnatory sentence at the day of judgment. To what ought we to refer, as explaining the true cause of the eternal punishment of any portion of our race, but to the proceedings of that day, when that eternal punishment is to be awarded? Of the reason of this proceeding, of the facts to be charged, and of the sins to be punished, we have very copious information in the Scriptures; but these are *evil works,* and *disbelief of the Gospel.* Nowhere is it said, or even hinted in the most distant manner, that men will be sentenced to eternal death, at that day, either because of Adam’s sin, or because their connexion with Adam made them inevitably corrupt in nature, and unholy in conduct; from which effects they could not escape, []{.pb n="136"}because God had from eternity resolved to deny them the grace necessary to this end.
+2\. Leaving the meaning of the Apostle in Romans 5 out of our consideration for a moment, the Scriptures never place the final condemnation of men upon the ground of Adam’s offence, and their connexion with him. [Actual]{.sc} sin forms the ground of every reproving charge, of every commination, and, beyond all doubt, of the condemnatory sentence at the day of judgment. To what ought we to refer, as explaining the true cause of the eternal punishment of any portion of our race, but to the proceedings of that day, when that eternal punishment is to be awarded? Of the reason of this proceeding, of the facts to be charged, and of the sins to be punished, we have very copious information in the Scriptures; but these are *evil works,* and *disbelief of the Gospel.* Nowhere is it said, or even hinted in the most distant manner, that men will be sentenced to eternal death, at that day, either because of Adam’s sin, or because their connexion with Adam made them inevitably corrupt in nature, and unholy in conduct; from which effects they could not escape, []{.pb n="136"}because God had from eternity resolved to deny them the grace necessary to this end.
 
-The true view of the Apostle’s doctrine in Romans v. is to be ascertained, not by making partial extracts from his discourse, but by taking the argument entire, and in all its parts.
+The true view of the Apostle’s doctrine in Romans 5 is to be ascertained, not by making partial extracts from his discourse, but by taking the argument entire, and in all its parts.
 
 The Calvinist assumes, that the Apostle represents what the penal condition of the human race would have been had not Christ interposed as our Redeemer: Here is one of their great and leading mistakes, for St. Paul does not touch this point. He also assumes, that the whole race of men, but for the decree of election, would not only have come into actual being, but have been actually and individually punished for ever; and, on this assumption, endeavours to justify his doctrine of the arbitrary selection of a part of mankind to grace and salvation, the other being left in the state in which they were found. Even this is contrary to other parts of their own system; for the reprobate are placed in an infinitely worse condition than had they been merely thus left without a share in Christ’s redemption; because, even according to Calvinistic interpreters, their condemnation is fearfully aggravated, and by that which they have no means of avoiding, by actual sin and unbelief. But the assumption itself is wholly imaginary. For the Apostle speaks not of what the human race would have been, that is, he affirms nothing as to their penal condition, in case Christ had not undertaken the office of Redeemer; but he looks at their moral state and penal condition, as the case actually stands; in other words, he takes the state of man as it was actually established after the fall, as recorded in the book of Genesis. No child of Adam was actually born into the world until the promise of a Redeemer had been given, and the virtue of his anticipated redemption had begun to apply itself to the case of the fallen pair; consequently, all mankind are born under a constitution of mercy, which actually existed before their birth. What the race would have been, had not the redeeming plan been brought in, the Scriptures nowhere tell us, except that the sentence of death to be executed “*in the day*” in which the first pair sinned, was the sanction of the law under which they were placed; and it is great presumption to assume it as a truth, that they would have multiplied their species only for eternal destruction. That the race would have been propagated under an absolute necessity of sinning, and of being made eternally miserable, we may boldly affirm to be impossible; because it supposes an administration contradicted by every attribute []{.pb n="137"}which the Scriptures ascribe to God. What the actual state of the human race is, in consequence *both* of the fall of Adam and of the interposition of Christ; of the imputation of the effects of the offence of the one, and of the obedience of the other; is the only point to which our inquiries can go, and to which, indeed, the argument of the Apostle is confined.
 
-There is, it is true, an imputation of the consequences of Adam’s sin to his posterity, independent of their personal offences; but we can only ascertain what these consequences are by referring to the Apostle himself. One of these consequences is asserted explicitly, and others are necessarily implied in this chapter and in other parts of his writings. That which is here explicitly asserted is, that [death]{.sc} passed upon all men, though they have not sinned after the similitude of Adam’s transgression, that is, not personally; and therefore this death is to be regarded as the result of Adam’s transgression alone, and of our having been so far “constituted sinners”[^e137-1] in him, as to be liable to it. But then the death of which he *here* speaks, is the death of the body; for his argument, that “death reigned from Adam to Moses,”[^e137-2] obliges us to understand him as speaking of the visible and known fact, that men in those ages died as to the body, since he could not intend to say that all the generations of men, from Adam to Moses, died eternally. The death of the body, then, is the First effect of the imputation of Adam’s sin to his descendants, as stated in this chapter. A Second is necessarily implied; a state of spiritual death,—the being born into the world with a corrupt nature always tending to actual offence. This is known to be the Apostle’s doctrine, from other parts of his writings; but that passage in this chapter in which it is necessarily implied, is [verse 16]{.iref to="Rom. v. 16"}: “The free gift is of *many offences* unto justification.” If men need justification of “many offences;” if all men need this, and that under a dispensation of help and spiritual healing; then the *nature* which universally leads to offences so numerous must be inherently and universally corrupt. A Third consequence is a *conditional* liability to eternal death; for that state which makes us liable to actual sin makes us also liable to actual punishment. But this is conditional, not absolute; for since the Apostle makes the obedience of Christ available to the forgiveness of the “many offences” we may commit in consequence of the corrupt nature we have derived from Adam, and extends this to all men, they can only perish by their own fault. Now beyond these three effects we do not find that the Apostle carries the consequence of []{.pb n="138"}Adam’s sin. Of unpardoned “offences” eternal death is the consequence; but these are personal. Of the sin of Adam, imputed, these are the consequences,—the death of the body,—and our introduction into the world with a nature tending to actual offences, involving a conditional liability to punishment. But both are connected with a remedy as extensive as the disease. For the first, there is the resurrection from the dead; for the other, the healing of grace, and the promise of pardon; and thus though “condemnation” has passed upon “*all men;*” yet the free gift unto justification of life passes upon “*all men*” also,—the same general terms being used by the Apostle in each case. The effects of “the free gift” are not immediate; the reign of death remains till the resurrection; but “in Christ shall all be made alive;”[^e138-1] and it is every man’s own fault, not his fate, if his resurrection be not a happy one. The corrupt nature remains till the healing is applied by the Spirit of God; but it is provided, and is actually applied in the case of all those dying in infancy, as we have already showed;[^p138-9] whilst justification and regeneration are offered, through specified means and conditions, to all who are of the age of reason and choice; and thus the sentence of eternal death may be reversed. What then becomes of the premises in the sublapsarian theory which we have been examining, that in Adam all men are absolutely condemned to eternal death? Had Christ not undertaken human redemption, we have no proof, no indication in Scripture, that for Adam’s sin any but the actually guilty pair would have been doomed to this condemnation; and though now the race, having become actually existent, is, for this sin, and for the demonstration of God’s hatred of sin in general, involved, through a federal relation and by an imputation of Adam’s sin, in the effects abovementioned; yet a universal remedy is provided.
+There is, it is true, an imputation of the consequences of Adam’s sin to his posterity, independent of their personal offences; but we can only ascertain what these consequences are by referring to the Apostle himself. One of these consequences is asserted explicitly, and others are necessarily implied in this chapter and in other parts of his writings. That which is here explicitly asserted is, that [death]{.sc} passed upon all men, though they have not sinned after the similitude of Adam’s transgression, that is, not personally; and therefore this death is to be regarded as the result of Adam’s transgression alone, and of our having been so far “constituted sinners”[^e137-1] in him, as to be liable to it. But then the death of which he *here* speaks, is the death of the body; for his argument, that “death reigned from Adam to Moses,”[^e137-2] obliges us to understand him as speaking of the visible and known fact, that men in those ages died as to the body, since he could not intend to say that all the generations of men, from Adam to Moses, died eternally. The death of the body, then, is the First effect of the imputation of Adam’s sin to his descendants, as stated in this chapter. A Second is necessarily implied; a state of spiritual death,—the being born into the world with a corrupt nature always tending to actual offence. This is known to be the Apostle’s doctrine, from other parts of his writings; but that passage in this chapter in which it is necessarily implied, is [verse 16]{.iref to="Rom. 5:16"}: “The free gift is of *many offences* unto justification.” If men need justification of “many offences;” if all men need this, and that under a dispensation of help and spiritual healing; then the *nature* which universally leads to offences so numerous must be inherently and universally corrupt. A Third consequence is a *conditional* liability to eternal death; for that state which makes us liable to actual sin makes us also liable to actual punishment. But this is conditional, not absolute; for since the Apostle makes the obedience of Christ available to the forgiveness of the “many offences” we may commit in consequence of the corrupt nature we have derived from Adam, and extends this to all men, they can only perish by their own fault. Now beyond these three effects we do not find that the Apostle carries the consequence of []{.pb n="138"}Adam’s sin. Of unpardoned “offences” eternal death is the consequence; but these are personal. Of the sin of Adam, imputed, these are the consequences,—the death of the body,—and our introduction into the world with a nature tending to actual offences, involving a conditional liability to punishment. But both are connected with a remedy as extensive as the disease. For the first, there is the resurrection from the dead; for the other, the healing of grace, and the promise of pardon; and thus though “condemnation” has passed upon “*all men;*” yet the free gift unto justification of life passes upon “*all men*” also,—the same general terms being used by the Apostle in each case. The effects of “the free gift” are not immediate; the reign of death remains till the resurrection; but “in Christ shall all be made alive;”[^e138-1] and it is every man’s own fault, not his fate, if his resurrection be not a happy one. The corrupt nature remains till the healing is applied by the Spirit of God; but it is provided, and is actually applied in the case of all those dying in infancy, as we have already showed;[^p138-9] whilst justification and regeneration are offered, through specified means and conditions, to all who are of the age of reason and choice; and thus the sentence of eternal death may be reversed. What then becomes of the premises in the sublapsarian theory which we have been examining, that in Adam all men are absolutely condemned to eternal death? Had Christ not undertaken human redemption, we have no proof, no indication in Scripture, that for Adam’s sin any but the actually guilty pair would have been doomed to this condemnation; and though now the race, having become actually existent, is, for this sin, and for the demonstration of God’s hatred of sin in general, involved, through a federal relation and by an imputation of Adam’s sin, in the effects abovementioned; yet a universal remedy is provided.
 
 But we are not to be confined even to this view of the grace of God, when we speak of *actual* offences. Here the case is even strengthened. The redemption of Christ extends not merely to the removal of the evils laid upon us by the imputation of Adam’s transgression; but to those which are the effects of our own personal choice,—to the forgiveness of “many offences,” upon our repentance and faith, however numerous and aggravated they may be;—to the bestowing of “abundance of grace and of the gift of righteousness;”[^e138-2]—and not merely to the reversal []{.pb n="139"}of the sentence of death, but to our “*reigning in life* by Jesus Christ;” so that “where sin abounded grace did much more abound; that as sin hath reigned unto death, even so might grace reign through righteousness unto *eternal life;*”[^e139-1]—which phrase, in the New Testament, does never mean less than the glorification of the bodies and souls of believers in the kingdom of God, and in the presence and enjoyment of the eternal glory of Christ.
 
@@ -82,7 +82,7 @@ The different views of the doctrine of predestination, as stated above, greatly 
 
 “The judgment of the Synod of the Reformed Belgic Churches,” to which many divines of note of other Reformed Churches were admitted, “on the articles controverted in the Belgic Churches,” was drawn up in Latin, and read in the great church at Dort, in the year 1619; and a translation into English of this “Judgment,” with the Synod’s “Rejection of Errors,” was published in the same year.[^p140-1] This translation having become scarce, or not being known to Mr. Scott, he published a new translation in 1818, from which, as being in more modern English, and, as far as I have compared it, unexceptionably faithful, I shall take the extracts necessary to exhibit the Synod’s decision on the point before us.
 
-Art. 1. “As all men have sinned in Adam, and have become exposed to the curse and eternal death, God would have done no injustice to any one, if he had determined to leave the whole human race under sin and the curse, and to condemn them on account of sin; according to the words of the Apostle, ‘All the world is become guilty before God.’ (Romans iii. 19.) ‘All have sinned, and come short of the glory of God.’ ([Verse 23]{.iref to="Rom. iii. 23"}.) And ‘the wages of sin is death.’ (Romans vi. 23.)”
+Art. 1. “As all men have sinned in Adam, and have become exposed to the curse and eternal death, God would have done no injustice to any one, if he had determined to leave the whole human race under sin and the curse, and to condemn them on account of sin; according to the words of the Apostle, ‘All the world is become guilty before God.’ (Romans 3:19.) ‘All have sinned, and come short of the glory of God.’ ([Verse 23]{.iref to="Rom. 3:23"}.) And ‘the wages of sin is death.’ (Romans 6:23.)”
 
 The Synod here assumes that all men, in consequence of Adam’s sin, have become exposed to the curse of “*eternal death*;” and they quote passages to prove it, which manifestly prove nothing to the point. The two first speak of actual sin; the third, of the wages or penalty of actual sin, as the context of each will show. The very texts adduced show how totally at a loss the Synod was for anything like scriptural evidence of this []{.pb n="141"}strange doctrine; which, however, as we have seen, would not, if true, help them through their difficulties, seeing it leaves the punishment of the reprobate for actual sin, and for disbelief of the Gospel, still unaccounted for on every principle of justice.
 
@@ -90,17 +90,17 @@ Art. 4. “They who believe not the Gospel, on them the wrath of God remaineth; 
 
 To this there is nothing to object; only it is to be observed, that those who are not elected to eternal life out of the common mass, are not, according to this article, merely left and passed by; but are brought under an obligation of believing the Gospel, which, nevertheless, is no “good news” to them, and in which they have no interest at all; and yet, in default of believing, “the wrath of God abideth upon them.”[^e141-1] Thus there is, in fact, no alternative for them. They cannot believe, or else it would follow that those reprobated might be saved; and, therefore, the wrath of God “abideth upon them” for no *fault* of their own. This, however, the next article denies:—
 
-Art. 5. “The cause or *fault* of this unbelief, as also of all other sins, is by no means in God; but in man. But faith in Jesus Christ, and salvation by him, is the *free gift* of God. ‘By grace are ye saved through faith; and that not of yourselves, it is the gift of God.’ ([Eph. ii. 8.]{.iref}) In like manner, ‘it is *given* to you to believe in Christ.’ ([Phil. i. 29.]{.iref})”
+Art. 5. “The cause or *fault* of this unbelief, as also of all other sins, is by no means in God; but in man. But faith in Jesus Christ, and salvation by him, is the *free gift* of God. ‘By grace are ye saved through faith; and that not of yourselves, it is the gift of God.’ ([Eph. 2:8.]{.iref}) In like manner, ‘it is *given* to you to believe in Christ.’ ([Phil. 1:29.]{.iref})”
 
 These passages would be singular proofs that the *fault* of unbelief is in men themselves, did not the next article explain the connexion between them and the premises in the minds of the Synodists. A much more appropriate text, but a rather difficult one on their theory, would have been, “Ye have not, because ye ask not.”[^e141-2]
 
-Art. 6. “That some, *in time,* have faith given them by God, and others have it not given, proceeds from his *eternal decree;* for ‘*known unto God are all his works from the beginning of the world.*’ ([Acts xv. 18.]{.iref}) According to which decree, he gradually softens the heart of the elect, however hard, and he bends them to believe; but the non-elect he leaves, *in just judgment,* to their own perversity and hardness. And here, especially, a deep discrimination, at the same time both merciful and just, a discrimination of men equally lost, opens itself to us; or that decree of election and reprobation which is revealed in the word of God; []{.pb n="142"}which as perverse, impure, and unstable persons do wrest to their own destruction, so it affords ineffable consolation to holy and pious souls.”
+Art. 6. “That some, *in time,* have faith given them by God, and others have it not given, proceeds from his *eternal decree;* for ‘*known unto God are all his works from the beginning of the world.*’ ([Acts 15:18.]{.iref}) According to which decree, he gradually softens the heart of the elect, however hard, and he bends them to believe; but the non-elect he leaves, *in just judgment,* to their own perversity and hardness. And here, especially, a deep discrimination, at the same time both merciful and just, a discrimination of men equally lost, opens itself to us; or that decree of election and reprobation which is revealed in the word of God; []{.pb n="142"}which as perverse, impure, and unstable persons do wrest to their own destruction, so it affords ineffable consolation to holy and pious souls.”
 
 To this article the Synod appends no Scripture proofs; which, if the doctrines it contains were, as the Synodists say, “revealed in the word of God,” would not have been wanting. The passage which stands in the middle of the article could scarcely be intended as a proof, since it would equally apply to any other doctrine which does not shut out the prescience of God. The doctrine of the two articles just quoted will be seen by taking them together. The position laid down is, that “the *fault*” of not believing the Gospel is “*in man.*” The alleged proof of this is, that faith is the *gift* of God. But this only proves that the fault of not believing is in man, just as it allows that God, the giver of faith, is willing to give faith to those who have it not, and that they will not receive it. In no other way can it prove the faultiness of man; for to what end are we taught that faith is the gift of God, in order to prove the fault of not believing to be in man, if God will not bestow the gift, and if man cannot believe without such bestowment? This, however, is precisely what the Synod teaches. It argues, that faith is the gift of God; that it is only given to “*some*;” and that this proceeds from God’s “eternal decree.” So that by virtue of this decree, he gives faith to some, and withholds it from others, who are, thereupon, left without the power of believing; and for this *act of God,* therefore, and not for a fault of their own, they are punished eternally. And yet the Synod calls this a “just judgment; affording ineffable consolation to holy souls,” and a “doctrine only rejected by the perverse and impure!”
 
 As we have already quoted, and commented on, the seventh and eighth articles on election, we proceed to
 
-Art. 10. “Now the cause of this gratuitous election is the sole good pleasure of God; not consisting in this, that he elected into the condition of salvation certain qualities or human actions, from all that were possible; but in that, out of the common multitude of sinners, he took to himself certain persons as his peculiar property, according to the Scripture, ‘For the *children* being not born, neither having done any good or evil, &c., it is said, (that is, to Rebecca,) The elder shall serve the younger: even as it is written, Jacob have I loved; but Esau have I hated.’ ([Rom. ix. 11–13.]{.iref}) ‘And as many as were ordained to eternal life believed.’ ([Acts xiii. 48.]{.iref})”
+Art. 10. “Now the cause of this gratuitous election is the sole good pleasure of God; not consisting in this, that he elected into the condition of salvation certain qualities or human actions, from all that were possible; but in that, out of the common multitude of sinners, he took to himself certain persons as his peculiar property, according to the Scripture, ‘For the *children* being not born, neither having done any good or evil, &c., it is said, (that is, to Rebecca,) The elder shall serve the younger: even as it is written, Jacob have I loved; but Esau have I hated.’ ([Rom. 9:11–13.]{.iref}) ‘And as many as were ordained to eternal life believed.’ ([Acts 13:48.]{.iref})”
 
 []{.pb n="143"}Thus the ground of this election is resolved wholly into the “good pleasure of God,” (*est solum Dei beneplacitum,*)[^e143-1] having no respect, as to its [reason or condition]{.sc}, though it may have as to its [end]{.sc}, “to any foreseen faith, obedience of faith, or any other good quality and disposition,” as it is expressed in the preceding article. Let us, then, see how the case stands with the reprobate:—
 
@@ -166,7 +166,7 @@ On the case of the Heathen:—
 
 “Though God hath been pleased less clearly to acquaint us on what terms he dealeth with those that hear not of Christ, yet it being most clear and certain that he dealeth with them on terms of grace, and not on the terms of the rigorous law of works, this general may evince them to be the Mediator’s subjects, and redeemed.
 
-“Though it be very difficult, and not very necessary, to know what is the condition prescribed to them that hear not of Christ, []{.pb n="154"}or on what terms Christ will judge them; yet, to me it seems to be the covenant made with *Adam,* ([Gen. iii. 15,]{.iref}) which they are under, requiring their taking God to be their only God and Redeemer, and to expecting mercy from him and loving him above all, as their end and chief good, and repenting of sin, and sincere obedience, according to the laws promulgate to them, to lead them further.
+“Though it be very difficult, and not very necessary, to know what is the condition prescribed to them that hear not of Christ, []{.pb n="154"}or on what terms Christ will judge them; yet, to me it seems to be the covenant made with *Adam,* ([Gen. 3:15,]{.iref}) which they are under, requiring their taking God to be their only God and Redeemer, and to expecting mercy from him and loving him above all, as their end and chief good, and repenting of sin, and sincere obedience, according to the laws promulgate to them, to lead them further.
 
 “All those that have not heard of Christ, have yet much mercy which they receive from him, and is the fruit of his death; according to the well or ill using whereof it seems possible that God will judge them.
 
@@ -382,15 +382,15 @@ It is by such reasonings, made plausible to many minds by an affectation of meta
 
 [^p118-5]: *Ibid.* chap. 23.
 
-[^e118-1]: Ed.: [Rom. ix. 18]{.iref}.
+[^e118-1]: Ed.: [Rom. 9:18]{.iref}.
 
-[^e120-1]: Ed.: [1 Tim. ii. 4]{.iref}, “who will have all men to be saved.”
+[^e120-1]: Ed.: [1 Tim. 2:4]{.iref}, “who will have all men to be saved.”
 
-[^e120-2]: Ed.: [Rom. ix. 20]{.iref}.
+[^e120-2]: Ed.: [Rom. 9:20]{.iref}.
 
 [^e120-3]: Ed.: The original has a comma after “notice.”
 
-[^e121-1]: Ed.: [Exod. xix. 21]{.iref}.
+[^e121-1]: Ed.: [Exod. 19:21]{.iref}.
 
 [^p124-6]: Book iii. chap 23, sec. 8.
 
@@ -430,35 +430,35 @@ It is by such reasonings, made plausible to many minds by an affectation of meta
 
 [^e131-1]: Tr.: “Choice” or “purpose” (Greek, προαίρεσις).
 
-[^e132-1]: Ed.: [Rom. vi. 23]{.iref}.
+[^e132-1]: Ed.: [Rom. 6:23]{.iref}.
 
-[^e132-2]: Ed.: [1 John iii. 4]{.iref}.
+[^e132-2]: Ed.: [1 John 3:4]{.iref}.
 
 [^e132-3]: Tr.: “In possibility,” not “in being.”
 
-[^e133-1]: Ed.: [Gen. ii. 17]{.iref}.
+[^e133-1]: Ed.: [Gen. 2:17]{.iref}.
 
-[^e134-1]: Ed.: [Matt. xxv. 24–26]{.iref}.
+[^e134-1]: Ed.: [Matt. 25:24–26]{.iref}.
 
-[^e135-1]: Ed.: [John iii. 19]{.iref}.
+[^e135-1]: Ed.: [John 3:19]{.iref}.
 
-[^e137-1]: Ed.: [Rom. v. 19]{.iref}, “made sinners.”
+[^e137-1]: Ed.: [Rom. 5:19]{.iref}, “made sinners.”
 
-[^e137-2]: Ed.: [Rom. v. 14]{.iref}.
+[^e137-2]: Ed.: [Rom. 5:14]{.iref}.
 
 [^p138-9]: See vol. ii. chap. 18.
 
-[^e138-1]: Ed.: [1 Cor. xv. 22]{.iref}.
+[^e138-1]: Ed.: [1 Cor. 15:22]{.iref}.
 
-[^e138-2]: Ed.: [Rom. v. 16, 17]{.iref}.
+[^e138-2]: Ed.: [Rom. 5:16, 17]{.iref}.
 
-[^e139-1]: Ed.: [Rom. v. 17, 20, 21]{.iref}.
+[^e139-1]: Ed.: [Rom. 5:17, 20, 21]{.iref}.
 
 [^p140-1]: London, printed by John Bill.
 
-[^e141-1]: Ed.: [John iii. 36]{.iref}.
+[^e141-1]: Ed.: [John 3:36]{.iref}.
 
-[^e141-2]: Ed.: [James iv. 2]{.iref}.
+[^e141-2]: Ed.: [James 4:2]{.iref}.
 
 [^e143-1]: Tr.: “It is solely the good pleasure of God.”
 
@@ -468,13 +468,13 @@ It is by such reasonings, made plausible to many minds by an affectation of meta
 
 [^e144-2]: Tr.: “Of Divine Predestination.”
 
-[^e145-1]: Ed.: [Rom. ix. 18]{.iref}.
+[^e145-1]: Ed.: [Rom. 9:18]{.iref}.
 
 [^p146-3]: *Non solent enim supralapsarii dicere Deum quosdam ad æternam* damnationem *creasse et prædestinasse; eò quòd damnatio actum judicialem designet, ac proindè peccati meritum præsupponat; sed malunt uti voce* exitii, *ad quod Deus, tanquam absolutus Dominus, jus habeat creandi et destinandi quoscunque voluerit.*—[Curcellæus]{.sc} *De Jure Dei, &c.,* cap. x. See also Bishop [Womack]{.sc}’s *Calvinists’ Cabinet,* &c., page 394. \[Tr.: “For the supralapsarians are not wont to say that God created and predestinated any to eternal *damnation,* because damnation denotes a judicial act, and accordingly presupposes the desert of sin; but they choose rather to use the word *destruction,* to which God, as absolute Lord, has the right of creating and appointing whomsoever he will.”\]
 
 [^p147-4]: See *Historical Defence, &c. of the Waldenses,* by [Sims]{.sc}.
 
-[^e147-1]: Ed.: [1 Tim. v. 21]{.iref}.
+[^e147-1]: Ed.: [1 Tim. 5:21]{.iref}.
 
 [^p148-5]: [Quick]{.sc}’s *Synodicon in Galliâ Reformatâ.*
 
@@ -522,7 +522,7 @@ It is by such reasonings, made plausible to many minds by an affectation of meta
 
 [^p159-7]: *Ibid.,* p. 434.
 
-[^e160-1]: Ed.: [Acts viii. 22]{.iref}.
+[^e160-1]: Ed.: [Acts 8:22]{.iref}.
 
 [^p161-8]: *Calvinists’ Cabinet Unlocked.*
 
@@ -530,7 +530,7 @@ It is by such reasonings, made plausible to many minds by an affectation of meta
 
 [^p163-1]: [Maclaine]{.sc}’s *Notes on Mosheim’s History.*
 
-[^e163-1]: Ed.: [Titus ii. 11]{.iref}.
+[^e163-1]: Ed.: [Titus 2:11]{.iref}.
 
 [^p164-2]: [Dr. Rankin]{.sc}’s *Institutes.*
 
@@ -542,19 +542,19 @@ It is by such reasonings, made plausible to many minds by an affectation of meta
 
 [^e167-1]: Ed.: The original has “disobedience.” The New York edition and the later London *Works* have “obedience,” which the sense requires: “before he either punishes or rewards.”
 
-[^e167-2]: Ed.: [Gen. iv. 7]{.iref}.
+[^e167-2]: Ed.: [Gen. 4:7]{.iref}.
 
-[^e168-1]: Ed.: [Isai. i. 19, 20]{.iref}.
+[^e168-1]: Ed.: [Isai. 1:19, 20]{.iref}.
 
-[^e168-2]: Ed.: [Rom. viii. 13]{.iref}.
+[^e168-2]: Ed.: [Rom. 8:13]{.iref}.
 
-[^e168-3]: Ed.: [Mark xvi. 16]{.iref}.
+[^e168-3]: Ed.: [Mark 16:16]{.iref}.
 
-[^e168-4]: Ed.: [1 Sam. ii. 30]{.iref}.
+[^e168-4]: Ed.: [1 Sam. 2:30]{.iref}.
 
-[^e169-1]: Ed.: [1 Sam. ii. 30]{.iref}.
+[^e169-1]: Ed.: [1 Sam. 2:30]{.iref}.
 
-[^e172-1]: Ed.: [Jer. xliv. 4]{.iref}.
+[^e172-1]: Ed.: [Jer. 44:4]{.iref}.
 
 [^e173-1]: Tr.: “Knowledge of simple understanding.”
 
@@ -574,80 +574,80 @@ It is by such reasonings, made plausible to many minds by an affectation of meta
 
 [^p176-6]: [Hill]{.sc}’s *Lectures,* vol. iii. p. 38.
 
-[^e177-1]: Ed.: [Ezek. xviii. 32; xxxiii. 11]{.iref}.
+[^e177-1]: Ed.: [Ezek. 18:32; 33:11]{.iref}.
 
-[^e177-2]: Ed.: [1 Tim. ii. 4]{.iref}.
+[^e177-2]: Ed.: [1 Tim. 2:4]{.iref}.
 
 [^p179-7]: *Truth of the Christian Religion,* sec. 8.
 
-[^e179-1]: Ed.: [Gen. l. 20]{.iref}.
+[^e179-1]: Ed.: [Gen. 50:20]{.iref}.
 
-[^e180-1]: Ed.: [Isai. xlii. 18]{.iref}.
+[^e180-1]: Ed.: [Isai. 42:18]{.iref}.
 
-[^e181-1]: Ed.: [Prov. xvi. 4]{.iref}.
+[^e181-1]: Ed.: [Prov. 16:4]{.iref}.
 
-[^e182-1]: Ed.: [Heb. vi. 4–6]{.iref}.
+[^e182-1]: Ed.: [Heb. 6:4–6]{.iref}.
 
-[^e182-2]: Ed.: [1 Thess. v. 19]{.iref}.
+[^e182-2]: Ed.: [1 Thess. 5:19]{.iref}.
 
-[^e182-3]: Ed.: [Matt. xxii. 5]{.iref}.
+[^e182-3]: Ed.: [Matt. 22:5]{.iref}.
 
-[^e183-1]: Ed.: [Deut. xxx. 19]{.iref}.
+[^e183-1]: Ed.: [Deut. 30:19]{.iref}.
 
-[^e183-2]: Ed.: [Matt. xxiii. 37]{.iref}; [Luke xiii. 34]{.iref}.
+[^e183-2]: Ed.: [Matt. 23:37]{.iref}; [Luke 13:34]{.iref}.
 
-[^e186-1]: Ed.: [Prov. i. 10]{.iref}.
+[^e186-1]: Ed.: [Prov. 1:10]{.iref}.
 
-[^e186-2]: Ed.: Compare [Prov. iv. 14]{.iref}, “Enter not into the path of the wicked, and go not in the way of evil men.”
+[^e186-2]: Ed.: Compare [Prov. 4:14]{.iref}, “Enter not into the path of the wicked, and go not in the way of evil men.”
 
 [^e187-1]: Ed.: The original has “inevitable.” The New York edition and the later London *Works* have “evitable,” which the argument requires; for only a motive that could be avoided disproves the theory of necessity.
 
-[^e188-1]: Ed.: [Rom. ix. 20]{.iref}.
+[^e188-1]: Ed.: [Rom. 9:20]{.iref}.
 
-[^e188-2]: Ed.: [Matt. xx. 15]{.iref}.
+[^e188-2]: Ed.: [Matt. 20:15]{.iref}.
 
-[^e189-1]: Ed.: [Gen. xviii. 25]{.iref}.
+[^e189-1]: Ed.: [Gen. 18:25]{.iref}.
 
-[^e189-2]: Ed.: [Job xxxiii. 13]{.iref}.
+[^e189-2]: Ed.: [Job 33:13]{.iref}.
 
-[^e189-3]: Ed.: [2 Cor. v. 7]{.iref}.
+[^e189-3]: Ed.: [2 Cor. 5:7]{.iref}.
 
-[^e189-4]: Ed.: [Eph. i. 11]{.iref}.
+[^e189-4]: Ed.: [Eph. 1:11]{.iref}.
 
 [^p190-8]: [Wesley]{.sc}’s *Works,* vol. xv. p. 23.
 
-[^e190-2]: Ed.: [Gen. xviii. 25]{.iref}; [Psalm xcvi. 13]{.iref}; [Acts xvii. 31]{.iref}.
+[^e190-2]: Ed.: [Gen. 18:25]{.iref}; [Psalm 96:13]{.iref}; [Acts 17:31]{.iref}.
 
-[^e190-1]: Ed.: [Acts xxvi. 19]{.iref}.
+[^e190-1]: Ed.: [Acts 26:19]{.iref}.
 
-[^e191-1]: Ed.: [Rom. i. 28]{.iref}.
+[^e191-1]: Ed.: [Rom. 1:28]{.iref}.
 
-[^e191-2]: Ed.: Compare [Rom. iii. 19]{.iref}; [Acts xvii. 31]{.iref}.
+[^e191-2]: Ed.: Compare [Rom. 3:19]{.iref}; [Acts 17:31]{.iref}.
 
 [^p192-9]: [Wesley]{.sc}’s *Notes, in loc.*
 
-[^e192-1]: Ed.: [Rom. ii. 14, 15]{.iref}.
+[^e192-1]: Ed.: [Rom. 2:14, 15]{.iref}.
 
-[^e192-2]: Ed.: [Rom. ii. 13, 16]{.iref}.
+[^e192-2]: Ed.: [Rom. 2:13, 16]{.iref}.
 
-[^e193-1]: Ed.: [Eph. ii. 1]{.iref}.
+[^e193-1]: Ed.: [Eph. 2:1]{.iref}.
 
-[^e193-2]: Ed.: [Acts xvi. 30]{.iref}.
+[^e193-2]: Ed.: [Acts 16:30]{.iref}.
 
-[^e194-1]: Ed.: [Gen. vi. 3]{.iref}.
+[^e194-1]: Ed.: [Gen. 6:3]{.iref}.
 
-[^e194-2]: Ed.: [Acts vii. 51]{.iref}.
+[^e194-2]: Ed.: [Acts 7:51]{.iref}.
 
-[^e194-3]: Ed.: [Heb. x. 29]{.iref}.
+[^e194-3]: Ed.: [Heb. 10:29]{.iref}.
 
-[^e194-4]: Ed.: [Eph. iv. 30]{.iref}; [1 Thess. v. 19]{.iref}.
+[^e194-4]: Ed.: [Eph. 4:30]{.iref}; [1 Thess. 5:19]{.iref}.
 
-[^e194-6]: Ed.: [Gal. i. 16]{.iref}; [Acts xxvi. 19]{.iref}; [2 Cor. iv. 1]{.iref}.
+[^e194-6]: Ed.: [Gal. 1:16]{.iref}; [Acts 26:19]{.iref}; [2 Cor. 4:1]{.iref}.
 
-[^e195-1]: Ed.: [1 Cor. ix. 27]{.iref}.
+[^e195-1]: Ed.: [1 Cor. 9:27]{.iref}.
 
-[^e195-2]: Ed.: [Phil. ii. 13]{.iref}.
+[^e195-2]: Ed.: [Phil. 2:13]{.iref}.
 
 [^e196-1]: Tr.: “At first sight.”
 
-[^e196-2]: Ed.: Compare [Psalm lxxiii. 15]{.iref}.
+[^e196-2]: Ed.: Compare [Psalm 73:15]{.iref}.

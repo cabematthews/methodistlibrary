@@ -144,7 +144,7 @@ Banish from the “Pilgrim’s Progress” the social element, the fellowship of
 
 And it does accord with the word of God, spirit and letter, that “they who fear the Lord” should “speak often one to another;” that the forgiven and happy sinner should have companions around him, before whom he may celebrate the mercies of his Redeemer; that the weak should not droop unknown, nor those whose love is waxing cold be []{.pb n="152"}left to grow cold unwarned. A Church wherein, from the Minister in the pulpit down, every man in his own order, “according to the grace that is given to”[^p152-1] him, is called to exercise his gift, and every member to lend his “effectual working” towards the general life and strength; wherein hearts are open, and fellowship is free; can alone answer to the New-Testament ideal of a Church. How much of the failure of the various Protestant Churches to maintain religion at a high point of vitality for any great length of time consecutively, or to diffuse it generally among the nations which have come under their spiritual care, is to be ascribed to their neglect of the social element of scriptural[^p152-2] piety, we do not profess to determine. But let those Churches who,[^p152-3] as to this point, have been taught to seek after primitive spirit and usage, faithfully and immoveably guard the inestimable treasure which has been committed to them.
 
-[^p108-1]: Ed.: [John xvi. 8]{.iref}.
+[^p108-1]: Ed.: [John 16:8]{.iref}.
 
 [^p108-2]: Ed.: 1885 reads “mere.”
 
@@ -152,7 +152,7 @@ And it does accord with the word of God, spirit and letter, that “they who fea
 
 [^p110-1]: Ed.: For “every doctrine he propounds is” 1885 reads “the doctrines he propounds are.”
 
-[^p111-1]: Ed.: See [Acts iv. 12]{.iref}.
+[^p111-1]: Ed.: See [Acts 4:12]{.iref}.
 
 [^p112-1]: Ed.: For “gratifications, or of” 1859 reads “gratification, or.”
 
@@ -166,7 +166,7 @@ And it does accord with the word of God, spirit and letter, that “they who fea
 
 [^p114-2]: Ed.: 1859 reads “it.”
 
-[^p114-3]: Ed.: See [2 Kings v. 7]{.iref}.
+[^p114-3]: Ed.: See [2 Kings 5:7]{.iref}.
 
 [^p114-4]: Ed.: 1859 omits “are.”
 
@@ -192,13 +192,13 @@ And it does accord with the word of God, spirit and letter, that “they who fea
 
 [^p120-2]: Ed.: 1859 omits “ever.”
 
-[^p120-3]: Ed.: [Acts ii. 42]{.iref}.
+[^p120-3]: Ed.: [Acts 2:42]{.iref}.
 
-[^p120-4]: Ed.: [Acts ii. 4]{.iref}.
+[^p120-4]: Ed.: [Acts 2:4]{.iref}.
 
-[^p120-5]: Ed.: [1 Pet. i. 8]{.iref}.
+[^p120-5]: Ed.: [1 Pet. 1:8]{.iref}.
 
-[^p120-6]: Ed.: [1 John v. 19]{.iref}.
+[^p120-6]: Ed.: [1 John 5:19]{.iref}.
 
 [^p121-1]: Ed.: 1885 begins a new section here: “IV. Renewing of Bad Hearts in the Image of God.”
 
@@ -210,19 +210,19 @@ And it does accord with the word of God, spirit and letter, that “they who fea
 
 [^p123-2]: Ed.: 1859 omits “to see.”
 
-[^p124-1]: Ed.: See [Isa. lv. 13]{.iref}.
+[^p124-1]: Ed.: See [Isa. 55:13]{.iref}.
 
-[^p125-1]: Ed.: [James i. 17]{.iref}.
+[^p125-1]: Ed.: [James 1:17]{.iref}.
 
-[^p125-2]: Ed.: [Heb. xi. 27]{.iref}.
+[^p125-2]: Ed.: [Heb. 11:27]{.iref}.
 
 [^p125-3]: Ed.: For “that salvation” 1859 reads “it.”
 
-[^p125-4]: Ed.: [Gen. i. 31]{.iref}.
+[^p125-4]: Ed.: [Gen. 1:31]{.iref}.
 
 [^p126-1]: Ed.: 1885 begins a new section here: “V. The Case of the Converts of Pentecost.”
 
-[^p126-2]: Ed.: See [Rom. viii. 2]{.iref}.
+[^p126-2]: Ed.: See [Rom. 8:2]{.iref}.
 
 [^p127-1]: Ed.: 1859 reads “it.”
 
@@ -232,29 +232,29 @@ And it does accord with the word of God, spirit and letter, that “they who fea
 
 [^p129-1]: Ed.: 1885 omits “one.”
 
-[^p129-2]: Ed.: [Acts xvi. 30]{.iref}.
+[^p129-2]: Ed.: [Acts 16:30]{.iref}.
 
-[^p130-1]: Ed.: [Heb. ii. 11]{.iref}.
+[^p130-1]: Ed.: [Heb. 2:11]{.iref}.
 
-[^p130-2]: Ed.: [Acts ii. 46, 47]{.iref}.
+[^p130-2]: Ed.: [Acts 2:46, 47]{.iref}.
 
 [^p131-1]: Ed.: 1885 reads “interest.”
 
-[^p132-1]: Ed.: See [Luke ix. 43]{.iref}.
+[^p132-1]: Ed.: See [Luke 9:43]{.iref}.
 
 [^p132-2]: Ed.: 1885 begins a new section here: “VI. The Application of Christianity to Social Evils.”
 
-[^p135-1]: Ed.: [Matt. xxviii. 18]{.iref}.
+[^p135-1]: Ed.: [Matt. 28:18]{.iref}.
 
 [^p136-1]: Ed.: 1885 begins a new section here: “VII. Prayer and Preaching.”
 
-[^p136-2]: Ed.: [1 Tim. iii. 2]{.iref}.
+[^p136-2]: Ed.: [1 Tim. 3:2]{.iref}.
 
-[^p137-1]: Ed.: See [2 Tim. ii. 15]{.iref}.
+[^p137-1]: Ed.: See [2 Tim. 2:15]{.iref}.
 
-[^p137-2]: Ed.: See [1 Cor. ii. 4]{.iref}.
+[^p137-2]: Ed.: See [1 Cor. 2:4]{.iref}.
 
-[^p137-3]: Ed.: [Acts iv. 13]{.iref}.
+[^p137-3]: Ed.: [Acts 4:13]{.iref}.
 
 [^p140-1]: Ed.: 1885 begins a new section here: “VIII. Fellowship and Brotherhood.”
 
@@ -264,27 +264,27 @@ And it does accord with the word of God, spirit and letter, that “they who fea
 
 [^p144-1]: Ed.: For “as also” 1885 reads “nor yet.”
 
-[^p144-2]: Ed.: [1 John ii. 12]{.iref}.
+[^p144-2]: Ed.: [1 John 2:12]{.iref}.
 
-[^p144-3]: Col. iii. 16.
+[^p144-3]: Col. 3:16.
 
-[^p145-1]: Eph. iv. 16.
+[^p145-1]: Eph. 4:16.
 
 [^p146-1]: Ed.: 1885 reads “another and exhort.”
 
-[^p146-2]: Ed.: See [Mal. iii. 16]{.iref}; [Heb. iii. 13]{.iref}; [James v. 16]{.iref}.
+[^p146-2]: Ed.: See [Mal. 3:16]{.iref}; [Heb. 3:13]{.iref}; [James 5:16]{.iref}.
 
-[^p147-1]: Ed.: [Psalm lxvi. 16]{.iref}.
+[^p147-1]: Ed.: [Psalm 66:16]{.iref}.
 
-[^p147-2]: Ed.: See [2 Cor. iii. 2, 3]{.iref}.
+[^p147-2]: Ed.: See [2 Cor. 3:2, 3]{.iref}.
 
 [^p149-1]: Ed.: 1859 reads “her.”
 
-[^p150-1]: Ed.: See [Acts ix. 6]{.iref}.
+[^p150-1]: Ed.: See [Acts 9:6]{.iref}.
 
-[^p151-1]: Ed.: [Titus iii. 5]{.iref}.
+[^p151-1]: Ed.: [Titus 3:5]{.iref}.
 
-[^p152-1]: Ed.: [Rom. xii. 6]{.iref}.
+[^p152-1]: Ed.: [Rom. 12:6]{.iref}.
 
 [^p152-2]: Ed.: 1885 reads “spiritual.”
 

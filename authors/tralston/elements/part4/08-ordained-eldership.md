@@ -10,7 +10,7 @@ Having seen in the preceding chapter that the inspired apostles, while they rema
 
 In the first place, that Timothy and Titus, as evangelists, were commissioned by the Apostle Paul to exercise, under his directions, apostolic jurisdiction—the one at Ephesus, and the other in Crete—is very clear from the apostolic epistles. That this jurisdiction extended not only over Churches, but likewise over ministers, is also manifest. But there is no evidence that the apostles placed a similar control in the hands of an individual minister over the ministers and Churches generally, or in any other place.
 
-Now, the question arises, what is the reasonable inference from the fact, as above stated? That we may be the better judge of this matter, we will examine the record. In [1 Tim. i. 3, 4]{.iref}, St. Paul says to Timothy: “As I besought thee to abide still at Ephesus, when I went into Macedonia, that thou mightest charge some that they teach no other doctrine, neither give heed to fables and endless genealogies, which minister questions, rather than godly edifying which is in faith; so do.”[^p895-2] And in the eighteenth verse: “This charge I commit unto thee, son Timothy,” etc. Here we see a solemn charge committed by St. Paul to Timothy, imparting jurisdictional prerogative over the Church at Ephesus, both of the ministers and laity.
+Now, the question arises, what is the reasonable inference from the fact, as above stated? That we may be the better judge of this matter, we will examine the record. In [1 Tim. 1:3, 4]{.iref}, St. Paul says to Timothy: “As I besought thee to abide still at Ephesus, when I went into Macedonia, that thou mightest charge some that they teach no other doctrine, neither give heed to fables and endless genealogies, which minister questions, rather than godly edifying which is in faith; so do.”[^p895-2] And in the eighteenth verse: “This charge I commit unto thee, son Timothy,” etc. Here we see a solemn charge committed by St. Paul to Timothy, imparting jurisdictional prerogative over the Church at Ephesus, both of the ministers and laity.
 
 In the third chapter of this epistle, St. Paul delivers to Timothy minute instructions as to the character and qualifications of bishops and deacons. And this is evidently done that Timothy might be the better able to select and ordain suitable persons for those offices, and retain only such in office; or, at least, call the unworthy to account for improper conduct. He says: “Let these also first be proved; then let them use the office of a deacon, being found blameless.”[^p895-1] Near the []{.pb n="896"}close of the chapter, St. Paul adds: “These things write I unto thee, hoping to come unto thee shortly; but if I tarry long, that thou mightest know how thou oughtest to behave thyself in the house of God.”[^p896-1]
 
@@ -28,7 +28,7 @@ Again. Instructions were given as to the manner in which an elder should be brou
 
 Near the close of this Epistle St. Paul repeats his solemn charge to Timothy in the following words: “I give thee charge in the sight of God, who quickeneth all things, and before Christ Jesus, who before Pontius Pilate witnessed a good confession, that thou keep this commandment without spot, unrebukable, until the appearing of our Lord Jesus Christ.”[^p897-1] And again he adds: “O Timothy, keep that which is committed to thy trust.”[^p897-2] We may understand the apostle here, by the word “commandment,” as embracing the entire summary of instruction contained in this Epistle. *This* he is charged to keep “until the appearing of our Lord Jesus Christ.”[^p897-3] On this Dr. Clarke comments thus: “Hand it down pure, and let thy conduct be a comment on it, that it may continue in the world and in the Church till the coming of Christ.”
 
-In the second Epistle to Timothy we have his ordination and investiture, with the prerogatives of his office, specifically named: “Wherefore I put thee in remembrance, that thou stir up the gift of God which is in thee by the putting on of my hands.” [2 Tim. i. 6]{.iref}. “That good thing which was committed unto thee keep by the Holy Ghost which dwelleth in us.” [2 Tim. i. 14]{.iref}. “And the things which thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.” [2 Tim. ii. 2]{.iref}.
+In the second Epistle to Timothy we have his ordination and investiture, with the prerogatives of his office, specifically named: “Wherefore I put thee in remembrance, that thou stir up the gift of God which is in thee by the putting on of my hands.” [2 Tim. 1:6]{.iref}. “That good thing which was committed unto thee keep by the Holy Ghost which dwelleth in us.” [2 Tim. 1:14]{.iref}. “And the things which thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.” [2 Tim. 2:2]{.iref}.
 
 In these passages we see Timothy expressly authorized to invest other “faithful men” with the ministerial functions, implying provision for the perpetuation of an ordained ministry in the Church.
 
@@ -70,9 +70,9 @@ If, then, as we have endeavored to show, the apostles have not transferred the h
 
 To the above inquiry we reply, that the New Testament teaches plainly that *the government of the Church is committed to the ordained presbyters, or elders.*
 
-This will appear from the following scriptures: “Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you *overseers.*” [Acts xx. 28]{.iref}. The term here used, [ἐπισκόπους]{lang=grc}, means bishops, or superintendents; hence the apostle here teaches that these Ephesian elders were constituted by “the Holy Ghost” the rulers of the Churches. Again, the same apostle, in specifying the qualifications of an “elder,” says, he should be “one that *ruleth* well his own house, having his children in subjection with all gravity; for if a man know not how to *rule* his own house, how shall he *take care* of the Church of God?” [1 Tim. iii. 4, 5]{.iref}.
+This will appear from the following scriptures: “Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you *overseers.*” [Acts 20:28]{.iref}. The term here used, [ἐπισκόπους]{lang=grc}, means bishops, or superintendents; hence the apostle here teaches that these Ephesian elders were constituted by “the Holy Ghost” the rulers of the Churches. Again, the same apostle, in specifying the qualifications of an “elder,” says, he should be “one that *ruleth* well his own house, having his children in subjection with all gravity; for if a man know not how to *rule* his own house, how shall he *take care* of the Church of God?” [1 Tim. 3:4, 5]{.iref}.
 
-St. Peter says to the “elders”: “Feed the flock of God which is among you, *taking the oversight thereof.*” [1 Pet. v. 2]{.iref}. The Greek word here used is [ἐπισκοποῦντες]{lang=grc}, meaning that these “elders” were to exercise the office of *bishop, overseer,* or *superintendent,* over the Church, clearly implying an apostolic delegation of the ruling power to them. Once more, St. Paul says: “Obey them that have *the rule over you,* and submit yourselves; for they watch for your souls as they that must give account.” [Heb. xiii. 17]{.iref}. Here it is manifest that the *ruling power* in []{.pb n="902"}the Churches is vested in those ministers who are placed over them as their pastors or spiritual guides.
+St. Peter says to the “elders”: “Feed the flock of God which is among you, *taking the oversight thereof.*” [1 Pet. 5:2]{.iref}. The Greek word here used is [ἐπισκοποῦντες]{lang=grc}, meaning that these “elders” were to exercise the office of *bishop, overseer,* or *superintendent,* over the Church, clearly implying an apostolic delegation of the ruling power to them. Once more, St. Paul says: “Obey them that have *the rule over you,* and submit yourselves; for they watch for your souls as they that must give account.” [Heb. 13:17]{.iref}. Here it is manifest that the *ruling power* in []{.pb n="902"}the Churches is vested in those ministers who are placed over them as their pastors or spiritual guides.
 
 In the second and third chapters of the book of Revelation, our Saviour delivers a special and solemn address to the “angel” of each of the seven principal Churches of Asia. From these addresses we think it apparent that the power of government in each of those Churches was neither in the whole congregation nor in the minister and his lay elders, but in the presiding minister placed as “overseer” in pastoral charge of the Church. Thomas Scott says this angel was “the stated messenger, or embassador, of Christ among them.” Benson says, he was “the pastor, presiding elder, or bishop, called an angel because he was God’s messenger.” Dr. Clarke says: “By ‘*angel,*’ we are to understand the *messenger,* or person sent by God to preside over this Church.” And in reference to Ephesus, he adds: “The angel or bishop at this time was most probably *Timothy,* who presided over that Church before St. John took up his residence there, and who is supposed to have continued in that office till A.D. 97.”
 
@@ -114,43 +114,43 @@ From the scriptural proofs presented, it is unquestionable that the right of gov
 
 :::
 
-[^p895-1]: Ed.: [1 Tim. iii. 10]{.iref}.
+[^p895-1]: Ed.: [1 Tim. 3:10]{.iref}.
 
-[^p896-1]: Ed.: [1 Tim. iii. 14, 15]{.iref}.
+[^p896-1]: Ed.: [1 Tim. 3:14, 15]{.iref}.
 
-[^p896-2]: Ed.: [1 Tim. iv. 11, 12]{.iref}.
+[^p896-2]: Ed.: [1 Tim. 4:11, 12]{.iref}.
 
-[^p896-3]: Ed.: [1 Tim. iv. 12]{.iref}.
+[^p896-3]: Ed.: [1 Tim. 4:12]{.iref}.
 
-[^p896-4]: Ed.: See [1 Tim. v. 1]{.iref}.
+[^p896-4]: Ed.: See [1 Tim. 5:1]{.iref}.
 
-[^p896-5]: Ed.: [1 Tim. v. 17-22]{.iref}.
+[^p896-5]: Ed.: [1 Tim. 5:17-22]{.iref}.
 
-[^p896-6]: Ed.: [1 Tim. v. 17]{.iref}.
+[^p896-6]: Ed.: [1 Tim. 5:17]{.iref}.
 
-[^p896-7]: Ed.: [1 Tim. v. 19]{.iref}.
+[^p896-7]: Ed.: [1 Tim. 5:19]{.iref}.
 
-[^p896-8]: Ed.: [1 Tim. v. 20]{.iref}.
+[^p896-8]: Ed.: [1 Tim. 5:20]{.iref}.
 
-[^p896-9]: Ed.: [1 Tim. v. 21]{.iref}.
+[^p896-9]: Ed.: [1 Tim. 5:21]{.iref}.
 
-[^p897-1]: Ed.: [1 Tim. vi. 13, 14]{.iref}.
+[^p897-1]: Ed.: [1 Tim. 6:13, 14]{.iref}.
 
-[^p897-2]: Ed.: [1 Tim. vi. 20]{.iref}.
+[^p897-2]: Ed.: [1 Tim. 6:20]{.iref}.
 
-[^p897-3]: Ed.: [1 Tim. vi. 14]{.iref}.
+[^p897-3]: Ed.: [1 Tim. 6:14]{.iref}.
 
-[^p897-4]: Ed.: [Tit. i. 5]{.iref}.
+[^p897-4]: Ed.: [Tit. 1:5]{.iref}.
 
-[^p898-1]: Ed.: [Tit. i. 6-11]{.iref}.
+[^p898-1]: Ed.: [Tit. 1:6-11]{.iref}.
 
-[^p898-2]: Ed.: [Tit. ii. 15]{.iref}.
+[^p898-2]: Ed.: [Tit. 2:15]{.iref}.
 
-[^p898-3]: Ed.: See [Tit. iii. 10]{.iref}.
+[^p898-3]: Ed.: See [Tit. 3:10]{.iref}.
 
-[^p898-4]: Ed.: [Tit. i. 11]{.iref}.
+[^p898-4]: Ed.: [Tit. 1:11]{.iref}.
 
-[^p895-2]: Ed.: The end of this line is broken in the printed page. The words are those of [1 Tim. i. 4]{.iref}.
+[^p895-2]: Ed.: The end of this line is broken in the printed page. The words are those of [1 Tim. 1:4]{.iref}.
 
 [^p898-5]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

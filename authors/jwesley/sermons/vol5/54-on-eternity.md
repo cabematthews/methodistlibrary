@@ -6,7 +6,7 @@ title: "Sermon 54. On Eternity"
 
 ## Sermon 54. On Eternity
 
-[[Psalm]{.sc} xc. 2.]{.epi}[^p11-1]
+[[Psalm]{.sc} 90:2.]{.epi}[^p11-1]
 
 *From Everlasting to Everlasting thou art*[^p11-2] [God]{.sc}.
 
@@ -120,29 +120,29 @@ These are not his aim, the object of his pursuit, his desire or happiness: *but 
 
 [^p11-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 11-25; the title stands on a page of its own, p. 9. The number is that of Thomas Jackson's edition of the *Works* (1829). The Wesley Works Editorial Project dates it June 28, 1786. No earlier printing could be found online, so there are no variants to give.
 
-[^p11-2]: Ed.: Ps. xc. 2.
+[^p11-2]: Ed.: Ps. 90:2.
 
-[^p11-3]: Ed.: Isa. lvii. 15.
+[^p11-3]: Ed.: Isa. 57:15.
 
-[^p12-1]: Ed.: Ps. xc. 2.
+[^p12-1]: Ed.: Ps. 90:2.
 
 [^p12-2]: Ed.: So in 1788. The sense seems to be, "his duration alone."
 
 [^p12-3]: Ed.: From the "Hymn to God the Son" of Samuel Wesley the younger, Wesley's brother. The source is given from memory. "E'er" is the printer's spelling of "ere," here and below.
 
-[^p12-4]: Ed.: Compare Rev. xx. 11.
+[^p12-4]: Ed.: Compare Rev. 20:11.
 
-[^p12-5]: Ed.: Compare Rev. x. 6.
+[^p12-5]: Ed.: Compare Rev. 10:6.
 
-[^p13-1]: Ed.: Jer. xxiii. 24.
+[^p13-1]: Ed.: Jer. 23:24.
 
 [^p13-2]: Ed.: From Charles Wesley's hymn "Thou God of glorious majesty," in *Hymns and Sacred Poems* (1749). The source is given from memory.
 
-[^p13-3]: Ed.: Job iv. 19.
+[^p13-3]: Ed.: Job 4:19.
 
-[^p14-1]: Ed.: Wisd. ii. 23: "For God created man to be immortal, and made him to be an image of his own eternity."
+[^p14-1]: Ed.: Wisd. 2:23: "For God created man to be immortal, and made him to be an image of his own eternity."
 
-[^p14-2]: Ed.: Num. xxiii. 19.
+[^p14-2]: Ed.: Num. 23:19.
 
 [^p15-1]: Tr.: "Devouring all things." Compare Ovid, *Metamorphoses* xv. 234, "Tempus edax rerum."
 
@@ -150,49 +150,49 @@ These are not his aim, the object of his pursuit, his desire or happiness: *but 
 
 [^p15-3]: Ed.: So in 1788.
 
-[^p15-4]: Ed.: 2 Pet. iii. 10, 12.
+[^p15-4]: Ed.: 2 Pet. 3:10, 12.
 
-[^p15-5]: Ed.: Gen. xlix. 26.
+[^p15-5]: Ed.: Gen. 49:26.
 
-[^p16-1]: Ed.: Compare Ps. xc. 2, in the *Book of Common Prayer.*
+[^p16-1]: Ed.: Compare Ps. 90:2, in the *Book of Common Prayer.*
 
-[^p16-2]: Ed.: Gen. v. 27.
+[^p16-2]: Ed.: Gen. 5:27.
 
-[^p16-3]: Ed.: Compare 2 Pet. iii. 10.
+[^p16-3]: Ed.: Compare 2 Pet. 3:10.
 
-[^p18-1]: Ed.: Compare Ps. xxxvi. 8; xvi. 11.
+[^p18-1]: Ed.: Compare Ps. 36:8; 16:11.
 
 [^p18-2]: Ed.: The lines appear to be Charles Wesley's. The source has not been checked.
 
-[^p18-3]: Ed.: Rev. iv. 8.
+[^p18-3]: Ed.: Rev. 4:8.
 
-[^p18-4]: Ed.: Isa. vi. 3; Rev. iv. 8.
+[^p18-4]: Ed.: Isa. 6:3; Rev. 4:8.
 
 [^p18-5]: Ed.: Charles Wesley, *Hymns on God's Everlasting Love* (1741). The source is given from memory.
 
-[^p19-1]: Ed.: Matt. xxv. 41.
+[^p19-1]: Ed.: Matt. 25:41.
 
-[^p19-2]: Ed.: Compare Rev. xix. 20; xiv. 11.
+[^p19-2]: Ed.: Compare Rev. 19:20; 14:11.
 
-[^p20-1]: Ed.: Compare Eccles. xii. 7.
+[^p20-1]: Ed.: Compare Eccles. 12:7.
 
 [^p20-2]: Ed.: Edward Young, *The Last Day,* book iii., somewhat altered. The source, here and for the lines below, is given from memory.
 
-[^p21-1]: Ed.: Compare Heb. xi. 6.
+[^p21-1]: Ed.: Compare Heb. 11:6.
 
-[^p21-2]: Ed.: Heb. xi. 1.
+[^p21-2]: Ed.: Heb. 11:1.
 
 [^p21-3]: Ed.: The editor has not found the source of this line.
 
-[^p22-1]: Ed.: From Charles Wesley's hymn on Heb. xi., "Author of faith, eternal Word." The source is given from memory.
+[^p22-1]: Ed.: From Charles Wesley's hymn on Heb. 11, "Author of faith, eternal Word." The source is given from memory.
 
 [^p22-2]: Ed.: Compare *Paradise Lost* vi. 78, "Tenfold the length of this terrene."
 
-[^p22-3]: Ed.: 2 Cor. iv. 18.
+[^p22-3]: Ed.: 2 Cor. 4:18.
 
 [^p22-4]: Ed.: The editor has not found the source of these lines.
 
-[^p22-5]: Ed.: 2 Cor. iv. 18.
+[^p22-5]: Ed.: 2 Cor. 4:18.
 
 [^p22-6]: Ed.: Compare *Paradise Lost* vii. 21-22.
 
@@ -200,17 +200,17 @@ These are not his aim, the object of his pursuit, his desire or happiness: *but 
 
 [^p23-2]: Ed.: The editor has not found the source of these lines.
 
-[^p24-1]: Ed.: Compare Luke x. 42.
+[^p24-1]: Ed.: Compare Luke 10:42.
 
 [^p24-2]: Ed.: 1788 omits the closing bracket.
 
-[^p24-3]: Ed.: Ps. viii. 3, 4.
+[^p24-3]: Ed.: Ps. 8:3, 4.
 
-[^p24-4]: Ed.: Ps. cxliv. 3, 4, in the *Book of Common Prayer.*
+[^p24-4]: Ed.: Ps. 144:3, 4, in the *Book of Common Prayer.*
 
-[^p24-5]: Ed.: Ps. cxliv. 3.
+[^p24-5]: Ed.: Ps. 144:3.
 
-[^p24-6]: Ed.: Compare Ps. l. 21.
+[^p24-6]: Ed.: Compare Ps. 50:21.
 
 [^p25-1]: Tr.: Wesley translates it in the next sentence. The thought is Augustine's; compare *Confessions* iii. 11. 1788 prints the last word "siengulis."
 

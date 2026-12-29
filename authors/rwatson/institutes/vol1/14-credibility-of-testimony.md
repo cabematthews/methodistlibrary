@@ -38,10 +38,10 @@ For all these reasons, the Scriptures of the Old and New Testaments are to be ta
 
 [^p152-4]: [Harwood]{.sc}’s *Introduction to the New Testament.*
 
-[^e152-1]: Ed.: [2 Cor. vi. 8]{.iref}.
+[^e152-1]: Ed.: [2 Cor. 6:8]{.iref}.
 
-[^e152-2]: Ed.: Echoing [Rom. xii. 11, 12]{.iref}.
+[^e152-2]: Ed.: Echoing [Rom. 12:11, 12]{.iref}.
 
-[^e153-1]: Ed.: [1 Cor. iv. 11, 13]{.iref}.
+[^e153-1]: Ed.: [1 Cor. 4:11, 13]{.iref}.
 
-[^e154-1]: Ed.: [Acts xxvi. 26]{.iref} (loosely).
+[^e154-1]: Ed.: [Acts 26:26]{.iref} (loosely).

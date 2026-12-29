@@ -26,9 +26,9 @@ title: "Preface"
 
 [^pv-1]: Ed.: Probably Hugh Blair (1718–1800), of Edinburgh, whose *Sermons* were much admired. This is the editor's guess.
 
-[^pv-2]: Ed.: Compare John v. 44.
+[^pv-2]: Ed.: Compare John 5:44.
 
-[^pv-3]: Ed.: Compare Job x. 21.
+[^pv-3]: Ed.: Compare Job 10:21.
 
 [^pvi-1]: Ed.: Jean-Baptiste Massillon (1663–1742) and Louis Bourdaloue (1632–1704), French preachers.
 
@@ -36,6 +36,6 @@ title: "Preface"
 
 [^pvi-3]: Ed.: Edward Young (d. 1705), Dean of Salisbury, and Jeremiah Seed (d. 1747), both known for their sermons.
 
-[^pvi-4]: Ed.: Compare 1 Pet. iv. 11.
+[^pvi-4]: Ed.: Compare 1 Pet. 4:11.
 
-[^pvii-1]: Ed.: Compare 1 John iv. 19.
+[^pvii-1]: Ed.: Compare 1 John 4:19.

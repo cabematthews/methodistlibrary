@@ -33,12 +33,12 @@ On coming to this decision, the blessed Word, most encouragingly, yea, and also 
 
 [^p22-1]: Ed.: From Charles Wesley’s hymn “How can a sinner know.”
 
-[^p22-2]: Ed.: 1 Cor. ii. 12.
+[^p22-2]: Ed.: 1 Cor. 2:12.
 
-[^p23-1]: Ed.: 2 Tim. iv. 2.
+[^p23-1]: Ed.: 2 Tim. 4:2.
 
 [^p23-2]: Ed.: The question mark is so printed.
 
-[^p23-3]: Ed.: 1 Cor. xv. 58.
+[^p23-3]: Ed.: 1 Cor. 15:58.
 
-[^p24-1]: Ed.: See Exod. xiv. 13.
+[^p24-1]: Ed.: See Exod. 14:13.

@@ -110,41 +110,41 @@ The *actual effect* produced by this new religion upon society, and which it is 
 
 [^p222-6]: Ibid.
 
-[^p224-7]: The Scripture character of the Divine Being is thus strikingly drawn out by Dr. A. Clarke, in his Note on Gen. i. 1:—
+[^p224-7]: The Scripture character of the Divine Being is thus strikingly drawn out by Dr. A. Clarke, in his Note on Gen. 1:1:—
 
     “The eternal, independent, and self-existent Being. The Being whose purposes and actions spring from himself, without foreign motive or influence: He who is absolute in dominion; the most pure, most simple, and most spiritual of all essences: Infinitely benevolent, beneficent, true, and holy: The cause of all being, the upholder of all things; infinitely happy, because infinitely good; and eternally self-sufficient, needing nothing that he has made. Illimitable in his immensity, inconceivable in his mode of existence, and indescribable in his essence; known fully only to himself, because an infinite mind can only be comprehended by itself. In a word, a Being who, from his infinite wisdom, cannot err or be deceived; and who, from his infinite goodness, can do nothing but what is eternally just, right, and kind.”
 
-[^e225-1]: Ed.: [Psalm li. 5]{.iref}; [Rom. viii. 8]{.iref} (loosely).
+[^e225-1]: Ed.: [Psalm 51:5]{.iref}; [Rom. 8:8]{.iref} (loosely).
 
-[^e225-2]: Ed.: Compare [Mark vii. 21]{.iref}.
+[^e225-2]: Ed.: Compare [Mark 7:21]{.iref}.
 
 [^p227-8]: See the argument largely and ingeniously exhibited in [Gisborne]{.sc}’s *Testimony of Natural Theology, &c.*
 
-[^e234-1]: Ed.: Psalm xlv. 7.
+[^e234-1]: Ed.: Psalm 45:7.
 
-[^e235-1]: Ed.: [Job xiv. 4]{.iref}.
+[^e235-1]: Ed.: [Job 14:4]{.iref}.
 
-[^e236-1]: Ed.: [Rom. viii. 4]{.iref} (1); the earlier quotations are [Rom. iii. 25, 26; iv. 5; vii. 13]{.iref}.
+[^e236-1]: Ed.: [Rom. 8:4]{.iref} (1); the earlier quotations are [Rom. 3:25, 26; 4:5; 7:13]{.iref}.
 
-[^e237-1]: Ed.: [Psalm xi. 7]{.iref}. “*Worthy of all acceptation*” is [1 Tim. i. 15]{.iref}.
+[^e237-1]: Ed.: [Psalm 11:7]{.iref}. “*Worthy of all acceptation*” is [1 Tim. 1:15]{.iref}.
 
-[^e237-2]: Ed.: Compare [Heb. xii. 11]{.iref}; [1 John v. 3]{.iref}.
+[^e237-2]: Ed.: Compare [Heb. 12:11]{.iref}; [1 John 5:3]{.iref}.
 
 [^p239-9]: *Remarks on the Internal Evidence of the Truth of Revealed Religion, by* [Thomas Erskine]{.sc}, Esq.—This popular and interesting volume contains many very striking, just, and eloquent remarks in illustration of the Internal Evidence of several doctrines of the New Testament, and especially of that of the Atonement. It is to be regretted, however, that it sets out from a false principle, and builds so much truth upon the sand. “The sense of moral obligation is the standard to which reason instructs man to adjust his system of *natural religion,*” and this is “the test by which he is to try all pretensions to religion.” The principle of the book, therefore, is to show the excellence of Christianity from its embodying the abstract principles of natural religion in intelligible and palpable action,—a gratuitous and unsubstantial foundation.
 
-[^e243-1]: Ed.: [Luke xix. 10; xv. 4–6]{.iref}; [Acts xi. 14]{.iref} (loosely).
+[^e243-1]: Ed.: [Luke 19:10; 15:4–6]{.iref}; [Acts 11:14]{.iref} (loosely).
 
-[^e243-2]: Ed.: [Phil. ii. 12, 13]{.iref}; [Eph. iv. 30]{.iref}; [1 Thess. v. 19]{.iref}.
+[^e243-2]: Ed.: [Phil. 2:12, 13]{.iref}; [Eph. 4:30]{.iref}; [1 Thess. 5:19]{.iref}.
 
-[^e244-1]: Ed.: Psalm xx. 5.
+[^e244-1]: Ed.: Psalm 20:5.
 
 [^p245-1]: [Lloyd]{.sc}’s *Horæ Theologicæ.*
 
 [^p246-2]: Mrs. [More]{.sc}’s *Character of St. Paul.*
 
-[^e246-1]: Ed.: [Titus iii. 4]{.iref} (loosely). “*Unknown God*” and “declared” are [Acts xvii. 23]{.iref}.
+[^e246-1]: Ed.: [Titus 3:4]{.iref} (loosely). “*Unknown God*” and “declared” are [Acts 17:23]{.iref}.
 
-[^e247-1]: Ed.: [1 Sam. xiii. 14]{.iref}; [Acts xiii. 22]{.iref}.
+[^e247-1]: Ed.: [1 Sam. 13:14]{.iref}; [Acts 13:22]{.iref}.
 
 [^p248-3]: Mrs. [More]{.sc}’s *Character of St. Paul.*
 
@@ -152,19 +152,19 @@ The *actual effect* produced by this new religion upon society, and which it is 
 
     “What prepossession, what blindness must it be, to compare the son of Sophronicus [Socrates] to the Son of Mary! What an infinite disproportion is there between them! Socrates, dying without pain or ignominy, easily supported his character to the last: and if his death, however easy, had not crowned his life, it might have been doubted whether Socrates, with all his wisdom, was any thing more than a vain sophist. He invented, it is said, the theory of morals. Others, however, had before put them in practice; he had only to say, therefore, what they had done, and to reduce their examples to precept.—But where could Jesus learn among his competitors, that pure and sublime morality of which he only has given us both precept and example? The death of Socrates, peaceably philosophizing with his friends, appears the most agreeable that could be wished for; that of Jesus, expiring in the midst of agonizing pains, abused, insulted, and accused by a whole nation, is the most horrible that could be feared. Socrates, in receiving the cup of poison, blessed the weeping executioner who administered it; but Jesus, in the midst of excruciating tortures, prayed for his merciless tormentors. Yes! if the life and death of Socrates were those of a sage, the life and death of Jesus were those of a God. Shall we suppose the evangelic history a mere fiction? Indeed, my friend, it bears not the marks of fiction; on the contrary, the history of Socrates, which nobody presumes to doubt, is not so well attested as that of Jesus Christ. Such a supposition, in fact, only shifts the difficulty, without obviating it; it is more inconceivable, that a number of persons should agree to write such a history, than that one only should furnish the subject of it. The Jewish authors were incapable of the diction and strangers to the morality contained in the Gospel; the marks of whose truth are so striking and inimitable, that the inventor would be a more astonishing man than the hero.”
 
-[^e249-1]: Ed.: [Rom. vii. 12]{.iref}.
+[^e249-1]: Ed.: [Rom. 7:12]{.iref}.
 
-[^e250-1]: Ed.: [Titus ii. 12]{.iref}; then [Rom. xiii. 3, 7]{.iref}.
+[^e250-1]: Ed.: [Titus 2:12]{.iref}; then [Rom. 13:3, 7]{.iref}.
 
-[^e250-2]: Ed.: [Prov. xxxi. 26]{.iref}.
+[^e250-2]: Ed.: [Prov. 31:26]{.iref}.
 
-[^e250-3]: Ed.: [Heb. xii. 14]{.iref} (condensed).
+[^e250-3]: Ed.: [Heb. 12:14]{.iref} (condensed).
 
-[^e250-4]: Ed.: [Heb. vi. 11]{.iref}.
+[^e250-4]: Ed.: [Heb. 6:11]{.iref}.
 
 [^e251-1]: Tr.: “Now the Virgin too returns; the reign of Saturn returns.” Ed.: Virgil, *Eclogues*, iv. 6.
 
-[^e251-2]: Ed.: [Phil. ii. 13]{.iref}.
+[^e251-2]: Ed.: [Phil. 2:13]{.iref}.
 
 [^p252-5]: [Wesley]{.sc}’s *Sermons.*
 
@@ -186,4 +186,4 @@ The *actual effect* produced by this new religion upon society, and which it is 
 
 [^p258-5]: For an ample illustration of the actual effects of Christianity upon society, see Bishop [Porteus]{.sc}’s *Beneficial Effects of Christianity,* and [Ryan]{.sc}’s *History of the Effects of Religion on Mankind.*
 
-[^e258-1]: Ed.: Adapted from [Isa. xxxviii. 19]{.iref}: “The living, the living, he shall praise thee, as I do this day.”
+[^e258-1]: Ed.: Adapted from [Isa. 38:19]{.iref}: “The living, the living, he shall praise thee, as I do this day.”

@@ -24,7 +24,7 @@ Our Lord declares that he came, not to destroy the Law and the Prophets, but to 
 
 The passage from our Lord’s Sermon on the Mount, with its context, is a sufficiently explicit enforcement of the moral law, generally, upon his followers; but when he says, “The Sabbath was made for man,”[^e269-1] he clearly refers to its original institution, as a universal law, and not to its obligation upon the Jews only, in consequence of the enactments of the law of Moses. It “was made for *man,*” not as he may be a Jew, or a Christian; but as man, a creature bound to love, worship, and obey his God and Maker, and on his trial for eternity.
 
-Another explicit proof that the law of the Ten Commandments, and, consequently, the law of the Sabbath, is obligatory upon Christians, is found in the answer of the Apostle to an objection to the doctrine of justification by faith: ([Rom. iii. 31:]{.iref}) “Do we then make void the law through faith?” which is equivalent to asking, Does Christianity teach, that the law is no longer obligatory on Christians, because it teaches that no man can be justified by it? To this he answers, in the most solemn form of expression, “God forbid; yea, we establish the law.” Now, the sense in which the Apostle uses the term, “the law,” in this argument is indubitably marked in [chap. vii. 7]{.iref to="Rom. vii. 7"}: “I had not known sin but by *the law;* for I had not known lust, except *the law* had said, Thou shalt not covet:” Which being a plain reference to the tenth command of the Decalogue, as plainly shows that the Decalogue is “*the law*” of which he speaks. This then, is the law which is “*established*” by the Gospel; and this can mean nothing else but the establishment and confirmation of its *authority,* as the rule of all inward and outward holiness. Whoever, therefore, denies the obligation of the Sabbath on Christians, []{.pb n="270"}denies the obligation of the whole Decalogue; and there is no real medium between the acknowledgment of the Divine authority of this sacred institution, as a universal law, and that gross corruption of Christianity, generally designated Antinomianism.
+Another explicit proof that the law of the Ten Commandments, and, consequently, the law of the Sabbath, is obligatory upon Christians, is found in the answer of the Apostle to an objection to the doctrine of justification by faith: ([Rom. 3:31:]{.iref}) “Do we then make void the law through faith?” which is equivalent to asking, Does Christianity teach, that the law is no longer obligatory on Christians, because it teaches that no man can be justified by it? To this he answers, in the most solemn form of expression, “God forbid; yea, we establish the law.” Now, the sense in which the Apostle uses the term, “the law,” in this argument is indubitably marked in [chap. 7:7]{.iref to="Rom. 7:7"}: “I had not known sin but by *the law;* for I had not known lust, except *the law* had said, Thou shalt not covet:” Which being a plain reference to the tenth command of the Decalogue, as plainly shows that the Decalogue is “*the law*” of which he speaks. This then, is the law which is “*established*” by the Gospel; and this can mean nothing else but the establishment and confirmation of its *authority,* as the rule of all inward and outward holiness. Whoever, therefore, denies the obligation of the Sabbath on Christians, []{.pb n="270"}denies the obligation of the whole Decalogue; and there is no real medium between the acknowledgment of the Divine authority of this sacred institution, as a universal law, and that gross corruption of Christianity, generally designated Antinomianism.
 
 Nor is there any force in the dilemma into which the Anti-Sabbatarians would push us, when they argue, that, if the case be so, then are we bound to the same circumstantial exactitude of obedience as to this command, as to the other precepts of the Decalogue; and therefore, that we are bound to observe the seventh day, reckoning from Saturday, as the Sabbath-day. But, as the command is partly positive, and partly moral, it may have circumstances which are capable of being altered in perfect accordance with the moral principles on which it rests, and the moral ends which it proposes. Such circumstances are not indeed to be judged of on our own authority. We must either have such general principles for our guidance as have been revealed by God, and cannot therefore be questioned, or some special authority from which there can be no just appeal. Now, though there is not on record any Divine command issued to the Apostles, to change the Sabbath from the day on which it was held by the Jews, to the first day of the week; yet, when we see that this was done in the Apostolic age, and that St. Paul speaks of the Jewish Sabbaths as not being obligatory upon Christians, whilst he yet contends that the whole moral law is obligatory upon them; the fair inference is, that this change of the day was made by Divine direction. It is at least more than inference, that the change was made under the sanction of inspired men; and those men, the appointed rulers in the church of Christ; whose business it was to “set all things in order”[^e270-1] which pertained to its worship and moral government. We may rest well enough, therefore, satisfied with this,—that as a Sabbath is obligatory upon us, we act under Apostolic authority for observing it on the first day of the week, and thus commemorate at once the creation and the redemption of the world.
 
@@ -84,64 +84,64 @@ As to amusements and recreations, which, when “*innocent,*” that is, we supp
 
 “Dost thou require of me, O Lord, but one day in seven for thy more especial service, when as all my times, all my days, are thy due tribute, and shall I grudge thee that one day? Have I but one day in the week, a peculiar season of nurturing and training up my soul for heavenly happiness, and shall I think the whole of this too much, and judge my duties at an end when the public offices of the church are only ended? Ah! where, in such a case, is my zeal, my sincerity, my constancy, and perseverance of holy obedience? Where my love unto, my delight and relish in, pious performances? Would those that are thus but half Christians be content to be half saved? Would those who are thus not far from the kingdom of heaven, be willing to be utterly excluded thence for arriving no nearer to a due observance of the Lord’s day? Am I so afraid of sabbatizing with the []{.pb n="285"}Jews, that I carelessly omit keeping the day as a good Christian? Where can be the harm of overdoing in God’s worship, suppose I could overdo? But when my Saviour has told me, after I have done all, I am still an unprofitable servant,[^e285-1] where is the hazard, where the possibility, of doing too much; whereas in doing too little, in falling short of performing a due obedience on the Sabbath, I may also fall short of eternal life?”
 
-[^e267-1]: Ed.: [Rev. i. 10]{.iref}.
+[^e267-1]: Ed.: [Rev. 1:10]{.iref}.
 
-[^e267-2]: Ed.: See [Heb. iv. 1–11]{.iref}.
+[^e267-2]: Ed.: See [Heb. 4:1–11]{.iref}.
 
 [^p268-8]: See this stated more at large, Part III., Chap. I.
 
-[^e268-1]: Ed.: [Matt. v. 17]{.iref}.
+[^e268-1]: Ed.: [Matt. 5:17]{.iref}.
 
 [^p269-9]: See Vol. II. p. 203.
 
-[^e269-1]: Ed.: [Mark ii. 27]{.iref}.
+[^e269-1]: Ed.: [Mark 2:27]{.iref}.
 
-[^e270-1]: Ed.: Compare [1 Cor. xi. 34]{.iref}; [Titus i. 5]{.iref}.
+[^e270-1]: Ed.: Compare [1 Cor. 11:34]{.iref}; [Titus 1:5]{.iref}.
 
 [^p272-1]: [Holden]{.sc} *On The Sabbath.*
 
-[^e272-1]: Ed.: [Exod. xx. 8–11]{.iref}.
+[^e272-1]: Ed.: [Exod. 20:8–11]{.iref}.
 
 [^e272-9]: Ed.: Printed “nothing more than expressly required than,” a slip; the New York edition and the *Works* have “being.”
 
-[^e273-1]: Ed.: [Lev. xxiii. 3]{.iref}.
+[^e273-1]: Ed.: [Lev. 23:3]{.iref}.
 
 [^e273-9]: Ed.: Printed “aud,” with a turned letter.
 
-[^e275-1]: Ed.: [Exod. xvi. 21–30]{.iref}.
+[^e275-1]: Ed.: [Exod. 16:21–30]{.iref}.
 
-[^e276-1]: Ed.: [Gen. viii. 10–12]{.iref}.
+[^e276-1]: Ed.: [Gen. 8:10–12]{.iref}.
 
-[^e276-2]: Ed.: [Gen. xxix. 27]{.iref}.
+[^e276-2]: Ed.: [Gen. 29:27]{.iref}.
 
-[^e276-3]: Ed.: [Esther i. 5, 9, 10]{.iref}.
+[^e276-3]: Ed.: [Esther 1:5, 9, 10]{.iref}.
 
-[^e276-4]: Ed.: Judges xiv. 12, 17.
+[^e276-4]: Ed.: Judges 14:12, 17.
 
-[^e276-5]: Ed.: [Gen. l. 10]{.iref}.
+[^e276-5]: Ed.: [Gen. 50:10]{.iref}.
 
-[^e277-1]: Ed.: [Exod. xvi. 23]{.iref}.
+[^e277-1]: Ed.: [Exod. 16:23]{.iref}.
 
-[^e278-1]: Ed.: [Exod. xvi. 26]{.iref}.
+[^e278-1]: Ed.: [Exod. 16:26]{.iref}.
 
-[^e278-2]: Ed.: [Exod. xvi. 29]{.iref}.
+[^e278-2]: Ed.: [Exod. 16:29]{.iref}.
 
-[^e279-1]: Ed.: [Gen. ii. 3]{.iref}.
+[^e279-1]: Ed.: [Gen. 2:3]{.iref}.
 
 [^p280-2]: [Holden]{.sc} *on the Sabbath.*
 
-[^e281-1]: Ed.: Compare [Deut. viii. 2]{.iref}.
+[^e281-1]: Ed.: Compare [Deut. 8:2]{.iref}.
 
-[^e281-2]: Ed.: [Psalm cxviii. 24]{.iref}.
+[^e281-2]: Ed.: [Psalm 118:24]{.iref}.
 
-[^e282-1]: Ed.: [Exod. xxxv. 3]{.iref}.
+[^e282-1]: Ed.: [Exod. 35:3]{.iref}.
 
-[^e282-2]: Ed.: [Exod. xvi. 23]{.iref}.
+[^e282-2]: Ed.: [Exod. 16:23]{.iref}.
 
-[^e282-3]: Ed.: [Num. xv. 32–36]{.iref}.
+[^e282-3]: Ed.: [Num. 15:32–36]{.iref}.
 
-[^e284-1]: Ed.: [Mal. iii. 8]{.iref}.
+[^e284-1]: Ed.: [Mal. 3:8]{.iref}.
 
-[^e284-2]: Ed.: See [2 Sam. xxiv. 24]{.iref}.
+[^e284-2]: Ed.: See [2 Sam. 24:24]{.iref}.
 
-[^e285-1]: Ed.: [Luke xvii. 10]{.iref}.
+[^e285-1]: Ed.: [Luke 17:10]{.iref}.

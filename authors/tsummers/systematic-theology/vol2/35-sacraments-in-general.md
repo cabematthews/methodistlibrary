@@ -59,7 +59,7 @@ The Westminster Catechism somewhat expands the subject in its definition of a sa
 
 ## § 3. The Word Sacrament
 
-The word *sacrament* casts but little light on the subject. Indeed, it may be doubted whether any thing has been gained by introducing it into theology. It is not a Scripture word, though *sacramentum* is used in the Vulgate ([Eph. v. 32; Rev. i. 20]{.iref}) for “mystery” [Greek, [μυστήριον]{lang=grc}]. It comes from *sacer*, sacred, and denotes any thing sacred: hence a sacred deposit, or pledge; also an oath, especially the military oath which Roman soldiers took to be faithful to their country and to obey their general.
+The word *sacrament* casts but little light on the subject. Indeed, it may be doubted whether any thing has been gained by introducing it into theology. It is not a Scripture word, though *sacramentum* is used in the Vulgate ([Eph. 5:32; Rev. 1:20]{.iref}) for “mystery” [Greek, [μυστήριον]{lang=grc}]. It comes from *sacer*, sacred, and denotes any thing sacred: hence a sacred deposit, or pledge; also an oath, especially the military oath which Roman soldiers took to be faithful to their country and to obey their general.
 
 The Fathers frequently apply the word in the general sense to any thing sacred. Cyprian speaks of the many sacraments contained in the Lord’s Prayer, and calls the three hours of prayer a sacrament of the Trinity. Tertullian says the heathen charged the Christians with “the sacrament of infanticide.” The Fathers spoke of the two sacraments, water and chrism, in Baptism; and of two also, bread and wine, in the Lord’s-supper.
 

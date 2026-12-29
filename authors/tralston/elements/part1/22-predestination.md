@@ -82,7 +82,7 @@ II\. [Specific Kinds of Election.]{.sc} In opening the Bible upon this subject, 
 
 1\. There is a *personal election of individuals to a special office or work.*
 
-*Christ* was chosen, or elected, to the great office of *Mediator and Redeemer,* that he might enter upon the great work of saving an apostate world. In reference to this election, we read, in [Isa. xlii. 1]{.iref}: “Behold my servant, whom I uphold; mine *elect,* in whom my soul delighteth.”
+*Christ* was chosen, or elected, to the great office of *Mediator and Redeemer,* that he might enter upon the great work of saving an apostate world. In reference to this election, we read, in [Isa. 42:1]{.iref}: “Behold my servant, whom I uphold; mine *elect,* in whom my soul delighteth.”
 
 *King Cyrus* was also chosen, or elected, for the special work of rebuilding the temple. In reference to this work, he was “called” by the Lord, and designated as his “shepherd” and “his anointed.”
 
@@ -100,7 +100,7 @@ St. Paul was elected as a suitable minister to bear the gospel message to the le
 
 2\. The second species of election presented in Scripture is *that of* [nations, or bodies of people,]{.sc} *to the participation of peculiar privileges and blessings, conferred upon them for the accomplishment of some great object of divine benevolence, in reference to others as well as to themselves.*
 
-\(1) Thus, *Abraham and his descendants* were anciently chosen as the peculiar people of God, to receive the divine law, to become conservators of the true worship, and to be the means of illumination, and of great and numerous blessings, to the world at large. In reference to *this* election, we read, [Amos iii. 2]{.iref}: “You only have I *known* of all the families of the earth.” [1 Chron. xvi. 13]{.iref}: “Ye children of Jacob, *his chosen ones.*” [Acts xiii. 17]{.iref}: “The God of this people of Israel *chose* our fathers, and exalted the people when they dwelt as strangers in the land of Egypt.” [Deut. x. 15]{.iref}: “The Lord had a delight in thy fathers to love them, and he *chose* their seed after them, even you, above all people.” [Deut. xiv. 2]{.iref}: “The Lord *hath chosen* thee to be a peculiar people unto himself, above *all the* nations that are upon the earth.”
+\(1) Thus, *Abraham and his descendants* were anciently chosen as the peculiar people of God, to receive the divine law, to become conservators of the true worship, and to be the means of illumination, and of great and numerous blessings, to the world at large. In reference to *this* election, we read, [Amos 3:2]{.iref}: “You only have I *known* of all the families of the earth.” [1 Chron. 16:13]{.iref}: “Ye children of Jacob, *his chosen ones.*” [Acts 13:17]{.iref}: “The God of this people of Israel *chose* our fathers, and exalted the people when they dwelt as strangers in the land of Egypt.” [Deut. 10:15]{.iref}: “The Lord had a delight in thy fathers to love them, and he *chose* their seed after them, even you, above all people.” [Deut. 14:2]{.iref}: “The Lord *hath chosen* thee to be a peculiar people unto himself, above *all the* nations that are upon the earth.”
 
 []{.pb n="285"}Thus we discover that the Jews, as a nation, were, in a certain sense, an elect, chosen, and peculiar people; but this election, as all must admit, did not absolutely secure their eternal salvation. Their election, as a nation, had no such design, as we may see from the fact that many of them were not saved. This truth the Apostle Paul abundantly teaches. He says that “with many of them God was not well pleased, for they were overthrown in the wilderness.”[^p285-1] He specifies that some of them were “idolaters,” some were “fornicators,” some “tempted Christ,” and that God “sware in his wrath that they should not enter into his rest.” These were the “chosen, elected,” and “peculiar people” of God. How vastly different is this from the Calvinistic, eternal, and unconditional election and reprobation, by which the everlasting destiny of “men and angels” is said to be unalterably fixed!
 
@@ -116,7 +116,7 @@ Since, then, it is obvious from what has been said, that the national election o
 
 \(2) A second example of this species of election is presented in *the calling of both Jews and Gentiles to the privileges of the gospel Church.*
 
-There is a reference to this election in the following passages:—[1 Pet. v. 13]{.iref}: “The Church that is at Babylon, *elected* together with you.” [1 Pet. ii. 9]{.iref}: “But ye are a *chosen* generation, a royal priesthood, a holy nation, a peculiar people.” [1 Thess. i. 4]{.iref}: “Knowing, brethren beloved, your *election* of God.”
+There is a reference to this election in the following passages:—[1 Pet. 5:13]{.iref}: “The Church that is at Babylon, *elected* together with you.” [1 Pet. 2:9]{.iref}: “But ye are a *chosen* generation, a royal priesthood, a holy nation, a peculiar people.” [1 Thess. 1:4]{.iref}: “Knowing, brethren beloved, your *election* of God.”
 
 That we may the better understand this election, be it remembered that the Jews, in many respects, were a typical people. Their calling and election to the peculiar privileges of the Mosaic dispensation were typical of the calling and election of both Jews and Gentiles to the superior privileges of the gospel. In the days of the apostles, the old dispensation gave place to the new. The Mosaic institution received its fulfillment; and vast multitudes of both Jews and Gentiles were called and elected to the glorious privileges of the gospel Church; not by virtue of natural descent from Abraham, but through the medium of “faith in our Lord Jesus Christ.” The privileges to which they were here elected were both external—embracing all the means of grace, and outward blessings of Christianity; and internal—embracing the spiritual enjoyments and blessings of pure and heart-felt religion. Many were externally embraced in the Church, and in that sense elected to its privileges, who were not elected to the full enjoyment of the spiritual blessings of the gospel. The cause of this distinction is obvious. The condition upon which they could be elected to the external privileges was that of a formal profession; but the condition of election to the full privileges of the Church, both external and internal, both temporal and spiritual, was that of faith in God’s Messiah. Many, no doubt, enjoyed the privileges of the former, who never attained unto the privileges of the latter, election. In reference to this, it may be said that “all were not *Israel* who were *of Israel”*—all were not elected to the spiritual who shared the external privileges of the gospel; but election in the external sense was in order to, or designed to promote, election []{.pb n="288"}in the more proper sense, to the full enjoyment of the blessings of the gospel.
 
@@ -132,7 +132,7 @@ Now, it can easily be proved that the election under consideration contains not 
 
 3\. The third and last species of election which we shall notice, as presented in the Bible, is that of *individuals chosen, or elected, to eternal life.*
 
-This is brought to view in the following passages of Scripture:—[Matt. xxii. 14]{.iref}: “For many are called, but few are *chosen.*” [Eph. i. 4]{.iref}: “According as he *hath chosen* us in him before the foundation of the world, that we should be holy, and without blame before him in love.” [1 Pet. i. 2]{.iref}: “*Elect* according to the foreknowledge of God the Father, through sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ.” [Col. iii. 12]{.iref}: “Put on therefore, as the *elect* of God, holy and beloved,” etc.
+This is brought to view in the following passages of Scripture:—[Matt. 22:14]{.iref}: “For many are called, but few are *chosen.*” [Eph. 1:4]{.iref}: “According as he *hath chosen* us in him before the foundation of the world, that we should be holy, and without blame before him in love.” [1 Pet. 1:2]{.iref}: “*Elect* according to the foreknowledge of God the Father, through sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ.” [Col. 3:12]{.iref}: “Put on therefore, as the *elect* of God, holy and beloved,” etc.
 
 These, and many other passages, although they may apply to that “collective” election already described, yet we admit that they also express the peculiar favor by which God calls and elects to eternal life all the finally faithful. That election of this personal and individual kind is frequently alluded to in the Scriptures, is admitted by Arminians as well as Calvinists; but the great matter of dispute relates to the sense in which the subject is to be understood. Calvinists say that this election is “from all eternity;” this Arminians deny, except so far as the foreknowledge or purpose of God to elect may be termed election.
 
@@ -220,34 +220,34 @@ We arrive at the conclusion, therefore, that however different the teachings of 
 
 :::
 
-[^p284-1]: Ed.: [1 Cor. ix. 27]{.iref}.
+[^p284-1]: Ed.: [1 Cor. 9:27]{.iref}.
 
-[^p285-1]: Ed.: [1 Cor. x. 5]{.iref}.
+[^p285-1]: Ed.: [1 Cor. 10:5]{.iref}.
 
-[^p285-2]: Ed.: [Luke xii. 48]{.iref}.
+[^p285-2]: Ed.: [Luke 12:48]{.iref}.
 
-[^p285-3]: Ed.: [Rom. iii. 2]{.iref}.
+[^p285-3]: Ed.: [Rom. 3:2]{.iref}.
 
-[^p285-4]: Ed.: [Rom. ix. 4]{.iref}.
+[^p285-4]: Ed.: [Rom. 9:4]{.iref}.
 
-[^p286-1]: Ed.: [Acts xvii. 30]{.iref}.
+[^p286-1]: Ed.: [Acts 17:30]{.iref}.
 
-[^p286-2]: Ed.: [Rom. ii. 11]{.iref}.
+[^p286-2]: Ed.: [Rom. 2:11]{.iref}.
 
-[^p286-3]: Ed.: [Rom. ii. 14]{.iref}.
+[^p286-3]: Ed.: [Rom. 2:14]{.iref}.
 
-[^p286-4]: Ed.: [Acts x. 34, 35]{.iref}.
+[^p286-4]: Ed.: [Acts 10:34, 35]{.iref}.
 
-[^p287-1]: Ed.: See [2 Pet. i. 19]{.iref}.
+[^p287-1]: Ed.: See [2 Pet. 1:19]{.iref}.
 
-[^p288-1]: Ed.: [1 Pet. i. 2]{.iref}.
+[^p288-1]: Ed.: [1 Pet. 1:2]{.iref}.
 
-[^p288-2]: Ed.: [Heb. iii. 12]{.iref}.
+[^p288-2]: Ed.: [Heb. 3:12]{.iref}.
 
-[^p290-1]: Ed.: See [2 Thess. ii. 13]{.iref}.
+[^p290-1]: Ed.: See [2 Thess. 2:13]{.iref}.
 
-[^p290-2]: Ed.: [2 Thess. ii. 13]{.iref}; [1 Pet. i. 2]{.iref}.
+[^p290-2]: Ed.: [2 Thess. 2:13]{.iref}; [1 Pet. 1:2]{.iref}.
 
-[^p292-1]: Ed.: See [Gen. xviii. 25]{.iref}.
+[^p292-1]: Ed.: See [Gen. 18:25]{.iref}.
 
 [^p290-3]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.

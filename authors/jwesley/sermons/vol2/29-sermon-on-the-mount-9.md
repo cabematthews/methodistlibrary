@@ -6,7 +6,7 @@ title: "Sermon 29. Upon Our Lord's Sermon on the Mount, Discourse IX"
 
 ## Sermon 29. Upon Our Lord's Sermon on the Mount: Discourse IX
 
-[[Matt.]{.sc} vi. 24—34.]{.epi}[^p308-1]
+[[Matt.]{.sc} 6:24—34.]{.epi}[^p308-1]
 
 *No man can serve two masters; for either he will hate the one and love the other, or else he will hold to the one and despise the other. Ye cannot serve God and mammon.*
 
@@ -30,7 +30,7 @@ title: "Sermon 29. Upon Our Lord's Sermon on the Mount, Discourse IX"
 
 *Take therefore no thought for the morrow; for the morrow shall take thought for the things of itself: sufficient unto the day is the evil thereof.*[^p309-5]
 
-[]{#s29-0-1}1. It is recorded of the nations whom the king of *Assyria,* after he had carried *Israel* away into captivity, placed in the cities of *Samaria, They feared the* Lord,[^p309-6] *and served their own gods. These nations,*[^p309-7] saith the inspired writer, *feared the* Lord, performed an outward service to him, (a plain proof that they had a fear of God, tho' not according to knowledge)[^p309-8] *and served their graven images, both their children and their children's children; as did their fathers, so did they unto this day,* 2 Kings xvii. 33, &c. []{.pb n="310"}
+[]{#s29-0-1}1. It is recorded of the nations whom the king of *Assyria,* after he had carried *Israel* away into captivity, placed in the cities of *Samaria, They feared the* Lord,[^p309-6] *and served their own gods. These nations,*[^p309-7] saith the inspired writer, *feared the* Lord, performed an outward service to him, (a plain proof that they had a fear of God, tho' not according to knowledge)[^p309-8] *and served their graven images, both their children and their children's children; as did their fathers, so did they unto this day,* 2 Kings 17:33, &c. []{.pb n="310"}
 
 How nearly does the practice of most modern Christians resemble this of the ancient Heathens? *They fear the* Lord: they also perform an outward service to him, and hereby shew, they have some fear of God; but they likewise *serve their own gods.*[^p310-1] There are those who *teach them* (as there were who taught the *Assyrians) the manner of the* God *of the land;*[^p310-2] the God whose name the country bears to this day, and who was once worshipped there with an holy worship. *Howbeit,* they do not serve him alone; they do not fear him enough for this. But *every nation maketh gods of their own, every nation in the cities wherein they dwell.[^p310-3] These nations fear the*[^p310-4] Lord, they have not laid aside the outward form of worshipping him. But *they serve their graven images,* silver and gold, the work of men's hands.[^p310-5] Money, pleasure and praise, the gods of this world, more than divide their service with the God of *Israel.* This is the manner both of *their children and their children's children; as did their fathers, so do they unto this day.*[^p310-6]
 
@@ -134,364 +134,364 @@ Or, perhaps, you are now in heaviness of soul:[^p330-3] God, as it were, hides h
 
 [^p308-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 308-334. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p308-2]: Ed.: Matt. vi. 26.
+[^p308-2]: Ed.: Matt. 6:26.
 
-[^p308-3]: Ed.: Matt. vi. 27.
+[^p308-3]: Ed.: Matt. 6:27.
 
-[^p308-4]: Ed.: Matt. vi. 28.
+[^p308-4]: Ed.: Matt. 6:28.
 
-[^p309-1]: Ed.: Matt. vi. 29.
+[^p309-1]: Ed.: Matt. 6:29.
 
-[^p309-2]: Ed.: Matt. vi. 30.
+[^p309-2]: Ed.: Matt. 6:30.
 
-[^p309-3]: Ed.: Matt. vi. 32.
+[^p309-3]: Ed.: Matt. 6:32.
 
-[^p309-4]: Ed.: Matt. vi. 33.
+[^p309-4]: Ed.: Matt. 6:33.
 
-[^p309-5]: Ed.: Matt. vi. 34.
+[^p309-5]: Ed.: Matt. 6:34.
 
-[^p309-6]: Ed.: 2 Kings xvii. 24, 33.
+[^p309-6]: Ed.: 2 Kings 17:24, 33.
 
-[^p309-7]: Ed.: 2 Kings xvii. 33.
+[^p309-7]: Ed.: 2 Kings 17:33.
 
-[^p309-8]: Ed.: Compare Rom. x. 2.
+[^p309-8]: Ed.: Compare Rom. 10:2.
 
-[^p310-1]: Ed.: 2 Kings xvii. 33.
+[^p310-1]: Ed.: 2 Kings 17:33.
 
-[^p310-2]: Ed.: 2 Kings xvii. 27.
+[^p310-2]: Ed.: 2 Kings 17:27.
 
-[^p310-3]: Ed.: 2 Kings xvii. 29.
+[^p310-3]: Ed.: 2 Kings 17:29.
 
-[^p310-4]: Ed.: 2 Kings xvii. 29.
+[^p310-4]: Ed.: 2 Kings 17:29.
 
-[^p310-5]: Ed.: Compare Ps. cxv. 4.
+[^p310-5]: Ed.: Compare Ps. 115:4.
 
-[^p310-6]: Ed.: 2 Kings xvii. 41.
+[^p310-6]: Ed.: 2 Kings 17:41.
 
-[^p310-7]: Ed.: 2 Kings xvii. 34.
+[^p310-7]: Ed.: 2 Kings 17:34.
 
-[^p311-1]: Ed.: 2 Kings xvii. 35.
+[^p311-1]: Ed.: 2 Kings 17:35.
 
-[^p311-2]: Ed.: 2 Kings xvii. 34, 35, 39.
+[^p311-2]: Ed.: 2 Kings 17:34, 35, 39.
 
-[^p311-3]: Ed.: Compare Eph. i. 18.
+[^p311-3]: Ed.: Compare Eph. 1:18.
 
-[^p311-4]: Ed.: 2 Kings xvii. 34.
+[^p311-4]: Ed.: 2 Kings 17:34.
 
-[^p311-5]: Ed.: Adapted from 2 Kings xvii. 34.
+[^p311-5]: Ed.: Adapted from 2 Kings 17:34.
 
-[^p311-6]: Ed.: 2 Kings xvii. 34, 38.
+[^p311-6]: Ed.: 2 Kings 17:34, 38.
 
-[^p311-7]: Ed.: 2 Kings xvii. 34.
+[^p311-7]: Ed.: 2 Kings 17:34.
 
-[^p311-8]: Ed.: Matt. iv. 10.
+[^p311-8]: Ed.: Matt. 4:10.
 
-[^p311-9]: Ed.: Matt. vi. 24.
+[^p311-9]: Ed.: Matt. 6:24.
 
-[^p311-10]: Ed.: Luke xvi. 13.
+[^p311-10]: Ed.: Luke 16:13.
 
-[^p312-1]: Ed.: 2 Cor. v. 19.
+[^p312-1]: Ed.: 2 Cor. 5:19.
 
-[^p312-2]: Ed.: Compare John xv. 5.
+[^p312-2]: Ed.: Compare John 15:5.
 
-[^p312-3]: Ed.: Luke xxiv. 49.
+[^p312-3]: Ed.: Luke 24:49.
 
-[^p312-4]: Ed.: Heb. xi. 6.
+[^p312-4]: Ed.: Heb. 11:6.
 
-[^p312-5]: Ed.: Compare Ps. xlvi. 1.
+[^p312-5]: Ed.: Compare Ps. 46:1.
 
-[^p312-6]: Ed.: Ps. xxxii. 7.
+[^p312-6]: Ed.: Ps. 32:7.
 
-[^p312-7]: Ed.: Compare Ps. iii. 3; xxvii. 6.
+[^p312-7]: Ed.: Compare Ps. 3:3; 27:6.
 
-[^p313-1]: Ed.: Heb. xi. 27.
+[^p313-1]: Ed.: Heb. 11:27.
 
-[^p313-2]: Ed.: Mark xii. 30.
+[^p313-2]: Ed.: Mark 12:30.
 
-[^p313-3]: Ed.: Ps. xxxvii. 4.
+[^p313-3]: Ed.: Ps. 37:4.
 
-[^p313-4]: Ed.: Cant. v. 10.
+[^p313-4]: Ed.: Cant. 5:10.
 
 [^p313-5]: Ed.: Wesley gives the sense in the next sentence. The Father is probably Augustine, who writes that the sum of religion is to imitate him whom you worship ("imitari quem colis"), *City of God* VIII. 17. The source is given from the editor's memory and has not been checked.
 
-[^p314-1]: Ed.: Compare Eph. iv. 23.
+[^p314-1]: Ed.: Compare Eph. 4:23.
 
-[^p314-2]: Ed.: John iv. 24.
+[^p314-2]: Ed.: John 4:24.
 
-[^p314-3]: Ed.: 1 John iv. 8.
+[^p314-3]: Ed.: 1 John 4:8.
 
-[^p314-4]: Ed.: 2 Cor. iii. 18.
+[^p314-4]: Ed.: 2 Cor. 3:18.
 
-[^p314-5]: Ed.: Luke vi. 36.
+[^p314-5]: Ed.: Luke 6:36.
 
-[^p314-6]: Ed.: 1 Pet. ii. 18.
+[^p314-6]: Ed.: 1 Pet. 2:18.
 
-[^p314-7]: Ed.: Compare Ps. cxlv. 9, *Prayer Book* version.
+[^p314-7]: Ed.: Compare Ps. 145:9, *Prayer Book* version.
 
-[^p314-8]: Ed.: 1 Cor. vi. 20.
+[^p314-8]: Ed.: 1 Cor. 6:20.
 
-[^p314-9]: Ed.: Compare 1 Pet. ii. 5.
+[^p314-9]: Ed.: Compare 1 Pet. 2:5.
 
-[^p315-1]: Ed.: Luke xii. 15. 1797 reads "of the things."
+[^p315-1]: Ed.: Luke 12:15. 1797 reads "of the things."
 
-[^p315-2]: Ed.: Compare 2 Cor. iv. 18.
+[^p315-2]: Ed.: Compare 2 Cor. 4:18.
 
-[^p315-3]: Ed.: Isa. xxxvi. 6.
+[^p315-3]: Ed.: Isa. 36:6.
 
-[^p316-1]: Ed.: Compare Rom. xii. 2.
+[^p316-1]: Ed.: Compare Rom. 12:2.
 
-[^p316-2]: Ed.: Compare John xii. 43.
+[^p316-2]: Ed.: Compare John 12:43.
 
-[^p316-3]: Ed.: Compare Rom. xii. 17; 1 Cor. xiii. 5.
+[^p316-3]: Ed.: Compare Rom. 12:17; 1 Cor. 13:5.
 
-[^p316-4]: Ed.: Compare Matt. vii. 13.
+[^p316-4]: Ed.: Compare Matt. 7:13.
 
-[^p316-5]: Ed.: Exod. xxiii. 2.
+[^p316-5]: Ed.: Exod. 23:2.
 
-[^p316-6]: Ed.: Compare Eph. ii. 3.
+[^p316-6]: Ed.: Compare Eph. 2:3.
 
-[^p317-1]: Ed.: Ecclus ii. 12.
+[^p317-1]: Ed.: Ecclus 2:12.
 
-[^p317-2]: Ed.: Compare Gen. xxiv. 49.
+[^p317-2]: Ed.: Compare Gen. 24:49.
 
-[^p317-3]: Ed.: Compare 1 Kings xviii. 21.
+[^p317-3]: Ed.: Compare 1 Kings 18:21.
 
-[^p318-1]: Ed.: Gen. xv. 1.
+[^p318-1]: Ed.: Gen. 15:1.
 
-[^p318-2]: Ed.: Compare Mark x. 24.
+[^p318-2]: Ed.: Compare Mark 10:24.
 
-[^p318-3]: Ed.: 1 Tim. v. 8.
+[^p318-3]: Ed.: 1 Tim. 5:8.
 
-[^p318-4]: Ed.: 1 Tim. vi. 17.
+[^p318-4]: Ed.: 1 Tim. 6:17.
 
-[^p318-5]: Ed.: 1 John ii. 15.
+[^p318-5]: Ed.: 1 John 2:15.
 
-[^p318-6]: Ed.: Gal. vi. 14.
+[^p318-6]: Ed.: Gal. 6:14.
 
-[^p318-7]: Ed.: Compare Col. iii. 2.
+[^p318-7]: Ed.: Compare Col. 3:2.
 
-[^p318-8]: Ed.: 1 John ii. 15.
+[^p318-8]: Ed.: 1 John 2:15.
 
-[^p318-9]: Ed.: Luke vi. 36.
+[^p318-9]: Ed.: Luke 6:36.
 
-[^p319-1]: Ed.: Rom. xii. 2; Col. iii. 10.
+[^p319-1]: Ed.: Rom. 12:2; Col. 3:10.
 
-[^p319-2]: Ed.: Gal. v. 24.
+[^p319-2]: Ed.: Gal. 5:24.
 
-[^p319-3]: Ed.: 1 Cor. xv. 49.
+[^p319-3]: Ed.: 1 Cor. 15:49.
 
-[^p319-4]: Ed.: Eph. iv. 23.
+[^p319-4]: Ed.: Eph. 4:23.
 
-[^p319-5]: Ed.: 1 Cor. xv. 49.
+[^p319-5]: Ed.: 1 Cor. 15:49.
 
-[^p319-6]: Ed.: Compare Matt. vi. 10.
+[^p319-6]: Ed.: Compare Matt. 6:10.
 
-[^p319-7]: Ed.: Compare Gal. i. 10.
+[^p319-7]: Ed.: Compare Gal. 1:10.
 
-[^p319-8]: Ed.: Compare John viii. 44.
+[^p319-8]: Ed.: Compare John 8:44.
 
-[^p319-9]: Ed.: Matt. iv. 10.
+[^p319-9]: Ed.: Matt. 4:10.
 
 [^p320-1]: Ed.: 1771 repeats a word here: "performance of of those."
 
-[^p320-2]: Ed.: 2 Thess. iii. 12.
+[^p320-2]: Ed.: 2 Thess. 3:12.
 
-[^p320-3]: Ed.: 1 Tim. v. 8.
+[^p320-3]: Ed.: 1 Tim. 5:8.
 
-[^p320-4]: Ed.: Rom. xiii. 8.
+[^p320-4]: Ed.: Rom. 13:8.
 
-[^p320-5]: Ed.: Rom. xii. 17.
+[^p320-5]: Ed.: Rom. 12:17.
 
-[^p320-6]: Ed.: Rom. xii. 17.
+[^p320-6]: Ed.: Rom. 12:17.
 
-[^p320-7]: Ed.: Rom. xiii. 7.
+[^p320-7]: Ed.: Rom. 13:7.
 
 [^p321-1]: Ed.: 1771 misprints "it it."
 
-[^p321-2]: Ed.: 1 Tim. ii. 3.
+[^p321-2]: Ed.: 1 Tim. 2:3.
 
 [^p321-3]: Ed.: The editor has not found who used this phrase, or the matching phrase in the next section.
 
-[^p321-4]: Ed.: Compare 1 John iv. 18.
+[^p321-4]: Ed.: Compare 1 John 4:18.
 
-[^p321-5]: Ed.: Compare Job vi. 4.
+[^p321-5]: Ed.: Compare Job 6:4.
 
-[^p321-6]: Ed.: Compare Matt. viii. 29.
+[^p321-6]: Ed.: Compare Matt. 8:29.
 
 [^p321-7]: Ed.: 1771 misprints "though."
 
-[^p322-1]: Ed.: Compare Gen. xviii. 25.
+[^p322-1]: Ed.: Compare Gen. 18:25.
 
-[^p322-2]: Ed.: Compare Phil. iv. 6.
+[^p322-2]: Ed.: Compare Phil. 4:6.
 
-[^p322-3]: Ed.: Rom. xii. 17.
+[^p322-3]: Ed.: Rom. 12:17.
 
-[^p322-4]: Ed.: Matt. vi. 25.
+[^p322-4]: Ed.: Matt. 6:25.
 
-[^p322-5]: Ed.: Matt. vi. 26.
+[^p322-5]: Ed.: Matt. 6:26.
 
 [^p322-6]: Ed.: 1797 reads "Are ye not," as in the text of the sermon.
 
-[^p323-1]: Ed.: Matt. vi. 27.
+[^p323-1]: Ed.: Matt. 6:27.
 
-[^p323-2]: Ed.: Matt. vi. 28.
+[^p323-2]: Ed.: Matt. 6:28.
 
-[^p323-3]: Ed.: Matt. vi. 28, 29.
+[^p323-3]: Ed.: Matt. 6:28, 29.
 
-[^p323-4]: Ed.: Matt. vi. 30.
+[^p323-4]: Ed.: Matt. 6:30.
 
-[^p323-5]: Ed.: Wisd. ii. 23.
+[^p323-5]: Ed.: Wisd. 2:23.
 
-[^p323-6]: Ed.: Matt. vi. 31.
+[^p323-6]: Ed.: Matt. 6:31.
 
-[^p323-7]: Ed.: Matt. vi. 32.
+[^p323-7]: Ed.: Matt. 6:32.
 
-[^p323-8]: Ed.: 1 Thess. iv. 5.
+[^p323-8]: Ed.: 1 Thess. 4:5.
 
-[^p323-9]: Ed.: Matt. vi. 32.
+[^p323-9]: Ed.: Matt. 6:32.
 
-[^p324-1]: Ed.: Matt. vi. 33.
+[^p324-1]: Ed.: Matt. 6:33.
 
-[^p324-2]: Ed.: 2 Cor. i. 3.
+[^p324-2]: Ed.: 2 Cor. 1:3.
 
-[^p324-3]: Ed.: John iii. 16. Adapted from John iii. 16 as it stands in the *Book of Common Prayer.*
+[^p324-3]: Ed.: John 3:16. Adapted from John 3:16 as it stands in the *Book of Common Prayer.*
 
-[^p324-4]: Ed.: 2 Cor. x. 5.
+[^p324-4]: Ed.: 2 Cor. 10:5.
 
-[^p324-5]: Ed.: 2 Cor. x. 4, 5.
+[^p324-5]: Ed.: 2 Cor. 10:4, 5.
 
-[^p324-6]: Ed.: 2 Cor. x. 5.
+[^p324-6]: Ed.: 2 Cor. 10:5.
 
-[^p324-7]: Ed.: Rev. xix. 6.
+[^p324-7]: Ed.: Rev. 19:6.
 
-[^p324-8]: Ed.: Compare Col. iii. 12.
+[^p324-8]: Ed.: Compare Col. 3:12.
 
-[^p325-1]: Ed.: Compare Phil. iv. 8.
+[^p325-1]: Ed.: Compare Phil. 4:8.
 
-[^p325-2]: Ed.: 1 Thess. i. 3.
+[^p325-2]: Ed.: 1 Thess. 1:3.
 
-[^p325-3]: Ed.: 1 John ii. 1.
+[^p325-3]: Ed.: 1 John 2:1.
 
-[^p325-4]: Ed.: Rom. x. 3.
+[^p325-4]: Ed.: Rom. 10:3.
 
-[^p325-5]: Ed.: Rom. x. 3.
+[^p325-5]: Ed.: Rom. 10:3.
 
-[^p325-6]: Ed.: Compare Acts iii. 19.
+[^p325-6]: Ed.: Compare Acts 3:19.
 
-[^p325-7]: Ed.: Rom. x. 3.
+[^p325-7]: Ed.: Rom. 10:3.
 
-[^p326-1]: Ed.: Rom. x. 3.
+[^p326-1]: Ed.: Rom. 10:3.
 
-[^p326-2]: Ed.: Rom. x. 4.
+[^p326-2]: Ed.: Rom. 10:4.
 
-[^p326-3]: Ed.: John xix. 30.
+[^p326-3]: Ed.: John 19:30.
 
 [^p326-4]: Ed.: 1797 reads "to the law."
 
-[^p326-5]: Ed.: Compare Dan. ix. 24; Heb. vii. 19.
+[^p326-5]: Ed.: Compare Dan. 9:24; Heb. 7:19.
 
 [^p326-6]: Ed.: *Book of Common Prayer,* the Communion Service.
 
-[^p326-7]: Ed.: Phil. iii. 8.
+[^p326-7]: Ed.: Phil. 3:8.
 
-[^p326-8]: Ed.: 2 Pet. i. 11.
+[^p326-8]: Ed.: 2 Pet. 1:11.
 
-[^p326-9]: Ed.: Phil. iii. 9.
+[^p326-9]: Ed.: Phil. 3:9.
 
-[^p326-10]: Ed.: Phil. iii. 8, 9. The words after the dash repeat the verse so as to explain it.
+[^p326-10]: Ed.: Phil. 3:8, 9. The words after the dash repeat the verse so as to explain it.
 
-[^p326-11]: Ed.: Phil. iii. 6.
+[^p326-11]: Ed.: Phil. 3:6.
 
-[^p327-1]: Ed.: Phil. iii. 9.
+[^p327-1]: Ed.: Phil. 3:9.
 
-[^p327-2]: Ed.: Compare Rom. iii. 25.
+[^p327-2]: Ed.: Compare Rom. 3:25.
 
-[^p327-3]: Ed.: Acts xxvi. 18.
+[^p327-3]: Ed.: Acts 26:18.
 
-[^p327-4]: Ed.: Compare Heb. xii. 28.
+[^p327-4]: Ed.: Compare Heb. 12:28.
 
-[^p327-5]: Ed.: 1 Pet. v. 7.
+[^p327-5]: Ed.: 1 Pet. 5:7.
 
-[^p328-1]: Ed.: Matt. vi. 34.
+[^p328-1]: Ed.: Matt. 6:34.
 
-[^p328-2]: Ed.: Acts xxiv. 16.
+[^p328-2]: Ed.: Acts 24:16.
 
-[^p329-1]: Ed.: Compare Prov. xxviii. 21; Heb. xii. 16.
+[^p329-1]: Ed.: Compare Prov. 28:21; Heb. 12:16.
 
-[^p329-2]: Ed.: Compare 1 Pet. v. 7.
+[^p329-2]: Ed.: Compare 1 Pet. 5:7.
 
-[^p329-3]: Ed.: Compare Ps. i. 3.
+[^p329-3]: Ed.: Compare Ps. 1:3.
 
-[^p329-4]: Ed.: Matt. vi. 34.
+[^p329-4]: Ed.: Matt. 6:34.
 
-[^p330-1]: Ed.: 1 Pet. iv. 7.
+[^p330-1]: Ed.: 1 Pet. 4:7.
 
-[^p330-2]: Ed.: Compare 1 Tim. vi. 18.
+[^p330-2]: Ed.: Compare 1 Tim. 6:18.
 
-[^p330-3]: Ed.: Compare 1 Pet. i. 6.
+[^p330-3]: Ed.: Compare 1 Pet. 1:6.
 
-[^p330-4]: Ed.: Compare Ps. iv. 6.
+[^p330-4]: Ed.: Compare Ps. 4:6.
 
-[^p330-5]: Ed.: Rom. v. 5.
+[^p330-5]: Ed.: Rom. 5:5.
 
-[^p330-6]: Ed.: Rom. i. 16.
+[^p330-6]: Ed.: Rom. 1:16.
 
-[^p330-7]: Ed.: Compare Eph. v. 16.
+[^p330-7]: Ed.: Compare Eph. 5:16.
 
-[^p330-8]: Ed.: Luke xvi. 10.
+[^p330-8]: Ed.: Luke 16:10.
 
-[^p331-1]: Ed.: Luke xvi. 10.
+[^p331-1]: Ed.: Luke 16:10.
 
-[^p331-2]: Ed.: Compare Matt. xxv. 18, 25.
+[^p331-2]: Ed.: Compare Matt. 25:18, 25.
 
-[^p331-3]: Ed.: Matt. xxv. 29.
+[^p331-3]: Ed.: Matt. 25:29.
 
-[^p331-4]: Ed.: Matt. xiii. 12.
+[^p331-4]: Ed.: Matt. 13:12.
 
-[^p331-5]: Ed.: Compare 2 Cor. i. 5.
+[^p331-5]: Ed.: Compare 2 Cor. 1:5.
 
-[^p331-6]: Ed.: 2 Cor. xii. 9.
+[^p331-6]: Ed.: 2 Cor. 12:9.
 
-[^p331-7]: Ed.: 1 Cor. x. 13.
+[^p331-7]: Ed.: 1 Cor. 10:13.
 
-[^p332-1]: Ed.: 1 Cor. x. 13.
+[^p332-1]: Ed.: 1 Cor. 10:13.
 
-[^p332-2]: Ed.: Deut. xxxiii. 25.
+[^p332-2]: Ed.: Deut. 33:25.
 
-[^p332-3]: Ed.: Matt. vi. 34.
+[^p332-3]: Ed.: Matt. 6:34.
 
-[^p332-4]: Ed.: Prov. xxvii. 1.
+[^p332-4]: Ed.: Prov. 27:1.
 
-[^p332-5]: Ed.: Compare Eccles. vi. 12; x. 14.
+[^p332-5]: Ed.: Compare Eccles. 6:12; 10:14.
 
 [^p332-6]: Ed.: 1797 reads "from off their trees."
 
-[^p332-7]: Ed.: Ps. xlix. 19, *Prayer Book* version.
+[^p332-7]: Ed.: Ps. 49:19, *Prayer Book* version.
 
-[^p332-8]: Ed.: Eccles. xi. 9.
+[^p332-8]: Ed.: Eccles. 11:9.
 
-[^p332-9]: Ed.: Compare Ps. cii. 27.
+[^p332-9]: Ed.: Compare Ps. 102:27.
 
-[^p332-10]: Ed.: James i. 17.
+[^p332-10]: Ed.: James 1:17.
 
-[^p332-11]: Ed.: 1 Pet. i. 15.
+[^p332-11]: Ed.: 1 Pet. 1:15.
 
-[^p333-1]: Ed.: Rom. xii. 2.
+[^p333-1]: Ed.: Rom. 12:2.
 
-[^p333-2]: Ed.: Phil. iii. 8.
+[^p333-2]: Ed.: Phil. 3:8.
 
-[^p333-3]: Ed.: Phil. iii. 8.
+[^p333-3]: Ed.: Phil. 3:8.
 
-[^p333-4]: Ed.: Matt. vi. 34.
+[^p333-4]: Ed.: Matt. 6:34.
 
-[^p333-5]: Ed.: Compare Rom. vi. 19.
+[^p333-5]: Ed.: Compare Rom. 6:19.
 
-[^p333-6]: Ed.: Compare Ps. cxli. 5.
+[^p333-6]: Ed.: Compare Ps. 141:5.
 
-[^p333-7]: Ed.: Compare 1 Thess. v. 23.
+[^p333-7]: Ed.: Compare 1 Thess. 5:23.
 
-[^p333-8]: Ed.: Heb. ix. 14.
+[^p333-8]: Ed.: Heb. 9:14.
 
 [^p334-1]: Ed.: The three clauses are from the Catechism in the *Book of Common Prayer.*
 
-[^p334-2]: Ed.: Compare Rev. v. 13; Jude 25.
+[^p334-2]: Ed.: Compare Rev. 5:13; Jude 25.

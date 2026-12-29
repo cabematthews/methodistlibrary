@@ -10,7 +10,7 @@ The Christian Church is evidently an institution not only divine in its origin, 
 
 I\. Among the prominent features connected with the organization of the apostolic Churches, it will strike the careful examiner that the [Christian ministry]{.sc} occupies a conspicuous place. This ministry was instituted by the great Head and Founder of the Church as the leading instrumentality through which the gospel should be propagated, Churches organized, and the ordinances and discipline duly administered.
 
-In the New Testament a variety of terms are used to designate the office-bearers of the Church. We are not, however, authorized to suppose that each of these terms points to a separate and distinct officer. St. Paul gives the following enumeration: “And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers.” [Eph. iv. 11]{.iref}. In addition to these, we are informed that the Church was supplied with bishops, elders, and deacons. It is very evident that all these different terms are not intended each to describe a separate and distinct officer. It is manifest that the peculiar work indicated by several of these terms often pertains to the same person, []{.pb n="905"}and *that* person was designated sometimes by one of the terms, and sometimes by another. St. Paul more than once styles the same persons both bishops and elders. The import of the terms themselves will plainly indicate the sense in which they were used, thus:
+In the New Testament a variety of terms are used to designate the office-bearers of the Church. We are not, however, authorized to suppose that each of these terms points to a separate and distinct officer. St. Paul gives the following enumeration: “And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers.” [Eph. 4:11]{.iref}. In addition to these, we are informed that the Church was supplied with bishops, elders, and deacons. It is very evident that all these different terms are not intended each to describe a separate and distinct officer. It is manifest that the peculiar work indicated by several of these terms often pertains to the same person, []{.pb n="905"}and *that* person was designated sometimes by one of the terms, and sometimes by another. St. Paul more than once styles the same persons both bishops and elders. The import of the terms themselves will plainly indicate the sense in which they were used, thus:
 
 1\. The term “*apostle*” signifies *one sent;* and in this sense it is applicable to every minister *called and sent of God* to preach the gospel, and is evidently, as has already been shown, intended to be perpetuated to “the end of the world.”[^p905-1]
 
@@ -42,17 +42,17 @@ We now present it as one of the foundation principles in connection with the min
 
 *Each organized Church should be placed under the pastoral charge of one or more ordained elders or ministers; and other ministers, not in pastoral care of Churches, should be employed as evangelists or missionaries* []{.pb n="907"}*for the purpose of spreading the gospel, and getting up and organizing new Churches.*
 
-Christ “ordained twelve that they should be with him, and that he might send them forth to preach.” [Mark iii. 14]{.iref}.
+Christ “ordained twelve that they should be with him, and that he might send them forth to preach.” [Mark 3:14]{.iref}.
 
-The apostles, with the solemnities of prayer and the casting of lots, set apart Matthias to fill the vacancy in the apostolate caused by the apostasy of Judas ([Acts i.]{.iref}).
+The apostles, with the solemnities of prayer and the casting of lots, set apart Matthias to fill the vacancy in the apostolate caused by the apostasy of Judas ([Acts 1]{.iref}).
 
-The apostles, by prayer and the laying on of hands, consecrated chosen men to the office of deacon ([Acts vi.]{.iref}).
+The apostles, by prayer and the laying on of hands, consecrated chosen men to the office of deacon ([Acts 6]{.iref}).
 
-Saul and Barnabas, by the solemnities of fasting, prayer, and the laying on of hands, were set apart to the special work of a mission to the Gentiles ([Acts xiii.]{.iref}).
+Saul and Barnabas, by the solemnities of fasting, prayer, and the laying on of hands, were set apart to the special work of a mission to the Gentiles ([Acts 13]{.iref}).
 
-Timothy was consecrated by the laying on of the hands of St. Paul and of the presbytery ([1 Tim. iv. 14]{.iref}; [2 Tim. i. 6]{.iref}).
+Timothy was consecrated by the laying on of the hands of St. Paul and of the presbytery ([1 Tim. 4:14]{.iref}; [2 Tim. 1:6]{.iref}).
 
-Timothy and Titus, under the express instructions of St. Paul, ordained elders and deacons, of approved character, in all the Churches in Crete and the regions of Ephesus ([1 Tim. iii.]{.iref}, v. 22; [Titus i. 5]{.iref}.).
+Timothy and Titus, under the express instructions of St. Paul, ordained elders and deacons, of approved character, in all the Churches in Crete and the regions of Ephesus ([1 Tim. 3]{.iref}, 5:22; [Titus 1:5]{.iref}.).
 
 From these examples, recorded in the inspired history of the Christian Church, of numerous approved persons being expressly chosen and solemnly ordained to the ministerial office, and in the absence of any intimation that any were allowed to exercise the functions of the sacred office without such approval and ordination, we deduce the inference that an *ordained ministry* is the divinely established instrumentality through which a properly organized Church was to be established and perpetuated, and the ordinances and discipline duly administered.
 
@@ -78,11 +78,11 @@ Here, then, we have the testimony of Mr. Benson that these “elders” were reg
 
 Now, according to Dr. Clarke, St. Paul did not consider a Church “properly organized” till a *regular pastor,* or bishop, was ordained and placed over it as its stated *teacher and ruler.* Perhaps it would be superfluous to give the testimony of any additional commentators on the passages under review; but, lest it might be thought that the views of Benson and Clarke are not in accordance with the general sentiment of learned commentators, we add a few other authorities.
 
-Mr. Burkitt, in his notes on [Acts xiv. 23]{.iref}, uses the following language: “Here we have two farther instances of the apostle’s care of these new-planted Churches; and the first was, to settle them in *Church-order,* ordaining elders in every Church to be the guides and teachers of the rest.” Here it appears, according to Burkitt, that, without a regular pastor ordained over each and every Church, the Churches could not be “settled in Church-order.” On [Titus i. 5]{.iref}, Mr. Burkitt remarks as follows: “*To ‘ordain elders in every city,’* such as might *govern,* and *teach,* and administer to God in holy things; wherever a Church is planted, there is an absolute necessity of a settled ministry.”
+Mr. Burkitt, in his notes on [Acts 14:23]{.iref}, uses the following language: “Here we have two farther instances of the apostle’s care of these new-planted Churches; and the first was, to settle them in *Church-order,* ordaining elders in every Church to be the guides and teachers of the rest.” Here it appears, according to Burkitt, that, without a regular pastor ordained over each and every Church, the Churches could not be “settled in Church-order.” On [Titus 1:5]{.iref}, Mr. Burkitt remarks as follows: “*To ‘ordain elders in every city,’* such as might *govern,* and *teach,* and administer to God in holy things; wherever a Church is planted, there is an absolute necessity of a settled ministry.”
 
-Dr. Macknight gives it as his opinion, in his comment on [Titus i. 5]{.iref}, that “elders were to be ordained in every city where the converts were so numerous as to form a Church.”
+Dr. Macknight gives it as his opinion, in his comment on [Titus 1:5]{.iref}, that “elders were to be ordained in every city where the converts were so numerous as to form a Church.”
 
-[]{.pb n="910"}Thomas Scott, in his comment on [Acts xiv. 23]{.iref}, says: “These elders were their *stated pastors,* who presided in the worship of God, and preached his word unto them.”
+[]{.pb n="910"}Thomas Scott, in his comment on [Acts 14:23]{.iref}, says: “These elders were their *stated pastors,* who presided in the worship of God, and preached his word unto them.”
 
 We will not stay longer to quote from commentaries on the subject before us. The testimony given from Clarke and Benson, especially as we find the highest authorities in the Episcopalian and Presbyterian ranks coinciding with them in opinion, is sufficient to satisfy us that, without the utmost violence to the text, no other construction than the one we have presented *can* be given to the passages. Indeed, we may say, fearless of successful contradiction, that the great mass of learned commentators agree with Clarke and Benson in asserting that over all the apostolic Churches *regular ruling pastors* were placed; and, till such was the case, they were not considered “properly organized.”
 
@@ -136,17 +136,17 @@ Provided the two apostolical elements be retained and efficiently carried out, s
 
 :::
 
-[^p904-1]: Ed.: See [Dan. ii. 44]{.iref}.
+[^p904-1]: Ed.: See [Dan. 2:44]{.iref}.
 
-[^p905-1]: Ed.: See [Matt. xxviii. 20]{.iref}.
+[^p905-1]: Ed.: See [Matt. 28:20]{.iref}.
 
-[^p908-1]: Ed.: See [Mark xvi. 15]{.iref}.
+[^p908-1]: Ed.: See [Mark 16:15]{.iref}.
 
-[^p908-2]: Ed.: [Acts xvii. 6]{.iref}.
+[^p908-2]: Ed.: [Acts 17:6]{.iref}.
 
-[^p908-3]: Ed.: [Acts xiv. 23]{.iref}.
+[^p908-3]: Ed.: [Acts 14:23]{.iref}.
 
-[^p909-1]: Ed.: [Tit. i. 5]{.iref}.
+[^p909-1]: Ed.: [Tit. 1:5]{.iref}.
 
 [^p905-2]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.
 

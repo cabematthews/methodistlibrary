@@ -38,7 +38,7 @@ Since, then, no one can act in violation of his conscience without incurring gui
 
 This should be secured by government to every citizen. This right is not only in manifest accordance with nature, but is plainly recognized in Scripture. The divine law, forbidding *theft, robbery, fraud,* and *dishonesty,* in every shape, presupposes the right of property; for these sins are but specifications of the various methods of violating that right.
 
-It is not to be supposed that any code of human laws, however judiciously framed or faithfully administered, can extend to every citizen complete protection in the right of his property. Such is the cunning craftiness of wicked, dishonest men, that, while fraudulently filching from the hand of honest industry the fruit of its labor, they will find many ways of evading the best of human laws, and of escaping the []{.pb n="844"}penalty they justly deserve; but it is the duty of rulers to do all in their power to protect the owner of property in his possessions. In this way governors should be “for the punishment of evil-doers, and for the praise of them that do well.” [1 Pet. ii. 14]{.iref}.
+It is not to be supposed that any code of human laws, however judiciously framed or faithfully administered, can extend to every citizen complete protection in the right of his property. Such is the cunning craftiness of wicked, dishonest men, that, while fraudulently filching from the hand of honest industry the fruit of its labor, they will find many ways of evading the best of human laws, and of escaping the []{.pb n="844"}penalty they justly deserve; but it is the duty of rulers to do all in their power to protect the owner of property in his possessions. In this way governors should be “for the punishment of evil-doers, and for the praise of them that do well.” [1 Pet. 2:14]{.iref}.
 
 It is not only the prerogative, but the duty, of civil government, with solicitous care, to use all appropriate means to promote the peace, safety, prosperity, and happiness of the people. This will include treaties of amity and commerce with foreign States, the regulation of trade, and the mutual exchange of commodities at home, the encouragement of the arts and sciences, of agriculture and manufactures, of industry and economy, of sobriety and good order, and especially of education, morality, and religion. A State which looks with indifference upon these interests must be greatly derelict in duty, and those functionaries intrusted with the management and control of her affairs will have a fearful account to render for the neglect of the welfare and happiness of the people over whom, in the providence of God, they have been placed as rulers.
 
@@ -46,7 +46,7 @@ II\. [The Duties of Citizens to the Government.]{.sc}
 
 1\. *Submission to the civil authorities, and obedience to the laws,* is a prime duty of every citizen.
 
-On this subject St. Paul says: “Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God. Whosoever therefore resisteth the power, resisteth the ordinance of God; and they that resist shall receive to themselves damnation. For rulers are not a terror to good works, but to the evil. Wilt thou then not be afraid of the power? Do that which is good, and thou shalt have praise of the same; for he is the minister of God to thee for good. But if thou do that which is evil, be afraid; for he beareth not the sword in vain; for he is the minister of God, a revenger to execute wrath upon him that doeth evil. Wherefore ye must needs be subject, not only for wrath, but also for conscience’ sake.” [Rom. xiii. 1-5]{.iref}.
+On this subject St. Paul says: “Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God. Whosoever therefore resisteth the power, resisteth the ordinance of God; and they that resist shall receive to themselves damnation. For rulers are not a terror to good works, but to the evil. Wilt thou then not be afraid of the power? Do that which is good, and thou shalt have praise of the same; for he is the minister of God to thee for good. But if thou do that which is evil, be afraid; for he beareth not the sword in vain; for he is the minister of God, a revenger to execute wrath upon him that doeth evil. Wherefore ye must needs be subject, not only for wrath, but also for conscience’ sake.” [Rom. 13:1-5]{.iref}.
 
 The submission and implicit obedience to the authority of civil rulers here inculcated by the apostle, are rendered imperative by two considerations: *First.* Without this submission and obedience there can be no civil government, and civil government is essential to the general good of society. *Secondly.* Civil government is “of God”—that is, it exists by his sanction, and according to his providence. Hence, according to this general principle, he that resisteth the civil authority “resisteth the ordinance of God.”[^p844-1]
 
@@ -64,7 +64,7 @@ It may be safe to conclude—
 
 *Secondly.* When the government itself has become so corrupt, or the constitution so defective, that the endurance of the existing state of things would be a greater evil than the probable calamities of revolution—in such case, if there be a reasonable probability that revolution may be conducted to a successful issue, and a better government established, *then* it would not only be a *justifiable* act, but one demanded by the noble impulses of manhood and true patriotism, for the people to rise in rebellion against a corrupt government or tyrannical usurpation, and thus mutually pledge to each other “their lives, fortune, and sacred honor,” while issuing their solemn declaration of freedom and independence.
 
-2\. *Patriotism,* or love of our country, is a duty incumbent on every citizen. The same natural tie that binds to the love of family, kindred,[^p845-2] []{.pb n="846"}and home, originates the obligation and suggests the impulse of patriotism. How deep, yet how manly, was this feeling in the heart of the exiled Jew—“If I forget thee, O Jerusalem, let my right hand forget her cunning. If I do not remember thee, let my tongue cleave to the roof of my mouth; if I prefer not Jerusalem above my chief joy”! [Ps. cxxxvii. 5, 6]{.iref}. And how full of more than patriotic emotion must have been the heart of St. Paul, when he exclaimed: “I have great heaviness and continual sorrow in my heart. For I could wish that myself were accursed from Christ for my brethren, my kinsmen according to the flesh”! [Rom. ix. 2, 3]{.iref}.
+2\. *Patriotism,* or love of our country, is a duty incumbent on every citizen. The same natural tie that binds to the love of family, kindred,[^p845-2] []{.pb n="846"}and home, originates the obligation and suggests the impulse of patriotism. How deep, yet how manly, was this feeling in the heart of the exiled Jew—“If I forget thee, O Jerusalem, let my right hand forget her cunning. If I do not remember thee, let my tongue cleave to the roof of my mouth; if I prefer not Jerusalem above my chief joy”! [Ps. 137:5, 6]{.iref}. And how full of more than patriotic emotion must have been the heart of St. Paul, when he exclaimed: “I have great heaviness and continual sorrow in my heart. For I could wish that myself were accursed from Christ for my brethren, my kinsmen according to the flesh”! [Rom. 9:2, 3]{.iref}.
 
 The same patriotic emotion has been beautifully described by the poet:
 
@@ -74,11 +74,11 @@ The same patriotic emotion has been beautifully described by the poet:
 
 The duty of patriotism is manifested by doing all in our power to sustain our institutions, and promote the prosperity of our country. This requires us—
 
-\(1) To contribute our *means.* The apostle says: “For this cause pay ye tribute also.... Render therefore to all their dues: tribute to whom tribute is due; custom to whom custom; fear to whom fear; honor to whom honor.” [Rom. xiii. 6, 7]{.iref}.
+\(1) To contribute our *means.* The apostle says: “For this cause pay ye tribute also.... Render therefore to all their dues: tribute to whom tribute is due; custom to whom custom; fear to whom fear; honor to whom honor.” [Rom. 13:6, 7]{.iref}.
 
-\(2) This duty requires *respect* and *reverence* for our rulers. “Curse not the king, no, not in thy thought” ([Eccl. x. 20]{.iref}), is the admonition of Solomon. St. Paul quotes from Moses: “Thou shalt not speak evil of the ruler of thy people.” [Acts xxiii. 5]{.iref}. The ruler of the people is styled “the minister of God;” hence he is worthy of due *reverence,* for his office’ sake.
+\(2) This duty requires *respect* and *reverence* for our rulers. “Curse not the king, no, not in thy thought” ([Eccl. 10:20]{.iref}), is the admonition of Solomon. St. Paul quotes from Moses: “Thou shalt not speak evil of the ruler of thy people.” [Acts 23:5]{.iref}. The ruler of the people is styled “the minister of God;” hence he is worthy of due *reverence,* for his office’ sake.
 
-\(3) It is the duty of every citizen to offer *prayer* for his rulers, and for the prosperity of his country. “Pray for the peace of Jerusalem” ([Ps. cxxii. 6]{.iref}), is the exhortation of David. St. Paul teaches us to pray “for kings, and for all that are in authority.” [1 Tim. ii. 2]{.iref}. The propriety and utility of this scriptural duty must be manifest to every serious, reflecting mind. It tends to preserve a continual memory of our indebtedness to God for the gracious providence which confers upon us all our social, political, and religious blessings, and to teach us our dependence upon him for their continuance.
+\(3) It is the duty of every citizen to offer *prayer* for his rulers, and for the prosperity of his country. “Pray for the peace of Jerusalem” ([Ps. 122:6]{.iref}), is the exhortation of David. St. Paul teaches us to pray “for kings, and for all that are in authority.” [1 Tim. 2:2]{.iref}. The propriety and utility of this scriptural duty must be manifest to every serious, reflecting mind. It tends to preserve a continual memory of our indebtedness to God for the gracious providence which confers upon us all our social, political, and religious blessings, and to teach us our dependence upon him for their continuance.
 
 Having considered, in its different phases, our duty to our neighbor, both in reference to its general principles and its application to specific conditions or relations in life, we inquire, in conclusion, *how this important duty may be performed.*
 
@@ -112,13 +112,13 @@ When we consider that the divine “commandment is exceeding broad,” not only 
 
 :::
 
-[^p844-1]: Ed.: [Rom. xiii. 2]{.iref}.
+[^p844-1]: Ed.: [Rom. 13:2]{.iref}.
 
-[^p847-1]: Ed.: [1 Cor. xii. 3]{.iref}.
+[^p847-1]: Ed.: [1 Cor. 12:3]{.iref}.
 
-[^p847-2]: Ed.: [2 Cor. ii. 16]{.iref}.
+[^p847-2]: Ed.: [2 Cor. 2:16]{.iref}.
 
-[^p847-3]: Ed.: See [Phil. iv. 13]{.iref}.
+[^p847-3]: Ed.: See [Phil. 4:13]{.iref}.
 
 [^p841-1]: Ed.: No dash or stop is printed here. It is supplied.
 

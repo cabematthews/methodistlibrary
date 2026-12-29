@@ -6,13 +6,13 @@ title: "Sermon 39. Catholic Spirit"
 
 ## Sermon 39. Catholic Spirit
 
-[2 [Kings]{.sc} x. 15.]{.epi}[^p156-1]
+[2 [Kings]{.sc} 10:15.]{.epi}[^p156-1]
 
 *And when he was departed thence, he lighted on*[^p156-2] Jehonadab *the son of* Rechab *coming to meet him. And he saluted him and said, Is thine heart right as my heart is with thy heart? And* Jehonadab *answered, It is. If it be, give me thine hand.*
 
 []{#s39-0-1}1. It is allowed even by those who do not pay this great debt, that love is due to all mankind: the royal law, *Thou shalt love thy neighbour as thyself,*[^p156-3] carrying its own evidence to all that hear it. And that, not according to the miserable construction put upon it by the zealots of old times, *thou shalt love thy neighbour,* thy relation, acquaintance, friend, *and hate thine enemy:*[^p156-4] not so. *I say unto you,* saith our Lord, *love your enemies, bless them that curse you: do good to them that hate you, and pray for them that despitefully use you and persecute you: that ye may be the children,*[^p156-5] may appear so to all mankind, *of your Father which is in heaven, who maketh his sun to rise on the evil and on []{.pb n="157"}the good, and sendeth rain on the just and on the unjust.*
 
-[]{#s39-0-2}2. But it is sure, there is a peculiar love which we owe to those that love God. So *David, all my delight is upon the saints that are in the earth and upon such as excel in virtue.*[^p157-1] And so a greater than he, *a new commandment I give unto you, that ye love one another: as I have loved you, that ye also love another. By this shall all men know that ye are my disciples, if ye have love one to another:* [*John* xiii. 34, 35.]{.iref} This is that love on which the apostle *John* so frequently and strongly insists. *This,* saith he, *is the message that ye heard from the beginning, that we should love one another,*[^p157-2] [1 *John* c. iii. 11.]{.iref} *Hereby perceive we the love of God, because he laid down his life for us. And we ought,* if love should call us thereto, *to lay down our lives for the brethren,* [v. 16.]{.iref to="1 John iii. 16"} And again, *Beloved, let us love one another, for love is of God. He that loveth not, knoweth not God: for God is love,* [c. iv. 7, 8.]{.iref to="1 John iv. 7, 8"} *Not that we loved God, but that he loved us, and sent his Son to be the propitiation for our sins. Beloved, if God so loved us, we ought also to love one another,* [v. 10, 11.]{.iref to="1 John iv. 10, 11"}
+[]{#s39-0-2}2. But it is sure, there is a peculiar love which we owe to those that love God. So *David, all my delight is upon the saints that are in the earth and upon such as excel in virtue.*[^p157-1] And so a greater than he, *a new commandment I give unto you, that ye love one another: as I have loved you, that ye also love another. By this shall all men know that ye are my disciples, if ye have love one to another:* [*John* 13:34, 35.]{.iref} This is that love on which the apostle *John* so frequently and strongly insists. *This,* saith he, *is the message that ye heard from the beginning, that we should love one another,*[^p157-2] [1 *John* c. 3:11.]{.iref} *Hereby perceive we the love of God, because he laid down his life for us. And we ought,* if love should call us thereto, *to lay down our lives for the brethren,* [5:16.]{.iref to="1 John 3:16"} And again, *Beloved, let us love one another, for love is of God. He that loveth not, knoweth not God: for God is love,* [c. 4:7, 8.]{.iref to="1 John 4:7, 8"} *Not that we loved God, but that he loved us, and sent his Son to be the propitiation for our sins. Beloved, if God so loved us, we ought also to love one another,* [5:10, 11.]{.iref to="1 John 4:10, 11"}
 
 []{#s39-0-3}3. All men approve of this. But do all men practise it? Daily experience shews the contrary. Where are even the Christians who *love one another, as he hath given us commandment?*[^p157-3] How many hindrances lie in the way? The two grand, general hindrances are, first, that they []{.pb n="158"}cannot all think alike: and, in consequence of this, secondly, they cannot all walk alike: but in several smaller points their practice must differ, in proportion to the difference of their sentiments.
 
@@ -22,7 +22,7 @@ title: "Sermon 39. Catholic Spirit"
 
 The text naturally divides itself into two parts, first, a question proposed by *Jehu* to *Jehonadab, Is thine heart right, as my heart is with thy heart?* Secondly, an offer made on *Jehonadab's* answering, *it is. If it be, give me thine hand.*
 
-[]{#s39-1-1}I. 1. And, first, let us consider the question proposed by *Jehu* to *Jehonadab, Is thine heart right, as my heart is with thy heart?* []{.pb n="159"} The very first thing we may observe in these words, is that here is no enquiry concerning *Jehonadab's* opinions. And yet 'tis certain, he held some which were very uncommon, indeed quite peculiar to himself: and some which had a close influence upon his practice; on which likewise he laid so great a stress as to intail them upon his children's children, to their latest posterity. This is evident from the account given by *Jeremiah,* many years after his death. *I took* Jaazaniah *and his brethren, and all his sons, and the whole house of the Rechabites—and set before them pots full of wine and cups, and said unto them, drink ye wine. But they said, we will drink no wine; for*[^p159-1] Jonadab (or *Jehonadab) the son of* Rechab *our father* (It would be less ambiguous if the words were placed thus, Jehonadab *our father the son of* Rechab: out of love and reverence to whom he probably desired his descendents might be called by his name) *commanded us, saying, ye shall drink no wine, neither ye nor your sons for ever. Neither shall ye build house, nor sow seed, nor plant vineyard, nor have any: but all your days ye shall dwell in tents—and we have obeyed and done according to all that*[^p159-2] Jonadab *our father commanded us,* [Jer. xxxv. 3—10.]{.iref}
+[]{#s39-1-1}I. 1. And, first, let us consider the question proposed by *Jehu* to *Jehonadab, Is thine heart right, as my heart is with thy heart?* []{.pb n="159"} The very first thing we may observe in these words, is that here is no enquiry concerning *Jehonadab's* opinions. And yet 'tis certain, he held some which were very uncommon, indeed quite peculiar to himself: and some which had a close influence upon his practice; on which likewise he laid so great a stress as to intail them upon his children's children, to their latest posterity. This is evident from the account given by *Jeremiah,* many years after his death. *I took* Jaazaniah *and his brethren, and all his sons, and the whole house of the Rechabites—and set before them pots full of wine and cups, and said unto them, drink ye wine. But they said, we will drink no wine; for*[^p159-1] Jonadab (or *Jehonadab) the son of* Rechab *our father* (It would be less ambiguous if the words were placed thus, Jehonadab *our father the son of* Rechab: out of love and reverence to whom he probably desired his descendents might be called by his name) *commanded us, saying, ye shall drink no wine, neither ye nor your sons for ever. Neither shall ye build house, nor sow seed, nor plant vineyard, nor have any: but all your days ye shall dwell in tents—and we have obeyed and done according to all that*[^p159-2] Jonadab *our father commanded us,* [Jer. 35:3—10.]{.iref}
 
 []{#s39-1-2}2. And yet *Jehu* (although it seems to have been his manner, both in things secular and religious to *drive furiously)*[^p159-3] does not concern himself at all with any of these things, but lets *Jehonadab* abound in his own sense.[^p159-4] And neither of them appears to have given the other the least []{.pb n="160"}disturbance, touching the opinions which he maintained.
 
@@ -34,7 +34,7 @@ The text naturally divides itself into two parts, first, a question proposed by 
 
 []{#s39-1-6}6. Every wise man therefore will allow others the same liberty of thinking, which he desires they should allow him: and will no more insist on their embracing his opinions, than he would have them to insist on his embracing theirs. He bears with those who differ from him, and only asks him, with whom he desires to unite in love, that single question, *Is thine heart right, as my heart is with thy heart?*
 
-[]{#s39-1-7}7. We may, secondly, observe, That here is no enquiry made, concerning *Jehonadab's* mode of worship: altho' it is highly probable,[^p161-2] there was in this respect also, a very wide difference between them. For we may well believe *Jehonadab* as well as all his posterity, worshipped God at *Jerusalem:* whereas *Jehu* did not; he had more regard to state-policy than religion. And therefore altho' he slew the worshippers of *Baal, and destroyed* Baal *out* *of* Israel: yet *from the* convenient *sin of* Jeroboam, the worship of *the golden calves, he departed not,* [2 Kings x. 29.]{.iref}
+[]{#s39-1-7}7. We may, secondly, observe, That here is no enquiry made, concerning *Jehonadab's* mode of worship: altho' it is highly probable,[^p161-2] there was in this respect also, a very wide difference between them. For we may well believe *Jehonadab* as well as all his posterity, worshipped God at *Jerusalem:* whereas *Jehu* did not; he had more regard to state-policy than religion. And therefore altho' he slew the worshippers of *Baal, and destroyed* Baal *out* *of* Israel: yet *from the* convenient *sin of* Jeroboam, the worship of *the golden calves, he departed not,* [2 Kings 10:29.]{.iref}
 
 []{#s39-1-8}8. But even among men of an upright heart, men who desire to *have a conscience void of offence,*[^p161-3] []{.pb n="162"} it must needs be, that as long as there are various opinions, there will be various ways of worshipping God: seeing a variety of opinion necessarily implies a variety of practice. And as in all ages, men have differed in nothing more than in their opinions concerning the supreme Being, so in nothing have they more differed from each other, than in the manner of worshipping him. Had this been only in the Heathen world, it would not have been at all surprising. For we know these *by their wisdom knew not*[^p162-1] God; nor therefore could they know how to worship him. But is it not strange, That even in the Christian world, altho' they all agree in the general, God *is a Spirit, and they that worship him must worship him in spirit and in truth:*[^p162-2] yet the particular modes of worshipping God, are almost as various as among the Heathens?
 
@@ -94,218 +94,218 @@ For from hence we may learn, first, That a *Catholic spirit,* is not *speculativ
 
 [^p156-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 156-177. The sermon was first printed in *Sermons on Several Occasions*, vol. III (1750), and the text has been compared with that volume. Differences of wording are given in the notes.
 
-[^p156-2]: Ed.: 2 Kings x. 15.
+[^p156-2]: Ed.: 2 Kings 10:15.
 
-[^p156-3]: Ed.: Lev. xix. 18; James ii. 8.
+[^p156-3]: Ed.: Lev. 19:18; James 2:8.
 
-[^p156-4]: Ed.: Matt. v. 43.
+[^p156-4]: Ed.: Matt. 5:43.
 
-[^p156-5]: Ed.: Matt. v. 44, 45.
+[^p156-5]: Ed.: Matt. 5:44, 45.
 
-[^p157-1]: Ed.: Ps. xvi. 3, *Prayer Book* version.
+[^p157-1]: Ed.: Ps. 16:3, *Prayer Book* version.
 
-[^p157-2]: Ed.: 1 John iii. 11.
+[^p157-2]: Ed.: 1 John 3:11.
 
-[^p157-3]: Ed.: 1 John iii. 23.
+[^p157-3]: Ed.: 1 John 3:23.
 
-[^p158-1]: Ed.: Compare Acts iv. 32.
+[^p158-1]: Ed.: Compare Acts 4:32.
 
-[^p158-2]: Ed.: Compare Heb. x. 24.
+[^p158-2]: Ed.: Compare Heb. 10:24.
 
-[^p158-3]: Ed.: 2 Kings x. 15.
+[^p158-3]: Ed.: 2 Kings 10:15.
 
-[^p159-1]: Ed.: Jer. xxxv. 3, 5, 6.
+[^p159-1]: Ed.: Jer. 35:3, 5, 6.
 
-[^p159-2]: Ed.: Jer. xxxv. 6, 7, 10.
+[^p159-2]: Ed.: Jer. 35:6, 7, 10.
 
-[^p159-3]: Ed.: Compare 2 Kings ix. 20.
+[^p159-3]: Ed.: Compare 2 Kings 9:20.
 
-[^p159-4]: Ed.: Compare Rom. xiv. 5. "Abound in his own sense" is the rendering of the Vulgate and the Rheims version.
+[^p159-4]: Ed.: Compare Rom. 14:5. "Abound in his own sense" is the rendering of the Vulgate and the Rheims version.
 
 [^p160-1]: Ed.: 1771 prints "Jehonabab," here and in section I. 7.
 
-[^p160-2]: Ed.: Compare 1 Cor. xiii. 9.
+[^p160-2]: Ed.: Compare 1 Cor. 13:9.
 
-[^p160-3]: Ed.: Compare Acts iii. 21.
+[^p160-3]: Ed.: Compare Acts 3:21.
 
 [^p160-4]: Tr.: "It is human to err and to be ignorant."
 
-[^p161-1]: Ed.: Compare Rom. viii. 27.
+[^p161-1]: Ed.: Compare Rom. 8:27.
 
 [^p161-2]: Ed.: 1771 prints "highly probably."
 
-[^p161-3]: Ed.: Compare Acts xxiv. 16.
+[^p161-3]: Ed.: Compare Acts 24:16.
 
-[^p162-1]: Ed.: Compare 1 Cor. i. 21.
+[^p162-1]: Ed.: Compare 1 Cor. 1:21.
 
-[^p162-2]: Ed.: John iv. 24.
+[^p162-2]: Ed.: John 4:24.
 
-[^p162-3]: Ed.: 2 Cor. i. 12.
+[^p162-3]: Ed.: 2 Cor. 1:12.
 
-[^p162-4]: Ed.: Compare Rom. xiv. 5.
+[^p162-4]: Ed.: Compare Rom. 14:5.
 
-[^p162-5]: Ed.: Compare 1 Pet. v. 3.
+[^p162-5]: Ed.: Compare 1 Pet. 5:3.
 
-[^p162-6]: Ed.: Compare Rom. xiv. 12.
+[^p162-6]: Ed.: Compare Rom. 14:12.
 
-[^p163-1]: Ed.: Compare Amos iii. 3.
+[^p163-1]: Ed.: Compare Amos 3:3.
 
-[^p164-1]: Ed.: Heb. i. 3.
+[^p164-1]: Ed.: Heb. 1:3.
 
-[^p165-1]: Ed.: Compare Rom. viii. 28.
+[^p165-1]: Ed.: Compare Rom. 8:28.
 
-[^p165-2]: Ed.: 2 Cor. v. 7.
+[^p165-2]: Ed.: 2 Cor. 5:7.
 
-[^p165-3]: Ed.: Rom. ix. 5.
+[^p165-3]: Ed.: Rom. 9:5.
 
-[^p165-4]: Ed.: Compare 1 John iv. 13.
+[^p165-4]: Ed.: Compare 1 John 4:13.
 
-[^p165-5]: Ed.: Compare Gal. iv. 19; Eph. iii. 17.
+[^p165-5]: Ed.: Compare Gal. 4:19; Eph. 3:17.
 
-[^p165-6]: Ed.: Compare Rom. x. 3.
+[^p165-6]: Ed.: Compare Rom. 10:3.
 
-[^p165-7]: Ed.: Compare Rom. iii. 22.
+[^p165-7]: Ed.: Compare Rom. 3:22.
 
-[^p165-8]: Ed.: Compare Phil. iii. 9.
+[^p165-8]: Ed.: Compare Phil. 3:9.
 
-[^p165-9]: Ed.: Compare 1 Tim. vi. 12.
+[^p165-9]: Ed.: Compare 1 Tim. 6:12.
 
-[^p165-10]: Tr.: "working by love," or, as Wesley goes on to say, "filled with the energy of love"; Gal. v. 6.
+[^p165-10]: Tr.: "working by love," or, as Wesley goes on to say, "filled with the energy of love"; Gal. 5:6.
 
-[^p165-11]: Ed.: Compare Mark xii. 30.
+[^p165-11]: Ed.: Compare Mark 12:30.
 
-[^p165-12]: Ed.: Compare Luke i. 46, 47.
+[^p165-12]: Ed.: Compare Luke 1:46, 47.
 
-[^p165-13]: Ed.: Compare 1 Thess. v. 18.
+[^p165-13]: Ed.: Compare 1 Thess. 5:18.
 
-[^p165-14]: Ed.: Ps. cxlvii. 1, *Prayer Book* version.
+[^p165-14]: Ed.: Ps. 147:1, *Prayer Book* version.
 
-[^p166-1]: Ed.: Compare Matt. vi. 20.
+[^p166-1]: Ed.: Compare Matt. 6:20.
 
-[^p166-2]: Ed.: Compare Phil. iii. 8.
+[^p166-2]: Ed.: Compare Phil. 3:8.
 
-[^p166-3]: Ed.: Compare Gal. vi. 14.
+[^p166-3]: Ed.: Compare Gal. 6:14.
 
-[^p166-4]: Ed.: Compare Col. iii. 3.
+[^p166-4]: Ed.: Compare Col. 3:3.
 
-[^p166-5]: Ed.: Compare John vi. 38.
+[^p166-5]: Ed.: Compare John 6:38.
 
-[^p166-6]: Ed.: Compare John xvii. 4.
+[^p166-6]: Ed.: Compare John 17:4.
 
-[^p166-7]: Ed.: Compare John iv. 34.
+[^p166-7]: Ed.: Compare John 4:34.
 
-[^p166-8]: Ed.: Compare Matt. vi. 22.
+[^p166-8]: Ed.: Compare Matt. 6:22.
 
-[^p166-9]: Ed.: Heb. xii. 2.
+[^p166-9]: Ed.: Heb. 12:2.
 
-[^p166-10]: Ed.: Compare Col. iii. 17.
+[^p166-10]: Ed.: Compare Col. 3:17.
 
-[^p166-11]: Ed.: Compare 2 Cor. v. 14.
+[^p166-11]: Ed.: Compare 2 Cor. 5:14.
 
-[^p166-12]: Ed.: Compare Ps. ii. 11, *Prayer Book* version.
+[^p166-12]: Ed.: Compare Ps. 2:11, *Prayer Book* version.
 
-[^p166-13]: Ed.: Compare Isa. iii. 8.
+[^p166-13]: Ed.: Compare Isa. 3:8.
 
-[^p166-14]: Ed.: Compare Ps. cxix. 104, *Prayer Book* version.
+[^p166-14]: Ed.: Compare Ps. 119:104, *Prayer Book* version.
 
-[^p167-1]: Ed.: Compare Acts xxiv. 16.
+[^p167-1]: Ed.: Compare Acts 24:16.
 
-[^p167-2]: Ed.: Compare Luke vi. 32.
+[^p167-2]: Ed.: Compare Luke 6:32.
 
-[^p167-3]: Ed.: Compare Luke vi. 35; 2 Tim. iii. 2.
+[^p167-3]: Ed.: Compare Luke 6:35; 2 Tim. 3:2.
 
-[^p167-4]: Ed.: Compare Rom. ix. 3.
+[^p167-4]: Ed.: Compare Rom. 9:3.
 
-[^p167-5]: Ed.: Compare Matt. v. 44.
+[^p167-5]: Ed.: Compare Matt. 5:44.
 
-[^p167-6]: Ed.: Gal. vi. 10.
+[^p167-6]: Ed.: Gal. 6:10.
 
-[^p168-1]: Ed.: Compare Rom. xiv. 5.
+[^p168-1]: Ed.: Compare Rom. 14:5.
 
-[^p168-2]: Ed.: Compare Ps. xxii. 25.
+[^p168-2]: Ed.: Compare Ps. 22:25.
 
-[^p168-3]: Ed.: Compare Acts x. 47.
+[^p168-3]: Ed.: Compare Acts 10:47.
 
-[^p169-1]: Ed.: Compare Matt. v. 44.
+[^p169-1]: Ed.: Compare Matt. 5:44.
 
-[^p169-2]: Ed.: Compare Prov. xviii. 24.
+[^p169-2]: Ed.: Compare Prov. 18:24.
 
-[^p169-3]: Ed.: Compare Heb. ii. 10.
+[^p169-3]: Ed.: Compare Heb. 2:10.
 
-[^p169-4]: Ed.: Compare Rev. i. 9.
+[^p169-4]: Ed.: Compare Rev. 1:9.
 
-[^p169-5]: Ed.: Compare 1 Cor. xiii. 4.
+[^p169-5]: Ed.: Compare 1 Cor. 13:4.
 
-[^p169-6]: Ed.: 1 Cor. xiii. 4.
+[^p169-6]: Ed.: 1 Cor. 13:4.
 
-[^p170-1]: Ed.: Compare 1 Cor. xiii. 5.
+[^p170-1]: Ed.: Compare 1 Cor. 13:5.
 
-[^p170-2]: Ed.: 1 Cor. xiii. 5.
+[^p170-2]: Ed.: 1 Cor. 13:5.
 
-[^p170-3]: Ed.: Compare 1 Tim. vi. 4.
+[^p170-3]: Ed.: Compare 1 Tim. 6:4.
 
-[^p170-4]: Ed.: 1 Cor. xiii. 7.
+[^p170-4]: Ed.: 1 Cor. 13:7.
 
-[^p170-5]: Ed.: Heb. iv. 16.
+[^p170-5]: Ed.: Heb. 4:16.
 
-[^p170-6]: Ed.: Compare Heb. xi. 1.
+[^p170-6]: Ed.: Compare Heb. 11:1.
 
-[^p170-7]: Ed.: 2 Cor. v. 7.
+[^p170-7]: Ed.: 2 Cor. 5:7.
 
-[^p171-1]: Ed.: Compare Matt. vii. 21.
+[^p171-1]: Ed.: Compare Matt. 7:21.
 
-[^p171-2]: Ed.: 1 Thess. v. 22.
+[^p171-2]: Ed.: 1 Thess. 5:22.
 
-[^p171-3]: Ed.: Compare Heb. x. 24.
+[^p171-3]: Ed.: Compare Heb. 10:24.
 
-[^p171-4]: Ed.: Compare Ps. cxli. 5, *Prayer Book* version.
+[^p171-4]: Ed.: Compare Ps. 141:5, *Prayer Book* version.
 
-[^p171-5]: Ed.: Compare John vi. 38.
+[^p171-5]: Ed.: Compare John 6:38.
 
-[^p171-6]: Ed.: Compare Isa. lviii. 1.
+[^p171-6]: Ed.: Compare Isa. 58:1.
 
-[^p171-7]: Ed.: Compare 2 Tim. ii. 21.
+[^p171-7]: Ed.: Compare 2 Tim. 2:21.
 
-[^p171-8]: Ed.: Compare 1 John iii. 18.
+[^p171-8]: Ed.: Compare 1 John 3:18.
 
 [^p172-1]: Ed.: 1750 reads "on thy behalf."
 
-[^p172-2]: Ed.: Compare Eph. v. 2.
+[^p172-2]: Ed.: Compare Eph. 5:2.
 
-[^p172-3]: Ed.: Compare Eph. iv. 14.
+[^p172-3]: Ed.: Compare Eph. 4:14.
 
-[^p173-1]: Ed.: Compare 1 Kings xviii. 21.
+[^p173-1]: Ed.: Compare 1 Kings 18:21.
 
-[^p173-2]: Ed.: Compare Luke ix. 55.
+[^p173-2]: Ed.: Compare Luke 9:55.
 
 [^p173-3]: Ed.: 1771 prints "are far jumbling."
 
-[^p174-1]: Ed.: Compare John iv. 24.
+[^p174-1]: Ed.: Compare John 4:24.
 
-[^p174-2]: Ed.: Compare Lev. xxvii. 25.
+[^p174-2]: Ed.: Compare Lev. 27:25.
 
-[^p174-3]: Ed.: 2 Cor. v. 19.
+[^p174-3]: Ed.: 2 Cor. 5:19.
 
-[^p174-4]: Ed.: Acts xx. 24.
+[^p174-4]: Ed.: Acts 20:24.
 
-[^p175-1]: Ed.: 2 Pet. i. 3.
+[^p175-1]: Ed.: 2 Pet. 1:3.
 
-[^p176-1]: Ed.: Compare Acts x. 35.
+[^p176-1]: Ed.: Compare Acts 10:35.
 
-[^p176-2]: Ed.: Compare Deut. xxxii. 10.
+[^p176-2]: Ed.: Compare Deut. 32:10.
 
-[^p176-3]: Ed.: Compare 1 Sam. xxiii. 16.
+[^p176-3]: Ed.: Compare 1 Sam. 23:16.
 
-[^p176-4]: Ed.: Compare 2 Cor. xii. 15.
+[^p176-4]: Ed.: Compare 2 Cor. 12:15.
 
-[^p176-5]: Ed.: Compare John xv. 13.
+[^p176-5]: Ed.: Compare John 15:13.
 
-[^p176-6]: Ed.: Compare 1 Tim. vi. 11; Phil. iv. 8.
+[^p176-6]: Ed.: Compare 1 Tim. 6:11; Phil. 4:8.
 
-[^p176-7]: Ed.: Compare Heb. xii. 1.
+[^p176-7]: Ed.: Compare Heb. 12:1.
 
-[^p177-1]: Ed.: Compare 2 Cor. vi. 12.
+[^p177-1]: Ed.: Compare 2 Cor. 6:12.
 
 [^p177-2]: Ed.: Compare Jude 3.
 
-[^p177-3]: Ed.: Compare Eph. iii. 17.
+[^p177-3]: Ed.: Compare Eph. 3:17.

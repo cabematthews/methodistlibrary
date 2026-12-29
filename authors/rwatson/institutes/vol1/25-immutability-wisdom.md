@@ -62,75 +62,75 @@ But in the means by which offending men are reconciled to God, the inspired writ
 
 “Wisdom, in the treasure of its incomprehensible light, devised to save man, without prejudice to the perfections of God, by transferring the punishment to a Surety, and thus to punish *sin* as required by *justice,* and pardon the *sinner* as desired by *mercy.*”[^p457-7]
 
-[^e443-1]: Ed.: [Ps. cii. 25–27]{.iref}. The next sentence is [James i. 17]{.iref}.
+[^e443-1]: Ed.: [Ps. 102:25–27]{.iref}. The next sentence is [James 1:17]{.iref}.
 
-[^e444-1]: Ed.: [Ps. xxxiii. 11; cxxxvi. 1; xxxvi. 6]{.iref}.
+[^e444-1]: Ed.: [Ps. 33:11; 136:1; 36:6]{.iref}.
 
-[^e444-2]: Ed.: [Mal. iii. 6]{.iref}.
+[^e444-2]: Ed.: [Mal. 3:6]{.iref}.
 
-[^e444-3]: Ed.: [Hab. i. 13]{.iref}.
+[^e444-3]: Ed.: [Hab. 1:13]{.iref}.
 
-[^e444-4]: Ed.: [Jer. l. 7]{.iref}.
+[^e444-4]: Ed.: [Jer. 50:7]{.iref}.
 
-[^e444-5]: Ed.: See [Heb. xiii. 5]{.iref}.
+[^e444-5]: Ed.: See [Heb. 13:5]{.iref}.
 
 [^p445-6]: [Plato]{.sc} in *Phæd.*
 
-[^e445-1]: Ed.: [Isa. liv. 10]{.iref}.
+[^e445-1]: Ed.: [Isa. 54:10]{.iref}.
 
 [^e445-2]: Ed.: “are” in the 1829 printing. The New York printing has “is,” which the grammar requires.
 
 [^e445-3]: Tr.: “never, in no way, in no manner, does he admit of any change.” Plato is there speaking of the things that exist in themselves, such as beauty itself.
 
-[^e445-4]: Ed.: [Mal. iii. 6]{.iref}; [James i. 17]{.iref}.
+[^e445-4]: Ed.: [Mal. 3:6]{.iref}; [James 1:17]{.iref}.
 
 [^p446-7]: [Charnock]{.sc}.
 
-[^e446-1]: Ed.: See [Jer. xv. 6; vi. 11]{.iref}.
+[^e446-1]: Ed.: See [Jer. 15:6; 6:11]{.iref}.
 
-[^e446-2]: Ed.: [Ps. v. 5; cxlvi. 8]{.iref}.
+[^e446-2]: Ed.: [Ps. 5:5; 146:8]{.iref}.
 
-[^e446-3]: Ed.: [Ezek. xxxiii. 18, 19; xviii. 24, 27]{.iref}.
+[^e446-3]: Ed.: [Ezek. 33:18, 19; 18:24, 27]{.iref}.
 
-[^e446-4]: Ed.: See [Ezek. xviii. 24, 27]{.iref}.
+[^e446-4]: Ed.: See [Ezek. 18:24, 27]{.iref}.
 
 [^p448-8]: [Ridgeley]{.sc}’s *Body of Divinity.*
 
-[^e448-1]: Ed.: [1 Tim. i. 17]{.iref}.
+[^e448-1]: Ed.: [1 Tim. 1:17]{.iref}.
 
-[^e449-1]: Ed.: [Ps. xxxiii. 9]{.iref}.
+[^e449-1]: Ed.: [Ps. 33:9]{.iref}.
 
-[^e450-1]: Ed.: [Ps. cxv. 3]{.iref}; [Eccles. viii. 3]{.iref}.
+[^e450-1]: Ed.: [Ps. 115:3]{.iref}; [Eccles. 8:3]{.iref}.
 
-[^e451-1]: Ed.: See [Heb. vi. 18]{.iref}; [Tit. i. 2]{.iref}.
+[^e451-1]: Ed.: See [Heb. 6:18]{.iref}; [Tit. 1:2]{.iref}.
 
-[^e451-2]: Ed.: [1 Tim. i. 17]{.iref}; Jude 25.
+[^e451-2]: Ed.: [1 Tim. 1:17]{.iref}; Jude 25.
 
-[^e451-3]: Ed.: [Ps. civ. 24]{.iref}.
+[^e451-3]: Ed.: [Ps. 104:24]{.iref}.
 
-[^e451-4]: Ed.: [Job xxviii. 24–26]{.iref}.
+[^e451-4]: Ed.: [Job 28:24–26]{.iref}.
 
 [^p452-9]: [Ray]{.sc}’s *Wisdom of God.*—[Derham]{.sc}’s *Astro and Physico-Theology.*—[Paley]{.sc}’s *Natural Theology.*—[Sturm]{.sc}’s *Reflections.*—[Kirby]{.sc} and [Spence]{.sc}’s *Entomology;* and, though not written with any such design, St. [Pierre]{.sc}’s *Studies of Nature,* open, to the mind that can supply the pious sentiments which the author unfortunately wanted, many striking instances of the wisdom and benevolence of God.
 
-[^e452-1]: Ed.: [Job ix. 10]{.iref}.
+[^e452-1]: Ed.: [Job 9:10]{.iref}.
 
-[^e452-2]: Ed.: [Job xxvi. 14]{.iref}.
+[^e452-2]: Ed.: [Job 26:14]{.iref}.
 
-[^e452-3]: Ed.: [Ps. xix. 1; xxxiii. 5]{.iref}.
+[^e452-3]: Ed.: [Ps. 19:1; 33:5]{.iref}.
 
-[^e452-4]: Ed.: See [Ps. xix. 2]{.iref}.
+[^e452-4]: Ed.: See [Ps. 19:2]{.iref}.
 
 [^p453-1]: [Abernethy]{.sc} *On the Attributes.*
 
 [^p453-2]: “A few undecompounded bodies, which may perhaps ultimately be resolved into still fewer elements, or which may be different forms of the same material, constitute the whole of our tangible universe of things.”—[Davy]{.sc}’s *Chymistry.*
 
-[^e453-1]: Ed.: See [Ps. lxv. 11–13]{.iref}.
+[^e453-1]: Ed.: See [Ps. 65:11–13]{.iref}.
 
 [^p454-3]: It is not intended here to countenance the opinion that the difference between the highest instinct and the lowest reason, is not great. It is as great as the difference between an *accountable,* and an *unaccountable* nature; between a being under a law of force, and a law of moral obligation and motive; between a nature limited in its capacity of improvement, and one whose capabilities are unlimited. “The rash hypothesis, that the Negro is the connecting link between the white man and the ape, took its rise from the arbitrary classification of Linnæus, which associates man and the ape in the same order. The more natural arrangement of later systems separates them into the bimanous, and quadrumanous orders. If this classification had not been followed, it would not have occurred to the most fanciful mind to find in the Negro an intermediate link.”—[Pritchard]{.sc} *On Man.*
 
-[^e454-1]: Ed.: [Ps. civ. 24]{.iref}.
+[^e454-1]: Ed.: [Ps. 104:24]{.iref}.
 
-[^e455-1]: Ed.: [Matt. vi. 30]{.iref}.
+[^e455-1]: Ed.: [Matt. 6:30]{.iref}.
 
 [^p456-4]: [Sumner]{.sc}’s *Records of Creation.*
 
@@ -140,4 +140,4 @@ But in the means by which offending men are reconciled to God, the inspired writ
 
 [^p457-7]: [Bates]{.sc}’s *Harmony.*
 
-[^e457-1]: Ed.: [Eph. i. 8]{.iref}.
+[^e457-1]: Ed.: [Eph. 1:8]{.iref}.

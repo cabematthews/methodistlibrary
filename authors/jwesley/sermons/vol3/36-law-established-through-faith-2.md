@@ -6,7 +6,7 @@ title: "Sermon 36. The Law Established Thro' Faith, Discourse II"
 
 ## Sermon 36. The Law Established thro' Faith: Discourse II
 
-[[Rom.]{.sc} iii. 31.]{.epi}[^p96-1]
+[[Rom.]{.sc} 3:31.]{.epi}[^p96-1]
 
 *Do we then make void the law thro' faith? God forbid! Yea, we establish the law.*
 
@@ -68,184 +68,184 @@ Faith alone it is, which effectually answers this end, as we learn from daily ex
 
 [^p96-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 96-111. 
 
-[^p97-1]: Ed.: Rom. iii. 28.
+[^p97-1]: Ed.: Rom. 3:28.
 
-[^p97-2]: Ed.: Rom. iv. 5.
+[^p97-2]: Ed.: Rom. 4:5.
 
-[^p97-3]: Ed.: Rom. vi. 15.
+[^p97-3]: Ed.: Rom. 6:15.
 
-[^p97-4]: Ed.: Compare Col. ii. 14.
+[^p97-4]: Ed.: Compare Col. 2:14.
 
-[^p97-5]: Ed.: Compare Ps. cxliii. 2, *Prayer Book* version.
+[^p97-5]: Ed.: Compare Ps. 143:2, *Prayer Book* version.
 
-[^p98-1]: Ed.: 1 Pet. iv. 11.
+[^p98-1]: Ed.: 1 Pet. 4:11.
 
-[^p98-2]: Ed.: 2 Pet. i. 21.
+[^p98-2]: Ed.: 2 Pet. 1:21.
 
-[^p98-3]: Ed.: Compare Acts xx. 27.
+[^p98-3]: Ed.: Compare Acts 20:27.
 
-[^p98-4]: Ed.: 2 Cor. iii. 12.
+[^p98-4]: Ed.: 2 Cor. 3:12.
 
-[^p98-5]: Ed.: 2 Cor. ii. 17.
+[^p98-5]: Ed.: 2 Cor. 2:17.
 
-[^p98-6]: Tr.: "they adulterate," as a dealer does his wine. The word in 2 Cor. ii. 17 is the participle, καπηλεύοντες.
+[^p98-6]: Tr.: "they adulterate," as a dealer does his wine. The word in 2 Cor. 2:17 is the participle, καπηλεύοντες.
 
-[^p98-7]: Ed.: 2 Cor. ii. 17.
+[^p98-7]: Ed.: 2 Cor. 2:17.
 
-[^p98-8]: Ed.: 2 Cor. iv. 2.
+[^p98-8]: Ed.: 2 Cor. 4:2.
 
-[^p99-1]: Ed.: Compare Heb. iv. 12.
+[^p99-1]: Ed.: Compare Heb. 4:12.
 
-[^p99-2]: Ed.: Gen. vi. 5.
+[^p99-2]: Ed.: Gen. 6:5.
 
-[^p99-3]: Ed.: Compare Col. i. 26; Rom. xvi. 25.
+[^p99-3]: Ed.: Compare Col. 1:26; Rom. 16:25.
 
-[^p99-4]: Ed.: Compare Job xi. 7.
+[^p99-4]: Ed.: Compare Job 11:7.
 
-[^p99-5]: Ed.: Compare Rom. i. 21.
+[^p99-5]: Ed.: Compare Rom. 1:21.
 
-[^p99-6]: Ed.: Rom. i. 22.
+[^p99-6]: Ed.: Rom. 1:22.
 
-[^p99-7]: Ed.: Compare Matt. xxiii. 25.
+[^p99-7]: Ed.: Compare Matt. 23:25.
 
-[^p100-1]: Ed.: Compare Matt. xxiii. 23; Luke xi. 42.
+[^p100-1]: Ed.: Compare Matt. 23:23; Luke 11:42.
 
-[^p100-2]: Ed.: Ps. lxvi. 16, *Prayer Book* version.
+[^p100-2]: Ed.: Ps. 66:16, *Prayer Book* version.
 
 [^p100-3]: Ed.: Wesley does not name the Rabbi. The comment has not been traced.
 
 [^p100-4]: Ed.: 1750 reads "only in those lands."
 
-[^p100-5]: Ed.: Compare 2 Tim. iii. 5.
+[^p100-5]: Ed.: Compare 2 Tim. 3:5.
 
-[^p100-6]: Ed.: Compare Rom. xii. 16; Luke xviii. 9.
+[^p100-6]: Ed.: Compare Rom. 12:16; Luke 18:9.
 
-[^p100-7]: Ed.: Compare Matt. xv. 12.
+[^p100-7]: Ed.: Compare Matt. 15:12.
 
-[^p101-1]: Ed.: Compare 1 Cor. xiii. 3.
+[^p101-1]: Ed.: Compare 1 Cor. 13:3.
 
-[^p101-2]: Ed.: Compare Eph. iv. 21.
+[^p101-2]: Ed.: Compare Eph. 4:21.
 
-[^p101-3]: Ed.: Ezek. ii. 5.
+[^p101-3]: Ed.: Ezek. 2:5.
 
-[^p101-4]: Ed.: Compare Ezek. iii. 19.
+[^p101-4]: Ed.: Compare Ezek. 3:19.
 
-[^p101-5]: Ed.: Compare 1 Thess. ii. 4.
+[^p101-5]: Ed.: Compare 1 Thess. 2:4.
 
-[^p101-6]: Ed.: Compare Matt. xxviii. 20.
+[^p101-6]: Ed.: Compare Matt. 28:20.
 
-[^p101-7]: Ed.: 1 Thess. v. 14.
+[^p101-7]: Ed.: 1 Thess. 5:14.
 
-[^p101-8]: Ed.: Eph. iv. 12.
+[^p101-8]: Ed.: Eph. 4:12.
 
-[^p101-9]: Ed.: 2 Tim. iii. 16.
+[^p101-9]: Ed.: 2 Tim. 3:16.
 
-[^p101-10]: Ed.: 2 Tim. iii. 17.
+[^p101-10]: Ed.: 2 Tim. 3:17.
 
-[^p101-11]: Ed.: Compare Jer. xxiii. 6.
+[^p101-11]: Ed.: Compare Jer. 23:6.
 
-[^p102-1]: Ed.: 2 Cor. v. 19.
+[^p102-1]: Ed.: 2 Cor. 5:19.
 
-[^p102-2]: Ed.: Compare Isa. liii. 6.
+[^p102-2]: Ed.: Compare Isa. 53:6.
 
-[^p102-3]: Ed.: Isa. liii. 5.
+[^p102-3]: Ed.: Isa. 53:5.
 
-[^p102-4]: Ed.: 2 Tim. ii. 15.
+[^p102-4]: Ed.: 2 Tim. 2:15.
 
-[^p102-5]: Ed.: Heb. v. 1.
+[^p102-5]: Ed.: Heb. 5:1.
 
-[^p102-6]: Ed.: Compare Rom. v. 10; Eph. ii. 16.
+[^p102-6]: Ed.: Compare Rom. 5:10; Eph. 2:16.
 
-[^p102-7]: Ed.: Compare Heb. vii. 25.
+[^p102-7]: Ed.: Compare Heb. 7:25.
 
-[^p102-8]: Ed.: 1 Cor. i. 30.
+[^p102-8]: Ed.: 1 Cor. 1:30.
 
-[^p102-9]: Ed.: Compare Matt. xxviii. 20; John xvi. 13.
+[^p102-9]: Ed.: Compare Matt. 28:20; John 16:13.
 
-[^p102-10]: Ed.: Compare Ps. xxix. 9, *Prayer Book* version.
+[^p102-10]: Ed.: Compare Ps. 29:9, *Prayer Book* version.
 
-[^p102-11]: Ed.: Compare Phil. iii. 21.
+[^p102-11]: Ed.: Compare Phil. 3:21.
 
-[^p102-12]: Ed.: Compare Dan. ix. 24.
+[^p102-12]: Ed.: Compare Dan. 9:24.
 
-[^p103-1]: Ed.: Tit. i. 1.
+[^p103-1]: Ed.: Tit. 1:1.
 
-[^p103-2]: Ed.: Col. ii. 12.
+[^p103-2]: Ed.: Col. 2:12.
 
-[^p103-3]: Ed.: Compare 1 Tim. i. 5.
+[^p103-3]: Ed.: Compare 1 Tim. 1:5.
 
-[^p103-4]: Ed.: Compare Rev. xx. 11.
+[^p103-4]: Ed.: Compare Rev. 20:11.
 
-[^p103-5]: Ed.: 1 Cor. xiii. 8.
+[^p103-5]: Ed.: 1 Cor. 13:8.
 
 [^p103-6]: Ed.: Adapted from Matthew Prior, *Charity: A Paraphrase on the Thirteenth Chapter of the First Epistle to the Corinthians*. The source is given from memory.
 
-[^p103-7]: Ed.: 2 Cor. ix. 15.
+[^p103-7]: Ed.: 2 Cor. 9:15.
 
-[^p104-1]: Ed.: 2 Cor. iii. 10, 11.
+[^p104-1]: Ed.: 2 Cor. 3:10, 11.
 
-[^p104-2]: Ed.: Compare Matt. xviii. 10.
+[^p104-2]: Ed.: Compare Matt. 18:10.
 
-[^p104-3]: Ed.: Heb. xi. 1.
+[^p104-3]: Ed.: Heb. 11:1.
 
-[^p104-4]: Ed.: Compare Heb. ii. 16.
+[^p104-4]: Ed.: Compare Heb. 2:16.
 
-[^p105-1]: Ed.: Compare 2 Cor. v. 7.
+[^p105-1]: Ed.: Compare 2 Cor. 5:7.
 
 [^p105-2]: Ed.: Adapted from Sir John Davies, *Nosce Teipsum* (1599). The source is given from memory.
 
-[^p105-3]: Ed.: Compare Exod. xxxiii. 20.
+[^p105-3]: Ed.: Compare Exod. 33:20.
 
-[^p106-1]: Ed.: Compare Gen. iii. 15.
+[^p106-1]: Ed.: Compare Gen. 3:15.
 
-[^p107-1]: Ed.: Compare 1 Cor. xiii. 1.
+[^p107-1]: Ed.: Compare 1 Cor. 13:1.
 
-[^p107-2]: Ed.: 2 Cor. v. 7.
+[^p107-2]: Ed.: 2 Cor. 5:7.
 
-[^p107-3]: Ed.: Compare 2 Cor. iv. 18.
+[^p107-3]: Ed.: Compare 2 Cor. 4:18.
 
-[^p107-4]: Ed.: Compare Gal. vi. 14.
+[^p107-4]: Ed.: Compare Gal. 6:14.
 
-[^p108-1]: Ed.: Compare Col. iii. 2.
+[^p108-1]: Ed.: Compare Col. 3:2.
 
-[^p108-2]: Ed.: Compare Eph. iv. 24.
+[^p108-2]: Ed.: Compare Eph. 4:24.
 
-[^p108-3]: Ed.: Rom. xiii. 10.
+[^p108-3]: Ed.: Rom. 13:10.
 
-[^p108-4]: Ed.: Compare Gal. vi. 10.
+[^p108-4]: Ed.: Compare Gal. 6:10.
 
-[^p109-1]: Ed.: Compare Gal. v. 6.
+[^p109-1]: Ed.: Compare Gal. 5:6.
 
-[^p109-2]: Ed.: Compare 1 John iii. 3.
+[^p109-2]: Ed.: Compare 1 John 3:3.
 
-[^p109-3]: Ed.: Rom. viii. 7.
+[^p109-3]: Ed.: Rom. 8:7.
 
-[^p109-4]: Ed.: Compare James i. 4.
+[^p109-4]: Ed.: Compare James 1:4.
 
-[^p109-5]: Ed.: Compare Eph. v. 9.
+[^p109-5]: Ed.: Compare Eph. 5:9.
 
-[^p109-6]: Ed.: Compare 1 John i. 7.
+[^p109-6]: Ed.: Compare 1 John 1:7.
 
-[^p109-7]: Ed.: Rom. vi. 15.
+[^p109-7]: Ed.: Rom. 6:15.
 
-[^p109-8]: Ed.: Matt. iii. 15.
+[^p109-8]: Ed.: Matt. 3:15.
 
-[^p109-9]: Ed.: Compare Gal. ii. 18.
+[^p109-9]: Ed.: Compare Gal. 2:18.
 
-[^p110-1]: Ed.: Heb. vi. 19.
+[^p110-1]: Ed.: Heb. 6:19.
 
-[^p110-2]: Ed.: Compare Col. iii. 1.
+[^p110-2]: Ed.: Compare Col. 3:1.
 
-[^p110-3]: Ed.: Compare Heb. viii. 12.
+[^p110-3]: Ed.: Compare Heb. 8:12.
 
-[^p110-4]: Ed.: Rom. vii. 13.
+[^p110-4]: Ed.: Rom. 7:13.
 
-[^p110-5]: Ed.: Compare Rom. xii. 2.
+[^p110-5]: Ed.: Compare Rom. 12:2.
 
 [^p110-6]: Ed.: 1750 omits "as."
 
-[^p110-7]: Ed.: Mal. iv. 2.
+[^p110-7]: Ed.: Mal. 4:2.
 
-[^p111-1]: Ed.: Phil. iii. 10.
+[^p111-1]: Ed.: Phil. 3:10.
 
-[^p111-2]: Ed.: Rom. i. 17.
+[^p111-2]: Ed.: Rom. 1:17.

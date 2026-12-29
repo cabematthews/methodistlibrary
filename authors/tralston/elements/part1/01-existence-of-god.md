@@ -151,21 +151,21 @@ How can “the heavens declare the glory of God,”[^p17-4] and not at the same 
 
 :::
 
-[^p11-1]: Ed.: See [Gen. i. 26]{.iref}.
+[^p11-1]: Ed.: See [Gen. 1:26]{.iref}.
 
-[^p11-2]: Ed.: [1 Cor. i. 21]{.iref}.
+[^p11-2]: Ed.: [1 Cor. 1:21]{.iref}.
 
-[^p14-1]: Ed.: [Ps. xiv. 1]{.iref}; [Ps. liii. 1]{.iref}.
+[^p14-1]: Ed.: [Ps. 14:1]{.iref}; [Ps. 53:1]{.iref}.
 
-[^p16-1]: Ed.: [Ps. xix. 1-3]{.iref}.
+[^p16-1]: Ed.: [Ps. 19:1-3]{.iref}.
 
-[^p17-1]: Ed.: [Gen. i. 1]{.iref}.
+[^p17-1]: Ed.: [Gen. 1:1]{.iref}.
 
-[^p17-2]: Ed.: [Heb. ii. 4]{.iref}.
+[^p17-2]: Ed.: [Heb. 2:4]{.iref}.
 
-[^p17-3]: Ed.: [Matt. viii. 27]{.iref}.
+[^p17-3]: Ed.: [Matt. 8:27]{.iref}.
 
-[^p17-4]: Ed.: [Ps. xix. 1]{.iref}.
+[^p17-4]: Ed.: [Ps. 19:1]{.iref}.
 
 [^p9-1]: Ed.: No semicolon can be seen here in the printed page. It is supplied.
 

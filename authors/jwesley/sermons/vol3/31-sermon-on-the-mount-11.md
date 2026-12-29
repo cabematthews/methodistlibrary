@@ -6,7 +6,7 @@ title: "Sermon 31. Upon Our Lord's Sermon on the Mount, Discourse XI"
 
 ## Sermon 31. Upon Our Lord's Sermon on the Mount, Discourse XI
 
-[[Matt.]{.sc} vii. 13, 14.]{.epi}[^p3-1]
+[[Matt.]{.sc} 7:13, 14.]{.epi}[^p3-1]
 
 *Enter ye in at the strait gate; for wide is the gate, and broad is the way which leadeth to destruction, and many there be which go thereat:*[^p3-2]
 
@@ -52,7 +52,7 @@ Wide indeed is the gate, and broad the way that leadeth to destruction. For sin 
 
 []{#s31-3-1}III. 1. Therefore it is, that our Lord so earnestly exhorts, *Enter ye in at the strait gate.*[^p14-4] Or (as the same exhortation is elsewhere expressed) *Strive to enter in.*[^p14-5] [Ἀγωνίζεσθε εἰσελθεῖν.]{lang=grc}[^p14-6] Strive as in an agony. *For many,* saith our Lord, *shall seek to enter in,* indolently strive, *and shall not be able.*[^p14-7]
 
-[]{#s31-3-2}2. 'Tis true, he intimates what may seem another reason for this, for their *not being able to enter in,* in the words which immediately follow these. For after he had said, *Many, I say unto you, will seek to enter in, and shall not be able,*[^p14-8] he subjoins, *When once the master of the house is risen up and hath shut to the door, and ye begin to stand without*[^p14-9] ([ἄρξησθε ἔξω ἑστάναι.]{lang=grc}[^p14-10] Rather, *Ye stand without;* for [ἄρξησθε]{lang=grc} seems to be only an elegant expletive) *and to knock at the door, saying, Lord, Lord, open unto us: he shall answer, and say unto []{.pb n="15"}you, I know you not. Depart from me all ye workers of iniquity.*[^p15-1] [Luke xiii. 26, *&c.*]{.iref}[^p15-2]
+[]{#s31-3-2}2. 'Tis true, he intimates what may seem another reason for this, for their *not being able to enter in,* in the words which immediately follow these. For after he had said, *Many, I say unto you, will seek to enter in, and shall not be able,*[^p14-8] he subjoins, *When once the master of the house is risen up and hath shut to the door, and ye begin to stand without*[^p14-9] ([ἄρξησθε ἔξω ἑστάναι.]{lang=grc}[^p14-10] Rather, *Ye stand without;* for [ἄρξησθε]{lang=grc} seems to be only an elegant expletive) *and to knock at the door, saying, Lord, Lord, open unto us: he shall answer, and say unto []{.pb n="15"}you, I know you not. Depart from me all ye workers of iniquity.*[^p15-1] [Luke 13:26, *&c.*]{.iref}[^p15-2]
 
 []{#s31-3-3}3. It may appear, upon a transient view of these words, that their delaying to seek at all, rather than their manner of seeking, was the reason why they were not able to enter in. But it comes, in effect, to the same thing. They were therefore commanded to depart, because they had been *workers of iniquity,*[^p15-3] because they had walked in the broad road: in other words, because they had not agonized to enter in at the strait gate. Probably they did *seek,* before the door was shut: but that did not suffice. And they did *strive,* after the door was shut. But then it was too late.
 
@@ -64,162 +64,162 @@ Wide indeed is the gate, and broad the way that leadeth to destruction. For sin 
 
 [^p3-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 3-17. The sermon was first printed in *Sermons on Several Occasions*, vol. III (1750), and the text has been compared with that volume. Differences of wording are given in the notes.
 
-[^p3-2]: Ed.: Matt. vii. 13.
+[^p3-2]: Ed.: Matt. 7:13.
 
-[^p3-3]: Ed.: Matt. vii. 14.
+[^p3-3]: Ed.: Matt. 7:14.
 
-[^p3-4]: Ed.: Compare Gal. v. 7.
+[^p3-4]: Ed.: Compare Gal. 5:7.
 
-[^p3-5]: Ed.: Compare Heb. x. 39.
+[^p3-5]: Ed.: Compare Heb. 10:39.
 
-[^p4-1]: Ed.: Matt. vii. 13, 14.
+[^p4-1]: Ed.: Matt. 7:13, 14.
 
-[^p4-2]: Ed.: Matt. vii. 13, 14.
+[^p4-2]: Ed.: Matt. 7:13, 14.
 
-[^p4-3]: Ed.: Matt. vii. 13.
+[^p4-3]: Ed.: Matt. 7:13.
 
-[^p4-4]: Ed.: Matt. vii. 14.
+[^p4-4]: Ed.: Matt. 7:14.
 
-[^p4-5]: Ed.: Matt. vii. 13.
+[^p4-5]: Ed.: Matt. 7:13.
 
-[^p5-1]: Ed.: Matt. vii. 13.
+[^p5-1]: Ed.: Matt. 7:13.
 
-[^p6-1]: Ed.: Compare Heb. xii. 15.
+[^p6-1]: Ed.: Compare Heb. 12:15.
 
-[^p6-2]: Ed.: Ps. lxxiv. 20, *Prayer Book* version.
+[^p6-2]: Ed.: Ps. 74:20, *Prayer Book* version.
 
-[^p6-3]: Ed.: Compare Isa. xi. 9.
+[^p6-3]: Ed.: Compare Isa. 11:9.
 
-[^p7-1]: Ed.: Matt. vii. 13.
+[^p7-1]: Ed.: Matt. 7:13.
 
-[^p7-2]: Ed.: Matt. vii. 13.
+[^p7-2]: Ed.: Matt. 7:13.
 
-[^p7-3]: Ed.: Rev. iii. 1.
+[^p7-3]: Ed.: Rev. 3:1.
 
-[^p7-4]: Ed.: Compare Matt. xxiii. 27.
+[^p7-4]: Ed.: Compare Matt. 23:27.
 
-[^p7-5]: Ed.: 2 Tim. iii. 4.
+[^p7-5]: Ed.: 2 Tim. 3:4.
 
-[^p7-6]: Ed.: Compare Luke xvi. 15.
+[^p7-6]: Ed.: Compare Luke 16:15.
 
-[^p8-1]: Ed.: 2 Tim. iii. 5.
+[^p8-1]: Ed.: 2 Tim. 3:5.
 
-[^p8-2]: Ed.: Rom. x. 3.
+[^p8-2]: Ed.: Rom. 10:3.
 
 [^p8-3]: Ed.: 1771 prints "reconcilation."
 
-[^p8-4]: Ed.: Rom. x. 3.
+[^p8-4]: Ed.: Rom. 10:3.
 
-[^p8-5]: Ed.: Matt. vii. 13.
+[^p8-5]: Ed.: Matt. 7:13.
 
-[^p8-6]: Ed.: Compare Luke xiv. 18, 19.
+[^p8-6]: Ed.: Compare Luke 14:18, 19.
 
-[^p8-7]: Ed.: 1 Cor. i. 26.
+[^p8-7]: Ed.: 1 Cor. 1:26.
 
-[^p9-1]: Ed.: Matt. vii. 13.
+[^p9-1]: Ed.: Matt. 7:13.
 
-[^p9-2]: Ed.: Matt. vii. 14.
+[^p9-2]: Ed.: Matt. 7:14.
 
-[^p9-3]: Ed.: 1 Pet. i. 18.
+[^p9-3]: Ed.: 1 Pet. 1:18.
 
-[^p9-4]: Ed.: Isa. i. 16.
+[^p9-4]: Ed.: Isa. 1:16.
 
-[^p9-5]: Ed.: Isa. i. 17.
+[^p9-5]: Ed.: Isa. 1:17.
 
-[^p9-6]: Ed.: Compare Eph. iv. 23.
+[^p9-6]: Ed.: Compare Eph. 4:23.
 
-[^p9-7]: Ed.: Matt. vii. 14.
+[^p9-7]: Ed.: Matt. 7:14.
 
-[^p10-1]: Ed.: Compare Matt. v. 6.
+[^p10-1]: Ed.: Compare Matt. 5:6.
 
-[^p10-2]: Ed.: Matt. vii. 14.
+[^p10-2]: Ed.: Matt. 7:14.
 
-[^p10-3]: Ed.: Compare Ps. xxxix. 1, *Prayer Book* version.
+[^p10-3]: Ed.: Compare Ps. 39:1, *Prayer Book* version.
 
-[^p10-4]: Ed.: Compare Job xlii. 6.
+[^p10-4]: Ed.: Compare Job 42:6.
 
-[^p10-5]: Ed.: 1 Pet. i. 17.
+[^p10-5]: Ed.: 1 Pet. 1:17.
 
-[^p10-6]: Ed.: Rom. xii. 21.
+[^p10-6]: Ed.: Rom. 12:21.
 
 [^p11-1]: Ed.: 1750 reads "example."
 
 [^p11-2]: Ed.: 1750 omits "as."
 
-[^p11-3]: Ed.: Compare James i. 27.
+[^p11-3]: Ed.: Compare James 1:27.
 
 [^p11-4]: Ed.: 1771 prints "well-bread."
 
-[^p12-1]: Ed.: Compare Exod. xxiii. 2.
+[^p12-1]: Ed.: Compare Exod. 23:2.
 
-[^p12-2]: Ed.: Compare Isa. v. 20.
+[^p12-2]: Ed.: Compare Isa. 5:20.
 
-[^p12-3]: Ed.: Compare Acts iv. 13.
+[^p12-3]: Ed.: Compare Acts 4:13.
 
-[^p13-1]: Ed.: Compare Gal. vi. 14.
+[^p13-1]: Ed.: Compare Gal. 6:14.
 
-[^p14-1]: Ed.: Acts iii. 6.
+[^p14-1]: Ed.: Acts 3:6.
 
-[^p14-2]: Ed.: Compare Luke vi. 22.
+[^p14-2]: Ed.: Compare Luke 6:22.
 
-[^p14-3]: Ed.: Compare 1 Cor. iv. 13.
+[^p14-3]: Ed.: Compare 1 Cor. 4:13.
 
-[^p14-4]: Ed.: Matt. vii. 13.
+[^p14-4]: Ed.: Matt. 7:13.
 
-[^p14-5]: Ed.: Luke xiii. 24.
+[^p14-5]: Ed.: Luke 13:24.
 
-[^p14-6]: Tr.: "Strive (contend) to enter in"; Luke xiii. 24.
+[^p14-6]: Tr.: "Strive (contend) to enter in"; Luke 13:24.
 
-[^p14-7]: Ed.: Luke xiii. 24.
+[^p14-7]: Ed.: Luke 13:24.
 
-[^p14-8]: Ed.: Luke xiii. 24.
+[^p14-8]: Ed.: Luke 13:24.
 
-[^p14-9]: Ed.: Luke xiii. 25.
+[^p14-9]: Ed.: Luke 13:25.
 
-[^p14-10]: Tr.: "ye begin to stand without"; Luke xiii. 25. 1771 prints the verb as ἄρξηθε, here and below.
+[^p14-10]: Tr.: "ye begin to stand without"; Luke 13:25. 1771 prints the verb as ἄρξηθε, here and below.
 
-[^p15-1]: Ed.: Luke xiii. 27.
+[^p15-1]: Ed.: Luke 13:27.
 
-[^p15-2]: Ed.: The words quoted are Luke xiii. 25, 27.
+[^p15-2]: Ed.: The words quoted are Luke 13:25, 27.
 
-[^p15-3]: Ed.: Luke xiii. 27.
+[^p15-3]: Ed.: Luke 13:27.
 
-[^p15-4]: Ed.: Luke xiii. 24.
+[^p15-4]: Ed.: Luke 13:24.
 
-[^p16-1]: Ed.: Compare Heb. xii. 1.
+[^p16-1]: Ed.: Compare Heb. 12:1.
 
-[^p16-2]: Ed.: Heb. xii. 23.
+[^p16-2]: Ed.: Heb. 12:23.
 
-[^p16-3]: Ed.: Luke xiii. 24.
+[^p16-3]: Ed.: Luke 13:24.
 
-[^p16-4]: Ed.: Compare Matt. v. 3.
+[^p16-4]: Ed.: Compare Matt. 5:3.
 
-[^p16-5]: Ed.: Luke xiii. 24.
+[^p16-5]: Ed.: Luke 13:24.
 
-[^p16-6]: Ed.: Heb. xii. 14.
+[^p16-6]: Ed.: Heb. 12:14.
 
-[^p16-7]: Ed.: Heb. iv. 1.
+[^p16-7]: Ed.: Heb. 4:1.
 
-[^p16-8]: Ed.: Compare Heb. iv. 9.
+[^p16-8]: Ed.: Compare Heb. 4:9.
 
-[^p16-9]: Ed.: Heb. iv. 1.
+[^p16-9]: Ed.: Heb. 4:1.
 
-[^p16-10]: Ed.: Rom. viii. 26.
+[^p16-10]: Ed.: Rom. 8:26.
 
-[^p16-11]: Ed.: Compare 1 Thess. v. 17.
+[^p16-11]: Ed.: Compare 1 Thess. 5:17.
 
-[^p16-12]: Ed.: Ps. xvii. 16, *Prayer Book* version.
+[^p16-12]: Ed.: Ps. 17:16, *Prayer Book* version.
 
-[^p17-1]: Ed.: Luke xiii. 24.
+[^p17-1]: Ed.: Luke 13:24.
 
-[^p17-2]: Ed.: Ps. l. 23, *Prayer Book* version.
+[^p17-2]: Ed.: Ps. 50:23, *Prayer Book* version.
 
-[^p17-3]: Ed.: 1 Thess. v. 22.
+[^p17-3]: Ed.: 1 Thess. 5:22.
 
-[^p17-4]: Ed.: Compare Gal. vi. 10.
+[^p17-4]: Ed.: Compare Gal. 6:10.
 
-[^p17-5]: Ed.: Compare Luke ix. 23.
+[^p17-5]: Ed.: Compare Luke 9:23.
 
-[^p17-6]: Ed.: Compare Matt. v. 29, 30.
+[^p17-6]: Ed.: Compare Matt. 5:29, 30.
 
-[^p17-7]: Ed.: Compare Phil. iii. 8.
+[^p17-7]: Ed.: Compare Phil. 3:8.

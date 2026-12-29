@@ -105,55 +105,55 @@ Can infidelity boast of such a host of worthies among her adherents to palliate,
 
 :::
 
-[^p719-1]: Ed.: [Matt. vii. 20]{.iref}.
+[^p719-1]: Ed.: [Matt. 7:20]{.iref}.
 
-[^p719-2]: Ed.: [Matt. vii. 16]{.iref}.
+[^p719-2]: Ed.: [Matt. 7:16]{.iref}.
 
-[^p720-1]: Ed.: [Mal. iii. 10]{.iref}.
+[^p720-1]: Ed.: [Mal. 3:10]{.iref}.
 
-[^p720-2]: Ed.: See [2 Cor. v. 17]{.iref}.
+[^p720-2]: Ed.: See [2 Cor. 5:17]{.iref}.
 
-[^p720-3]: Ed.: [Rom. viii. 7]{.iref}.
+[^p720-3]: Ed.: [Rom. 8:7]{.iref}.
 
-[^p720-4]: Ed.: See [Ps. lxxxiv. 2]{.iref}.
+[^p720-4]: Ed.: See [Ps. 84:2]{.iref}.
 
-[^p720-5]: Ed.: [Ps. lxxiii. 25]{.iref}.
+[^p720-5]: Ed.: [Ps. 73:25]{.iref}.
 
-[^p720-6]: Ed.: [Gal. v. 19]{.iref}.
+[^p720-6]: Ed.: [Gal. 5:19]{.iref}.
 
-[^p720-7]: Ed.: [Gal. v. 19-21]{.iref}.
+[^p720-7]: Ed.: [Gal. 5:19-21]{.iref}.
 
-[^p720-8]: Ed.: See [Gal. v. 22, 23]{.iref}.
+[^p720-8]: Ed.: See [Gal. 5:22, 23]{.iref}.
 
-[^p721-1]: Ed.: [2 Cor. iii. 2]{.iref}.
+[^p721-1]: Ed.: [2 Cor. 3:2]{.iref}.
 
-[^p722-1]: Ed.: [2 Cor. iv. 2]{.iref}.
+[^p722-1]: Ed.: [2 Cor. 4:2]{.iref}.
 
-[^p722-2]: Ed.: [Rom. viii. 16]{.iref}.
+[^p722-2]: Ed.: [Rom. 8:16]{.iref}.
 
-[^p722-3]: Ed.: [John vii. 17]{.iref}.
+[^p722-3]: Ed.: [John 7:17]{.iref}.
 
-[^p723-1]: Ed.: [Heb. iv. 12]{.iref}.
+[^p723-1]: Ed.: [Heb. 4:12]{.iref}.
 
-[^p724-1]: Ed.: [Acts xxiv. 25]{.iref}.
+[^p724-1]: Ed.: [Acts 24:25]{.iref}.
 
-[^p724-2]: Ed.: See [Ps. cxix. 18]{.iref}.
+[^p724-2]: Ed.: See [Ps. 119:18]{.iref}.
 
-[^p725-1]: Ed.: [1 Cor. ii. 5]{.iref}.
+[^p725-1]: Ed.: [1 Cor. 2:5]{.iref}.
 
-[^p726-1]: Ed.: See [Matt. xi. 5]{.iref}.
+[^p726-1]: Ed.: See [Matt. 11:5]{.iref}.
 
-[^p726-2]: Ed.: [Rom. i. 16]{.iref}.
+[^p726-2]: Ed.: [Rom. 1:16]{.iref}.
 
-[^p726-3]: Ed.: [John ix. 7]{.iref}.
+[^p726-3]: Ed.: [John 9:7]{.iref}.
 
-[^p727-1]: Ed.: [1 John i. 3]{.iref}.
+[^p727-1]: Ed.: [1 John 1:3]{.iref}.
 
-[^p728-1]: Ed.: [1 Cor. ii. 14]{.iref}.
+[^p728-1]: Ed.: [1 Cor. 2:14]{.iref}.
 
-[^p728-2]: Ed.: [1 John v. 10]{.iref}.
+[^p728-2]: Ed.: [1 John 5:10]{.iref}.
 
-[^p730-1]: Ed.: [1 Pet. i. 23]{.iref}.
+[^p730-1]: Ed.: [1 Pet. 1:23]{.iref}.
 
 [^p720-9]: Ed.: No comma can be seen here in the printed page. It is supplied.
 

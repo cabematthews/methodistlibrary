@@ -34,18 +34,18 @@ By this she saw that if she lived constantly in the entire surrender of all that
 
 Deeply conscious of past unfaithfulness, she now determined that the time past should suffice; and with a humility of spirit, induced by a consciousness of not having lived in the performance of such a “reasonable service,”[^p21-3] she was enabled, through grace, to resolve, with firmness of purpose, that entire devotion of []{.pb n="22"}heart and life to God should be the absorbing subject of the succeeding pilgrimage of life.
 
-[^p17-1]: Isaiah xxxv, 8.
+[^p17-1]: Isaiah 35:8.
 
-[^p17-2]: Ed.: 1 Pet. iii. 15.
+[^p17-2]: Ed.: 1 Pet. 3:15.
 
 [^p17-3]: Ed.: The stars are so printed. The answer that follows speaks of “the denomination alluded to.”
 
-[^p19-1]: Ed.: 1 Pet. i. 16.
+[^p19-1]: Ed.: 1 Pet. 1:16.
 
-[^p20-1]: Ed.: See 1 Cor. vi. 19, 20.
+[^p20-1]: Ed.: See 1 Cor. 6:19, 20.
 
-[^p21-1]: Ed.: See 1 Pet. i. 18, 19.
+[^p21-1]: Ed.: See 1 Pet. 1:18, 19.
 
-[^p21-2]: Ed.: Acts v. 1–11.
+[^p21-2]: Ed.: Acts 5:1–11.
 
-[^p21-3]: Ed.: Rom. xii. 1.
+[^p21-3]: Ed.: Rom. 12:1.

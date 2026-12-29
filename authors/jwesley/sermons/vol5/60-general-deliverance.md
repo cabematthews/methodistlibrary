@@ -6,7 +6,7 @@ title: "Sermon 60. The General Deliverance"
 
 ## Sermon 60. The General Deliverance
 
-[[Romans]{.sc} viii. 19, 20, 21, 22.]{.epi}[^p127-1]
+[[Romans]{.sc} 8:19, 20, 21, 22.]{.epi}[^p127-1]
 
 *The earnest expectation of the creature waiteth for the manifestation of the sons of God. For the creature was made subject to vanity, not willingly, but by reason of him that subjected it.* Yet *in hope that the creature itself also shall be delivered from the bondage of corruption, into the glorious liberty of the sons of God. For we know, that the whole creation groaneth, and travaileth in pain together until now.*
 
@@ -30,7 +30,7 @@ From this right state, and right use of all his faculties, his happiness natural
 
 Nor was this pleasure interrupted by evil of any kind. It had no alloy of sorrow or pain, whether of body or mind. For while he was innocent he was impassive, incapable of suffering. Nothing could stain his purity of joy. And to crown all, he was immortal.
 
-[]{#s60-1-3}3. To this creature, endued with all these excellent faculties, thus qualified for his high charge, God said, *Have thou dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth,* Gen. i. 28. And so the Psalmist, *Thou madest him to have dominion over the works of thy hands; thou hast put all things under his feet. All sheep and oxen, yea and the beasts of the field: the fowl of the air, and the fishes of the sea and whatsoever passeth through the paths of the seas!*[^p131-3] Psal. viii. ver. 6, &c. So that man was God's Vicegerent upon earth, the Prince and Governor of this lower world; and all the blessings of God flowed through him to the inferior creatures. Man was the channel of conveyance between his Creator, and the whole brute creation.
+[]{#s60-1-3}3. To this creature, endued with all these excellent faculties, thus qualified for his high charge, God said, *Have thou dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth,* Gen. 1:28. And so the Psalmist, *Thou madest him to have dominion over the works of thy hands; thou hast put all things under his feet. All sheep and oxen, yea and the beasts of the field: the fowl of the air, and the fishes of the sea and whatsoever passeth through the paths of the seas!*[^p131-3] Psal. 8, ver. 6, &c. So that man was God's Vicegerent upon earth, the Prince and Governor of this lower world; and all the blessings of God flowed through him to the inferior creatures. Man was the channel of conveyance between his Creator, and the whole brute creation.
 
 []{#s60-1-4}4. But what blessings were those that were then conveyed, through man, to the lower creatures? What was the original state of the brute creatures, when they were first created? This deserves a more attentive consideration, []{.pb n="132"}than has been usually given it. It is certain these, as well as man, had an innate principle of *self-motion:* and that at least in as high a degree as they enjoy it at this day. Again. They were endued with a degree of *understanding,* not less than that they are possest of now. They had also a *will,* including various passions, which likewise they still enjoy. And they had *liberty,* a power of choice, a degree of which is still found in every living creature. Nor can we doubt, but their understanding too was in the beginning perfect in its kind. Their passions and affections were regular, and their choice always guided by their understanding.
 
@@ -64,7 +64,7 @@ But the water-savages swallow up all, even of their own kind, that are smaller a
 
 A general view of this is given us in the twenty-first chapter of *the Revelation.* When he that *sitteth on the great white throne* hath pronounced, *Behold I make all things new:*[^p138-7] when the word is fulfilled, *The tabernacle of God []{.pb n="139"}is with men, and they shall be his people; and God himself shall be with them and be their God:*[^p139-1] then the following blessing shall take place, (not only on the children of men; there is no such restriction in the text; but) on every creature according to its capacity. *God shall wipe away all tears from their eyes. And there shall be no more death, neither sorrow nor crying. Neither shall there be any more pain: for the former things are passed away.*[^p139-2]
 
-[]{#s60-3-3}3. To descend to a few particulars. The whole brute creation will then undoubtedly be restored, not only to the vigour, strength, and swiftness, which they had at their creation, but to a far higher degree of each than they ever enjoyed. They will be restored, not only to that measure of understanding which they had in paradise, but to a degree of it, as much higher than that, as the understanding of an Elephant is beyond that of a Worm. And whatever affections they had in the garden of God, will be restored with vast increase, being exalted and refined in a manner, which we ourselves are not now able to comprehend. The liberty they then had will be compleatly restored, and they will be free in all their motions. They will be delivered from all irregular appetites, from all unruly passions, from every disposition that is either evil in itself, or has any tendency to evil. No rage will be found in any creature, no fierceness, no cruelty, or thirst for blood. So far from it, that *the wolf shall dwell with the lamb, the leopard shall lie down with the kid; the calf and the young lion together, and a little child shall lead them. The cow and the bear shall feed []{.pb n="140"}together, and the lion shall eat straw like the ox. They shall not hurt or[^p140-1] destroy in all my holy mountain,* Isaiah xi. 6, &c.
+[]{#s60-3-3}3. To descend to a few particulars. The whole brute creation will then undoubtedly be restored, not only to the vigour, strength, and swiftness, which they had at their creation, but to a far higher degree of each than they ever enjoyed. They will be restored, not only to that measure of understanding which they had in paradise, but to a degree of it, as much higher than that, as the understanding of an Elephant is beyond that of a Worm. And whatever affections they had in the garden of God, will be restored with vast increase, being exalted and refined in a manner, which we ourselves are not now able to comprehend. The liberty they then had will be compleatly restored, and they will be free in all their motions. They will be delivered from all irregular appetites, from all unruly passions, from every disposition that is either evil in itself, or has any tendency to evil. No rage will be found in any creature, no fierceness, no cruelty, or thirst for blood. So far from it, that *the wolf shall dwell with the lamb, the leopard shall lie down with the kid; the calf and the young lion together, and a little child shall lead them. The cow and the bear shall feed []{.pb n="140"}together, and the lion shall eat straw like the ox. They shall not hurt or[^p140-1] destroy in all my holy mountain,* Isaiah 11:6, &c.
 
 []{#s60-3-4}4. Thus in that day all the *vanity* to which they are now helplessly *subject,* will be abolished: they will suffer no more, either from within or without: the days of their groaning are ended. At the same time there can be no reasonable doubt, but all the horridness of their appearance, and all the deformity of their aspect will vanish away, and be exchanged for their primeval beauty. And with their beauty, their happiness will return, to which there can then[^p140-2] be no obstruction[^p140-3] As there will be nothing within, so there will be nothing without, to give them any uneasiness: no heat or cold, no storm or tempest, but one perennial spring. In the new earth, as well as in the new heavens, there will be nothing to give pain, but every thing that the wisdom and goodness of God can create to give happiness. As a recompence for what they once suffered, while under the *bondage of corruption,*[^p140-4] when God has *renewed the face of the earth,*[^p140-5] and their corruptible body has put on incorruption,[^p140-6] they shall enjoy happiness, suited to their state, without alloy, without interruption and without end.
 
@@ -108,57 +108,57 @@ Give your hearts to him, who, together with ten thousand blessings, has *given* 
 
 [^p127-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 127-145; the title stands on a page of its own, p. 125. The number is that of Thomas Jackson's edition of the *Works* (1829). The sermon was first printed in the *Arminian Magazine,* vol. V (1782), pp. 8-14 and 61-69, and the text has been compared with that printing. It is headed there "Free Thoughts on the Brute Creation," and dated at the end, "November 30, 1781."
 
-[^p127-2]: Ed.: Ps. cxlv. 9, in the *Book of Common Prayer.*
+[^p127-2]: Ed.: Ps. 145:9, in the *Book of Common Prayer.*
 
-[^p127-3]: Ed.: Ps. cxlv. 9, in the *Book of Common Prayer.*
+[^p127-3]: Ed.: Ps. 145:9, in the *Book of Common Prayer.*
 
-[^p127-4]: Ed.: Ps. cxlv. 16; cxlvii. 8, 9.
+[^p127-4]: Ed.: Ps. 145:16; 147:8, 9.
 
-[^p127-5]: Ed.: Ps. civ. 14.
+[^p127-5]: Ed.: Ps. 104:14.
 
-[^p127-6]: Ed.: Ps. civ. 10; Ps. cxlvii. 9.
+[^p127-6]: Ed.: Ps. 104:10; Ps. 147:9.
 
-[^p127-7]: Ed.: Ps. civ. 11.
+[^p127-7]: Ed.: Ps. 104:11.
 
 [^p127-8]: Ed.: 1782 has "even the."
 
-[^p128-1]: Ed.: Deut. xxv. 4; 1 Cor. ix. 9.
+[^p128-1]: Ed.: Deut. 25:4; 1 Cor. 9:9.
 
-[^p128-2]: Ed.: 1 Cor. ix. 9.
+[^p128-2]: Ed.: 1 Cor. 9:9.
 
-[^p128-3]: Ed.: Ps. civ. 14.
+[^p128-3]: Ed.: Ps. 104:14.
 
-[^p128-4]: Ed.: Compare Eph. ii. 4; Rom. x. 12.
+[^p128-4]: Ed.: Compare Eph. 2:4; Rom. 10:12.
 
 [^p128-5]: Ed.: 1782 has "taking."
 
 [^p129-1]: Ed.: So 1788, for "were."
 
-[^p129-2]: Ed.: Gen. i. 27.
+[^p129-2]: Ed.: Gen. 1:27.
 
-[^p129-3]: Ed.: John iv. 24.
+[^p129-3]: Ed.: John 4:24.
 
-[^p131-1]: Ed.: Compare Job xxxi. 26.
+[^p131-1]: Ed.: Compare Job 31:26.
 
 [^p131-2]: Ed.: Compare Milton, *Paradise Lost* viii. 263.
 
-[^p131-3]: Ed.: Ps. viii. 6, 7, 8.
+[^p131-3]: Ed.: Ps. 8:6, 7, 8.
 
 [^p132-1]: Ed.: 1782 has "makes."
 
-[^p133-1]: Ed.: Wisd. i. 13. The Apocrypha has "in the destruction of the living."
+[^p133-1]: Ed.: Wisd. 1:13. The Apocrypha has "in the destruction of the living."
 
-[^p133-2]: Ed.: Gen. i. 31.
+[^p133-2]: Ed.: Gen. 1:31.
 
 [^p133-3]: Ed.: 1782 has only "the case."
 
-[^p133-4]: Ed.: Rom. viii. 22.
+[^p133-4]: Ed.: Rom. 8:22.
 
-[^p134-1]: Ed.: Rom. viii. 20.
+[^p134-1]: Ed.: Rom. 8:20.
 
-[^p134-2]: Ed.: Rom. viii. 20.
+[^p134-2]: Ed.: Rom. 8:20.
 
-[^p134-3]: Ed.: Rom. viii. 20.
+[^p134-3]: Ed.: Rom. 8:20.
 
 [^p135-1]: Ed.: 1782 has "disposition, and."
 
@@ -166,31 +166,31 @@ Give your hearts to him, who, together with ten thousand blessings, has *given* 
 
 [^p135-3]: Tr.: "Savage bears live at peace among themselves." Juvenal, *Satires* xv. 164. Wesley gives the English in the next line.
 
-[^p136-1]: Ed.: Rom. v. 12.
+[^p136-1]: Ed.: Rom. 5:12.
 
-[^p136-2]: Ed.: Rom. v. 14.
+[^p136-2]: Ed.: Rom. 5:14.
 
 [^p137-1]: Ed.: 1782 has "in the."
 
-[^p137-2]: Ed.: Rom. v. 12.
+[^p137-2]: Ed.: Rom. 5:12.
 
-[^p138-1]: Ed.: Rom. viii. 22.
+[^p138-1]: Ed.: Rom. 8:22.
 
-[^p138-2]: Ed.: Compare James v. 4.
+[^p138-2]: Ed.: Compare James 5:4.
 
-[^p138-3]: Ed.: Rom. viii. 22.
+[^p138-3]: Ed.: Rom. 8:22.
 
-[^p138-4]: Ed.: Rom. viii. 19.
+[^p138-4]: Ed.: Rom. 8:19.
 
-[^p138-5]: Ed.: Rom. viii. 21.
+[^p138-5]: Ed.: Rom. 8:21.
 
-[^p138-6]: Ed.: Rom. viii. 21.
+[^p138-6]: Ed.: Rom. 8:21.
 
-[^p138-7]: Ed.: Rev. xx. 11; xxi. 5.
+[^p138-7]: Ed.: Rev. 20:11; 21:5.
 
-[^p139-1]: Ed.: Rev. xxi. 3.
+[^p139-1]: Ed.: Rev. 21:3.
 
-[^p139-2]: Ed.: Rev. xxi. 4.
+[^p139-2]: Ed.: Rev. 21:4.
 
 [^p140-1]: Ed.: 1782 has "nor."
 
@@ -198,50 +198,50 @@ Give your hearts to him, who, together with ten thousand blessings, has *given* 
 
 [^p140-3]: Ed.: 1788 has no stop here.
 
-[^p140-4]: Ed.: Rom. viii. 21.
+[^p140-4]: Ed.: Rom. 8:21.
 
-[^p140-5]: Ed.: Ps. civ. 30.
+[^p140-5]: Ed.: Ps. 104:30.
 
-[^p140-6]: Ed.: Compare 1 Cor. xv. 53.
+[^p140-6]: Ed.: Compare 1 Cor. 15:53.
 
 [^p141-1]: Ed.: Compare Alexander Pope, *An Essay on Man* i. 87-88.
 
 [^p141-2]: Ed.: The editor has not found the source of these lines, which seem to be from a hymn or a version of a psalm.
 
-[^p141-3]: Ed.: Compare Matt. vi. 26, 30.
+[^p141-3]: Ed.: Compare Matt. 6:26, 30.
 
-[^p141-4]: Ed.: John i. 18.
+[^p141-4]: Ed.: John 1:18.
 
-[^p141-5]: Ed.: Matt. vi. 26.
+[^p141-5]: Ed.: Matt. 6:26.
 
-[^p141-6]: Ed.: Luke xx. 36.
+[^p141-6]: Ed.: Luke 20:36.
 
-[^p141-7]: Ed.: Compare Matt. xx. 15.
+[^p141-7]: Ed.: Compare Matt. 20:15.
 
 [^p142-1]: Ed.: 1782 has "they of."
 
 [^p142-2]: Ed.: So 1788, for "as."
 
-[^p142-3]: Ed.: Ps. cxlv. 9.
+[^p142-3]: Ed.: Ps. 145:9.
 
-[^p142-4]: Ed.: Ps. cxlv. 9, in the *Book of Common Prayer.*
+[^p142-4]: Ed.: Ps. 145:9, in the *Book of Common Prayer.*
 
-[^p142-5]: Ed.: Ps. xxxvi. 6.
+[^p142-5]: Ed.: Ps. 36:6.
 
-[^p142-6]: Ed.: Ps. xxxvi. 7.
+[^p142-6]: Ed.: Ps. 36:7.
 
-[^p144-1]: Ed.: Eph. ii. 12.
+[^p144-1]: Ed.: Eph. 2:12.
 
-[^p144-2]: Eccles. iii. 18.
+[^p144-2]: Eccles. 3:18.
 
-[^p144-3]: Ed.: Eccles. iii. 19.
+[^p144-3]: Ed.: Eccles. 3:19.
 
 [^p144-4]: Ed.: The editor has not found the source of these lines.
 
-[^p145-1]: Ed.: Compare Gen. xxii. 2; Rom. viii. 32.
+[^p145-1]: Ed.: Compare Gen. 22:2; Rom. 8:32.
 
-[^p145-2]: Ed.: 1 John i. 3.
+[^p145-2]: Ed.: 1 John 1:3.
 
-[^p145-3]: Ed.: Compare Ezek. xxiv. 16.
+[^p145-3]: Ed.: Compare Ezek. 24:16.
 
-[^p145-4]: Ed.: Compare Ps. lxxiii. 26.
+[^p145-4]: Ed.: Compare Ps. 73:26.

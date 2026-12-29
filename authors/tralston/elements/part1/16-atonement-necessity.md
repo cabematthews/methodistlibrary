@@ -8,7 +8,7 @@ title: "Chapter XVI. The Atonement—Its Necessity"
 
 ## Chapter XVI. The Atonement—Its Necessity
 
-The word *atonement* occurs but once in the New Testament, ([Rom. v. 11]{.iref}.) In that passage the Greek is [καταλλαγήν]{lang=grc}, from the verb [καταλλάσσω]{lang=grc}, which means *to reconcile.*
+The word *atonement* occurs but once in the New Testament, ([Rom. 5:11]{.iref}.) In that passage the Greek is [καταλλαγήν]{lang=grc}, from the verb [καταλλάσσω]{lang=grc}, which means *to reconcile.*
 
 It is, however, a word of frequent occurrence in the Old Testament. In the Hebrew, the word is *copher,* signifying, primarily, to *cover, or overspread;* but is constantly used to denote the *expiation or satisfaction* made for sin, by the various sacrifices and offerings presented under the law.
 
@@ -160,23 +160,23 @@ It is true that the Scriptures present the promise of mercy to the sincere penit
 
 :::
 
-[^p193-1]: Ed.: See [Eph. iv. 21]{.iref}.
+[^p193-1]: Ed.: See [Eph. 4:21]{.iref}.
 
-[^p197-1]: Ed.: See [Heb. ii. 9]{.iref}.
+[^p197-1]: Ed.: See [Heb. 2:9]{.iref}.
 
-[^p200-1]: Ed.: [Gen. ii. 17]{.iref}.
+[^p200-1]: Ed.: [Gen. 2:17]{.iref}.
 
 [^p200-2]: Tr.: “from what comes before;” that is, by reasoning alone.
 
-[^p205-1]: Ed.: See [Rom. vi. 23]{.iref}.
+[^p205-1]: Ed.: See [Rom. 6:23]{.iref}.
 
-[^p206-1]: Ed.: [Ex. xxxiv. 7]{.iref}.
+[^p206-1]: Ed.: [Ex. 34:7]{.iref}.
 
-[^p206-2]: Ed.: [Ezek. xviii. 4]{.iref}; [Ezek. xviii. 20]{.iref}.
+[^p206-2]: Ed.: [Ezek. 18:4]{.iref}; [Ezek. 18:20]{.iref}.
 
-[^p206-3]: Ed.: [Gal. iii. 10]{.iref}.
+[^p206-3]: Ed.: [Gal. 3:10]{.iref}.
 
-[^p206-4]: Ed.: See [Acts v. 31]{.iref}.
+[^p206-4]: Ed.: See [Acts 5:31]{.iref}.
 
 [^p205-2]: Ed.: No comma can be seen here in the printed page. It is supplied.
 

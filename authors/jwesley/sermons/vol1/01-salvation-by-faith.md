@@ -6,7 +6,7 @@ title: "Sermon 1. Salvation by Faith"
 
 ## Sermon 1. Salvation by Faith
 
-[[Ephes.]{.sc} ii. 8.]{.epi}[^p15-1][^p15-2]
+[[Ephes.]{.sc} 2:8.]{.epi}[^p15-1][^p15-2]
 
 *By grace ye are saved through faith.*
 
@@ -28,7 +28,7 @@ Now, that we fall not short of the grace of God, it concerns us carefully to enq
 
 []{#s1-1-1}1. And first, It is not barely the faith of an Heathen.[^p17-1] Now God requireth[^p17-2] of a Heathen to believe, *That God is; that he is a rewarder of them that diligently seek him;*[^p17-3] and that he is to be sought by *glorifying him as God, by giving him thanks*[^p17-4] for all things; and by a careful practice of moral virtue, of justice, mercy and truth toward their fellow creatures. A *Greek* or *Roman* therefore, yea, a *Scythian* or *Indian,* was without excuse if he did not believe thus much; The being and attributes of God, a future state of reward and punishment, and the obligatory nature of moral virtue. For this is barely the faith of a Heathen.
 
-[]{#s1-1-2}2. Nor, *2dly,* Is it the faith of a devil, tho' this goes much farther than that of a Heathen. For the devil believes, not only, that there is a wise and powerful God, gracious to reward, and just to punish; but also, that Jesus is the son of God, the Christ, the Saviour of the world. So we find him declaring, in express terms, *Luke* iv. 34. *I know thee, who thou art, the holy one of God.*[^p17-5] Nor can we doubt but that unhappy spirit believes all those words, which came out of the mouth of the holy one; yea, and whatsoever else was written by those holy men of old; of two of whom he was compell'd to give that glorious testimony, *These men are the servants of the most high God who shew unto you []{.pb n="18"}the way of salvation.*[^p18-1] Thus much then the great enemy of God and man believes, and trembles in believing, that *God was made manifest in the flesh,*[^p18-2] that he will *tread all enemies under his feet,*[^p18-3] and that *all scripture was given by inspiration of God.*[^p18-4] Thus far goeth the faith of a devil.
+[]{#s1-1-2}2. Nor, *2dly,* Is it the faith of a devil, tho' this goes much farther than that of a Heathen. For the devil believes, not only, that there is a wise and powerful God, gracious to reward, and just to punish; but also, that Jesus is the son of God, the Christ, the Saviour of the world. So we find him declaring, in express terms, *Luke* 4:34. *I know thee, who thou art, the holy one of God.*[^p17-5] Nor can we doubt but that unhappy spirit believes all those words, which came out of the mouth of the holy one; yea, and whatsoever else was written by those holy men of old; of two of whom he was compell'd to give that glorious testimony, *These men are the servants of the most high God who shew unto you []{.pb n="18"}the way of salvation.*[^p18-1] Thus much then the great enemy of God and man believes, and trembles in believing, that *God was made manifest in the flesh,*[^p18-2] that he will *tread all enemies under his feet,*[^p18-3] and that *all scripture was given by inspiration of God.*[^p18-4] Thus far goeth the faith of a devil.
 
 []{#s1-1-3}3. *Thirdly,* The faith through which we are saved, in that sense of the word which will hereafter be explained, is not barely that which the *apostles* themselves had while Christ was yet upon earth; tho' they so believed on him[^p18-5] as to *leave all and follow him;*[^p18-6] altho' they had then power to work miracles,[^p18-7] to *heal all manner of sickness, and all manner of disease;*[^p18-8] yea, they had then *power and authority over all devils:*[^p18-9] and which is beyond all this, were sent[^p18-10] by their master to *preach the kingdom of God.*[^p18-11]
 
@@ -46,7 +46,7 @@ Now, that we fall not short of the grace of God, it concerns us carefully to enq
 
 []{#s1-2-4}4. And being saved from guilt, they are saved from fear. Not indeed from a filial fear of offending; but from all servile fear, from that *fear which hath torment,*[^p21-4] from fear of punishment, from fear of the wrath of God; whom they no longer regard[^p21-5] as a severe master, but as an indulgent father. *They have not received again the spirit of bondage;[^p21-6] but the spirit of adoption, whereby they cry, Abba, Father: the spirit itself also bearing witness with their spirits that they are the children of God.*[^p21-7] They are also saved from the fear, tho' not from the possibility,[^p21-8] of falling away from the grace of God, and coming short of the great and precious promises:[^p21-9] thus have they *peace with God through our Lord Jesus Christ. They rejoice in hope of the glory of God. And the love of God is shed abroad in their hearts, through the Holy Ghost, which is given unto them.*[^p21-10] And hereby they are *persuaded* (tho' perhaps not at all times,[^p21-11] nor with the same fulness of persuasion) that *neither death nor life, nor things present, nor things to come, nor heighth nor depth, nor any other creature, shall be able to separate them from the love of God, which is in Christ Jesus our Lord.*[^p21-12] []{.pb n="22"}
 
-[]{#s1-2-5}5. Again, through this faith they are saved from the power of sin, as well as from the guilt of it.[^p22-1] So the apostle declares, *Ye know that he was manifested to take away our sins, and in him is no sin. Whosoever abideth in him sinneth not.* (chap. iii. 5, &c.) Again, *Little children, let no man deceive you.—He that committeth sin is of the devil.—Whosoever believeth is born of God. And whosoever is born of God doth not commit sin, for his seed remaineth in him: and he cannot sin, because he is born of God.*[^p22-2] Once more, *We know that whatsoever is[^p22-3] born of God sinneth not: but he that is begotten of God, keepeth himself, and that wicked one toucheth him not,* chap. v. 18.
+[]{#s1-2-5}5. Again, through this faith they are saved from the power of sin, as well as from the guilt of it.[^p22-1] So the apostle declares, *Ye know that he was manifested to take away our sins, and in him is no sin. Whosoever abideth in him sinneth not.* ([chap. 3:5]{.iref to="1 John 3:5"}, &c.) Again, *Little children, let no man deceive you.—He that committeth sin is of the devil.—Whosoever believeth is born of God. And whosoever is born of God doth not commit sin, for his seed remaineth in him: and he cannot sin, because he is born of God.*[^p22-2] Once more, *We know that whatsoever is[^p22-3] born of God sinneth not: but he that is begotten of God, keepeth himself, and that wicked one toucheth him not,* [chap. 5:18]{.iref to="1 John 5:18"}.
 
 []{#s1-2-6}6. He that is by faith born of God, sinneth not, 1. By any habitual sin: for all habitual sin, is sin reigning. But sin cannot reign in any that believeth. Nor, 2. By any wilful sin, for his will, while he abideth in the faith, is utterly set against all sin, and abhorreth it as deadly poison. Nor, 3. By any sinful desire; for he continually desireth the holy and perfect will of God; and any unholy desire,[^p22-4] he by the grace of God stifleth in the birth. Nor, 4. Doth he sin by infirmities, whether in act, word or thought. For his infirmities have no concurrence of his will; and without this they are not properly sins. Thus, *He that is born of God doth[^p22-5] not commit sin.*[^p22-6] And tho' he cannot say, *He hath not sinned,*[^p22-7] yet now, *he sinneth not.* []{.pb n="23"}
 
@@ -58,7 +58,7 @@ Now, that we fall not short of the grace of God, it concerns us carefully to enq
 
 []{#s1-3-2}2. But it may be of use to consider it more at large: especially since it is no new objection, but as old as St. *Paul's* time; for even then it was asked, *Do we not make void the law through faith?*[^p23-11] []{.pb n="24"} We answer, first, all who preach not faith, do manifestly make void the law; either directly and grosly by limitations and comments, that eat out all the spirit of the text: or indirectly, by not pointing out the only means whereby it is possible to perform it. Whereas, secondly, *We establish the law;*[^p24-1] both by shewing its full extent, and spiritual meaning: and by calling all to that living way, whereby *the righteousness of the law may be fulfilled in them.*[^p24-2] These, while they trust in the blood of Christ alone, use all the ordinances which he hath appointed, do all the *good works which he had before prepared that they should walk therein,*[^p24-3] and enjoy and manifest all holy and heavenly tempers, even the same *mind that was in Christ Jesus.*[^p24-4]
 
-[]{#s1-3-3}3. “But does not preaching this faith[^p24-5] lead men into pride?” We answer, accidentally it may. Therefore ought every believer to be earnestly cautioned, (in the words of the great apostle) *Because of unbelief, the first branches were broken off; and thou standest by faith. Be not high-minded, but fear. If God spared not the natural branches, take heed lest he spare not thee. Behold, therefore the goodness and severity of God! On them which fell, severity: but towards thee, goodness: if thou continue in his goodness; otherwise thou also shalt be cut off.*[^p24-6] And while he continues therein, he will remember those words of St. *Paul,* foreseeing and answering this very objection, *(Rom.* iii. 27.) *Where is boasting then? It is excluded. By []{.pb n="25"}what law? Of works? Nay; but by the law of faith.*[^p25-1] If a man were justified by his works, he would have whereof to glory. But there is no glorying for him, *that worketh not, but believeth on him that justifieth the ungodly,*[^p25-2] (Rom. iv.) To the same effect are the words both preceding and following the text, *(Eph.* ii. 4, &c.) *God who is rich in mercy,—even when we were dead in sins, hath quickened us together with Christ (by grace ye are saved)—that he might shew the exceeding riches of his grace, in his kindness towards us through Christ Jesus. For by grace ye are saved through faith. And that not of yourselves.*[^p25-3] Of yourselves cometh neither your faith nor your salvation. *It is the gift of God;* the free, undeserved gift, the faith thro' which ye are saved, as well as the salvation, which he of his own good pleasure, his mere favour, annexes thereto. That ye believe, is one instance of his grace; that believing ye are saved, another. *Not of works, lest any man should boast.*[^p25-4] For all our works, all our righteousness, which were before our believing, merited nothing of God but condemnation. So far were they from deserving faith; which therefore, whenever given, is not *of works.* Neither is salvation of the works we do when we believe. For *it is* then *God that worketh in us.*[^p25-5] And therefore, that he giveth us a reward for what he himself worketh, only commendeth the riches of his mercy, but leaveth us nothing whereof to glory. 
+[]{#s1-3-3}3. “But does not preaching this faith[^p24-5] lead men into pride?” We answer, accidentally it may. Therefore ought every believer to be earnestly cautioned, (in the words of the great apostle) *Because of unbelief, the first branches were broken off; and thou standest by faith. Be not high-minded, but fear. If God spared not the natural branches, take heed lest he spare not thee. Behold, therefore the goodness and severity of God! On them which fell, severity: but towards thee, goodness: if thou continue in his goodness; otherwise thou also shalt be cut off.*[^p24-6] And while he continues therein, he will remember those words of St. *Paul,* foreseeing and answering this very objection, *(Rom.* 3:27.) *Where is boasting then? It is excluded. By []{.pb n="25"}what law? Of works? Nay; but by the law of faith.*[^p25-1] If a man were justified by his works, he would have whereof to glory. But there is no glorying for him, *that worketh not, but believeth on him that justifieth the ungodly,*[^p25-2] (Rom. 4) To the same effect are the words both preceding and following the text, *(Eph.* 2:4, &c.) *God who is rich in mercy,—even when we were dead in sins, hath quickened us together with Christ (by grace ye are saved)—that he might shew the exceeding riches of his grace, in his kindness towards us through Christ Jesus. For by grace ye are saved through faith. And that not of yourselves.*[^p25-3] Of yourselves cometh neither your faith nor your salvation. *It is the gift of God;* the free, undeserved gift, the faith thro' which ye are saved, as well as the salvation, which he of his own good pleasure, his mere favour, annexes thereto. That ye believe, is one instance of his grace; that believing ye are saved, another. *Not of works, lest any man should boast.*[^p25-4] For all our works, all our righteousness, which were before our believing, merited nothing of God but condemnation. So far were they from deserving faith; which therefore, whenever given, is not *of works.* Neither is salvation of the works we do when we believe. For *it is* then *God that worketh in us.*[^p25-5] And therefore, that he giveth us a reward for what he himself worketh, only commendeth the riches of his mercy, but leaveth us nothing whereof to glory. 
 
 []{#s1-3-4}[]{.pb n="26"}4. “However, may not the speaking thus of the mercy of God, as saving or justifying freely by faith only, encourage men in sin?” Indeed it may and will; many *will continue in sin that grace may abound.*[^p26-1] But their blood is upon their own head. The goodness of God ought to lead them to repentance; and so it will those who are sincere of heart. When they know there is yet forgiveness with him, they will cry aloud that he would blot out their sins also, thro' faith which is in Jesus. And if they earnestly cry, and faint not, if they seek him in all the means he hath appointed, if they refuse to be comforted till he come, *he will come and will tarry not.*[^p26-2] And he can do much work in a short time. Many are the examples in the Acts of the Apostles, of God's working this faith[^p26-3] in men's hearts, as quick as lightning[^p26-4] falling from heaven. So in the same hour that *Paul* and *Silas* began to preach, the jailor *repented, believed, and was baptized:*[^p26-5] as were three thousand by St. *Peter* on the day of Pentecost, who all repented and believed at his first preaching. And blessed be God, there are now many living proofs, that he is still thus[^p26-6] *mighty to save.*[^p26-7]
 
@@ -78,123 +78,123 @@ Now thanks be to God which giveth us the victory through our Lord Jesus Christ, 
 
 [^p15-2]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 15-31. It has been compared with the first separate printing (London: James Hutton, 1738) and with *Sermons on Several Occasions*, vol. I, in the editions of 1746, 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not. The 1738 and 1746 readings keep the capitals of those printings.
 
-[^p15-3]: Ed.: Gen. ii. 7.
+[^p15-3]: Ed.: Gen. 2:7.
 
-[^p15-4]: Ed.: Ps. viii. 6.
+[^p15-4]: Ed.: Ps. 8:6.
 
-[^p15-5]: Ed.: Isa. xxvi. 12.
+[^p15-5]: Ed.: Isa. 26:12.
 
 [^p15-6]: Ed.: The full stop after "No" does not show in the copy used; supplied from the earlier printings.
 
-[^p16-1]: Ed.: Rom. iii. 23.
+[^p16-1]: Ed.: Rom. 3:23.
 
-[^p16-2]: Ed.: Compare Rom. iii. 19.
+[^p16-2]: Ed.: Compare Rom. 3:19.
 
 [^p16-3]: Ed.: 1738 to 1769 read "Man."
 
-[^p16-4]: Ed.: John i. 16. 1738 adds the Greek, "(χάρις ἀντὶ χάριτος)."
+[^p16-4]: Ed.: John 1:16. 1738 adds the Greek, "(χάρις ἀντὶ χάριτος)."
 
-[^p16-5]: Ed.: 2 Cor. ix. 15.
+[^p16-5]: Ed.: 2 Cor. 9:15.
 
-[^p16-6]: Ed.: Rom. v. 8.
+[^p16-6]: Ed.: Rom. 5:8.
 
-[^p16-7]: Ed.: Eph. ii. 8.
+[^p16-7]: Ed.: Eph. 2:8.
 
 [^p17-1]: Ed.: 1738 to 1769 read "a Heathen."
 
 [^p17-2]: Ed.: 1738 reads "required."
 
-[^p17-3]: Ed.: Heb. xi. 6.
+[^p17-3]: Ed.: Heb. 11:6.
 
-[^p17-4]: Ed.: Compare Rom. i. 21.
+[^p17-4]: Ed.: Compare Rom. 1:21.
 
-[^p17-5]: Ed.: Luke iv. 34.
+[^p17-5]: Ed.: Luke 4:34.
 
-[^p18-1]: Ed.: Acts xvi. 17.
+[^p18-1]: Ed.: Acts 16:17.
 
-[^p18-2]: Ed.: 1 Tim. iii. 16.
+[^p18-2]: Ed.: 1 Tim. 3:16.
 
-[^p18-3]: Ed.: Compare 1 Cor. xv. 25.
+[^p18-3]: Ed.: Compare 1 Cor. 15:25.
 
-[^p18-4]: Ed.: 2 Tim. iii. 16.
+[^p18-4]: Ed.: 2 Tim. 3:16.
 
 [^p18-5]: Ed.: 1738 reads "believed on him then."
 
-[^p18-6]: Ed.: Compare Luke v. 11, 28.
+[^p18-6]: Ed.: Compare Luke 5:11, 28.
 
 [^p18-7]: Ed.: In 1738 a new sentence begins here: "They had then Power."
 
-[^p18-8]: Ed.: Matt. x. 1.
+[^p18-8]: Ed.: Matt. 10:1.
 
-[^p18-9]: Ed.: Luke ix. 1.
+[^p18-9]: Ed.: Luke 9:1.
 
 [^p18-10]: Ed.: 1738 reads "they were sent."
 
-[^p18-11]: Ed.: Luke ix. 2. 1738 continues: "Yet after their Return from doing all these mighty Works, their Lord himself terms them, *A faithless Generation* (Luke ix. 41.) He tells them, *They could not cast out a Devil, because of their Unbelief.* And when long after (*Luke* xvii. 5.) supposing they had some already, they said unto him, *Increase our Faith;* he tells them plainly, that of this Faith they had none at all, no, not as a Grain of Mustard Seed; *The Lord said, If ye had Faith, as a Grain of Mustard Seed, ye might say unto this Sycamine Tree, Be thou plucked up by the Roots, and be thou planted in the Sea, and it should obey you.*" Not in 1746 or later.
+[^p18-11]: Ed.: Luke 9:2. 1738 continues: "Yet after their Return from doing all these mighty Works, their Lord himself terms them, *A faithless Generation* (Luke 9:41.) He tells them, *They could not cast out a Devil, because of their Unbelief.* And when long after (*Luke* 17:5.) supposing they had some already, they said unto him, *Increase our Faith;* he tells them plainly, that of this Faith they had none at all, no, not as a Grain of Mustard Seed; *The Lord said, If ye had Faith, as a Grain of Mustard Seed, ye might say unto this Sycamine Tree, Be thou plucked up by the Roots, and be thou planted in the Sea, and it should obey you.*" Not in 1746 or later.
 
 [^p18-12]: Ed.: 1738 to 1769 read "Object."
 
-[^p18-13]: Ed.: Rom. x. 10.
+[^p18-13]: Ed.: Rom. 10:10.
 
-[^p19-1]: Ed.: Rom. x. 9.
+[^p19-1]: Ed.: Rom. 10:9.
 
-[^p19-2]: Ed.: Rom. x. 9.
+[^p19-2]: Ed.: Rom. 10:9.
 
 [^p19-3]: Ed.: 1738 reads "as the sufficient, the only sufficient Means."
 
-[^p19-4]: Ed.: Rom. iv. 25.
+[^p19-4]: Ed.: Rom. 4:25.
 
-[^p19-5]: Ed.: Titus ii. 14.
+[^p19-5]: Ed.: Titus 2:14.
 
-[^p19-6]: Ed.: Gal. ii. 20. Here 1746 to 1769 have a further sentence: "It is a sure Confidence which a Man hath in GOD, that through the Merits of CHRIST his Sins are forgiven, and he reconciled to the Favour of GOD." 1738 has instead: "It is a Confidence in the Goodness of GOD, through the Son of his Love, Living, Dying, and Interceding for us. It is an Acceptance of him in all his Offices, as our Prophet, our Priest, and our King. It is a closing with him, and cleaving to him."
+[^p19-6]: Ed.: Gal. 2:20. Here 1746 to 1769 have a further sentence: "It is a sure Confidence which a Man hath in GOD, that through the Merits of CHRIST his Sins are forgiven, and he reconciled to the Favour of GOD." 1738 has instead: "It is a Confidence in the Goodness of GOD, through the Son of his Love, Living, Dying, and Interceding for us. It is an Acceptance of him in all his Offices, as our Prophet, our Priest, and our King. It is a closing with him, and cleaving to him."
 
-[^p19-7]: Ed.: 1 Cor. i. 30. 1738 to 1769 add "or, in one Word, our Salvation."
+[^p19-7]: Ed.: 1 Cor. 1:30. 1738 to 1769 add "or, in one Word, our Salvation."
 
-[^p20-1]: Ed.: Matt. i. 21.
+[^p20-1]: Ed.: Matt. 1:21.
 
 [^p20-2]: Ed.: 1738 reads "which is in him."
 
-[^p20-3]: Ed.: Rom. iii. 19.
+[^p20-3]: Ed.: Rom. 3:19.
 
-[^p20-4]: Ed.: Ps. cxxx. 3, in the *Book of Common Prayer*.
+[^p20-4]: Ed.: Ps. 130:3, in the *Book of Common Prayer*.
 
-[^p20-5]: Ed.: Rom. iii. 20-22.
+[^p20-5]: Ed.: Rom. 3:20-22.
 
 [^p20-6]: Ed.: 1738 to 1769 add "in his Sight."
 
-[^p20-7]: Ed.: Rom. iii. 20.
+[^p20-7]: Ed.: Rom. 3:20.
 
-[^p20-8]: Ed.: Rom. iii. 24, 25.
+[^p20-8]: Ed.: Rom. 3:24, 25.
 
-[^p20-9]: Ed.: Rom. iii. 25.
+[^p20-9]: Ed.: Rom. 3:25.
 
-[^p21-1]: Ed.: Gal. iii. 13.
+[^p21-1]: Ed.: Gal. 3:13.
 
-[^p21-2]: Ed.: Col. ii. 14; Rom. viii. 1.
+[^p21-2]: Ed.: Col. 2:14; Rom. 8:1.
 
 [^p21-3]: Ed.: 1738 to 1769 read "which believe."
 
-[^p21-4]: Ed.: 1 John iv. 18.
+[^p21-4]: Ed.: 1 John 4:18.
 
 [^p21-5]: Ed.: 1738 to 1769 read "now no longer."
 
 [^p21-6]: Ed.: 1738 reads "that Spirit of Bondage," and below, "with their Spirit."
 
-[^p21-7]: Ed.: Rom. viii. 15, 16.
+[^p21-7]: Ed.: Rom. 8:15, 16.
 
 [^p21-8]: Ed.: 1738 reads "that Possibility."
 
-[^p21-9]: Ed.: Here 1738 to 1769 add: "They are *sealed with the Holy Spirit of Promise, which is the Earnest of their Inheritance*, Eph. i. 13."
+[^p21-9]: Ed.: Here 1738 to 1769 add: "They are *sealed with the Holy Spirit of Promise, which is the Earnest of their Inheritance*, Eph. 1:13."
 
-[^p21-10]: Ed.: Rom. v. 1, 2, 5.
+[^p21-10]: Ed.: Rom. 5:1, 2, 5.
 
 [^p21-11]: Ed.: 1738 to 1769 read "not all at all times."
 
-[^p21-12]: Ed.: Rom. viii. 38, 39.
+[^p21-12]: Ed.: Rom. 8:38, 39.
 
 [^p22-1]: Ed.: 1738 continues: "Indeed *the Infection of Nature doth remain: which hath in itself the Nature of Sin.* For it is *a coming short of the Glory of GOD.* And St. *John* accordingly declares, not only, *That if a Man say he hath not sinned, he maketh GOD a Liar*; but also, *If we say we have no Sin* now remaining, *we deceive ourselves.* Many Infirmities likewise do remain, whereby we are daily subject to what are called Sins of Infirmity. And doubtless they are in some sense Sins, as being *Transgressions of the* perfect *Law:* And with regard to these, it may be said of us, all our Lives, that *in many Things we offend all.* But this notwithstanding, the same Apostle declares." Not in 1746 or later.
 
-[^p22-2]: Ed.: 1 John iii. 7, 8; v. 1; iii. 9.
+[^p22-2]: Ed.: 1 John 3:7, 8; 5:1; 3:9.
 
 [^p22-3]: Ed.: 1738 reads "whosoever."
 
@@ -202,23 +202,23 @@ Now thanks be to God which giveth us the victory through our Lord Jesus Christ, 
 
 [^p22-5]: Ed.: 1738 reads "*He that is born of GOD hath sin in him*, but *doth not commit Sin.*"
 
-[^p22-6]: Ed.: 1 John iii. 9.
+[^p22-6]: Ed.: 1 John 3:9.
 
-[^p22-7]: Ed.: Compare 1 John i. 10.
+[^p22-7]: Ed.: Compare 1 John 1:10.
 
 [^p23-1]: Ed.: 1738 to 1769 read "from the whole Body of Sin."
 
-[^p23-2]: Ed.: Compare Gal. iv. 19. 1738 reads "gradually *formed in his Heart*."
+[^p23-2]: Ed.: Compare Gal. 4:19. 1738 reads "gradually *formed in his Heart*."
 
 [^p23-3]: Ed.: 1738 leaves out "thus."
 
-[^p23-4]: Ed.: John iii. 3.
+[^p23-4]: Ed.: John 3:3.
 
-[^p23-5]: Ed.: Col. iii. 3. Here 1738 to 1769 add: "*He is a new Creature: Old Things are past away: All Things in him are become New*" (2 Cor. v. 17).
+[^p23-5]: Ed.: Col. 3:3. Here 1738 to 1769 add: "*He is a new Creature: Old Things are past away: All Things in him are become New*" (2 Cor. 5:17).
 
 [^p23-6]: Ed.: 1738 adds the Greek for "sincere," "(ἄδολον)."
 
-[^p23-7]: Ed.: 1 Pet. ii. 2; Rom. i. 17; Eph. iv. 13.
+[^p23-7]: Ed.: 1 Pet. 2:2; Rom. 1:17; Eph. 4:13.
 
 [^p23-8]: Ed.: 1771 prints "2." here and again before the next paragraph. Corrected from the earlier printings.
 
@@ -226,81 +226,81 @@ Now thanks be to God which giveth us the victory through our Lord Jesus Christ, 
 
 [^p23-10]: Ed.: 1746 to 1769 read "but necessarily productive of"; 1738, "which is necessarily inclusive of."
 
-[^p23-11]: Ed.: Rom. iii. 31.
+[^p23-11]: Ed.: Rom. 3:31.
 
-[^p24-1]: Ed.: Rom. iii. 31.
+[^p24-1]: Ed.: Rom. 3:31.
 
-[^p24-2]: Ed.: Rom. viii. 4.
+[^p24-2]: Ed.: Rom. 8:4.
 
-[^p24-3]: Ed.: Eph. ii. 10.
+[^p24-3]: Ed.: Eph. 2:10.
 
-[^p24-4]: Ed.: Phil. ii. 5. 1738 adds "our Lord."
+[^p24-4]: Ed.: Phil. 2:5. 1738 adds "our Lord."
 
 [^p24-5]: Ed.: 1738 reads "this preaching Faith."
 
-[^p24-6]: Ed.: Rom. xi. 20-22.
+[^p24-6]: Ed.: Rom. 11:20-22.
 
-[^p25-1]: Ed.: Rom. iii. 27.
+[^p25-1]: Ed.: Rom. 3:27.
 
-[^p25-2]: Ed.: Rom. iv. 5.
+[^p25-2]: Ed.: Rom. 4:5.
 
-[^p25-3]: Ed.: Eph. ii. 4-8.
+[^p25-3]: Ed.: Eph. 2:4-8.
 
-[^p25-4]: Ed.: Eph. ii. 9.
+[^p25-4]: Ed.: Eph. 2:9.
 
-[^p25-5]: Ed.: Phil. ii. 13.
+[^p25-5]: Ed.: Phil. 2:13.
 
-[^p26-1]: Ed.: Rom. vi. 1.
+[^p26-1]: Ed.: Rom. 6:1.
 
-[^p26-2]: Ed.: Heb. x. 37; Hab. ii. 3. 1738 to 1769 read "will not tarry."
+[^p26-2]: Ed.: Heb. 10:37; Hab. 2:3. 1738 to 1769 read "will not tarry."
 
 [^p26-3]: Ed.: 1738 to 1769 read "shedding abroad this Faith."
 
 [^p26-4]: Ed.: 1738 to 1769 read "even like Lightning."
 
-[^p26-5]: Ed.: Compare Acts xvi. 30-33.
+[^p26-5]: Ed.: Compare Acts 16:30-33.
 
 [^p26-6]: Ed.: 1738 to 1769 leave out "thus."
 
-[^p26-7]: Ed.: Isa. lxiii. 1.
+[^p26-7]: Ed.: Isa. 63:1.
 
-[^p27-1]: Ed.: Rom. x. 3.
+[^p27-1]: Ed.: Rom. 10:3.
 
 [^p27-2]: Ed.: The star is Wesley's. His preface to the 1771 edition says that he marked in this way "those passages, which I judged were most worthy of the reader's notice."
 
 [^p27-3]: Ed.: Thirty-nine Articles, Article XI: "a most wholesome doctrine, and very full of comfort".
 
-[^p27-4]: Ed.: Rom. x. 11.
+[^p27-4]: Ed.: Rom. 10:11.
 
-[^p27-5]: Ed.: Rom. x. 12.
+[^p27-5]: Ed.: Rom. 10:12.
 
-[^p27-6]: Ed.: Matt. ix. 2.
+[^p27-6]: Ed.: Matt. 9:2.
 
-[^p27-7]: Ed.: Compare Rom. viii. 16.
+[^p27-7]: Ed.: Compare Rom. 8:16.
 
-[^p27-8]: Ed.: Isa. lv. 1.
+[^p27-8]: Ed.: Isa. 55:1.
 
-[^p28-1]: Ed.: Isa. i. 18.
+[^p28-1]: Ed.: Isa. 1:18.
 
-[^p28-2]: Ed.: Ps. xl. 12; Isa. lv. 7.
+[^p28-2]: Ed.: Ps. 40:12; Isa. 55:7.
 
 [^p28-3]: Ed.: 1738 reads "Justification by Faith only."
 
 [^p28-4]: Ed.: 1738 reads "or at least, ought not to be."
 
-[^p28-5]: Ed.: 1 Cor. iii. 11.
+[^p28-5]: Ed.: 1 Cor. 3:11.
 
-[^p28-6]: Ed.: Compare Rom. x. 11, 13.
+[^p28-6]: Ed.: Compare Rom. 10:11, 13.
 
-[^p28-7]: Ed.: Mark x. 14.
+[^p28-7]: Ed.: Mark 10:14.
 
-[^p28-8]: Ed.: Luke v. 32.
+[^p28-8]: Ed.: Luke 5:32.
 
-[^p28-9]: Ed.: Mark xvi. 15.
+[^p28-9]: Ed.: Mark 16:15.
 
-[^p29-1]: Ed.: 1 Kings xxii. 14.
+[^p29-1]: Ed.: 1 Kings 22:14.
 
-[^p29-2]: Ed.: Eph. ii. 5.
+[^p29-2]: Ed.: Eph. 2:5.
 
 [^p29-3]: Ed.: 1738 reads "that Apostate Church."
 
@@ -308,26 +308,26 @@ Now thanks be to God which giveth us the victory through our Lord Jesus Christ, 
 
 [^p29-5]: Ed.: 1738 reads "our Land."
 
-[^p29-6]: Ed.: Phil. iii. 9.
+[^p29-6]: Ed.: Phil. 3:9.
 
-[^p29-7]: Ed.: Phil. iii. 19; 2 Pet. ii. 1.
+[^p29-7]: Ed.: Phil. 3:19; 2 Pet. 2:1.
 
 [^p29-8]: Ed.: 1738 leaves out the first "as."
 
-[^p30-1]: Ed.: Rom. x. 4.
+[^p30-1]: Ed.: Rom. 10:4.
 
 [^p30-2]: Ed.: 1738 reads "Force."
 
 [^p30-3]: Ed.: 1746 to 1769 add "that Champion of the Lord of Hosts"; 1738, "that glorious Champion of the Lord of Hosts."
 
-[^p30-4]: Ed.: Compare Rev. xxii. 20. 1738 reads "*Lord JESU!*"
+[^p30-4]: Ed.: Compare Rev. 22:20. 1738 reads "*Lord JESU!*"
 
-[^p30-5]: Ed.: 2 Cor. xii. 9.
+[^p30-5]: Ed.: 2 Cor. 12:9.
 
-[^p30-6]: Ed.: Ps. xlv. 4.
+[^p30-6]: Ed.: Ps. 45:4.
 
-[^p31-1]: Ed.: Rev. vi. 2.
+[^p31-1]: Ed.: Rev. 6:2.
 
-[^p31-2]: Ed.: 1 Cor. xv. 54.
+[^p31-2]: Ed.: 1 Cor. 15:54.
 
 [^p28-10]: Ed.: 1769 reads "reach."

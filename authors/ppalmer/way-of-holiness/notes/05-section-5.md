@@ -30,12 +30,12 @@ These trials, though they sometimes arose []{.pb n="99"}from outward causes, wer
 
 *need* use, she said in the language of faith, “My God, thou hast not forsaken me.”
 
-[^p95-1]: Ed.: 1 Pet. i. 7.
+[^p95-1]: Ed.: 1 Pet. 1:7.
 
-[^p98-1]: Ed.: See Matt. x. 24.
+[^p98-1]: Ed.: See Matt. 10:24.
 
-[^p99-1]: Ed.: Matt. xxvii. 46.
+[^p99-1]: Ed.: Matt. 27:46.
 
-[^p99-2]: Ed.: See Heb. xiii. 5.
+[^p99-2]: Ed.: See Heb. 13:5.
 
-[^p99-3]: Ed.: See Isa. lxiii. 3.
+[^p99-3]: Ed.: See Isa. 63:3.

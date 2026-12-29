@@ -8,3 +8,4 @@
 6. Ralston's own footnotes have no prefix here.
 7. The questions at the end of each chapter are his.
 8. The General Alphabetical Index (pp. 1017–1023) closes Part IV. Its page numbers are given as printed, and link to the pages of all four parts.
+9. The chapters in references to Scripture, which are Roman in the printed book, are given here in Arabic numerals, for ease of reading: "John 14:26" stands for "John xiv. 26". This is done throughout, without a footnote at each place. The abbreviations for the books of the Bible are those of the printing.

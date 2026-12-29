@@ -11,7 +11,7 @@ book: "Book VII, Part I. Of the Church"
 
 The second part of the “Homily for Whitsunday,” set forth under Elizabeth, says:
 
-> The true Church is a universal congregation or fellowship of God’s faithful and elect people, built upon the foundation of the apostles and prophets, Jesus Christ being the head corner-stone. ([Eph. ii.]{.iref}) And it hath always these rites whereby it is known: pure and sound doctrine, the sacraments ministered according to Christ’s holy institution, and the right use of ecclesiastical discipline.
+> The true Church is a universal congregation or fellowship of God’s faithful and elect people, built upon the foundation of the apostles and prophets, Jesus Christ being the head corner-stone. ([Eph. 2]{.iref}) And it hath always these rites whereby it is known: pure and sound doctrine, the sacraments ministered according to Christ’s holy institution, and the right use of ecclesiastical discipline.
 
 The Catechism of Edward VI. says:
 
@@ -51,7 +51,7 @@ The first note named by Bellarmin is catholicity. This is indeed a characteristi
 
 > []{.pb n="228"}This catholicism of the Church consisteth generally in universality, as embracing all sorts of persons, as to be disseminated through all nations, as comprehending all ages, as containing all necessary and saving truths, as obliging all conditions of men to all kinds of obedience, as curing all diseases, and planting all graces in the souls of men.
 
-So Cyril explains this note of the Church, and correctly, if the language is duly guarded. But the prominent idea is that of universal extension. Catholicity is, moreover, in the constitution of the Church, as it is adapted to all nations, kindreds, peoples, and tongues; and it is set forth in prophecy as a certain realization in the future. It was organized to embrace the world, and it shall embrace it. “And the kingdom and dominion, and the greatness of the kingdom under the whole heaven, shall be given to the people of the saints of the Most High, whose kingdom shall be an everlasting kingdom, and all dominions shall serve and obey him.” ([Dan. vii. 27]{.iref}. *Cf*. [Ps. ii. 8; Mark xvi. 15; Luke xxiv. 47.]{.iref})
+So Cyril explains this note of the Church, and correctly, if the language is duly guarded. But the prominent idea is that of universal extension. Catholicity is, moreover, in the constitution of the Church, as it is adapted to all nations, kindreds, peoples, and tongues; and it is set forth in prophecy as a certain realization in the future. It was organized to embrace the world, and it shall embrace it. “And the kingdom and dominion, and the greatness of the kingdom under the whole heaven, shall be given to the people of the saints of the Most High, whose kingdom shall be an everlasting kingdom, and all dominions shall serve and obey him.” ([Dan. 7:27]{.iref}. *Cf*. [Ps. 2:8; Mark 16:15; Luke 24:47.]{.iref})
 
 McClintock and Strong (“Cyclopedia,” Art. Catholic) say:
 
@@ -77,7 +77,7 @@ Bellarmin says: “In every notable change in religion these six things can be d
 
 ## § 5. Duration
 
-So of duration. Bellarmin says: “The Church is called catholic, because it always was and always will be, according to [Dan. ii. 44]{.iref}, ‘My kingdom shall stand forever.’”
+So of duration. Bellarmin says: “The Church is called catholic, because it always was and always will be, according to [Dan. 2:44]{.iref}, ‘My kingdom shall stand forever.’”
 
 Well, what of that? All admit that the Catholic Church will last till the end of time. “Upon this rock will I build my Church, and the gates of hell shall not prevail against it,”[^e231-2] that is, it shall never become extinct. But it does not follow from this that particular Churches may not become corrupt and perish. Where now are the Churches of Ephesus, Laodicea, and others, mentioned with high honor in the New Testament? They lost their first love, became corrupt, and perished.
 
@@ -97,7 +97,7 @@ We need not refer to the Waldenses, that “ancient stock of religion”—as Mi
 
 Amplitude is another of Bellarmin’s notes, which he says points exclusively to the Church of Rome.
 
-Here is another sophism. Amplitude is indeed a note of the Church, but more in prophecy than in history. What is amplitude but catholicity with another name? We have seen that, according to its constitution and destiny, the Church will embrace the whole world. But it has never done so yet, though the gospel was preached throughout the known world in the days of the apostles. ([Col. i. 6.]{.iref}) But when was actual amplitude or catholic extension a note of the Church? Was it in the days of Noah ([Gen. vi.–ix.]{.iref})? in the time of the Psalmist ([Ps. xvi.]{.iref})? in the time of Elijah ([1 Kings xix. 9–18]{.iref})? in the time of Malachi ([Mal. iii.]{.iref})? in the time of Christ, when his followers were a “little flock” ([Luke xii. 32]{.iref})? in the times of the fathers—*Athanasius contra mundum?*[^e232-1] in the dark ages, when Mohammedanism almost “destroyed God’s Asian fold” and superstition deluged the Western Church? What kind of amplitude has the Roman Church at this day? It boasts of its millions of adherents, but the great bulk of them are no better than heathens or infidels. There are good men among them, but they are a sad minority. Indeed, as yet, all the nominal Christians in the world constitute but a small flock, compared with heathens, Mohammedans, and infidels, who comprise three-fourths of the inhabitants of the globe. But is this the test of truth?
+Here is another sophism. Amplitude is indeed a note of the Church, but more in prophecy than in history. What is amplitude but catholicity with another name? We have seen that, according to its constitution and destiny, the Church will embrace the whole world. But it has never done so yet, though the gospel was preached throughout the known world in the days of the apostles. ([Col. 1:6.]{.iref}) But when was actual amplitude or catholic extension a note of the Church? Was it in the days of Noah ([Gen. 6–9]{.iref})? in the time of the Psalmist ([Ps. 16]{.iref})? in the time of Elijah ([1 Kings 19:9–18]{.iref})? in the time of Malachi ([Mal. 3]{.iref})? in the time of Christ, when his followers were a “little flock” ([Luke 12:32]{.iref})? in the times of the fathers—*Athanasius contra mundum?*[^e232-1] in the dark ages, when Mohammedanism almost “destroyed God’s Asian fold” and superstition deluged the Western Church? What kind of amplitude has the Roman Church at this day? It boasts of its millions of adherents, but the great bulk of them are no better than heathens or infidels. There are good men among them, but they are a sad minority. Indeed, as yet, all the nominal Christians in the world constitute but a small flock, compared with heathens, Mohammedans, and infidels, who comprise three-fourths of the inhabitants of the globe. But is this the test of truth?
 
 []{.pb n="233"}
 
@@ -115,13 +115,13 @@ Apostolical agreement is another of Bellarmin’s notes. This is, of course, a n
 
 ## § 9. Unity
 
-Unity is very properly set down in the Constantinopolitan Creed as a note of the Church. There is but one Church of Christ, as there is but one Christ who is its Head, and one Spirit that informs it as the body of Christ. But the Scripture nowhere speaks of an external, organic, visible unity. The idea is absurd. There never was such a unity since the apostles and their coadjutors organized Churches apart from the mother Church of Jerusalem. It was perhaps intended that all the societies in a city and its suburbs should be under one presbyterial government, and it is perhaps to be wished that that *regime* could be restored. But the New Testament never speaks of the *Church* of a province, but of the *Churches*. They were all, indeed, under the joint superintendency of the apostles, who during their life were a bond of union to all the Christian societies in the world. But no provision was made, as none was needed, for any such authoritative, ecumenical government, whether of pope or council. It is enough that all Christians are united to Christ, “built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner-stone.” ([Eph. ii. 20.]{.iref}) The only unity that is attainable is “the unity of the Spirit in the bonds of peace.” ([Eph. iv.]{.iref}) Those who unchurch others who cannot pronounce their *Shibboleth*—because they follow not with them—are the last men to talk about unity: they ought to say nothing about this as a note of the Church; by their arrogance they unchurch themselves rather than those they seek to unchurch. We “call no man master, for one is our Master, even Christ, and all we are brethren.” ([Matt. xxiii. 8.]{.iref}) It is impossible for all men to think alike, in points of []{.pb n="235"}doctrine, discipline, and worship; and the only rule that can be consistently adopted is that of the ancients: “In essentials, unity; in non-essentials, liberty; in all things, charity.”
+Unity is very properly set down in the Constantinopolitan Creed as a note of the Church. There is but one Church of Christ, as there is but one Christ who is its Head, and one Spirit that informs it as the body of Christ. But the Scripture nowhere speaks of an external, organic, visible unity. The idea is absurd. There never was such a unity since the apostles and their coadjutors organized Churches apart from the mother Church of Jerusalem. It was perhaps intended that all the societies in a city and its suburbs should be under one presbyterial government, and it is perhaps to be wished that that *regime* could be restored. But the New Testament never speaks of the *Church* of a province, but of the *Churches*. They were all, indeed, under the joint superintendency of the apostles, who during their life were a bond of union to all the Christian societies in the world. But no provision was made, as none was needed, for any such authoritative, ecumenical government, whether of pope or council. It is enough that all Christians are united to Christ, “built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner-stone.” ([Eph. 2:20.]{.iref}) The only unity that is attainable is “the unity of the Spirit in the bonds of peace.” ([Eph. 4]{.iref}) Those who unchurch others who cannot pronounce their *Shibboleth*—because they follow not with them—are the last men to talk about unity: they ought to say nothing about this as a note of the Church; by their arrogance they unchurch themselves rather than those they seek to unchurch. We “call no man master, for one is our Master, even Christ, and all we are brethren.” ([Matt. 23:8.]{.iref}) It is impossible for all men to think alike, in points of []{.pb n="235"}doctrine, discipline, and worship; and the only rule that can be consistently adopted is that of the ancients: “In essentials, unity; in non-essentials, liberty; in all things, charity.”
 
 Prelatists tell us that the successional episcopacy is the bond of union. But Dr. Newman retorts: “Either there is no such sin as schism, or unity does not lie in the episcopal form, or in episcopal ordination.” A child can see that. What sort of visible organic unity is that of episcopal communions which not only decline intercommunion, but anathematize each other as fiercely as they anathematize non-episcopal communions? Mohler, in his work on the “Unity of the Church,” shows by what logical steps he was led “to the doctrine of the Papacy, on the basis of visible organic union.” Even Litton admits:
 
 > There is, of course, a sense in which the aggregate of visible Christian societies may be called one Church; they profess, as Pearson observes, the same faith, they celebrate the same sacraments, they acknowledge one Lord Jesus Christ; in this sense there is a visible Catholic Church. But it is obvious that a unity of this kind is nothing higher than that which subsists between the monarchical states of Europe, which agree in being founded on the same principles of government, but are otherwise distinct communities, acknowledging no common head upon earth. Similarly, there is a sense in which Christ may be called the Head of this visible Catholic Church. He is so, not immediately and by direct union, but on account of the inseparable connection between the visible and the true Church, the members of the latter being not to be looked for outside the pale of the former.
 
-This verges on self-contradiction; in avoiding Scylla there is danger of running into Charybdis. Surely the unity of the visible Church is something higher than that which subsists between monarchical states; and the headship of Christ is not to be restricted to “individual members of visible Churches;” it surely extends to them in their corporate capacity. (*Cf*. [Matt. xviii. 20; xxviii. 19, 20; 1 Cor. xii.; Rev. i.; ii.; iii.]{.iref}; Acts *passim*;[^e235-1] and [Eph. iv.]{.iref}, which Litton does not satisfactorily explain.)
+This verges on self-contradiction; in avoiding Scylla there is danger of running into Charybdis. Surely the unity of the visible Church is something higher than that which subsists between monarchical states; and the headship of Christ is not to be restricted to “individual members of visible Churches;” it surely extends to them in their corporate capacity. (*Cf*. [Matt. 18:20; 28:19, 20; 1 Cor. 12; Rev. 1; 2; 3]{.iref}; Acts *passim*;[^e235-1] and [Eph. 4]{.iref}, which Litton does not satisfactorily explain.)
 
 ::: tigert
 > [Leaving the Scriptures, we find at once the tendency that has made the unity of the Church a prominent question. During the ante-Nicene and Patristic ages generally the foundations were laid of a doctrine of absolute uniformity. The growth of heresies and schisms was the first occasion of this very early idea of a mechanical unity—these two words becoming very soon fixed in their meaning as follows: *Heresy* is the self-willed choice of some particular error and consequent departure from the Christian Confession. Every Church which renounces the fundamental doctrines of Christianity is out of the unity of Christendom: not that it must necessarily be at once cut off; the tribunal is an invisible one; and the excision is from on high. As to the outward expression of unity, the violation is *Schism*: strife within the community itself, separation from it, whether by voluntary []{.pb n="236"}act or as cast out. In the latter case there may be a justification which shall clear the apparent breach from sinfulness. But in the Patristic age there was no thought of a justifiable schism. Three representative men may be cited as the leading exponents of these views and of the different ways in which they were maintained. Ignatius, an Apostolical Father of the first century, laid down the principle that the one episcopate was the only bond of union—meaning, however, only that in every Church the chief minister was the guarantee of order as against schism and of sound doctrine as against heresy. Irenæus in the second century made the One Church, as the congregation of all Churches under this episcopal government, the only organ of the Holy Ghost: where we have a singular combination of visible and invisible unity. Cyprian of the third century (250), in his work *De Unitate*,[^e236-1] pointed to Rome as the center of unity, though rejecting Roman jurisdiction—a position which was very generally assumed.
@@ -139,7 +139,7 @@ This verges on self-contradiction; in avoiding Scylla there is danger of running
 
 ## § 10. Sanctity of Doctrine
 
-Sanctity of doctrine is another of Bellarmin’s notes. It is a good one. But, as a Jesuit, he ought to handle it warily. There are immoral and detestable doctrines charged upon the Jesuits. If the charge is true—and we have never seen it successfully refuted—this []{.pb n="238"}note, if pressed, would prove fatal to their claims, not only that their Church is the only true Church, but that it is any part of the true Church of Christ, all of whose doctrines are according to godliness. Our Article well says: “The visible Church of Christ is a congregation of faithful men, in which the pure word of God is preached.” All the doctrines of the Church are pure, like their Divine Author, and lead to nothing but purity of heart and life [never, directly or indirectly, inculcating immorality, or suggesting that the end sanctifies the means]. “Thy word is very pure: therefore thy servant loveth it.” ([Ps. cxix. 140.]{.iref})
+Sanctity of doctrine is another of Bellarmin’s notes. It is a good one. But, as a Jesuit, he ought to handle it warily. There are immoral and detestable doctrines charged upon the Jesuits. If the charge is true—and we have never seen it successfully refuted—this []{.pb n="238"}note, if pressed, would prove fatal to their claims, not only that their Church is the only true Church, but that it is any part of the true Church of Christ, all of whose doctrines are according to godliness. Our Article well says: “The visible Church of Christ is a congregation of faithful men, in which the pure word of God is preached.” All the doctrines of the Church are pure, like their Divine Author, and lead to nothing but purity of heart and life [never, directly or indirectly, inculcating immorality, or suggesting that the end sanctifies the means]. “Thy word is very pure: therefore thy servant loveth it.” ([Ps. 119:140.]{.iref})
 
 ## § 11. Efficacy of Doctrine
 
@@ -201,9 +201,9 @@ The question is very perplexing. Glad indeed are we that we have not to establis
 
 [^e229-1]: Ed.: [Jude 3]{.iref}.
 
-[^e231-1]: Ed.: [Eph. ii. 20]{.iref}.
+[^e231-1]: Ed.: [Eph. 2:20]{.iref}.
 
-[^e231-2]: Ed.: [Matt. xvi. 18]{.iref}.
+[^e231-2]: Ed.: [Matt. 16:18]{.iref}.
 
 [^e232-1]: Tr.: “Athanasius against the world.”
 
@@ -215,19 +215,19 @@ The question is very perplexing. Glad indeed are we that we have not to establis
 
 [^e236-3]: Ed.: The text prints “unrealties.”
 
-[^e237-1]: Ed.: See [Rom. x. 19]{.iref}.
+[^e237-1]: Ed.: See [Rom. 10:19]{.iref}.
 
-[^e237-2]: Ed.: [Eph. ii. 14]{.iref}.
+[^e237-2]: Ed.: [Eph. 2:14]{.iref}.
 
-[^e237-3]: Ed.: [John xvii. 23]{.iref}.
+[^e237-3]: Ed.: [John 17:23]{.iref}.
 
 [^p237-1]: Pope, “Compendium,” etc., Vol. III., pp. 272–275.
 
-[^e238-1]: Ed.: See [Rom. i. 16]{.iref}.
+[^e238-1]: Ed.: See [Rom. 1:16]{.iref}.
 
-[^e238-2]: Ed.: [Acts xxvi. 18]{.iref}.
+[^e238-2]: Ed.: [Acts 26:18]{.iref}.
 
-[^e239-1]: Ed.: [John ii. 16]{.iref}.
+[^e239-1]: Ed.: [John 2:16]{.iref}.
 
 [^e239-2]: Tr.: “A little Church within the Church.”
 

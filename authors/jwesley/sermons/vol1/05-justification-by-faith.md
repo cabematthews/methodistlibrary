@@ -6,7 +6,7 @@ title: "Sermon 5. Justification by Faith"
 
 ## Sermon 5. Justification by Faith
 
-[[Romans]{.sc} iv. 5.]{.epi}[^p94-1]
+[[Romans]{.sc} 4:5.]{.epi}[^p94-1]
 
 *To him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted to him for righteousness.*
 
@@ -36,7 +36,7 @@ title: "Sermon 5. Justification by Faith"
 
 []{#s5-1-5}5. Man did disobey God. He *ate[^p97-1] of the tree, of which God commanded him, saying, Thou shalt not eat of it.*[^p97-2] And in that day he was condemn'd, by the righteous judgment of God. Then also the sentence whereof he was warned before, began to take place upon him. For the moment he tasted that fruit, he died: his soul died, was separated from God; separate from whom the soul has no more life, than the body has when separate from the soul. His body likewise became corruptible and mortal; so that death then took hold on this also. And being already dead in spirit, dead to God, dead in sin, he hastened on to death everlasting; to the destruction both of body and soul, in the fire never to be quenched.
 
-[]{#s5-1-6}6. Thus *by one man, sin entered into the world, and death by sin. And so death passed upon all men,*[^p97-3] as being contained in him who was the common father and representative of us all. Thus *through the offence of one,*[^p97-4] all are dead, dead to God, dead in sin, dwelling in a corruptible, mortal body, shortly to be dissolved, and under the sentence of death eternal. For as *by one man's disobedience, all were made sinners;* so []{.pb n="98"}by that offence of one, *judgment came upon all men to condemnation,* Rom. v. 12, *&c.*[^p98-1]
+[]{#s5-1-6}6. Thus *by one man, sin entered into the world, and death by sin. And so death passed upon all men,*[^p97-3] as being contained in him who was the common father and representative of us all. Thus *through the offence of one,*[^p97-4] all are dead, dead to God, dead in sin, dwelling in a corruptible, mortal body, shortly to be dissolved, and under the sentence of death eternal. For as *by one man's disobedience, all were made sinners;* so []{.pb n="98"}by that offence of one, *judgment came upon all men to condemnation,* Rom. 5:12, *&c.*[^p98-1]
 
 []{#s5-1-7}7. In this state we were, even all mankind, when *God so loved the world, that he gave his only begotten Son, to the end we might not perish but have everlasting life.*[^p98-2] In the fulness of time, he was made man, another common head of mankind, a second general parent and representative of the whole human race. And as such it was that *he bore our griefs,* the Lord *laying upon him the iniquities of us all.*[^p98-3] Then *was he wounded for our transgressions and bruised for our iniquities. He made his soul an offering for sin:*[^p98-4] he poured out his blood for the transgressors: he *bare our sins in his own body on the tree,* that *by his stripes we*[^p98-5] might be *healed:* and by that one oblation of himself once offered, he hath redeemed me and all mankind;[^p98-6] having thereby made a full, perfect and sufficient sacrifice and satisfaction, for the sins of the whole world.[^p98-7]
 
@@ -100,190 +100,190 @@ Now if there ever was one such instance from the beginning of the world, (And ha
 
 [^p94-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 94-114. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not.
 
-[^p94-2]: Ed.: 1 John iii. 20.
+[^p94-2]: Ed.: 1 John 3:20.
 
-[^p94-3]: Ed.: John iii. 36.
+[^p94-3]: Ed.: John 3:36.
 
-[^p94-4]: Ed.: Rom. xii. 6, where the Authorized Version has "the proportion of faith"; "analogy" keeps the Greek word.
+[^p94-4]: Ed.: Rom. 12:6, where the Authorized Version has "the proportion of faith"; "analogy" keeps the Greek word.
 
-[^p95-1]: Ed.: 1 Cor. iii. 12-15.
+[^p95-1]: Ed.: 1 Cor. 3:12-15.
 
-[^p95-2]: Ed.: 1 Tim. i. 6; vi. 4.
+[^p95-2]: Ed.: 1 Tim. 1:6; 6:4.
 
-[^p96-1]: Ed.: 1 John iv. 16.
+[^p96-1]: Ed.: 1 John 4:16.
 
-[^p96-2]: Ed.: Wisdom ii. 23.
+[^p96-2]: Ed.: Wisdom 2:23.
 
-[^p96-3]: Ed.: Mark xii. 30.
+[^p96-3]: Ed.: Mark 12:30.
 
-[^p96-4]: Ed.: Gen. iii. 3.
+[^p96-4]: Ed.: Gen. 3:3.
 
 [^p97-1]: Ed.: 1746 and 1754 read "eat," the old past tense.
 
-[^p97-2]: Ed.: Gen. iii. 17.
+[^p97-2]: Ed.: Gen. 3:17.
 
-[^p97-3]: Ed.: Rom. v. 12.
+[^p97-3]: Ed.: Rom. 5:12.
 
-[^p97-4]: Ed.: Rom. v. 15.
+[^p97-4]: Ed.: Rom. 5:15.
 
-[^p98-1]: Ed.: Rom. v. 18, 19.
+[^p98-1]: Ed.: Rom. 5:18, 19.
 
-[^p98-2]: Ed.: John iii. 16.
+[^p98-2]: Ed.: John 3:16.
 
-[^p98-3]: Ed.: Isa. liii. 4, 6.
+[^p98-3]: Ed.: Isa. 53:4, 6.
 
-[^p98-4]: Ed.: Isa. liii. 5, 10.
+[^p98-4]: Ed.: Isa. 53:5, 10.
 
-[^p98-5]: Ed.: 1 Pet. ii. 24.
+[^p98-5]: Ed.: 1 Pet. 2:24.
 
 [^p98-6]: Ed.: *Book of Common Prayer*, Catechism: "who hath redeemed me, and all mankind."
 
 [^p98-7]: Ed.: *Book of Common Prayer*, prayer of consecration at the Lord's Supper. From "by that one oblation" to here 1746 has italics.
 
-[^p98-8]: Ed.: Heb. ii. 9.
+[^p98-8]: Ed.: Heb. 2:9.
 
-[^p98-9]: Ed.: 2 Cor. v. 19.
+[^p98-9]: Ed.: 2 Cor. 5:19.
 
-[^p98-10]: Ed.: Rom. v. 18.
+[^p98-10]: Ed.: Rom. 5:18.
 
-[^p99-1]: Ed.: Rom. iii. 23, with "favour" for "glory." Wesley's own word stands out of the italics.
+[^p99-1]: Ed.: Rom. 3:23, with "favour" for "glory." Wesley's own word stands out of the italics.
 
-[^p99-2]: Ed.: Eph. ii. 3.
+[^p99-2]: Ed.: Eph. 2:3.
 
-[^p99-3]: Ed.: Rom. viii. 1.
+[^p99-3]: Ed.: Rom. 8:1.
 
-[^p99-4]: Ed.: Rom. iii. 24.
+[^p99-4]: Ed.: Rom. 3:24.
 
-[^p100-1]: Ed.: Compare Rev. xii. 10, "the accuser of our brethren."
+[^p100-1]: Ed.: Compare Rev. 12:10, "the accuser of our brethren."
 
 [^p100-2]: Ed.: The star is Wesley's. His preface to the 1771 edition says that he marked in this way "those passages, which I judged were most worthy of the reader's notice."
 
 [^p101-1]: Ed.: 1746 to 1769 read "or."
 
-[^p101-2]: Ed.: Rom. iii. 25.
+[^p101-2]: Ed.: Rom. 3:25.
 
-[^p101-3]: Ed.: Rom. iii. 25.
+[^p101-3]: Ed.: Rom. 3:25.
 
-[^p101-4]: Ed.: Rom. iv. 7, 8.
+[^p101-4]: Ed.: Rom. 4:7, 8.
 
-[^p102-1]: Ed.: Rom. iv. 8.
+[^p102-1]: Ed.: Rom. 4:8.
 
-[^p102-2]: Ed.: Eph. i. 6; compare Rom. v. 9, 10.
+[^p102-2]: Ed.: Eph. 1:6; compare Rom. 5:9, 10.
 
-[^p102-3]: Ed.: Rom. ii. 13.
+[^p102-3]: Ed.: Rom. 2:13.
 
-[^p102-4]: Ed.: Matt. xii. 36, 37.
+[^p102-4]: Ed.: Matt. 12:36, 37.
 
-[^p103-1]: Ed.: 1746 and 1769 read "before them"; 1754, "before him." 2 Tim. iv. 7; Heb. xii. 1.
+[^p103-1]: Ed.: 1746 and 1769 read "before them"; 1754, "before him." 2 Tim. 4:7; Heb. 12:1.
 
-[^p103-2]: Ed.: Rom. iv. 5.
+[^p103-2]: Ed.: Rom. 4:5.
 
-[^p103-3]: Ed.: Luke xv. 7.
+[^p103-3]: Ed.: Luke 15:7.
 
-[^p103-4]: Ed.: Heb. viii. 12.
+[^p103-4]: Ed.: Heb. 8:12.
 
 [^p104-1]: Ed.: So printed in 1771. 1746 has no comma here ("Love of the World").
 
-[^p104-2]: Ed.: Rom. viii. 7.
+[^p104-2]: Ed.: Rom. 8:7.
 
-[^p104-3]: Ed.: Matt. ix. 12. "The burden of them is intolerable" is from the general confession at the Lord's Supper in the *Book of Common Prayer*.
+[^p104-3]: Ed.: Matt. 9:12. "The burden of them is intolerable" is from the general confession at the Lord's Supper in the *Book of Common Prayer*.
 
-[^p104-4]: Ed.: John iii. 18.
+[^p104-4]: Ed.: John 3:18.
 
-[^p104-5]: Ed.: Rom. iv. 5; iii. 24.
+[^p104-5]: Ed.: Rom. 4:5; 3:24.
 
-[^p105-1]: Ed.: Rom. v. 5.
+[^p105-1]: Ed.: Rom. 5:5.
 
-[^p105-2]: Ed.: Matt. vii. 18.
+[^p105-2]: Ed.: Matt. 7:18.
 
-[^p105-3]: Ed.: Titus iii. 8.
+[^p105-3]: Ed.: Titus 3:8.
 
 [^p105-4]: Ed.: Thirty-nine Articles, Article XII, "Of Good Works."
 
 [^p105-5]: Ed.: Thirty-nine Articles, Article XIII, "Of Works before Justification." The Article itself says "Works done before the grace of Christ"; Wesley uses the word from its title.
 
-[^p106-1]: Tr.: "in love." 1 Cor. xvi. 14.
+[^p106-1]: Tr.: "in love." 1 Cor. 16:14.
 
-[^p106-2]: Ed.: Rom. viii. 15; Gal. iv. 6.
+[^p106-2]: Ed.: Rom. 8:15; Gal. 4:6.
 
-[^p106-3]: Ed.: Compare Gal. ii. 21; Rom. iii. 20; Ps. cxliii. 2.
+[^p106-3]: Ed.: Compare Gal. 2:21; Rom. 3:20; Ps. 143:2.
 
-[^p106-4]: Ed.: John iii. 18.
+[^p106-4]: Ed.: John 3:18.
 
-[^p106-5]: Ed.: John v. 24.
+[^p106-5]: Ed.: John 5:24.
 
 [^p107-1]: Ed.: 1746 reads "to be," as in the Authorized Version.
 
-[^p107-2]: Ed.: Rom. iii. 22-28.
+[^p107-2]: Ed.: Rom. 3:22-28.
 
-[^p107-3]: Ed.: Rom. iii. 31.
+[^p107-3]: Ed.: Rom. 3:31.
 
-[^p107-4]: Tr.: "proof" or "conviction"; Wesley gives both senses in the words that follow. Heb. xi. 1.
+[^p107-4]: Tr.: "proof" or "conviction"; Wesley gives both senses in the words that follow. Heb. 11:1.
 
-[^p107-5]: Ed.: 2 Cor. v. 19.
+[^p107-5]: Ed.: 2 Cor. 5:19.
 
-[^p107-6]: Ed.: Gal. ii. 20.
+[^p107-6]: Ed.: Gal. 2:20.
 
 [^p108-1]: Ed.: The second homily for Good Friday, in the second book of *Homilies* of the Church of England. Not yet compared with the *Homilies*.
 
 [^p109-1]: Ed.: The homily on the worthy receiving of the Sacrament, in the second book of *Homilies*. Not yet compared with the *Homilies*.
 
-[^p109-2]: Ed.: John iii. 18.
+[^p109-2]: Ed.: John 3:18.
 
-[^p109-3]: Ed.: John iii. 36.
+[^p109-3]: Ed.: John 3:36.
 
-[^p109-4]: Ed.: Acts iv. 10, 12.
+[^p109-4]: Ed.: Acts 4:10, 12.
 
-[^p109-5]: Ed.: Eph. ii. 12.
+[^p109-5]: Ed.: Eph. 2:12.
 
-[^p109-6]: Ed.: 1746 reads "what have I to do to judge," as in the Authorized Version (1 Cor. v. 12).
+[^p109-6]: Ed.: 1746 reads "what have I to do to judge," as in the Authorized Version (1 Cor. 5:12).
 
-[^p109-7]: Ed.: Eph. ii. 8.
+[^p109-7]: Ed.: Eph. 2:8.
 
-[^p109-8]: Ed.: Rom. iv. 5.
+[^p109-8]: Ed.: Rom. 4:5.
 
-[^p110-1]: Ed.: 2 Cor. v. 21.
+[^p110-1]: Ed.: 2 Cor. 5:21.
 
 [^p110-2]: Ed.: 1746 to 1769 read "punished."
 
-[^p111-1]: Ed.: Job xxxiii. 13.
+[^p111-1]: Ed.: Job 33:13.
 
-[^p111-2]: Ed.: Mark xvi. 16.
+[^p111-2]: Ed.: Mark 16:16.
 
-[^p111-3]: Ed.: Rom. ix. 11.
+[^p111-3]: Ed.: Rom. 9:11.
 
-[^p111-4]: Ed.: Rom. ix. 14.
+[^p111-4]: Ed.: Rom. 9:14.
 
-[^p111-5]: Ed.: Rom. ix. 15.
+[^p111-5]: Ed.: Rom. 9:15.
 
-[^p112-1]: Ed.: Rom. ix. 16.
+[^p112-1]: Ed.: Rom. 9:16.
 
-[^p112-2]: Ed.: Rom. ix. 18.
+[^p112-2]: Ed.: Rom. 9:18.
 
-[^p112-3]: Ed.: Rom. ix. 18.
+[^p112-3]: Ed.: Rom. 9:18.
 
-[^p112-4]: Ed.: Acts xvi. 31.
+[^p112-4]: Ed.: Acts 16:31.
 
-[^p112-5]: Ed.: Job xxxiii. 17.
+[^p112-5]: Ed.: Job 33:17.
 
-[^p112-6]: Ed.: Rev. xii. 4.
+[^p112-6]: Ed.: Rev. 12:4.
 
-[^p112-7]: Ed.: Gen. iii. 5.
+[^p112-7]: Ed.: Gen. 3:5.
 
-[^p113-1]: Ed.: Rom. iii. 19.
+[^p113-1]: Ed.: Rom. 3:19.
 
-[^p113-2]: Ed.: Heb. xii. 2.
+[^p113-2]: Ed.: Heb. 12:2.
 
-[^p113-3]: Ed.: 1 John ii. 2.
+[^p113-3]: Ed.: 1 John 2:2.
 
-[^p113-4]: Ed.: Phil. iii. 9.
+[^p113-4]: Ed.: Phil. 3:9.
 
-[^p113-5]: Ed.: Heb. xii. 24.
+[^p113-5]: Ed.: Heb. 12:24.
 
-[^p113-6]: Ed.: John i. 29.
+[^p113-6]: Ed.: John 1:29.
 
-[^p113-7]: Ed.: 2 Pet. ii. 1.
+[^p113-7]: Ed.: 2 Pet. 2:1.
 
-[^p114-1]: Ed.: Compare Mark xi. 3.
+[^p114-1]: Ed.: Compare Mark 11:3.
 
 [^p97-5]: Ed.: 1769 leaves out "him."

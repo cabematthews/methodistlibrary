@@ -93,21 +93,21 @@ In reference to all these objections offered to the duty of prayer, and all othe
 
 :::
 
-[^p764-1]: Ed.: [Phil. ii. 13]{.iref}.
+[^p764-1]: Ed.: [Phil. 2:13]{.iref}.
 
-[^p767-1]: Ed.: [Matt. xxv. 15]{.iref}.
+[^p767-1]: Ed.: [Matt. 25:15]{.iref}.
 
-[^p768-1]: Ed.: [Matt. vii. 6]{.iref}.
+[^p768-1]: Ed.: [Matt. 7:6]{.iref}.
 
-[^p769-1]: Ed.: See [Gen. xviii. 25]{.iref}.
+[^p769-1]: Ed.: See [Gen. 18:25]{.iref}.
 
-[^p769-2]: Ed.: [Ps. l. 15]{.iref}.
+[^p769-2]: Ed.: [Ps. 50:15]{.iref}.
 
-[^p769-3]: Ed.: [Ps. xxvii. 7, 8]{.iref}.
+[^p769-3]: Ed.: [Ps. 27:7, 8]{.iref}.
 
-[^p770-1]: Ed.: See [Rom. ix. 18]{.iref}.
+[^p770-1]: Ed.: See [Rom. 9:18]{.iref}.
 
-[^p770-2]: Ed.: [Prov. xv. 29]{.iref}.
+[^p770-2]: Ed.: [Prov. 15:29]{.iref}.
 
 [^p764-2]: Ed.: Printed “3.” It follows the first reason, and no paragraph is numbered 2.
 

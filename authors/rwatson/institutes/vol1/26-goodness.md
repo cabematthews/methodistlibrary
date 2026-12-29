@@ -12,7 +12,7 @@ This view of the Divine character in the Holy Scriptures has in it some importan
 
 Goodness in God is represented as goodness of *nature;* as one of his essential perfections, and not as an accidental or an occasional affection; and thus he is set infinitely above those imaginary creations of the perverted imaginations of corrupt men, the gods of the Heathen, whose benevolence is described as being occasional, limited, and apt to be disturbed by contrary passions.
 
-Such were the best views of Pagans; but to us a Being of a far different character is manifested as our Creator and Lord. One of his appropriate and distinguishing names, as proclaimed by himself, signifies, “*the Gracious One,*” and imports *goodness* in the *principle;* and another, “*the All-sufficient and All-bountiful Pourer forth of all good;*” and expresses goodness in *action.* Another interesting view of this attribute is, that the goodness of God is efficient and inexhaustible; it reaches every fit case, it supplies all possible want; and “*endureth for ever.*” Hence the Talmudists explain [שדי]{lang=he}, [Shaddai]{.sc}, in Gen. xvii, 1, by, [*In æternum sufficiens sum,*]{lang=la} “I am the eternally All-sufficient.” Like his emblem the sun, which sheds his rays upon the surrounding worlds, and enlightens and cherishes the whole creation without being diminished in splendour, he imparts without being exhausted, and, ever giving, has yet infinitely more to give.
+Such were the best views of Pagans; but to us a Being of a far different character is manifested as our Creator and Lord. One of his appropriate and distinguishing names, as proclaimed by himself, signifies, “*the Gracious One,*” and imports *goodness* in the *principle;* and another, “*the All-sufficient and All-bountiful Pourer forth of all good;*” and expresses goodness in *action.* Another interesting view of this attribute is, that the goodness of God is efficient and inexhaustible; it reaches every fit case, it supplies all possible want; and “*endureth for ever.*” Hence the Talmudists explain [שדי]{lang=he}, [Shaddai]{.sc}, in Gen. 17:1, by, [*In æternum sufficiens sum,*]{lang=la} “I am the eternally All-sufficient.” Like his emblem the sun, which sheds his rays upon the surrounding worlds, and enlightens and cherishes the whole creation without being diminished in splendour, he imparts without being exhausted, and, ever giving, has yet infinitely more to give.
 
 []{.pb n="459"}A third and equally-important representation is, that *he takes pleasure* in the exercise of benevolence; that “he *delights* in mercy.”[^e459-1] It is not wrung from him with reluctance; it is not stintedly measured out, it is not coldly imparted. God saw the works he had made, that “*they were good,*”[^e459-2] with an evident gratification and delight in what he had imparted to a world “full of his goodness,”[^e459-3] and into which sin and misery had not entered. “He is *rich* to all that call upon him;—he giveth liberally and upbraideth not;—exceeding abundantly above all that we can ask or think.”[^e459-4] It is under these views, that the Scriptures afford so much encouragement to *prayer,* and lay so strong a ground for that absolute *trust* in God, which they enjoin as one of our highest duties, as it is the source of our greatest comfort.
 
@@ -130,45 +130,45 @@ The mercy of God is not a distinct attribute of his nature, but a mode of his go
 
 “In short, the Scriptures everywhere magnify the mercy of God, and speak of it with all possible advantage, as if the Divine nature, which does in all perfections excel every other thing, did in this perfection excel itself: And of this we have a farther conviction, if we lift but up our eyes to God, and then, turning them upon ourselves, begin to consider how many evils and miseries, that every day we are exposed to, by his preventing mercy are hindered, or, when they were coming upon us, stopped or turned another way. How oft our punishment has he deferred by his forbearing mercy; or, when it was necessary for our chastisement, mitigated and made light! How oft we have been supported in our afflictions by his comforting mercy, and visited with the light of his countenance, in the exigencies of our soul, and the gloominess of despair! How oft we have been supplied by his relieving mercy in our wants; and, when there was no hand to succour, and no soul to pity us, his arm has been stretched out to lift us from the mire and clay, and, by a providential train of events, brought about our sustenance and support! And, above all, how daily, how hourly, how minutely we offend against him; and yet, by the power of his pardoning mercy, we are still alive! For, considering the multitude and heinousness of our provocations, ‘it is of his mercy alone that we are not consumed, and because his compassions fail not. Whoso is wise will ponder these things, and he will understand the loving kindness of the Lord.’”[^e487-4][^p487-8]
 
-[^e458-1]: Ed.: [Ps. cxix. 68]{.iref}; [James i. 17]{.iref}; [Ps. cvi. 1]{.iref}.
+[^e458-1]: Ed.: [Ps. 119:68]{.iref}; [James 1:17]{.iref}; [Ps. 106:1]{.iref}.
 
-[^e459-1]: Ed.: [Mic. vii. 18]{.iref}.
+[^e459-1]: Ed.: [Mic. 7:18]{.iref}.
 
-[^e459-2]: Ed.: See [Gen. i. 31]{.iref}.
+[^e459-2]: Ed.: See [Gen. 1:31]{.iref}.
 
-[^e459-3]: Ed.: See [Ps. xxxiii. 5]{.iref}.
+[^e459-3]: Ed.: See [Ps. 33:5]{.iref}.
 
-[^e459-4]: Ed.: [Rom. x. 12]{.iref}; [James i. 5]{.iref}; [Eph. iii. 20]{.iref}.
+[^e459-4]: Ed.: [Rom. 10:12]{.iref}; [James 1:5]{.iref}; [Eph. 3:20]{.iref}.
 
-[^e459-5]: Ed.: [Matt. xiii. 28]{.iref}.
+[^e459-5]: Ed.: [Matt. 13:28]{.iref}.
 
-[^e459-6]: Ed.: [Eph. i. 7; iii. 16]{.iref}.
+[^e459-6]: Ed.: [Eph. 1:7; 3:16]{.iref}.
 
 [^p462-8]: *Natural Theology.*
 
 [^p465-9]: [Paley]{.sc}’s *Natural Theology.*
 
-[^e467-1]: Ed.: See [Luke xxi. 19]{.iref}.
+[^e467-1]: Ed.: See [Luke 21:19]{.iref}.
 
-[^e467-2]: Ed.: See [1 Pet. i. 3, 4]{.iref}.
+[^e467-2]: Ed.: See [1 Pet. 1:3, 4]{.iref}.
 
-[^e467-3]: Ed.: See [Rom. viii. 4]{.iref}.
+[^e467-3]: Ed.: See [Rom. 8:4]{.iref}.
 
-[^e469-1]: Ed.: [Gen. i. 31]{.iref}.
+[^e469-1]: Ed.: [Gen. 1:31]{.iref}.
 
-[^e469-2]: Ed.: [1 Cor. xv. 41]{.iref}.
+[^e469-2]: Ed.: [1 Cor. 15:41]{.iref}.
 
 [^p470-1]: [Gisborne]{.sc}’s *Testimony of Natural Philosophy to Christianity.*
 
-[^e470-1]: Ed.: [Mic. vii. 18]{.iref}.
+[^e470-1]: Ed.: [Mic. 7:18]{.iref}.
 
 [^e475-1]: Ed.: “subsisttence” in the 1829 printing, where the word is divided at the end of a line.
 
-[^e476-1]: Ed.: [Gen. iii. 17–19]{.iref}.
+[^e476-1]: Ed.: [Gen. 3:17–19]{.iref}.
 
 [^p477-2]: *Testimony of Nature,* &c.
 
-[^e477-1]: Ed.: See [Gen. iii. 17, 19]{.iref}.
+[^e477-1]: Ed.: See [Gen. 3:17, 19]{.iref}.
 
 [^p479-3]: [King]{.sc}’s *Origin of Evil.*
 
@@ -176,38 +176,38 @@ The mercy of God is not a distinct attribute of his nature, but a mode of his go
 
 [^p480-5]: [Wesley]{.sc}’s *Sermons.*
 
-[^e480-1]: Ed.: [Rom. v. 12]{.iref}.
+[^e480-1]: Ed.: [Rom. 5:12]{.iref}.
 
-[^e480-2]: Ed.: [Gen. i. 31]{.iref}.
+[^e480-2]: Ed.: [Gen. 1:31]{.iref}.
 
-[^e480-3]: Ed.: See [Eccles. vii. 29]{.iref}.
+[^e480-3]: Ed.: See [Eccles. 7:29]{.iref}.
 
 [^p481-5]: *Origin of Evil.*
 
-[^e481-1]: Ed.: See [James i. 13]{.iref}, where the Authorized Version has “cannot be tempted with evil.”
+[^e481-1]: Ed.: See [James 1:13]{.iref}, where the Authorized Version has “cannot be tempted with evil.”
 
-[^e481-2]: Ed.: [Heb. vi. 18]{.iref}.
+[^e481-2]: Ed.: [Heb. 6:18]{.iref}.
 
 [^p485-6]: *Analogy.*
 
-[^e485-1]: Ed.: [Rom. ii. 7]{.iref}.
+[^e485-1]: Ed.: [Rom. 2:7]{.iref}.
 
 [^e485-2]: Ed.: A comma follows “life” in the 1829 printing. The next sentence begins with a capital, so a full stop is printed here.
 
 [^p486-7]: [Doddridge]{.sc}’s *Lectures.*
 
-[^e486-1]: Ed.: See [Deut. iv. 31]{.iref}; [2 Cor. i. 3]{.iref}; [Mic. vii. 18]{.iref}; [Isa. xxx. 18]{.iref}; [Deut. xxx. 9]{.iref}; [Ps. ciii. 4]{.iref}.
+[^e486-1]: Ed.: See [Deut. 4:31]{.iref}; [2 Cor. 1:3]{.iref}; [Mic. 7:18]{.iref}; [Isa. 30:18]{.iref}; [Deut. 30:9]{.iref}; [Ps. 103:4]{.iref}.
 
-[^e486-2]: Ed.: See [Ps. cviii. 4; cxlv. 9]{.iref}; [Exod. xxxiv. 7]{.iref}; [Deut. vii. 9]{.iref}; [Ps. cvi. 1]{.iref}.
+[^e486-2]: Ed.: See [Ps. 108:4; 145:9]{.iref}; [Exod. 34:7]{.iref}; [Deut. 7:9]{.iref}; [Ps. 106:1]{.iref}.
 
 [^e486-3]: Ed.: The 1829 printing omits the quotation mark after “language.” It is supplied from the New York printing.
 
 [^p487-8]: *Sermons.*
 
-[^e487-1]: Ed.: See [Ps. li. 1]{.iref}; [Isa. lxiii. 15]{.iref}; [Hos. xi. 8]{.iref}.
+[^e487-1]: Ed.: See [Ps. 51:1]{.iref}; [Isa. 63:15]{.iref}; [Hos. 11:8]{.iref}.
 
-[^e487-2]: Ed.: [Ps. ciii. 13]{.iref}.
+[^e487-2]: Ed.: [Ps. 103:13]{.iref}.
 
-[^e487-3]: Ed.: [Isa. xlix. 15]{.iref}.
+[^e487-3]: Ed.: [Isa. 49:15]{.iref}.
 
-[^e487-4]: Ed.: See [Lam. iii. 22]{.iref}; [Ps. cvii. 43]{.iref}.
+[^e487-4]: Ed.: See [Lam. 3:22]{.iref}; [Ps. 107:43]{.iref}.

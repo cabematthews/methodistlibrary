@@ -6,7 +6,7 @@ title: "Sermon 8. The First-Fruits of the Spirit"
 
 ## Sermon 8. The First-Fruits of the Spirit
 
-[[Rom.]{.sc} viii. 1.]{.epi}[^p153-1]
+[[Rom.]{.sc} 8:1.]{.epi}[^p153-1]
 
 *There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.*[^p153-2]
 
@@ -18,7 +18,7 @@ title: "Sermon 8. The First-Fruits of the Spirit"
 
 []{#s8-1-1}I. 1. First, I am to shew, who those are that *are in Christ Jesus.* And are they not, those who believe in his name? Those who are *found in him, not having*[^p154-10] their *own righteousness, but the righteousness which is of God by faith?*[^p154-11] These, who *have redemption through his blood,* are properly said, to be *in him.* For *they dwell in Christ and Christ in them.*[^p154-12] They are *joined unto the Lord in one Spirit.*[^p154-13] They are ingrafted into him as branches into the vine. They are united, []{.pb n="155"}as members to their head; in a manner which words cannot express, nor could it before enter into their hearts to conceive.[^p155-1]
 
-[]{#s8-1-2}2. Now *whosoever abideth in him, sinneth not; walketh not after the flesh.*[^p155-2] The flesh, in the usual language of St. *Paul,* signifies corrupt nature. In this sense, he uses the word, writing to the *Galatians. The works of the flesh are manifest,* Gal. v. 19. And a little before, *Walk in the Spirit, and ye shall not fulfil the lust*[^p155-3] (or desire) *of the flesh (v.* 16.) To prove which, namely, that those who *walk by the Spirit, do not fulfil the lust of the flesh,*[^p155-4] he immediately adds, *for the flesh lusteth against the Spirit; but the Spirit lusteth against the flesh (for these are contrary to each other) that ye may not do the things which ye would.*[^p155-5] So the words are literally translated, ([ἵνα μὴ ἃ ἂν θέλητε, ταῦτα ποιῆτε]{lang=grc})[^p155-6] Not, *so that ye cannot do the things that ye would,*[^p155-7] as if the flesh overcame the Spirit: a translation which hath not only nothing to do with the original text of the apostle, but likewise makes his whole argument nothing worth, yea, asserts just the reverse of what he is proving.
+[]{#s8-1-2}2. Now *whosoever abideth in him, sinneth not; walketh not after the flesh.*[^p155-2] The flesh, in the usual language of St. *Paul,* signifies corrupt nature. In this sense, he uses the word, writing to the *Galatians. The works of the flesh are manifest,* Gal. 5:19. And a little before, *Walk in the Spirit, and ye shall not fulfil the lust*[^p155-3] (or desire) *of the flesh (v.* 16.) To prove which, namely, that those who *walk by the Spirit, do not fulfil the lust of the flesh,*[^p155-4] he immediately adds, *for the flesh lusteth against the Spirit; but the Spirit lusteth against the flesh (for these are contrary to each other) that ye may not do the things which ye would.*[^p155-5] So the words are literally translated, ([ἵνα μὴ ἃ ἂν θέλητε, ταῦτα ποιῆτε]{lang=grc})[^p155-6] Not, *so that ye cannot do the things that ye would,*[^p155-7] as if the flesh overcame the Spirit: a translation which hath not only nothing to do with the original text of the apostle, but likewise makes his whole argument nothing worth, yea, asserts just the reverse of what he is proving.
 
 []{#s8-1-3}3. *They who are of Christ,*[^p155-8] who *abide in him have crucified the flesh with its affections and lusts.*[^p155-9] They abstain from all those works of the flesh; from *adultery and fornication,* from *uncleanness and lasciviousness;* from *idolatry, witchcraft, hatred, variance;*[^p155-10] from *emulations, wrath, strife, sedition, heresies, envyings, murders, drunkenness, []{.pb n="156"}revellings:*[^p156-1] from every design, and word and work, to which the corruption of nature leads. Altho' they feel the root of bitterness in themselves,[^p156-2] yet are they endued with power from on high,[^p156-3] to trample it continually under foot, so that it cannot *spring up to trouble them:*[^p156-4] insomuch that every fresh assault which they undergo, only gives them fresh occasion of praise, of crying out, *Thanks be unto God, who giveth us the victory, thro' Jesus Christ our Lord.*[^p156-5]
 
@@ -36,11 +36,11 @@ And, first, To believers in Christ, walking thus, *there is no condemnation* on 
 
 []{#s8-2-3}3. If it be said, But sometimes a believer in Christ, may lose his sight of the mercy of God; sometimes such darkness may fall upon him, that he no longer sees him that is invisible,[^p158-9] no longer feels that witness in himself of his part in the atoning blood; and then he is inwardly condemned, he hath again *the sentence of death in himself:*[^p158-10] I answer, supposing it so to be, supposing him not to see the mercy of God, then he is not a believer; for faith implies light; the light of God shining upon the soul. So far therefore as any one loses this light, he for the time loses his faith. And no doubt a true believer in Christ, may lose the light of faith. And so far as this is lost, he may for a time fall again into condemnation. But this is not the []{.pb n="159"}case of them, who now *are in Christ Jesus,* who now believe in his name. For so long as they believe and walk after the Spirit, neither God condemns them nor their own heart.
 
-[]{#s8-2-5}5. They are not condemned, Secondly, for any present sins, for now transgressing the commandments of God. For they do not transgress them?[^p159-1] They do not *walk after the flesh but after the Spirit.*[^p159-2] This is the continual proof of their *love of God, that they keep his commandments:*[^p159-3] even as St. *John* bears witness, *Whosoever is born of God doth not commit sin. For his seed remaineth in him, and he cannot sin, because he is born of God:*[^p159-4] he cannot, so long as that seed of God, that loving, holy faith remaineth in him. So long as *he keepeth himself* herein, *that wicked one toucheth him not.*[^p159-5] Now it is evident, he is not condemned for the sins which he doth not commit at all. They therefore who are thus *led by the Spirit, are not under the law, (Gal.* v. 18.) Not under the curse or condemnation of it; for it condemns none but those who break it. Thus, that law of God, *Thou shalt not steal,*[^p159-6] condemns none but those who do steal. Thus, *Remember the sabbath-day to keep it holy,*[^p159-7] condemns those only who do not keep it holy. But *against* the fruits of the Spirit, *there is no law; (v.* 23.) as the apostle more largely declares, in those memorable words of his former epistle to *Timothy. We know, that the law is good, if a man use it lawfully; knowing this,*[^p159-8] []{.pb n="160"}(if while he uses the law of God, in order either to convince or direct, he know and remember[^p160-7] this) [ὅτι δικαίῳ νόμος οὐ κεῖται]{lang=grc}.[^p160-1] (Not, that the law is not made for a righteous man; but) *that the law does not lie against a righteous man:* (it has no force against him, no power to condemn him) *but against the lawless and disobedient, against the ungodly and sinners, against the unholy and profane—according to the glorious gospel, of the blessed God.*[^p160-2] 1 *Tim.* i. 8, 9, 11.
+[]{#s8-2-5}5. They are not condemned, Secondly, for any present sins, for now transgressing the commandments of God. For they do not transgress them?[^p159-1] They do not *walk after the flesh but after the Spirit.*[^p159-2] This is the continual proof of their *love of God, that they keep his commandments:*[^p159-3] even as St. *John* bears witness, *Whosoever is born of God doth not commit sin. For his seed remaineth in him, and he cannot sin, because he is born of God:*[^p159-4] he cannot, so long as that seed of God, that loving, holy faith remaineth in him. So long as *he keepeth himself* herein, *that wicked one toucheth him not.*[^p159-5] Now it is evident, he is not condemned for the sins which he doth not commit at all. They therefore who are thus *led by the Spirit, are not under the law, (Gal.* 5:18.) Not under the curse or condemnation of it; for it condemns none but those who break it. Thus, that law of God, *Thou shalt not steal,*[^p159-6] condemns none but those who do steal. Thus, *Remember the sabbath-day to keep it holy,*[^p159-7] condemns those only who do not keep it holy. But *against* the fruits of the Spirit, *there is no law; (v.* 23.) as the apostle more largely declares, in those memorable words of his former epistle to *Timothy. We know, that the law is good, if a man use it lawfully; knowing this,*[^p159-8] []{.pb n="160"}(if while he uses the law of God, in order either to convince or direct, he know and remember[^p160-7] this) [ὅτι δικαίῳ νόμος οὐ κεῖται]{lang=grc}.[^p160-1] (Not, that the law is not made for a righteous man; but) *that the law does not lie against a righteous man:* (it has no force against him, no power to condemn him) *but against the lawless and disobedient, against the ungodly and sinners, against the unholy and profane—according to the glorious gospel, of the blessed God.*[^p160-2] 1 *Tim.* 1:8, 9, 11.
 
-[]{#s8-2-6}6. They are not condemned, thirdly, for inward sin, even tho' it does now remain. That the corruption of nature does still remain, even in those who are the children of God by faith, that they have in them the seeds of pride and vanity, of anger, lust and evil desire, yea, sin of every kind, is too plain to be denied, being matter of daily experience. And on this account it is, that St. *Paul* speaking to those, whom he had just before witness'd to be *in Christ Jesus,* to have[^p160-3] been *called of God into the fellowship* (or participation) *of his Son Jesus Christ,*[^p160-4] yet declares, *Brethren, I could not speak unto you as unto spiritual, but as unto carnal; even as unto babes in Christ*[^p160-5] (1 *Cor.* iii. 1.) *Babes in Christ*—So we see they were *in Christ;* they were believers in a low degree. And yet how much of sin remained in them? Of that *carnal mind,* which *is not subject to the law of God?*[^p160-6]
+[]{#s8-2-6}6. They are not condemned, thirdly, for inward sin, even tho' it does now remain. That the corruption of nature does still remain, even in those who are the children of God by faith, that they have in them the seeds of pride and vanity, of anger, lust and evil desire, yea, sin of every kind, is too plain to be denied, being matter of daily experience. And on this account it is, that St. *Paul* speaking to those, whom he had just before witness'd to be *in Christ Jesus,* to have[^p160-3] been *called of God into the fellowship* (or participation) *of his Son Jesus Christ,*[^p160-4] yet declares, *Brethren, I could not speak unto you as unto spiritual, but as unto carnal; even as unto babes in Christ*[^p160-5] (1 *Cor.* 3:1.) *Babes in Christ*—So we see they were *in Christ;* they were believers in a low degree. And yet how much of sin remained in them? Of that *carnal mind,* which *is not subject to the law of God?*[^p160-6]
 
-[]{#s8-2-7}[]{.pb n="161"}7. And yet, for all this, they are not condemned. Although they feel the flesh, the evil nature in them, although they are more sensible day by day, that their *heart is deceitful and desperately wicked:*[^p161-1] yet so long as they do not yield thereto, so long as they give no place to the devil,[^p161-2] so long as they maintain a continual war, with all sin, with pride, anger, desire, so that the flesh hath no dominion[^p161-3] over them, but they still *walk after the Spirit:* there is *no condemnation to them which are in Christ Jesus.*[^p161-4] God is well-pleased with their sincere, tho' imperfect obedience: and they *have confidence toward God,*[^p161-5] knowing *they are his, by the Spirit which he hath given them.*[^p161-6] 1 *John* iii. 24.
+[]{#s8-2-7}[]{.pb n="161"}7. And yet, for all this, they are not condemned. Although they feel the flesh, the evil nature in them, although they are more sensible day by day, that their *heart is deceitful and desperately wicked:*[^p161-1] yet so long as they do not yield thereto, so long as they give no place to the devil,[^p161-2] so long as they maintain a continual war, with all sin, with pride, anger, desire, so that the flesh hath no dominion[^p161-3] over them, but they still *walk after the Spirit:* there is *no condemnation to them which are in Christ Jesus.*[^p161-4] God is well-pleased with their sincere, tho' imperfect obedience: and they *have confidence toward God,*[^p161-5] knowing *they are his, by the Spirit which he hath given them.*[^p161-6] 1 *John* 3:24.
 
 []{#s8-2-8}8. Nay, fourthly, altho' they are continually convinced of sin cleaving to all they do; altho' they are conscious of not fulfilling the perfect law, either in their thoughts, or words, or works; altho' they know they do not love the Lord their God, with all their heart, and mind, and soul and strength; altho' they feel more or less of pride or self-will, stealing in and mixing with their best duties; altho' even in their more immediate intercourse with God, when they assemble themselves with the great congregation, and[^p161-7] when they pour out their souls in secret to him, who seeth all the thoughts and intents of the heart,[^p161-8] they are continually ashamed of their wandring thoughts, or of the deadness and dulness of their affections; yet there is no condemnation []{.pb n="162"}to them still, either from God or from their own heart. The consideration of these manifold defects only gives them a deeper sense, that they have always need of that blood of sprinkling, which speaks for them in the ears of God, and that Advocate with the Father[^p162-1] *who ever liveth, to make intercession for them.*[^p162-2] So far are these from driving them away from him, in whom they have believed, that they rather drive them the closer to him, whom they feel the want of every moment. And at the same time, the deeper sense they have of this want, the more earnest desire do they feel, and the more diligent they are, as they *have received the Lord Jesus, so* to *walk in him.*[^p162-3]
 
@@ -77,315 +77,315 @@ But when he heareth thy prayer, and unveils thy heart, when he shews thee throug
 
 [^p153-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 153-171. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not.
 
-[^p153-2]: Ed.: Rom. viii. 1.
+[^p153-2]: Ed.: Rom. 8:1.
 
-[^p153-3]: Ed.: Rom. viii. 1.
+[^p153-3]: Ed.: Rom. 8:1.
 
-[^p153-4]: Ed.: Rom. v. 1.
+[^p153-4]: Ed.: Rom. 5:1.
 
-[^p153-5]: Ed.: 2 Pet. ii. 10.
+[^p153-5]: Ed.: 2 Pet. 2:10.
 
-[^p153-6]: Ed.: Rom. viii. 1.
+[^p153-6]: Ed.: Rom. 8:1.
 
-[^p153-7]: Ed.: Rom. iii. 24.
+[^p153-7]: Ed.: Rom. 3:24.
 
-[^p153-8]: Ed.: Ps. ciii. 3.
+[^p153-8]: Ed.: Ps. 103:3.
 
-[^p154-1]: 1 Cor. ii. 12.
+[^p154-1]: 1 Cor. 2:12.
 
-[^p154-2]: Ed.: 1 Cor. ii. 12; Rom. viii. 16.
+[^p154-2]: Ed.: 1 Cor. 2:12; Rom. 8:16.
 
-[^p154-3]: 2 Cor. i. 12.
+[^p154-3]: 2 Cor. 1:12.
 
-[^p154-4]: Ed.: 2 Cor. i. 12.
+[^p154-4]: Ed.: 2 Cor. 1:12.
 
-[^p154-5]: Ed.: 2 Cor. i. 12.
+[^p154-5]: Ed.: 2 Cor. 1:12.
 
-[^p154-6]: Ed.: 2 Pet. iii. 16; Titus i. 1.
+[^p154-6]: Ed.: 2 Pet. 3:16; Titus 1:1.
 
 [^p154-7]: Tr.: "the unlearned and unstable."
 
-[^p154-8]: Ed.: Rom. viii. 1.
+[^p154-8]: Ed.: Rom. 8:1.
 
-[^p154-9]: Ed.: Rom. viii. 1.
+[^p154-9]: Ed.: Rom. 8:1.
 
-[^p154-10]: Ed.: Phil. iii. 9.
+[^p154-10]: Ed.: Phil. 3:9.
 
-[^p154-11]: Ed.: Phil. iii. 9.
+[^p154-11]: Ed.: Phil. 3:9.
 
-[^p154-12]: Ed.: Compare 1 John iv. 13.
+[^p154-12]: Ed.: Compare 1 John 4:13.
 
-[^p154-13]: Ed.: 1 Cor. vi. 17.
+[^p154-13]: Ed.: 1 Cor. 6:17.
 
-[^p155-1]: Ed.: Compare 1 Cor. ii. 9.
+[^p155-1]: Ed.: Compare 1 Cor. 2:9.
 
-[^p155-2]: Ed.: 1 John iii. 6.
+[^p155-2]: Ed.: 1 John 3:6.
 
-[^p155-3]: Ed.: Gal. v. 16.
+[^p155-3]: Ed.: Gal. 5:16.
 
-[^p155-4]: Ed.: Gal. v. 16.
+[^p155-4]: Ed.: Gal. 5:16.
 
-[^p155-5]: Ed.: Gal. v. 17.
+[^p155-5]: Ed.: Gal. 5:17.
 
-[^p155-6]: Tr.: "that ye may not do those things which ye would." Gal. v. 17.
+[^p155-6]: Tr.: "that ye may not do those things which ye would." Gal. 5:17.
 
-[^p155-7]: Ed.: Gal. v. 17.
+[^p155-7]: Ed.: Gal. 5:17.
 
-[^p155-8]: Ed.: Gal. v. 24.
+[^p155-8]: Ed.: Gal. 5:24.
 
-[^p155-9]: Ed.: Gal. v. 24.
+[^p155-9]: Ed.: Gal. 5:24.
 
-[^p155-10]: Ed.: Gal. v. 20.
+[^p155-10]: Ed.: Gal. 5:20.
 
-[^p156-1]: Ed.: Gal. v. 21.
+[^p156-1]: Ed.: Gal. 5:21.
 
-[^p156-2]: Ed.: Heb. xii. 15.
+[^p156-2]: Ed.: Heb. 12:15.
 
-[^p156-3]: Ed.: Luke xxiv. 49.
+[^p156-3]: Ed.: Luke 24:49.
 
-[^p156-4]: Ed.: Heb. xii. 15.
+[^p156-4]: Ed.: Heb. 12:15.
 
-[^p156-5]: Ed.: 1 Cor. xv. 57.
+[^p156-5]: Ed.: 1 Cor. 15:57.
 
-[^p156-6]: Ed.: John iv. 14.
+[^p156-6]: Ed.: John 4:14.
 
-[^p156-7]: Ed.: Col. iv. 6.
+[^p156-7]: Ed.: Col. 4:6.
 
-[^p156-8]: Ed.: Eph. iv. 29.
+[^p156-8]: Ed.: Eph. 4:29.
 
-[^p156-9]: Ed.: Eph. iv. 29.
+[^p156-9]: Ed.: Eph. 4:29.
 
-[^p156-10]: Ed.: 1 Pet. ii. 21.
+[^p156-10]: Ed.: 1 Pet. 2:21.
 
-[^p157-1]: Ed.: 1 Cor. x. 31.
+[^p157-1]: Ed.: 1 Cor. 10:31.
 
-[^p157-2]: Ed.: Gal. v. 22, 23.
+[^p157-2]: Ed.: Gal. 5:22, 23.
 
-[^p157-3]: Ed.: Tit. ii. 10.
+[^p157-3]: Ed.: Tit. 2:10.
 
-[^p157-4]: Ed.: Rom. viii. 11.
+[^p157-4]: Ed.: Rom. 8:11.
 
-[^p157-5]: Ed.: Rom. viii. 1.
+[^p157-5]: Ed.: Rom. 8:1.
 
-[^p157-6]: Ed.: Rom. viii. 4, 1.
+[^p157-6]: Ed.: Rom. 8:4, 1.
 
-[^p157-7]: Ed.: Neh. ix. 11. Compare Micah vii. 19; Exod. xv. 5.
+[^p157-7]: Ed.: Neh. 9:11. Compare Micah 7:19; Exod. 15:5.
 
-[^p157-8]: Ed.: Heb. viii. 12.
+[^p157-8]: Ed.: Heb. 8:12.
 
-[^p157-9]: Ed.: Rom. iii. 25.
+[^p157-9]: Ed.: Rom. 3:25.
 
-[^p157-10]: Ed.: Rom. iii. 25.
+[^p157-10]: Ed.: Rom. 3:25.
 
-[^p158-1]: Ed.: Rom. viii. 33.
+[^p158-1]: Ed.: Rom. 8:33.
 
-[^p158-2]: Ed.: Ps. ix. 6.
+[^p158-2]: Ed.: Ps. 9:6.
 
-[^p158-3]: Ed.: 1 John v. 10.
+[^p158-3]: Ed.: 1 John 5:10.
 
-[^p158-4]: Ed.: Heb. xii. 24.
+[^p158-4]: Ed.: Heb. 12:24.
 
-[^p158-5]: Ed.: Rom. viii. 15.
+[^p158-5]: Ed.: Rom. 8:15.
 
-[^p158-6]: Ed.: Rom. viii. 15.
+[^p158-6]: Ed.: Rom. 8:15.
 
-[^p158-7]: Ed.: Rom. v. 1.
+[^p158-7]: Ed.: Rom. 5:1.
 
-[^p158-8]: Ed.: 1 Pet. iii. 21.
+[^p158-8]: Ed.: 1 Pet. 3:21.
 
-[^p158-9]: Ed.: Heb. xi. 27.
+[^p158-9]: Ed.: Heb. 11:27.
 
-[^p158-10]: Ed.: 2 Cor. i. 9.
+[^p158-10]: Ed.: 2 Cor. 1:9.
 
 [^p159-1]: Ed.: So printed in 1771, with a question mark.
 
-[^p159-2]: Ed.: Rom. viii. 1.
+[^p159-2]: Ed.: Rom. 8:1.
 
-[^p159-3]: Ed.: 1 John v. 3.
+[^p159-3]: Ed.: 1 John 5:3.
 
-[^p159-4]: Ed.: 1 John iii. 9.
+[^p159-4]: Ed.: 1 John 3:9.
 
-[^p159-5]: Ed.: 1 John v. 18.
+[^p159-5]: Ed.: 1 John 5:18.
 
-[^p159-6]: Ed.: Exod. xx. 15.
+[^p159-6]: Ed.: Exod. 20:15.
 
-[^p159-7]: Ed.: Exod. xx. 8.
+[^p159-7]: Ed.: Exod. 20:8.
 
-[^p159-8]: Ed.: 1 Tim. i. 8.
+[^p159-8]: Ed.: 1 Tim. 1:8.
 
 [^p160-1]: Tr.: "that law is not laid down for a righteous man." Wesley gives his own rendering in the words that follow.
 
-[^p160-2]: Ed.: 1 Tim. i. 9, 11.
+[^p160-2]: Ed.: 1 Tim. 1:9, 11.
 
-[^p160-3]: 1 Cor. i. 2.
+[^p160-3]: 1 Cor. 1:2.
 
 [^p160-4]: Ver. 9.
 
-[^p160-5]: Ed.: 1 Cor. iii. 1.
+[^p160-5]: Ed.: 1 Cor. 3:1.
 
-[^p160-6]: Ed.: Rom. viii. 7.
+[^p160-6]: Ed.: Rom. 8:7.
 
-[^p161-1]: Ed.: Jer. xvii. 9.
+[^p161-1]: Ed.: Jer. 17:9.
 
-[^p161-2]: Ed.: Eph. iv. 27.
+[^p161-2]: Ed.: Eph. 4:27.
 
 [^p161-3]: Ed.: 1746 to 1769 read "hath not Dominion."
 
-[^p161-4]: Ed.: Rom. viii. 1.
+[^p161-4]: Ed.: Rom. 8:1.
 
-[^p161-5]: Ed.: 1 John iii. 21.
+[^p161-5]: Ed.: 1 John 3:21.
 
-[^p161-6]: Ed.: 1 John iii. 24.
+[^p161-6]: Ed.: 1 John 3:24.
 
-[^p161-7]: Ed.: Ps. xl. 9, 10.
+[^p161-7]: Ed.: Ps. 40:9, 10.
 
-[^p161-8]: Ed.: Heb. iv. 12.
+[^p161-8]: Ed.: Heb. 4:12.
 
-[^p162-1]: Ed.: 1 John ii. 1.
+[^p162-1]: Ed.: 1 John 2:1.
 
-[^p162-2]: Ed.: Heb. vii. 25.
+[^p162-2]: Ed.: Heb. 7:25.
 
-[^p162-3]: Ed.: Col. ii. 6.
+[^p162-3]: Ed.: Col. 2:6.
 
-[^p162-4]: Ed.: Rom. xii. 2.
+[^p162-4]: Ed.: Rom. 12:2.
 
-[^p163-1]: Ed.: Rom. viii. 1.
+[^p163-1]: Ed.: Rom. 8:1.
 
-[^p163-2]: Ed.: Ps. iv. 6.
+[^p163-2]: Ed.: Ps. 4:6.
 
-[^p163-3]: Ed.: Rom. viii. 1.
+[^p163-3]: Ed.: Rom. 8:1.
 
-[^p163-4]: Ed.: 2 Cor. viii. 12.
+[^p163-4]: Ed.: 2 Cor. 8:12.
 
-[^p163-5]: Ed.: Ps. xlii. 1, 2 (Prayer Book version).
+[^p163-5]: Ed.: Ps. 42:1, 2 (Prayer Book version).
 
-[^p163-6]: Ed.: Matt. xxvi. 39.
+[^p163-6]: Ed.: Matt. 26:39.
 
-[^p163-7]: Ed.: Ps. xlii. 4 (Prayer Book version).
+[^p163-7]: Ed.: Ps. 42:4 (Prayer Book version).
 
-[^p164-1]: Ed.: Ps. xlii. 11.
+[^p164-1]: Ed.: Ps. 42:11.
 
-[^p164-2]: Ed.: Luke xxi. 19.
+[^p164-2]: Ed.: Luke 21:19.
 
-[^p164-3]: Ed.: Mark xii. 31.
+[^p164-3]: Ed.: Mark 12:31.
 
-[^p164-4]: Ed.: Gal. vi. 1.
+[^p164-4]: Ed.: Gal. 6:1.
 
-[^p165-1]: Ed.: Prov. xxiv. 33.
+[^p165-1]: Ed.: Prov. 24:33.
 
-[^p165-2]: Ed.: 2 Cor. iv. 4.
+[^p165-2]: Ed.: 2 Cor. 4:4.
 
-[^p165-3]: Ed.: Phil. ii. 5.
+[^p165-3]: Ed.: Phil. 2:5.
 
-[^p165-4]: Ed.: Compare Job xxiv. 12.
+[^p165-4]: Ed.: Compare Job 24:12.
 
-[^p165-5]: Ed.: Ps. ciii. 13.
+[^p165-5]: Ed.: Ps. 103:13.
 
-[^p165-6]: Ed.: Isa. xii. 2.
+[^p165-6]: Ed.: Isa. 12:2.
 
-[^p166-1]: Ed.: Rom. viii. 1.
+[^p166-1]: Ed.: Rom. 8:1.
 
-[^p166-2]: Ed.: Matt. viii. 26; xiv. 31.
+[^p166-2]: Ed.: Matt. 8:26; 14:31.
 
-[^p166-3]: Ed.: Rom. viii. 33.
+[^p166-3]: Ed.: Rom. 8:33.
 
-[^p166-4]: Ed.: Eph. i. 6.
+[^p166-4]: Ed.: Eph. 1:6.
 
-[^p166-5]: Ed.: John iii. 8.
+[^p166-5]: Ed.: John 3:8.
 
-[^p166-6]: Ed.: 2 Tim. i. 7.
+[^p166-6]: Ed.: 2 Tim. 1:7.
 
-[^p166-7]: Ed.: Job xlii. 6.
+[^p166-7]: Ed.: Job 42:6.
 
-[^p166-8]: Ed.: 2 Cor. v. 5.
+[^p166-8]: Ed.: 2 Cor. 5:5.
 
-[^p167-1]: Ed.: Gal. ii. 20.
+[^p167-1]: Ed.: Gal. 2:20.
 
-[^p167-2]: Ed.: Gal. v. 1.
+[^p167-2]: Ed.: Gal. 5:1.
 
-[^p167-3]: Ed.: Gal. v. 1.
+[^p167-3]: Ed.: Gal. 5:1.
 
-[^p167-4]: Ed.: Rom. viii. 1, 4.
+[^p167-4]: Ed.: Rom. 8:1, 4.
 
-[^p167-5]: Ed.: Acts viii. 21.
+[^p167-5]: Ed.: Acts 8:21.
 
-[^p167-6]: Ed.: 1 John iii. 20.
+[^p167-6]: Ed.: 1 John 3:20.
 
-[^p168-1]: Ed.: 1 John iii. 8.
+[^p168-1]: Ed.: 1 John 3:8.
 
-[^p168-2]: Ed.: John viii. 44, 41.
+[^p168-2]: Ed.: John 8:44, 41.
 
-[^p168-3]: Ed.: Jer. vi. 14.
+[^p168-3]: Ed.: Jer. 6:14.
 
-[^p168-4]: Ed.: Ps. cxxx. 1 (Prayer Book version).
+[^p168-4]: Ed.: Ps. 130:1 (Prayer Book version).
 
-[^p168-5]: Ed.: Rev. iii. 17.
+[^p168-5]: Ed.: Rev. 3:17.
 
-[^p168-6]: Ed.: Jer. iii. 22.
+[^p168-6]: Ed.: Jer. 3:22.
 
-[^p168-7]: Ed.: Gal. v. 6.
+[^p168-7]: Ed.: Gal. 5:6.
 
-[^p168-8]: Ed.: Ps. xxxvii. 1 (Prayer Book version: "Fret not thyself because of the ungodly").
+[^p168-8]: Ed.: Ps. 37:1 (Prayer Book version: "Fret not thyself because of the ungodly").
 
-[^p168-9]: Ed.: 1 Cor. xiii. 12.
+[^p168-9]: Ed.: 1 Cor. 13:12.
 
-[^p168-10]: Ed.: Rom. xii. 3.
+[^p168-10]: Ed.: Rom. 12:3.
 
 [^p169-1]: Ed.: From a hymn in *Hymns and Sacred Poems* (1742), by Charles Wesley; the exact page has not been checked.
 
-[^p169-2]: Ed.: Luke ix. 55.
+[^p169-2]: Ed.: Luke 9:55.
 
-[^p169-3]: Ed.: Luke xxii. 32.
+[^p169-3]: Ed.: Luke 22:32.
 
-[^p169-4]: Ed.: Isa. xl. 17.
+[^p169-4]: Ed.: Isa. 40:17.
 
-[^p169-5]: Ed.: John xiv. 27.
+[^p169-5]: Ed.: John 14:27.
 
-[^p169-6]: Ed.: 1 John ii. 1.
+[^p169-6]: Ed.: 1 John 2:1.
 
-[^p169-7]: Ed.: Isa. lv. 9.
+[^p169-7]: Ed.: Isa. 55:9.
 
-[^p169-8]: Ed.: Luke xviii. 13.
+[^p169-8]: Ed.: Luke 18:13.
 
-[^p169-9]: Ed.: 1 John iv. 8.
+[^p169-9]: Ed.: 1 John 4:8.
 
-[^p169-10]: Ed.: John xvi. 27.
+[^p169-10]: Ed.: John 16:27.
 
-[^p169-11]: Ed.: Ps. lxxxiv. 12 (Prayer Book version: "no good thing shall he withhold").
+[^p169-11]: Ed.: Ps. 84:12 (Prayer Book version: "no good thing shall he withhold").
 
-[^p169-12]: Ed.: Rom. vi. 6.
+[^p169-12]: Ed.: Rom. 6:6.
 
-[^p169-13]: Ed.: 2 Cor. vii. 1.
+[^p169-13]: Ed.: 2 Cor. 7:1.
 
-[^p169-14]: Ed.: Luke x. 27; 1 Thess. v. 24.
+[^p169-14]: Ed.: Luke 10:27; 1 Thess. 5:24.
 
-[^p170-1]: Ed.: 1 Thess. i. 3.
+[^p170-1]: Ed.: 1 Thess. 1:3.
 
-[^p170-2]: Ed.: Isa. ix. 7.
+[^p170-2]: Ed.: Isa. 9:7.
 
-[^p170-3]: Ed.: 2 Cor. ii. 11.
+[^p170-3]: Ed.: 2 Cor. 2:11.
 
-[^p170-4]: Ed.: 1 Cor. viii. 2.
+[^p170-4]: Ed.: 1 Cor. 8:2.
 
-[^p170-5]: Ed.: Acts iii. 8.
+[^p170-5]: Ed.: Acts 3:8.
 
-[^p170-6]: Ed.: Heb. xii. 1.
+[^p170-6]: Ed.: Heb. 12:1.
 
-[^p171-1]: Ed.: Compare Ps. cxli. 5.
+[^p171-1]: Ed.: Compare Ps. 141:5.
 
-[^p171-2]: Ed.: Ps. cxlii. 2.
+[^p171-2]: Ed.: Ps. 142:2.
 
-[^p171-3]: Ed.: Heb. iv. 15.
+[^p171-3]: Ed.: Heb. 4:15.
 
-[^p171-4]: Ed.: 1 Pet. v. 10.
+[^p171-4]: Ed.: 1 Pet. 5:10.
 
-[^p171-5]: Ed.: 1 John iv. 18.
+[^p171-5]: Ed.: 1 John 4:18.
 
 [^p171-6]: Ed.: So printed in 1771, for "shalt."
 
-[^p171-7]: Ed.: James i. 4.
+[^p171-7]: Ed.: James 1:4.
 
-[^p171-8]: Ed.: 1 Thess. v. 23.
+[^p171-8]: Ed.: 1 Thess. 5:23.
 
 [^p160-7]: Ed.: 1769 reads "remembers."
 

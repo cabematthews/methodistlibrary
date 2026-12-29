@@ -46,7 +46,7 @@ From this clear and scriptural view of the duty of the love of God, as an intern
 
 II\. The second duty, under this head, which we shall notice, is [the Fear of God]{.sc}. This implies a reverential awe of the Divine Majesty, and a dread of displeasing a Being of so holy and excellent a character; and is entirely distinct from that servile, tormenting emotion, which the guilty, unrenewed heart may feel, resulting from the apprehension of punishment for sins committed. It is a filial, tender, and respectful emotion, fitly illustrated by that lovely regard which an affectionate, dutiful child may feel for a worthy parent, causing it to be ever watchful lest it should displease that parent—not from any punishment to itself apprehended as the result, but from a sense of the wickedness of the act of offending one so much admired and loved, and on whom it is so greatly dependent.
 
-[]{.pb n="762"}This duty is inculcated in the following scriptures. “The *fear* of the Lord is to hate evil.” [Prov. viii. 13]{.iref}. “The *fear* of the Lord is the beginning of wisdom.” [Ps. cxi. 10]{.iref}. “*Fear* God, and keep his commandments; for this is the whole duty of man.” [Eccl. xii. 13]{.iref}[^p762-1]. “His mercy is on them that *fear* him.” [Luke i. 50]{.iref}. “Then they that *feared* the Lord spake often one to another; and the Lord hearkened, and heard it, and a book of remembrance was written before him for them that *feared* the Lord, and that thought upon his name.” [Malachi iii. 16]{.iref}. “*Fear* God, and give glory to him.” [Rev. xiv. 7]{.iref}.
+[]{.pb n="762"}This duty is inculcated in the following scriptures. “The *fear* of the Lord is to hate evil.” [Prov. 8:13]{.iref}. “The *fear* of the Lord is the beginning of wisdom.” [Ps. 111:10]{.iref}. “*Fear* God, and keep his commandments; for this is the whole duty of man.” [Eccl. 12:13]{.iref}[^p762-1]. “His mercy is on them that *fear* him.” [Luke 1:50]{.iref}. “Then they that *feared* the Lord spake often one to another; and the Lord hearkened, and heard it, and a book of remembrance was written before him for them that *feared* the Lord, and that thought upon his name.” [Malachi 3:16]{.iref}. “*Fear* God, and give glory to him.” [Rev. 14:7]{.iref}.
 
 There are various other duties to God pertaining to the internal disposition and emotions of the heart, such as *fidelity, trust, faith,* etc.; but as these have been considered in connection with the *doctrines* of Christianity, we will not here bring up the same topics again. There are yet, however, some duties, under the general head we are now investigating, of a more *external* character, to which we will call attention in the following chapters.
 
@@ -68,30 +68,30 @@ There are various other duties to God pertaining to the internal disposition and
 
 :::
 
-[^p759-1]: Ed.: [Eccl. xii. 13]{.iref}.
+[^p759-1]: Ed.: [Eccl. 12:13]{.iref}.
 
-[^p760-1]: Ed.: [Matt. xxii. 40]{.iref}.
+[^p760-1]: Ed.: [Matt. 22:40]{.iref}.
 
-[^p760-2]: Ed.: [Matt. xxii. 37]{.iref}; [Mark xii. 30]{.iref}.
+[^p760-2]: Ed.: [Matt. 22:37]{.iref}; [Mark 12:30]{.iref}.
 
-[^p760-3]: Ed.: See [Ps. lxxxiv. 2]{.iref}.
+[^p760-3]: Ed.: See [Ps. 84:2]{.iref}.
 
-[^p760-4]: Ed.: [Ps. lxxiii. 25]{.iref}.
+[^p760-4]: Ed.: [Ps. 73:25]{.iref}.
 
-[^p761-1]: Ed.: [Ps. cxvi. 1]{.iref}.
+[^p761-1]: Ed.: [Ps. 116:1]{.iref}.
 
-[^p761-2]: Ed.: [2 Cor. v. 14]{.iref}.
+[^p761-2]: Ed.: [2 Cor. 5:14]{.iref}.
 
-[^p761-3]: Ed.: [1 John iv. 19]{.iref}.
+[^p761-3]: Ed.: [1 John 4:19]{.iref}.
 
-[^p761-4]: Ed.: [Ps. cxix. 165]{.iref}.
+[^p761-4]: Ed.: [Ps. 119:165]{.iref}.
 
-[^p761-5]: Ed.: [John xv. 14]{.iref}.
+[^p761-5]: Ed.: [John 15:14]{.iref}.
 
-[^p761-6]: Ed.: [John xiv. 21]{.iref}.
+[^p761-6]: Ed.: [John 14:21]{.iref}.
 
-[^p761-7]: Ed.: [1 John v. 2, 3]{.iref}.
+[^p761-7]: Ed.: [1 John 5:2, 3]{.iref}.
 
-[^p761-8]: Ed.: [Rom. xiii. 10]{.iref}.
+[^p761-8]: Ed.: [Rom. 13:10]{.iref}.
 
 [^p762-1]: Ed.: Printed “12. 13.”

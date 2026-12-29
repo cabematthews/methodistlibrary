@@ -6,7 +6,7 @@ title: "Sermon 49. The Cure of Evil-Speaking"
 
 ## Sermon 49. The Cure of Evil-Speaking
 
-[[Matt.]{.sc} xviii. 15, 16, 17.]{.epi}[^p22-1]
+[[Matt.]{.sc} 18:15, 16, 17.]{.epi}[^p22-1]
 
 *If thy brother shall sin against thee, go and tell him his fault between thee and him alone: if he will hear thee, thou hast gained thy brother.*
 
@@ -65,9 +65,9 @@ Confirm then your love toward him,[^p27-6] and you will thereby *heap coals of f
 
 [^p22-1]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 22-39. The sermon was first printed in *Sermons on Several Occasions*, vol. IV (1760), and the text has been compared with two different printings of that volume, one by John Grabham alone and one by J. Grabham and W. Pine. Differences of wording are given in the notes. It has also been compared with a pamphlet of the sermon printed in 1760 for John Fisher. Pages 35-38 are missing from the scan of the *Works*, the only one found online. Their text is taken from Project Gutenberg's transcription of the volume (no. 68320), and has been compared with the three printings of 1760, not with an image of the page.
 
-[^p22-2]: Ed.: Titus iii. 2.
+[^p22-2]: Ed.: Titus 3:2.
 
-[^p22-3]: Ed.: Matt. xix. 18.
+[^p22-3]: Ed.: Matt. 19:18.
 
 [^p23-1]: Ed.: 1771 misprints "that thing may not."
 
@@ -75,69 +75,69 @@ Confirm then your love toward him,[^p27-6] and you will thereby *heap coals of f
 
 [^p23-3]: Ed.: 1771 misprints "the things is."
 
-[^p23-4]: Ed.: Titus iii. 2.
+[^p23-4]: Ed.: Titus 3:2.
 
-[^p23-5]: Ed.: Compare Ps. cxli. 3.
+[^p23-5]: Ed.: Compare Ps. 141:3.
 
-[^p24-1]: Ed.: Compare Rom. iii. 18.
+[^p24-1]: Ed.: Compare Rom. 3:18.
 
-[^p24-2]: Ed.: Compare Acts xxiv. 16.
+[^p24-2]: Ed.: Compare Acts 24:16.
 
-[^p24-3]: Ed.: Compare 1 Tim. vi. 9.
+[^p24-3]: Ed.: Compare 1 Tim. 6:9.
 
-[^p24-4]: Ed.: 1760 (Grabham) and the pamphlet read "zeal for God." Compare Rom. x. 2.
+[^p24-4]: Ed.: 1760 (Grabham) and the pamphlet read "zeal for God." Compare Rom. 10:2.
 
 [^p25-1]: Ed.: Probably Malebranche, *De la recherche de la vérité*, book v. The source is given from memory.
 
-[^p25-2]: Ed.: Matt. xviii. 7.
+[^p25-2]: Ed.: Matt. 18:7.
 
 [^p25-3]: Ed.: 1760 (Grabham) and the pamphlet read "such the weakness, folly and wickedness of mankind."
 
-[^p25-4]: Ed.: Compare Matt. xviii. 7-9.
+[^p25-4]: Ed.: Compare Matt. 18:7-9.
 
-[^p26-1]: Ed.: Compare 1 Cor. iv. 7.
+[^p26-1]: Ed.: Compare 1 Cor. 4:7.
 
 [^p26-2]: Ed.: 1771 omits "it," as does 1760 (Grabham and Pine); supplied from 1760 (Grabham) and the pamphlet.
 
-[^p27-1]: Ed.: James i. 20.
+[^p27-1]: Ed.: James 1:20.
 
-[^p27-2]: Ed.: Compare Gal. vi. 1.
+[^p27-2]: Ed.: Compare Gal. 6:1.
 
-[^p27-3]: Ed.: Compare 2 Tim. ii. 24, 25.
+[^p27-3]: Ed.: Compare 2 Tim. 2:24, 25.
 
-[^p27-4]: Ed.: Compare Song of Sol. viii. 7.
+[^p27-4]: Ed.: Compare Song of Sol. 8:7.
 
 [^p27-5]: Ed.: The editor has not found the source of these lines.
 
-[^p27-6]: Ed.: Compare 2 Cor. ii. 8.
+[^p27-6]: Ed.: Compare 2 Cor. 2:8.
 
-[^p27-7]: Ed.: Compare Rom. xii. 20.
+[^p27-7]: Ed.: Compare Rom. 12:20.
 
-[^p27-8]: Ed.: Compare 2 Cor. iii. 12.
+[^p27-8]: Ed.: Compare 2 Cor. 3:12.
 
 [^p27-9]: Ed.: Compare Jude 9.
 
 [^p28-1]: Ed.: All three printings of 1760 read "and as under the eye."
 
-[^p28-2]: Ed.: Compare 1 Pet. iv. 5, 11.
+[^p28-2]: Ed.: Compare 1 Pet. 4:5, 11.
 
-[^p28-3]: Ed.: Compare Phil. ii. 30.
+[^p28-3]: Ed.: Compare Phil. 2:30.
 
-[^p29-1]: Ed.: Compare Isa. xxx. 21.
+[^p29-1]: Ed.: Compare Isa. 30:21.
 
-[^p29-2]: Ed.: Compare 1 Tim. iv. 2.
+[^p29-2]: Ed.: Compare 1 Tim. 4:2.
 
-[^p30-1]: Ed.: Compare Lev. xix. 17.
+[^p30-1]: Ed.: Compare Lev. 19:17.
 
-[^p30-2]: Ed.: Titus iii. 2.
+[^p30-2]: Ed.: Titus 3:2.
 
-[^p30-3]: Ed.: Titus iii. 2.
+[^p30-3]: Ed.: Titus 3:2.
 
-[^p31-1]: Ed.: Compare Ps. xxxv. 12, 13.
+[^p31-1]: Ed.: Compare Ps. 35:12, 13.
 
-[^p31-2]: Ed.: Compare 1 Pet. v. 5.
+[^p31-2]: Ed.: Compare 1 Pet. 5:5.
 
-[^p32-1]: Ed.: Compare James iii. 17.
+[^p32-1]: Ed.: Compare James 3:17.
 
 [^p32-2]: Ed.: All three printings of 1760 read "what he now said."
 
@@ -145,58 +145,58 @@ Confirm then your love toward him,[^p27-6] and you will thereby *heap coals of f
 
 [^p33-2]: Ed.: 1771 prints "bare"; corrected from the three printings of 1760.
 
-[^p33-3]: Ed.: Compare Num. xxxii. 23.
+[^p33-3]: Ed.: Compare Num. 32:23.
 
-[^p34-1]: Ed.: Compare Acts xx. 28.
+[^p34-1]: Ed.: Compare Acts 20:28.
 
-[^p34-2]: Ed.: Heb. xiii. 17.
+[^p34-2]: Ed.: Heb. 13:17.
 
 [^p35-1]: Ed.: Pages 35-38 of 1771 are missing from the scan. From here to the end of p. 38 the text is that of Project Gutenberg's transcription.
 
-[^p35-2]: Ed.: Compare Titus ii. 15.
+[^p35-2]: Ed.: Compare Titus 2:15.
 
-[^p35-3]: Ed.: Compare 1 Tim. v. 22.
+[^p35-3]: Ed.: Compare 1 Tim. 5:22.
 
-[^p35-4]: Ed.: Compare Acts xviii. 6.
+[^p35-4]: Ed.: Compare Acts 18:6.
 
-[^p35-5]: Ed.: Compare Ezek. xxxiii. 9.
+[^p35-5]: Ed.: Compare Ezek. 33:9.
 
-[^p35-6]: Ed.: Compare Rom. xiv. 4.
+[^p35-6]: Ed.: Compare Rom. 14:4.
 
-[^p36-1]: Ed.: Compare Ps. xciv. 16, in the Prayer-book version.
+[^p36-1]: Ed.: Compare Ps. 94:16, in the Prayer-book version.
 
-[^p36-2]: Ed.: Compare Ps. cxli. 3.
+[^p36-2]: Ed.: Compare Ps. 141:3.
 
-[^p36-3]: Ed.: Titus iii. 2.
+[^p36-3]: Ed.: Titus 3:2.
 
-[^p36-4]: Ed.: Titus iii. 2.
+[^p36-4]: Ed.: Titus 3:2.
 
-[^p37-1]: Ed.: Compare Ps. lviii. 5, in the Prayer-book version.
+[^p37-1]: Ed.: Compare Ps. 58:5, in the Prayer-book version.
 
-[^p37-2]: Ed.: Compare 2 Sam. iii. 27.
+[^p37-2]: Ed.: Compare 2 Sam. 3:27.
 
-[^p37-3]: Ed.: Compare Ecclus. xix. 11.
+[^p37-3]: Ed.: Compare Ecclus. 19:11.
 
-[^p37-4]: Ed.: Compare Heb. xiii. 13.
+[^p37-4]: Ed.: Compare Heb. 13:13.
 
-[^p37-5]: Ed.: Compare Eph. iv. 29.
+[^p37-5]: Ed.: Compare Eph. 4:29.
 
-[^p38-1]: Ed.: Titus iii. 2.
+[^p38-1]: Ed.: Titus 3:2.
 
-[^p38-2]: Ed.: Compare Matt. vii. 20.
+[^p38-2]: Ed.: Compare Matt. 7:20.
 
-[^p38-3]: Ed.: Compare Isa. xlviii. 18.
+[^p38-3]: Ed.: Compare Isa. 48:18.
 
-[^p38-4]: Ed.: Compare Heb. xii. 14.
+[^p38-4]: Ed.: Compare Heb. 12:14.
 
-[^p38-5]: Ed.: Compare Phil. ii. 20.
+[^p38-5]: Ed.: Compare Phil. 2:20.
 
-[^p38-6]: Ed.: Compare 1 Cor. xii. 26.
+[^p38-6]: Ed.: Compare 1 Cor. 12:26.
 
-[^p38-7]: Ed.: 1 Pet. i. 22.
+[^p38-7]: Ed.: 1 Pet. 1:22.
 
 [^p38-8]: Ed.: Tertullian (*Apology*, xxxix.) gives this as a common saying of the Heathen in his day, about the year 197. The editor has not found it ascribed to the emperor Julian, who reigned from 361 to 363. The reference to Tertullian is given from memory.
 
-[^p39-1]: Ed.: 1 John iii. 18.
+[^p39-1]: Ed.: 1 John 3:18.
 
-[^p39-2]: Ed.: Compare Eph. v. 2.
+[^p39-2]: Ed.: Compare Eph. 5:2.

@@ -57,7 +57,7 @@ She believed it to be a duty imposed by the highest obligation of love, on all p
 
 The weight of responsibility resting upon those who lower the standard, by an unfaithful representation, either by the living epistle of an unholy life, verbally, or in written communications, she saw to be so tremendous, that she was assured eternity alone could determine its fearful magnitude.
 
-She believed, in accordance with Scripture testimony, the sentiment comprehensively expressed by a recent writer, “Christ has taken glorified humanity to heaven, in order to represent *us* before the throne of mercy, and hath left his followers to be his representatives on earth;” and she verily believed that much of the infidelity, depopulating God’s fair dominions, and so rapidly peopling the regions of despair, is owing to the untrue representation in life and sentiments given by a vast majority of unholy []{.pb n="90"}professors. That infidelity is the consequence resulting from these failures, and the correctness of the allusion just given, she saw to be directly inferred from the words of the Saviour, John xvii, 21-23.
+She believed, in accordance with Scripture testimony, the sentiment comprehensively expressed by a recent writer, “Christ has taken glorified humanity to heaven, in order to represent *us* before the throne of mercy, and hath left his followers to be his representatives on earth;” and she verily believed that much of the infidelity, depopulating God’s fair dominions, and so rapidly peopling the regions of despair, is owing to the untrue representation in life and sentiments given by a vast majority of unholy []{.pb n="90"}professors. That infidelity is the consequence resulting from these failures, and the correctness of the allusion just given, she saw to be directly inferred from the words of the Saviour, John 17:21-23.
 
 It was in view of these tremendous responsibilities that she so greatly desired to be urged onward by the persuasions of the Spirit, in order that she might apprehend that for which she had been apprehended by Christ, “and be able to give before the world a fair exhibition, in every department of life, of whatsoever things are honest, lovely, pure, and of good report.”[^p90-1] And in her domestic relations, as well as in those termed more spiritual duties, she often prayerfully presented the inquiry,—
 
@@ -105,24 +105,24 @@ And she gained, beyond all calculation, by resolving not to venture on questiona
 
 “O! I wish I could always be as happy as you are,” said an aged professor to her one day. She felt deeply humbled by the observation, and hardly knew what to say in reply, thinking that to disclose the secret of her happiness would be to reprove the aged sister. But on looking to God, she felt it was required that she should say, to the glory of grace, “that she did not *dare* to be otherwise than happy,” because she believed one command to be equally as binding as another. God had said, “Be careful for nothing, but in *everything* by prayer and supplication, []{.pb n="94"}with *thanksgiving,* let your requests be made known to God, and the *peace* of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.” “The Lord knew,” she continued to say, “that we should have cares, otherwise he would not have made provision for the disposal of them as he has done, by inviting us to cast *all* our care upon him, with the assurance that he careth for us, thereby impowering us to comply with the *requirement,* rejoice evermore, pray without ceasing, and in *everything give thanks.*” And she felt that these divine requisitions could not be complied with, without taking the most minute things, as well as those regarded as of the greatest magnitude, to God. It was her habit to decide the matter thus: “Is this of as much consequence to me as a hair of my head? If so, I will make my request known unto Him who hath said, ‘The very hairs of your head are numbered.’”
 
-[^p85-1]: Ed.: Rev. vii. 13, 14.
+[^p85-1]: Ed.: Rev. 7:13, 14.
 
-[^p85-2]: Ed.: See Prov. x. 4.
+[^p85-2]: Ed.: See Prov. 10:4.
 
-[^p86-1]: Ed.: John v. 39.
+[^p86-1]: Ed.: John 5:39.
 
-[^p87-1]: Ed.: Job i. 5.
+[^p87-1]: Ed.: Job 1:5.
 
 [^p88-1]: Ed.: From the hymn “How happy, gracious Lord, are we,” no. 243 in the *Collection of Hymns* of the Methodist Episcopal Church (1847).
 
 [^p90-1]: Ed.: The closing quotation mark is not in the printing of 1845. It is supplied where the quotation seems to end.
 
-[^p91-1]: Ed.: See 1 Tim. v. 8.
+[^p91-1]: Ed.: See 1 Tim. 5:8.
 
-[^p91-2]: Ed.: See Luke x. 42.
+[^p91-2]: Ed.: See Luke 10:42.
 
 [^p92-1]: Ed.: From Charles Wesley’s hymn “Lo! I come with joy to do.”
 
-[^p92-2]: Ed.: See Phil. iv. 8.
+[^p92-2]: Ed.: See Phil. 4:8.
 
-[^p93-1]: Ed.: Zech. xiv. 20, 21.
+[^p93-1]: Ed.: Zech. 14:20, 21.

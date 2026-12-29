@@ -46,39 +46,39 @@ In proportion as the power of this one instrument is overlooked, and other means
 
 [^p89-1]: Ed.: 1859 omits “the same natural.”
 
-[^p90-1]: Ed.: [Acts ii. 13]{.iref}.
+[^p90-1]: Ed.: [Acts 2:13]{.iref}.
 
 [^p90-2]: Ed.: 1885 reads “besides.”
 
-[^p90-3]: Ed.: See [Acts iv. 13]{.iref}.
+[^p90-3]: Ed.: See [Acts 4:13]{.iref}.
 
-[^p90-4]: Ed.: [1 Cor. ii. 10]{.iref}.
+[^p90-4]: Ed.: [1 Cor. 2:10]{.iref}.
 
 [^p91-1]: Ed.: For “starts aside” 1859 reads “rends away.”
 
 [^p91-2]: Ed.: For “starts aside” 1859 reads “gives way.”
 
-[^p92-1]: Ed.: See [Zech. xii. 10]{.iref}.
+[^p92-1]: Ed.: See [Zech. 12:10]{.iref}.
 
-[^p92-2]: Ed.: See [Acts ii. 37]{.iref}.
+[^p92-2]: Ed.: See [Acts 2:37]{.iref}.
 
 [^p92-3]: Ed.: 1859 reads “one.”
 
-[^p93-1]: Ed.: [Exod. iv. 12]{.iref}.
+[^p93-1]: Ed.: [Exod. 4:12]{.iref}.
 
-[^p93-2]: Ed.: [1 Cor. xiv. 5]{.iref}.
+[^p93-2]: Ed.: [1 Cor. 14:5]{.iref}.
 
-[^p94-1]: Ed.: See [1 Cor. xiv. 22]{.iref}.
+[^p94-1]: Ed.: See [1 Cor. 14:22]{.iref}.
 
-[^p94-2]: Ed.: [1 Cor. xiv. 23]{.iref}.
+[^p94-2]: Ed.: [1 Cor. 14:23]{.iref}.
 
 [^p95-1]: Ed.: 1885 reads “the ancient language.”
 
-[^p96-1]: Ed.: [1 Cor. xiv. 24, 25]{.iref}.
+[^p96-1]: Ed.: [1 Cor. 14:24, 25]{.iref}.
 
 [^p96-2]: Ed.: 1859 reads “Him.”
 
-[^p96-3]: Ed.: See [Gen. xxviii. 16]{.iref}.
+[^p96-3]: Ed.: See [Gen. 28:16]{.iref}.
 
 [^p98-1]: Ed.: 1885 reads “always.”
 
@@ -86,19 +86,19 @@ In proportion as the power of this one instrument is overlooked, and other means
 
 [^p99-1]: Ed.: 1885 begins a new section here: “II. Christianity and Her Tongue of Fire.”
 
-[^p100-1]: Ed.: [John i. 41]{.iref}.
+[^p100-1]: Ed.: [John 1:41]{.iref}.
 
 [^p100-2]: Ed.: 1885 reads “True, always they did not succeed.”
 
-[^p101-1]: Ed.: See [Acts ii. 4]{.iref}.
+[^p101-1]: Ed.: See [Acts 2:4]{.iref}.
 
-[^p101-2]: Ed.: [Eph. vi. 18, 19]{.iref}.
+[^p101-2]: Ed.: [Eph. 6:18, 19]{.iref}.
 
 [^p102-1]: Ed.: 1885 reads “others.”
 
 [^p102-2]: Ed.: 1885 reads “praise.”
 
-[^p102-3]: Ed.: [1 Cor. ii. 13]{.iref}.
+[^p102-3]: Ed.: [1 Cor. 2:13]{.iref}.
 
 [^p103-1]: Ed.: For “would give” 1885 reads “give to.”
 
