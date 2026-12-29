@@ -1,0 +1,32 @@
+name = ["Phoebe", "Palmer"]
+born = 1807
+dates = "1807–1874"
+tagline = "Methodist writer and teacher of holiness in New York"
+
+[portrait]
+file = "portrait.jpg"
+alt = "Engraved portrait of Phoebe Palmer"
+caption = "From Richard Wheatley’s *Life and Letters of Mrs. Phoebe Palmer* (New York, 1881)"
+source = "https://archive.org/details/lifelettersofmr00whea/page/n8/mode/1up"
+
+[[works]]
+title = "The Way of Holiness"
+note = "With Notes by the Way"
+
+[[works.volumes]]
+id = "woh1"
+label = "The Way of Holiness"
+cite = "Way of Holiness"
+title = "The Way of Holiness"
+ref = "(New York: G. Lane and C. B. Tippett, 1845), "
+scan = "wayofholinesswit01palm"
+folder = "way-of-holiness/way"
+
+[[works.volumes]]
+id = "woh2"
+label = "Notes by the Way"
+cite = "Way of Holiness, Notes by the Way"
+title = "Notes by the Way"
+ref = "(New York: G. Lane and C. B. Tippett, 1845), "
+scan = "wayofholinesswit01palm"
+folder = "way-of-holiness/notes"
