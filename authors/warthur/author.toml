@@ -1,0 +1,50 @@
+name = ["William", "Arthur"]
+born = 1819
+dates = "1819–1901"
+tagline = "Irish Wesleyan minister, missionary and writer"
+
+[portrait]
+file = "portrait.jpg"
+alt = "Engraved portrait of William Arthur"
+caption = "Frontispiece of his *Addresses Delivered in New-York* (New York, 1856)"
+source = "https://archive.org/details/addressesdeliver00arth/page/n7/mode/1up"
+
+[[works]]
+title = "The Tongue of Fire"
+note = "First published in 1856"
+
+[[works.volumes]]
+id = "tongue"
+label = "The Tongue of Fire"
+cite = "Tongue of Fire"
+title = "The Tongue of Fire; or, the True Power of Christianity (London, 1856)"
+ref = "(London: Hamilton, Adams, and Co., 1856), "
+scan = "tongueoffiretrue0000will"
+folder = "tongue-of-fire"
+
+[[works.volumes]]
+id = "tongue1859"
+label = "Preface of 1859"
+cite = "Tongue of Fire, 1859 preface"
+title = "Preface to the eighteenth edition (London, 1859)"
+ref = "18th ed. (London: Wesleyan Conference Office, 1859), "
+scan = "tongueoffireortr0018arth"
+folder = "tongue-of-fire-preface-1859"
+
+[[works.volumes]]
+id = "tongue1880"
+label = "American preface of 1880"
+cite = "Tongue of Fire, 1880 preface"
+title = "Preface to the American edition, dated 1880 (New York, 1893)"
+ref = "(New York: Harper & Brothers, 1893), "
+scan = "tongueoffireortr00arth_2"
+folder = "tongue-of-fire-preface-1880"
+
+[[works.volumes]]
+id = "tongue1885"
+label = "Preface of 1885"
+cite = "Tongue of Fire, 1885 preface"
+title = "Preface to the uniform edition, dated 1885 (London, Charles H. Kelly)"
+ref = "(London: Charles H. Kelly, n.d.), "
+scan = "tongueoffire01arth"
+folder = "tongue-of-fire-preface-1885"
