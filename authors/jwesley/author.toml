@@ -10,8 +10,8 @@ caption = "Frontispiece of Matthew Simpson’s *Cyclopædia of Methodism* (Phila
 source = "https://archive.org/details/cyclopaediaofmet00simp/page/n8/mode/1up"
 
 [[works]]
-title = "The Fifty-Three Sermons"
-note = "Wesley's revised text of 1771"
+title = "Sermons"
+note = "Wesley's own last revisions, 1771 and 1788"
 
 [[works.volumes]]
 id = "serm1"
@@ -48,3 +48,12 @@ title = "Volume IV (Bristol, 1771)"
 ref = "in Works (Bristol: William Pine, 1771), 4:"
 folder = "sermons/vol4"
 scan = "worksofrevjohnwe4wesl"
+
+[[works.volumes]]
+id = "serm5"
+label = "Vol. V"
+cite = "Sermons, Vol. V"
+title = "Volume V (London, 1788)"
+ref = "in Sermons on Several Occasions (London, 1788), 5:"
+folder = "sermons/vol5"
+scan = "sermonsonseveral05wesliala"
