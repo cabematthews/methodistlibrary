@@ -51,6 +51,7 @@ a.pb:target,a.pb.hit{background:var(--acc);color:var(--bg)}
 }
 .footnotes{font-size:16px;border-top:1px solid var(--rule);margin-top:3em}
 .footnotes hr{display:none}
+.text hr{border:0;margin:1.2em 0;height:0} /* a blank line left in the printed page */
 .footnotes p{text-align:left}
 .footnote-ref{font-size:12px;text-decoration:none}
 /* the author's own notes: black marks; the editor's keep the accent color */
