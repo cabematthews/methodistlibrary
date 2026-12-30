@@ -44,10 +44,13 @@ function contents(e){
 function wrapChapter(c,html){
   const i=order.indexOf(c),pv=order[i-1],nx=order[i+1];
   const same=x=>x&&x.ed===c.ed;
+  const links=(k='')=>same(pv)||same(nx)?`<nav class="chapnav${k}" aria-label="Previous and next"><span>${same(pv)?`← <a href="#${pv.id}">${esc(pv.title)}</a>`:''}</span><span>${same(nx)?`<a href="#${nx.id}">${esc(nx.title)}</a> →`:''}</span></nav>`:'';
+  // also at the top, and above the footnotes when there are more than five
+  if((html.match(/class="footnote-back"/g)||[]).length>5)html=html.replace(/<aside [^>]*class="footnotes|<aside class="footnotes/,m=>links(' mid')+m);
   const toc=c.secs.filter(s=>s.l>2).map(s=>`<div class="l${s.l}"><a href="#${s.id}"${s.full?` title="${esc(s.full)}"`:''}>${esc(s.t)}</a></div>`).join('');
   return `<div class="text"><p class="muted" style="text-align:center;margin:0">${esc(c.ed.work)} · <a href="#${c.ed.id}">${esc(c.ed.label)}</a> · pp. ${c.pages.join('–')}</p>
-  ${toc?`<details class="toc"><summary>Sections of this ${esc(c.ed.unit)}</summary>${toc}</details>`:''}<div class="chapter">${html}</div>
-  <nav class="chapnav"><span>${same(pv)?`← <a href="#${pv.id}">${esc(pv.title)}</a>`:''}</span><span>${same(nx)?`<a href="#${nx.id}">${esc(nx.title)}</a> →`:''}</span></nav></div>`;
+  ${links(' top')}${toc?`<details class="toc"><summary>Sections of this ${esc(c.ed.unit)}</summary>${toc}</details>`:''}<div class="chapter">${html}</div>
+  ${links()}</div>`;
 }
 /* Sections that fold: each heading below the title shows or hides what stands under it. */
 const HS='h1,h2,h3,h4,h5,h6',level=h=>+h.tagName[1];
@@ -65,7 +68,7 @@ function foldSections(){
   const isTitle=(h,i)=>!(text&&text.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)&&!heads.slice(i+1).some(x=>level(x)<=level(h));
   const todo=heads.filter((h,i)=>!isTitle(h,i));
   for(const h of todo.reverse()){  // from the end, so that inner sections are wrapped before outer ones
-    const ends=n=>{if(n.nodeType!=1)return false;if(n.matches('.footnotes,.questions'))return true;
+    const ends=n=>{if(n.nodeType!=1)return false;if(n.matches('.footnotes,.questions,.chapnav'))return true;
       const x=n.matches(HS)?n:n.matches('div')&&n.firstElementChild;return x&&x.matches(HS)&&level(x)<=level(h)};
     const body=document.createElement('div');body.className='secbody';
     while(h.nextSibling&&!ends(h.nextSibling))body.append(h.nextSibling);
