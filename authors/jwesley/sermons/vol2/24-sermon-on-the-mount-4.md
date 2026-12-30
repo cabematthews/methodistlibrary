@@ -6,7 +6,7 @@ title: "Sermon 24. Upon Our Lord's Sermon on the Mount, Discourse IV"
 
 ## Sermon 24. Upon Our Lord's Sermon on the Mount: Discourse IV
 
-[[Matt.]{.sc} v. 13, 14, 15, 16.]{.epi}[^p162-1]
+[[Matt.]{.sc} 5:13, 14, 15, 16.]{.epi}[^p162-1]
 
 *Ye are the salt of the earth. But if the salt hath lost its savour, wherewith shall it be salted? It is thenceforth good for nothing, but to be cast out, and trodden under foot of men.*[^p162-2]
 
@@ -113,7 +113,7 @@ I answer, 1. Whether they will finally be lost or saved, you are expresly comman
 
 []{#s24-3-8}8. “We have tried. We have laboured to reform sinners. And what did it avail? On many we could make no impression at all: and if some were changed for a while, yet their goodness was but as the morning dew;[^p185-5] and they were soon as bad, nay worse than ever. So that we only hurt them—and ourselves too; for our minds were hurried and discomposed: perhaps filled with anger instead of love. Therefore we had better have kept our religion to ourselves.”
 
-It is very possible this fact also may be true: That you have tried to do good and have not succeeded; yea, that those who seemed reformed, relapsed into sin, and their last state was worse than the first.[^p185-6] And what marvel? Is the servant above his Master?[^p185-7] But how often did he strive to save sinners; and they would not hear: or when they had followed him a while, they turned back as a dog to his vomit.[^p185-8] But he did not therefore desist from striving to []{.pb n="186"}do good: no more should you, whatever your success be. It is your part, to do as you are commanded: the event is in the hand of God. You are not accountable for this: leave it to him, who orders all things well. *In the morning sow thy seed, and in the evening with-hold not thy hand; for thou knowest not whether shall prosper,* [Eccles. ix. 6.]{.iref to="Eccles. xi. 6"}[^p186-1]
+It is very possible this fact also may be true: That you have tried to do good and have not succeeded; yea, that those who seemed reformed, relapsed into sin, and their last state was worse than the first.[^p185-6] And what marvel? Is the servant above his Master?[^p185-7] But how often did he strive to save sinners; and they would not hear: or when they had followed him a while, they turned back as a dog to his vomit.[^p185-8] But he did not therefore desist from striving to []{.pb n="186"}do good: no more should you, whatever your success be. It is your part, to do as you are commanded: the event is in the hand of God. You are not accountable for this: leave it to him, who orders all things well. *In the morning sow thy seed, and in the evening with-hold not thy hand; for thou knowest not whether shall prosper,* [Eccles. 9:6.]{.iref to="Eccles. 11:6"}[^p186-1]
 
 “But the trial hurries and frets your own soul.” Perhaps it did so for this very reason, because you thought you was accountable for the event, which no man is, nor indeed can be. Or perhaps, because you was off your guard; you was not watchful over your own spirit. But this is no reason for disobeying God. Try again; but try more warily than before. Do good (as you forgive) *not seven times only; but until seventy times seven.*[^p186-2] Only be wiser by experience: attempt it every time more cautiously than before. Be more humbled before God, more deeply convinced, that of yourself you can do nothing.[^p186-3] Be more jealous over your own spirit: more gentle and watchful unto prayer.[^p186-4] Thus *cast your bread upon the waters, and you shall find it again after many days.*[^p186-5]
 
@@ -129,318 +129,318 @@ It is very possible this fact also may be true: That you have tried to do good a
 
 [^p162-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 162-189. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p162-2]: Ed.: Matt. v. 13.
+[^p162-2]: Ed.: Matt. 5:13.
 
-[^p162-3]: Ed.: Matt. v. 14.
+[^p162-3]: Ed.: Matt. 5:14.
 
-[^p162-4]: Ed.: Matt. v. 15.
+[^p162-4]: Ed.: Matt. 5:15.
 
-[^p162-5]: Ed.: Matt. v. 16.
+[^p162-5]: Ed.: Matt. 5:16.
 
-[^p162-6]: Ed.: Compare Ps. xxix. 2; 1 Pet. iii. 4. The paragraph after this one is numbered 3 in 1771; there is no 2 before Part I. begins. It may belong at the words "From the hour men begin."
+[^p162-6]: Ed.: Compare Ps. 29:2; 1 Pet. 3:4. The paragraph after this one is numbered 3 in 1771; there is no 2 before Part I. begins. It may belong at the words "From the hour men begin."
 
-[^p163-1]: Ed.: Col. iii. 10.
+[^p163-1]: Ed.: Col. 3:10.
 
-[^p163-2]: Ed.: Heb. i. 3.
+[^p163-2]: Ed.: Heb. 1:3.
 
 [^p163-3]: Ed.: The 1771 printing has two wrong letters in this Greek ([αῆς δόξηε]{lang=grc}); they are corrected here.
 
 [^p163-4]: Tr.: "the brightness of his glory," which Wesley renders again in the next words.
 
-[^p163-5]: Ed.: Heb. i. 3.
+[^p163-5]: Ed.: Heb. 1:3.
 
-[^p163-6]: Ed.: Compare Exod. xxxiii. 20.
+[^p163-6]: Ed.: Compare Exod. 33:20.
 
-[^p163-7]: Tr.: "the express image of his person," Heb. i. 3.
+[^p163-7]: Tr.: "the express image of his person," Heb. 1:3.
 
-[^p163-8]: Ed.: 1 Cor. xiv. 1.
+[^p163-8]: Ed.: 1 Cor. 14:1.
 
-[^p164-1]: Ed.: Compare John iv. 24; Eph. iv. 23.
+[^p164-1]: Ed.: Compare John 4:24; Eph. 4:23.
 
-[^p164-2]: Ed.: Compare Ps. iv. 4.
+[^p164-2]: Ed.: Compare Ps. 4:4.
 
 [^p164-3]: Ed.: Wesley does not name the writers he quotes here and in the words "work all virtues in the will," and the editor has not found the source.
 
-[^p164-4]: Ed.: Compare 1 Cor. xii. 31.
+[^p164-4]: Ed.: Compare 1 Cor. 12:31.
 
-[^p164-5]: Ed.: Compare James iii. 15, 17.
+[^p164-5]: Ed.: Compare James 3:15, 17.
 
-[^p164-6]: Ed.: Acts xiii. 10.
+[^p164-6]: Ed.: Acts 13:10.
 
-[^p164-7]: Ed.: Matt. xxiv. 24.
+[^p164-7]: Ed.: Matt. 24:24.
 
-[^p165-1]: Ed.: Job xix. 20.
+[^p165-1]: Ed.: Job 19:20.
 
-[^p165-2]: Ed.: 2 Cor. xi. 14.
+[^p165-2]: Ed.: 2 Cor. 11:14.
 
-[^p165-3]: Ed.: Matt. v. 13, 14, 15, 16.
+[^p165-3]: Ed.: Matt. 5:13, 14, 15, 16.
 
-[^p166-1]: Ed.: Eph. iv. 30.
+[^p166-1]: Ed.: Eph. 4:30.
 
-[^p166-2]: Ed.: Matt. vi. 6.
+[^p166-2]: Ed.: Matt. 6:6.
 
-[^p168-1]: Ed.: Compare 1 John ii. 12-14.
+[^p168-1]: Ed.: Compare 1 John 2:12-14.
 
-[^p168-2]: Ed.: Gal. vi. 10.
+[^p168-2]: Ed.: Gal. 6:10.
 
-[^p168-3]: 1 Cor. v. 9.
+[^p168-3]: 1 Cor. 5:9.
 
-[^p169-1]: Ed.: 1 Cor. v. 10.
+[^p169-1]: Ed.: 1 Cor. 5:10.
 
-[^p169-2]: Ed.: 1 Cor. v. 11.
+[^p169-2]: Ed.: 1 Cor. 5:11.
 
-[^p169-3]: Ed.: 1 Cor. v. 11.
+[^p169-3]: Ed.: 1 Cor. 5:11.
 
 [^p169-4]: Ver. 11.
 
-[^p169-5]: Ed.: 2 Thess. iii. 15.
+[^p169-5]: Ed.: 2 Thess. 3:15.
 
-[^p169-6]: 2 Thess. iii. 15.
+[^p169-6]: 2 Thess. 3:15.
 
-[^p170-1]: Ed.: Matt. v. 38.
+[^p170-1]: Ed.: Matt. 5:38.
 
-[^p170-2]: Ed.: Matt. v. 38, 39.
+[^p170-2]: Ed.: Matt. 5:38, 39.
 
-[^p170-3]: Ed.: Matt. v. 44.
+[^p170-3]: Ed.: Matt. 5:44.
 
-[^p171-1]: Ed.: Matt. v. 13.
+[^p171-1]: Ed.: Matt. 5:13.
 
-[^p171-2]: Ed.: 2 Pet. i. 4.
+[^p171-2]: Ed.: 2 Pet. 1:4.
 
-[^p171-3]: Ed.: Matt. v. 13.
+[^p171-3]: Ed.: Matt. 5:13.
 
-[^p171-4]: Ed.: Tit. ii. 14.
+[^p171-4]: Ed.: Tit. 2:14.
 
-[^p172-1]: Ed.: Matt. v. 13.
+[^p172-1]: Ed.: Matt. 5:13.
 
-[^p172-2]: Ed.: Compare Ps. xviii. 42.
+[^p172-2]: Ed.: Compare Ps. 18:42.
 
-[^p172-3]: Ed.: Matt. v. 13.
+[^p172-3]: Ed.: Matt. 5:13.
 
-[^p172-4]: Ed.: Dan. xii. 2.
+[^p172-4]: Ed.: Dan. 12:2.
 
-[^p172-5]: Ed.: Phil. iii. 9.
+[^p172-5]: Ed.: Phil. 3:9.
 
-[^p172-6]: Ed.: John xv. 2.
+[^p172-6]: Ed.: John 15:2.
 
-[^p172-7]: Ed.: John xv. 5.
+[^p172-7]: Ed.: John 15:5.
 
-[^p172-8]: Ed.: John xv. 6.
+[^p172-8]: Ed.: John 15:6.
 
-[^p172-9]: John xv. 2, 5, 6.
+[^p172-9]: John 15:2, 5, 6.
 
-[^p172-10]: Ed.: Heb. vi. 5.
+[^p172-10]: Ed.: Heb. 6:5.
 
-[^p172-11]: Ed.: James v. 11.
+[^p172-11]: Ed.: James 5:11.
 
-[^p172-12]: Ed.: 1 Pet. ii. 3.
+[^p172-12]: Ed.: 1 Pet. 2:3.
 
-[^p172-13]: Ed.: 2 Pet. ii. 21.
+[^p172-13]: Ed.: 2 Pet. 2:21.
 
-[^p172-14]: Ed.: Heb. vi. 4.
+[^p172-14]: Ed.: Heb. 6:4.
 
-[^p172-15]: Ed.: 2 Cor. iv. 6.
+[^p172-15]: Ed.: 2 Cor. 4:6.
 
-[^p172-16]: Ed.: Heb. vi. 4.
+[^p172-16]: Ed.: Heb. 6:4.
 
-[^p172-17]: Ed.: Eph. i. 7.
+[^p172-17]: Ed.: Eph. 1:7.
 
-[^p172-18]: Ed.: Heb. vi. 4.
+[^p172-18]: Ed.: Heb. 6:4.
 
-[^p173-1]: Ed.: Rom. v. 5.
+[^p173-1]: Ed.: Rom. 5:5.
 
 [^p173-2]: Tr.: "and having fallen away." The common version has "if they shall fall away."
 
-[^p173-3]: Ed.: Heb. vi. 6.
+[^p173-3]: Ed.: Heb. 6:6.
 
-[^p173-4]: Heb. vi. 4, &c.
+[^p173-4]: Heb. 6:4, &c.
 
-[^p173-5]: Ed.: Heb. vi. 4.
+[^p173-5]: Ed.: Heb. 6:4.
 
-[^p173-6]: Ed.: 1 John ii. 1.
+[^p173-6]: Ed.: 1 John 2:1.
 
-[^p173-7]: Ed.: 1 John ii. 1, 2.
+[^p173-7]: Ed.: 1 John 2:1, 2.
 
-[^p173-8]: Ed.: Heb. iii. 13.
+[^p173-8]: Ed.: Heb. 3:13.
 
-[^p173-9]: Ed.: Heb. x. 26.
+[^p173-9]: Ed.: Heb. 10:26.
 
-[^p174-1]: Ed.: Heb. x. 26, 27. 1797 reads "looking for of judgment and fiery indignation," as in the common version.
+[^p174-1]: Ed.: Heb. 10:26, 27. 1797 reads "looking for of judgment and fiery indignation," as in the common version.
 
-[^p175-1]: Ed.: Matt. v. 14.
+[^p175-1]: Ed.: Matt. 5:14.
 
-[^p175-2]: Ed.: Matt. v. 14.
+[^p175-2]: Ed.: Matt. 5:14.
 
-[^p175-3]: Ed.: Matt. v. 48.
+[^p175-3]: Ed.: Matt. 5:48.
 
-[^p175-4]: Ed.: John iii. 19.
+[^p175-4]: Ed.: John 3:19.
 
-[^p175-5]: Ed.: Matt. vi. 23.
+[^p175-5]: Ed.: Matt. 6:23.
 
-[^p175-6]: Ed.: Matt. v. 11.
+[^p175-6]: Ed.: Matt. 5:11.
 
-[^p175-7]: Ed.: Rom. ii. 7.
+[^p175-7]: Ed.: Rom. 2:7.
 
-[^p176-1]: Ed.: Rom. xii. 21.
+[^p176-1]: Ed.: Rom. 12:21.
 
-[^p176-2]: Ed.: Eph. iv. 23.
+[^p176-2]: Ed.: Eph. 4:23.
 
-[^p176-3]: Ed.: Matt. v. 15.
+[^p176-3]: Ed.: Matt. 5:15.
 
-[^p176-4]: Ed.: Compare 1 Tim. vi. 20.
+[^p176-4]: Ed.: Compare 1 Tim. 6:20.
 
-[^p176-5]: Ed.: Col. ii. 18.
+[^p176-5]: Ed.: Col. 2:18.
 
-[^p177-1]: Ed.: Matt. v. 15.
+[^p177-1]: Ed.: Matt. 5:15.
 
-[^p177-2]: Ed.: Acts xiv. 17.
+[^p177-2]: Ed.: Acts 14:17.
 
-[^p177-3]: Ed.: 2 Pet. i. 19.
+[^p177-3]: Ed.: 2 Pet. 1:19.
 
-[^p177-4]: Ed.: Ps. xxii. 30.
+[^p177-4]: Ed.: Ps. 22:30.
 
-[^p177-5]: Ed.: Luke i. 79.
+[^p177-5]: Ed.: Luke 1:79.
 
 [^p177-6]: Ed.: So printed in 1771, for "where both"; 1797 reads "where."
 
-[^p177-7]: Ed.: Rev. ii. 24.
+[^p177-7]: Ed.: Rev. 2:24.
 
-[^p178-1]: Ed.: Ps. li. 16, 17.
+[^p178-1]: Ed.: Ps. 51:16, 17.
 
-[^p179-1]: Ed.: Rom. xii. 1.
+[^p179-1]: Ed.: Rom. 12:1.
 
-[^p179-2]: Ed.: Rom. xii. 1.
+[^p179-2]: Ed.: Rom. 12:1.
 
-[^p179-3]: Ed.: Rom. xiii. 10; 1 Tim. i. 5.
+[^p179-3]: Ed.: Rom. 13:10; 1 Tim. 1:5.
 
-[^p179-4]: Ed.: 1 Cor. xiii. 3.
+[^p179-4]: Ed.: 1 Cor. 13:3.
 
-[^p179-5]: Ed.: 1 Cor. xiv. 1.
+[^p179-5]: Ed.: 1 Cor. 14:1.
 
-[^p179-6]: Ed.: 1 Cor. xii. 31.
+[^p179-6]: Ed.: 1 Cor. 12:31.
 
-[^p179-7]: Ed.: 1 Tim. i. 5.
+[^p179-7]: Ed.: 1 Tim. 1:5.
 
-[^p179-8]: Ed.: Rom. xiii. 10.
+[^p179-8]: Ed.: Rom. 13:10.
 
-[^p179-9]: Ed.: 1 Tim. i. 5.
+[^p179-9]: Ed.: 1 Tim. 1:5.
 
-[^p179-10]: Ed.: Matt. x. 42.
+[^p179-10]: Ed.: Matt. 10:42.
 
-[^p180-1]: Ed.: 1 Cor. xii. 31.
+[^p180-1]: Ed.: 1 Cor. 12:31.
 
-[^p180-2]: 1 Cor. xiv. 1.
+[^p180-2]: 1 Cor. 14:1.
 
-[^p180-3]: Ed.: 2 Cor. xii. 15.
+[^p180-3]: Ed.: 2 Cor. 12:15.
 
-[^p180-4]: Ed.: Gal. vi. 10.
+[^p180-4]: Ed.: Gal. 6:10.
 
-[^p180-5]: Ed.: 1 Cor. xii. 31.
+[^p180-5]: Ed.: 1 Cor. 12:31.
 
-[^p180-6]: Ed.: 1 Cor. xii. 31.
+[^p180-6]: Ed.: 1 Cor. 12:31.
 
-[^p180-7]: 1 Cor. xii. 31.
+[^p180-7]: 1 Cor. 12:31.
 
-[^p180-8]: Ed.: 1 Cor. xii. 30.
+[^p180-8]: Ed.: 1 Cor. 12:30.
 
-[^p181-1]: Ed.: Matt. xix. 6.
+[^p181-1]: Ed.: Matt. 19:6.
 
-[^p181-2]: Ed.: John iv. 24.
+[^p181-2]: Ed.: John 4:24.
 
-[^p181-3]: Ed.: 1 Cor. vii. 32, 35.
+[^p181-3]: Ed.: 1 Cor. 7:32, 35.
 
-[^p181-4]: Ed.: Hab. i. 13.
+[^p181-4]: Ed.: Hab. 1:13.
 
-[^p181-5]: Ed.: Exod. xxxiv. 6, 7.
+[^p181-5]: Ed.: Exod. 34:6, 7.
 
-[^p181-6]: Ed.: Isa. xxxviii. 17.
+[^p181-6]: Ed.: Isa. 38:17.
 
-[^p181-7]: Ed.: Eph. i. 6.
+[^p181-7]: Ed.: Eph. 1:6.
 
-[^p181-8]: Ed.: Mark xii. 30.
+[^p181-8]: Ed.: Mark 12:30.
 
-[^p181-9]: Ed.: 1 John iii. 3.
+[^p181-9]: Ed.: 1 John 3:3.
 
-[^p182-1]: Ed.: 1 Cor. vi. 20.
+[^p182-1]: Ed.: 1 Cor. 6:20.
 
-[^p182-2]: Ed.: 1 Cor. x. 31.
+[^p182-2]: Ed.: 1 Cor. 10:31.
 
-[^p182-3]: Ed.: Heb. xi. 27.
+[^p182-3]: Ed.: Heb. 11:27.
 
-[^p182-4]: Ed.: Compare Col. iii. 23.
+[^p182-4]: Ed.: Compare Col. 3:23.
 
-[^p182-5]: Ed.: Col. iii. 17.
+[^p182-5]: Ed.: Col. 3:17.
 
-[^p183-1]: Ed.: Matt. ix. 13.
+[^p183-1]: Ed.: Matt. 9:13.
 
 [^p183-2]: Ed.: Wesley does not say where these lines come from, and the editor has not found the source.
 
-[^p184-1]: Ed.: Eph. iv. 24.
+[^p184-1]: Ed.: Eph. 4:24.
 
-[^p184-2]: Ed.: Compare Ps. lxxiv. 13, *Prayer Book* version.
+[^p184-2]: Ed.: Compare Ps. 74:13, *Prayer Book* version.
 
-[^p184-3]: Ed.: Matt. vii. 7; compare James i. 5.
+[^p184-3]: Ed.: Matt. 7:7; compare James 1:5.
 
-[^p184-4]: Ed.: Matt. vii. 6.
+[^p184-4]: Ed.: Matt. 7:6.
 
-[^p184-5]: Ed.: Compare Matt. xxv. 41-46.
+[^p184-5]: Ed.: Compare Matt. 25:41-46.
 
-[^p184-6]: Ed.: Eph. iv. 16.
+[^p184-6]: Ed.: Eph. 4:16.
 
-[^p185-1]: Ed.: 1 Cor. xii. 21.
+[^p185-1]: Ed.: 1 Cor. 12:21.
 
-[^p185-2]: Ed.: 1 Cor. xii. 21.
+[^p185-2]: Ed.: 1 Cor. 12:21.
 
-[^p185-3]: Ed.: Compare 1 Cor. vii. 16; Matt. xviii. 15.
+[^p185-3]: Ed.: Compare 1 Cor. 7:16; Matt. 18:15.
 
-[^p185-4]: Ed.: James v. 20.
+[^p185-4]: Ed.: James 5:20.
 
-[^p185-5]: Ed.: Hos. vi. 4.
+[^p185-5]: Ed.: Hos. 6:4.
 
-[^p185-6]: Ed.: Matt. xii. 45.
+[^p185-6]: Ed.: Matt. 12:45.
 
-[^p185-7]: Ed.: Matt. x. 24.
+[^p185-7]: Ed.: Matt. 10:24.
 
-[^p185-8]: Ed.: 2 Pet. ii. 22.
+[^p185-8]: Ed.: 2 Pet. 2:22.
 
-[^p186-1]: Ed.: So printed in 1771; the words are in Eccles. xi. 6, which 1797 gives.
+[^p186-1]: Ed.: So printed in 1771; the words are in Eccles. 11:6, which 1797 gives.
 
-[^p186-2]: Ed.: Matt. xviii. 22.
+[^p186-2]: Ed.: Matt. 18:22.
 
-[^p186-3]: Ed.: Compare John xv. 5.
+[^p186-3]: Ed.: Compare John 15:5.
 
-[^p186-4]: Ed.: 1 Pet. iv. 7.
+[^p186-4]: Ed.: 1 Pet. 4:7.
 
-[^p186-5]: Ed.: Eccles. xi. 1.
+[^p186-5]: Ed.: Eccles. 11:1.
 
-[^p186-6]: Ed.: Matt. v. 16.
+[^p186-6]: Ed.: Matt. 5:16.
 
-[^p187-1]: Ed.: Matt. v. 16.
+[^p187-1]: Ed.: Matt. 5:16.
 
-[^p187-2]: Ed.: James iii. 13.
+[^p187-2]: Ed.: James 3:13.
 
-[^p187-3]: Ed.: Matt. v. 12.
+[^p187-3]: Ed.: Matt. 5:12.
 
-[^p187-4]: Ed.: Matt. v. 16.
+[^p187-4]: Ed.: Matt. 5:16.
 
-[^p188-1]: Ed.: Matt. v. 16.
+[^p188-1]: Ed.: Matt. 5:16.
 
-[^p188-2]: Ed.: Rom. xii. 9.
+[^p188-2]: Ed.: Rom. 12:9.
 
-[^p188-3]: Ed.: 1 Pet. ii. 22.
+[^p188-3]: Ed.: 1 Pet. 2:22.
 
-[^p188-4]: Ed.: Acts iv. 13.
+[^p188-4]: Ed.: Acts 4:13.
 
-[^p188-5]: Ed.: 1 Pet. ii. 25.
+[^p188-5]: Ed.: 1 Pet. 2:25.
 
-[^p188-6]: Ed.: Matt. v. 16.
+[^p188-6]: Ed.: Matt. 5:16.
 
-[^p188-7]: Ed.: Eph. vi. 10.
+[^p188-7]: Ed.: Eph. 6:10.
 
-[^p188-8]: Ed.: 1 Pet. iv. 10.
+[^p188-8]: Ed.: 1 Pet. 4:10.
 
-[^p189-1]: Ed.: Eccles. ix. 10.
+[^p189-1]: Ed.: Eccles. 9:10.
 
-[^p189-2]: Ed.: 1 Cor. xv. 58.
+[^p189-2]: Ed.: 1 Cor. 15:58.
 
-[^p189-3]: Ed.: 1 Cor. xv. 58.
+[^p189-3]: Ed.: 1 Cor. 15:58.

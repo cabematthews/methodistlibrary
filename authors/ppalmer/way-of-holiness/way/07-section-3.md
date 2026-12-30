@@ -40,12 +40,12 @@ And here most emphatically could she say, she was led by a “way she knew not;�
 
 It was thus, waiting child of Jesus, that this traveler in the King’s highway was directed onward, through the teachings of the word of God, and induced so confidently to affirm, in reply to the brother, “*There is a shorter way.*”
 
-[^p25-1]: Ed.: From the hymn “Still, for thy loving kindness, Lord,” no. 81 in the *Collection of Hymns* of the Methodist Episcopal Church (1847). The quoted words are from Ps. xlvi. 10.
+[^p25-1]: Ed.: From the hymn “Still, for thy loving kindness, Lord,” no. 81 in the *Collection of Hymns* of the Methodist Episcopal Church (1847). The quoted words are from Ps. 46:10.
 
-[^p25-2]: Ed.: See Heb. iv. 12.
+[^p25-2]: Ed.: See Heb. 4:12.
 
-[^p26-1]: Ed.: Gal. vi. 10.
+[^p26-1]: Ed.: Gal. 6:10.
 
-[^p26-2]: Ed.: Col. i. 10.
+[^p26-2]: Ed.: Col. 1:10.
 
-[^p27-1]: Ed.: Rom. viii. 26.
+[^p27-1]: Ed.: Rom. 8:26.

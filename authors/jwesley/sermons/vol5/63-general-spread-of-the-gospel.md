@@ -6,7 +6,7 @@ title: "Sermon 63. The General Spread of the Gospel"
 
 ## Sermon 63. The General Spread of the Gospel
 
-[[Isaiah]{.sc} xi. 9.]{.epi}[^p191-1]
+[[Isaiah]{.sc} 11:9.]{.epi}[^p191-1]
 
 *The earth shall be full of the knowledge of the Lord, as the waters cover the sea.*
 
@@ -90,15 +90,15 @@ And this difference in his usual manner of working, was observable not only in *
 
 []{#s63-0-23}23. We may reasonably believe, that the Heathen Nations which are mingled with the Christians, and those that bordering upon Christian Nations, have constant and familiar intercourse with them, will be some of the first who learn to worship God in spirit and in truth: those for instance that live on the continent of *America,* or in the islands that have received colonies from *Europe.* Such are likewise all those inhabitants of the East Indies that adjoin to any of the Christian settlements. To these may be added, numerous tribes of *Tartars,* the heathen parts of the *Russias,* and the inhabitants of *Norway, Finland,* and *Lapland.* Probably these will be []{.pb n="204"}followed, by those more distant nations with whom the Christians trade: to whom they will impart what is of infinitely more value than earthly pearls, or gold and silver. The God of love will then prepare his Messengers and make a way, into the polar regions, into the deepest recesses of *America,* and into the interior parts of *Africa:* yea, into the heart of *China* and *Japan,* with the countries adjoining[^p204-1] them. And *their sound* will then *go forth into all lands, and their voice to the ends of the earth.*[^p204-2]
 
-[]{#s63-0-24}24. But one considerable difficulty still remains. There are a[^p204-3] very many heathen nations in the world, that have no intercourse, either by trade or any other means with Christians of any kind. Such are the inhabitants of the numerous islands in the South Sea, and probably in all large branches of the Ocean. Now what shall be done for these poor outcasts of men? *How shall they believe,*[^p204-4] saith the Apostle, *in him whom[^p204-5] they have not heard? And how shall they hear, without a preacher?*[^p204-6] You may add, *And how shall they preach, unless they be sent?*[^p204-7] Yea, but is not God able to send them? Cannot he raise them up, as it were out of the stones?[^p204-8] And can he ever want means of sending them? No: were there no other means, he can *take them by his Spirit* (as he did *Ezekiel,* chap. ii. 12.)[^p204-9] or by *his Angel,* as he did *Philip,* (Acts viii.) and set them down wheresoever it pleaseth him. Yea, he can find out a thousand ways, to foolish man unknown. And he surely will: for heaven and earth may pass away; but his word shall not pass away.[^p204-10] He will *give his Son the uttermost part of the earth for his possession.*[^p204-11]
+[]{#s63-0-24}24. But one considerable difficulty still remains. There are a[^p204-3] very many heathen nations in the world, that have no intercourse, either by trade or any other means with Christians of any kind. Such are the inhabitants of the numerous islands in the South Sea, and probably in all large branches of the Ocean. Now what shall be done for these poor outcasts of men? *How shall they believe,*[^p204-4] saith the Apostle, *in him whom[^p204-5] they have not heard? And how shall they hear, without a preacher?*[^p204-6] You may add, *And how shall they preach, unless they be sent?*[^p204-7] Yea, but is not God able to send them? Cannot he raise them up, as it were out of the stones?[^p204-8] And can he ever want means of sending them? No: were there no other means, he can *take them by his Spirit* (as he did *Ezekiel,* chap. 2:12.)[^p204-9] or by *his Angel,* as he did *Philip,* (Acts 8) and set them down wheresoever it pleaseth him. Yea, he can find out a thousand ways, to foolish man unknown. And he surely will: for heaven and earth may pass away; but his word shall not pass away.[^p204-10] He will *give his Son the uttermost part of the earth for his possession.*[^p204-11]
 
-[]{#s63-0-25}[]{.pb n="205"}25. *And so all Israel*[^p205-1] too *shall be saved.* For *blindness has happened to Israel,* (as the great Apostle observes, Romans xi. 25, &c.) till the fulness of the *Gentiles be come in.*[^p205-2] Then *the Deliverer that cometh out of Sion, shall turn away iniquity from Jacob. God hath*[^p205-3] now *concluded them all in unbelief, that he may have mercy upon all.*[^p205-4] Yea, and he will so have mercy upon all Israel, as to give them all temporal, with all spiritual blessings. For this is the promise, *For the Lord thy God will gather thee from all nations, whither the Lord thy God hath scattered thee. And the Lord thy God will bring thee into the land which thy fathers possessed, and thou shalt possess it. And the Lord thy God will circumcise thine heart, and the heart of thy seed, to love the Lord thy God with all thy heart, and with all thy soul,* Deut. xxx. 3. Again, *I will gather them out of all countries, whither I have driven them: and I will bring them again to this place, and I will cause them to dwell safely. And I will give them one heart and one way, that they may fear me for ever. I will put my fear into their hearts, that they shall not depart from me. And I will plant them in this land assuredly, with all my heart and with all my soul,* Jeremiah xxxii. 37, &c.
+[]{#s63-0-25}[]{.pb n="205"}25. *And so all Israel*[^p205-1] too *shall be saved.* For *blindness has happened to Israel,* (as the great Apostle observes, Romans 11:25, &c.) till the fulness of the *Gentiles be come in.*[^p205-2] Then *the Deliverer that cometh out of Sion, shall turn away iniquity from Jacob. God hath*[^p205-3] now *concluded them all in unbelief, that he may have mercy upon all.*[^p205-4] Yea, and he will so have mercy upon all Israel, as to give them all temporal, with all spiritual blessings. For this is the promise, *For the Lord thy God will gather thee from all nations, whither the Lord thy God hath scattered thee. And the Lord thy God will bring thee into the land which thy fathers possessed, and thou shalt possess it. And the Lord thy God will circumcise thine heart, and the heart of thy seed, to love the Lord thy God with all thy heart, and with all thy soul,* Deut. 30:3. Again, *I will gather them out of all countries, whither I have driven them: and I will bring them again to this place, and I will cause them to dwell safely. And I will give them one heart and one way, that they may fear me for ever. I will put my fear into their hearts, that they shall not depart from me. And I will plant them in this land assuredly, with all my heart and with all my soul,* Jeremiah 32:37, &c.
 
-Yet again: *I will take you from among the heathen; and gather you out of all countries, and will bring you into your own land. Then will I sprinkle clean water upon you, and ye shall be clean: from all your filthiness and from all your idols will I cleanse you. And ye shall dwell in the land that I gave to your fathers; and ye shall be my people, and I will be your God,* Ezekiel xxxvi. 24, &c.
+Yet again: *I will take you from among the heathen; and gather you out of all countries, and will bring you into your own land. Then will I sprinkle clean water upon you, and ye shall be clean: from all your filthiness and from all your idols will I cleanse you. And ye shall dwell in the land that I gave to your fathers; and ye shall be my people, and I will be your God,* Ezekiel 36:24, &c.
 
-[]{#s63-0-26}26. At that time will be accomplished, all those glorious promises made to the Christian Church, []{.pb n="206"}which will not then be confined to this or that nation, but will include all the inhabitants of the earth. *They shall not hurt, nor destroy in all my holy mountain,* Isaiah xi. 9. *Violence shall no more be heard in thy land, wasting nor destruction within thy borders; but thou shalt call thy walls salvation, and thy gates, praise.* Thou shalt be encompast on every side with salvation, and all that go through thy gates shall praise God. *The sun shall be no more thy light by day, neither for brightness shall the moon give light unto thee, but the Lord shall be unto thee an everlasting light, and thy God thy glory.*[^p206-1] The light of the sun and moon shall be swallowed up in the light of his countenance shining upon thee. *Thy people also shall be righteous; the work of my hands that I may be glorified. As the earth bringeth forth her bud, and the garden causeth the things that are sown in it to spring forth; so the Lord God will cause righteousness and praise to spring forth before all the nations,* Isaiah lxii. 14, &c.[^p206-2]
+[]{#s63-0-26}26. At that time will be accomplished, all those glorious promises made to the Christian Church, []{.pb n="206"}which will not then be confined to this or that nation, but will include all the inhabitants of the earth. *They shall not hurt, nor destroy in all my holy mountain,* Isaiah 11:9. *Violence shall no more be heard in thy land, wasting nor destruction within thy borders; but thou shalt call thy walls salvation, and thy gates, praise.* Thou shalt be encompast on every side with salvation, and all that go through thy gates shall praise God. *The sun shall be no more thy light by day, neither for brightness shall the moon give light unto thee, but the Lord shall be unto thee an everlasting light, and thy God thy glory.*[^p206-1] The light of the sun and moon shall be swallowed up in the light of his countenance shining upon thee. *Thy people also shall be righteous; the work of my hands that I may be glorified. As the earth bringeth forth her bud, and the garden causeth the things that are sown in it to spring forth; so the Lord God will cause righteousness and praise to spring forth before all the nations,* Isaiah 62:14, &c.[^p206-2]
 
-[]{#s63-0-27}27. This I apprehend to be the answer, yea, the only full and satisfactory answer that can be given, to the objection against the wisdom and goodness of God, taken from the present state of the world. It will not always be thus: these things are only permitted for a season, by the great Governor of the world, that he may draw immense, eternal good out of this temporary evil. This is the very key which the Apostle himself gives us in the words above recited, *God hath concluded them all under sin, that he might have mercy upon all!*[^p206-3] In view of this glorious event, how well may we cry out, *O the depth of the riches both of the wisdom and knowledge of God!*[^p206-4] Although for a season *his judgments were unsearchable, []{.pb n="207"}and his ways past finding out,* Romans xi. 32, 33. It is enough, we are assured of this one point, that all these transient evils will issue well; will have a happy conclusion, and that “Mercy first and last will reign.”[^p207-1] All unprejudiced persons may see with their eyes, That he is already renewing the face of the earth. And we have strong reason to hope, that the work he hath begun, he will carry on unto the day of the Lord Jesus:[^p207-2] that he will never intermit this blessed work of his spirit, until he has fulfilled all his promises: until he hath put a period to sin and misery, and infirmity, and death; and re-established universal holiness and happiness, and caused all the inhabitants of the earth to sing together, *Hallelujah! The Lord God omnipotent reigneth! Blessing, and glory, and wisdom, and honour, and power, and might be unto our God for ever and ever!* Rev. vii. 12.[^p207-3]
+[]{#s63-0-27}27. This I apprehend to be the answer, yea, the only full and satisfactory answer that can be given, to the objection against the wisdom and goodness of God, taken from the present state of the world. It will not always be thus: these things are only permitted for a season, by the great Governor of the world, that he may draw immense, eternal good out of this temporary evil. This is the very key which the Apostle himself gives us in the words above recited, *God hath concluded them all under sin, that he might have mercy upon all!*[^p206-3] In view of this glorious event, how well may we cry out, *O the depth of the riches both of the wisdom and knowledge of God!*[^p206-4] Although for a season *his judgments were unsearchable, []{.pb n="207"}and his ways past finding out,* Romans 11:32, 33. It is enough, we are assured of this one point, that all these transient evils will issue well; will have a happy conclusion, and that “Mercy first and last will reign.”[^p207-1] All unprejudiced persons may see with their eyes, That he is already renewing the face of the earth. And we have strong reason to hope, that the work he hath begun, he will carry on unto the day of the Lord Jesus:[^p207-2] that he will never intermit this blessed work of his spirit, until he has fulfilled all his promises: until he hath put a period to sin and misery, and infirmity, and death; and re-established universal holiness and happiness, and caused all the inhabitants of the earth to sing together, *Hallelujah! The Lord God omnipotent reigneth! Blessing, and glory, and wisdom, and honour, and power, and might be unto our God for ever and ever!* Rev. 7:12.[^p207-3]
 
 [^p191-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 191-207; the title stands on a page of its own, p. 189. The number is that of Thomas Jackson's edition of the *Works* (1829). The sermon was first printed in the *Arminian Magazine,* vol. VI (1783), pp. 341-348 and 397-403, and the text has been compared with that printing. It is dated there at the end, "Dublin, April 22, 1783."
 
@@ -116,51 +116,51 @@ Yet again: *I will take you from among the heathen; and gather you out of all co
 
 [^p193-1]: Ed.: 1783 has "more real."
 
-[^p194-1]: Ed.: 1 Pet. i. 15.
+[^p194-1]: Ed.: 1 Pet. 1:15.
 
-[^p194-2]: Ed.: Rom. xiv. 17.
+[^p194-2]: Ed.: Rom. 14:17.
 
-[^p194-3]: Ed.: Phil. ii. 5.
+[^p194-3]: Ed.: Phil. 2:5.
 
-[^p194-4]: Ed.: 1 John ii. 6.
+[^p194-4]: Ed.: 1 John 2:6.
 
 [^p194-5]: Ed.: 1783 has "so."
 
-[^p194-6]: Ed.: Compare John xvi. 11.
+[^p194-6]: Ed.: Compare John 16:11.
 
-[^p194-7]: Ed.: Ps. ii. 8; Isa. xi. 9.
+[^p194-7]: Ed.: Ps. 2:8; Isa. 11:9.
 
-[^p195-1]: Ed.: Gen. i. 3.
+[^p195-1]: Ed.: Gen. 1:3.
 
-[^p195-2]: Ed.: Gal. ii. 20.
+[^p195-2]: Ed.: Gal. 2:20.
 
-[^p195-3]: Ed.: Compare Luke x. 42.
+[^p195-3]: Ed.: Compare Luke 10:42.
 
 [^p196-1]: Ed.: The editor has not found the source of this line.
 
-[^p196-2]: Ed.: Compare Luke x. 18.
+[^p196-2]: Ed.: Compare Luke 10:18.
 
-[^p196-3]: Ed.: Compare Acts vii. 51.
+[^p196-3]: Ed.: Compare Acts 7:51.
 
-[^p196-4]: Ed.: Compare Luke vii. 30.
+[^p196-4]: Ed.: Compare Luke 7:30.
 
 [^p196-5]: Ed.: 1783 has not "had."
 
-[^p196-6]: Ed.: Deut. xxx. 19.
+[^p196-6]: Ed.: Deut. 30:19.
 
 [^p196-7]: Ed.: Compare Augustine, *Sermon* 169, 13. Wesley gives the English in the next words.
 
-[^p197-1]: Ed.: Compare Phil. ii. 13.
+[^p197-1]: Ed.: Compare Phil. 2:13.
 
 [^p197-2]: Ed.: 1783 has "Christ."
 
-[^p197-3]: Ed.: Compare Phil. ii. 5; 1 John ii. 6.
+[^p197-3]: Ed.: Compare Phil. 2:5; 1 John 2:6.
 
-[^p197-4]: Ed.: Col. i. 14.
+[^p197-4]: Ed.: Col. 1:14.
 
-[^p197-5]: Ed.: Compare Isa. lx. 22.
+[^p197-5]: Ed.: Compare Isa. 60:22.
 
-[^p197-6]: Ed.: Matt. xiii. 31, 32.
+[^p197-6]: Ed.: Matt. 13:31, 32.
 
 [^p198-1]: Ed.: From a hymn of the Wesleys. The source is given from memory.
 
@@ -168,112 +168,112 @@ Yet again: *I will take you from among the heathen; and gather you out of all co
 
 [^p199-1]: Ed.: 1783 has "his."
 
-[^p199-2]: Ed.: Acts i. 7.
+[^p199-2]: Ed.: Acts 1:7.
 
-[^p199-3]: Ed.: Luke xvii. 20.
+[^p199-3]: Ed.: Luke 17:20.
 
 [^p199-4]: Ed.: 1783 has "thence."
 
 [^p199-5]: Ed.: 1783 has not "the."
 
-[^p200-1]: Ed.: Jer. xxxi. 34.
+[^p200-1]: Ed.: Jer. 31:34.
 
-[^p200-2]: Ed.: Compare 1 Cor. iii. 19.
+[^p200-2]: Ed.: Compare 1 Cor. 3:19.
 
-[^p200-3]: Ed.: Heb. viii. 11.
+[^p200-3]: Ed.: Heb. 8:11.
 
-[^p200-4]: Ed.: Matt. xviii. 3.
+[^p200-4]: Ed.: Matt. 18:3.
 
 [^p200-5]: Ed.: 1788 misprints "many."
 
-[^p201-1]: Ed.: Acts iii. 19.
+[^p201-1]: Ed.: Acts 3:19.
 
-[^p201-2]: Ed.: Acts ii. 5.
+[^p201-2]: Ed.: Acts 2:5.
 
-[^p201-3]: Ed.: Acts ii. 4.
+[^p201-3]: Ed.: Acts 2:4.
 
-[^p201-4]: Ed.: Acts ii. 42.
+[^p201-4]: Ed.: Acts 2:42.
 
-[^p201-5]: Ed.: Acts ii. 46.
+[^p201-5]: Ed.: Acts 2:46.
 
-[^p201-6]: Ed.: Acts iv. 33.
+[^p201-6]: Ed.: Acts 4:33.
 
-[^p201-7]: Ed.: Acts iv. 32.
+[^p201-7]: Ed.: Acts 4:32.
 
-[^p201-8]: Ed.: Acts iv. 34; Acts ii. 44.
+[^p201-8]: Ed.: Acts 4:34; Acts 2:44.
 
-[^p201-9]: Ed.: Acts iv. 35.
+[^p201-9]: Ed.: Acts 4:35.
 
-[^p201-10]: Ed.: Compare Matt. vi. 10.
+[^p201-10]: Ed.: Compare Matt. 6:10.
 
-[^p201-11]: Ed.: Col. iv. 6.
+[^p201-11]: Ed.: Col. 4:6.
 
-[^p201-12]: Ed.: Eph. iv. 29.
+[^p201-12]: Ed.: Eph. 4:29.
 
-[^p201-13]: Ed.: Matt. x. 20.
+[^p201-13]: Ed.: Matt. 10:20.
 
-[^p201-14]: Ed.: Heb. xii. 15.
+[^p201-14]: Ed.: Heb. 12:15.
 
-[^p201-15]: Ed.: Acts vi. 1.
+[^p201-15]: Ed.: Acts 6:1.
 
 [^p202-1]: Ed.: From a hymn of Charles Wesley. The source is given from memory.
 
-[^p202-2]: Ed.: Compare 1 Cor. ii. 4.
+[^p202-2]: Ed.: Compare 1 Cor. 2:4.
 
-[^p202-3]: Ed.: James i. 21.
+[^p202-3]: Ed.: James 1:21.
 
-[^p202-4]: Ed.: Compare Rom. iii. 18.
+[^p202-4]: Ed.: Compare Rom. 3:18.
 
-[^p202-5]: Ed.: Luke xxiv. 19.
+[^p202-5]: Ed.: Luke 24:19.
 
-[^p202-6]: Ed.: John v. 23.
+[^p202-6]: Ed.: John 5:23.
 
-[^p203-1]: Ed.: Compare Phil. iv. 8.
+[^p203-1]: Ed.: Compare Phil. 4:8.
 
-[^p203-2]: Ed.: Compare Rom. ii. 15.
+[^p203-2]: Ed.: Compare Rom. 2:15.
 
-[^p203-3]: Ed.: Eph. iv. 21.
+[^p203-3]: Ed.: Eph. 4:21.
 
 [^p204-1]: Ed.: 1783 has "adjoining to."
 
-[^p204-2]: Ed.: Ps. xix. 4, in the *Book of Common Prayer.*
+[^p204-2]: Ed.: Ps. 19:4, in the *Book of Common Prayer.*
 
 [^p204-3]: Ed.: 1783 has not "a."
 
-[^p204-4]: Ed.: Rom. x. 14.
+[^p204-4]: Ed.: Rom. 10:14.
 
 [^p204-5]: Ed.: 1783 has "in him of whom."
 
-[^p204-6]: Ed.: Rom. x. 14.
+[^p204-6]: Ed.: Rom. 10:14.
 
-[^p204-7]: Ed.: Rom. x. 15.
+[^p204-7]: Ed.: Rom. 10:15.
 
-[^p204-8]: Ed.: Compare Matt. iii. 9.
+[^p204-8]: Ed.: Compare Matt. 3:9.
 
-[^p204-9]: Ed.: So 1788. The place is Ezek. iii. 12.
+[^p204-9]: Ed.: So 1788. The place is Ezek. 3:12.
 
-[^p204-10]: Ed.: Compare Matt. xxiv. 35.
+[^p204-10]: Ed.: Compare Matt. 24:35.
 
-[^p204-11]: Ed.: Ps. ii. 8.
+[^p204-11]: Ed.: Ps. 2:8.
 
-[^p205-1]: Ed.: Rom. xi. 26.
+[^p205-1]: Ed.: Rom. 11:26.
 
-[^p205-2]: Ed.: Rom. xi. 25.
+[^p205-2]: Ed.: Rom. 11:25.
 
-[^p205-3]: Ed.: Rom. xi. 26.
+[^p205-3]: Ed.: Rom. 11:26.
 
-[^p205-4]: Ed.: Rom. xi. 32.
+[^p205-4]: Ed.: Rom. 11:32.
 
-[^p206-1]: Ed.: Isa. lx. 19.
+[^p206-1]: Ed.: Isa. 60:19.
 
-[^p206-2]: Ed.: So 1788. The words are from Isa. lx. 18, 19, 21, and lxi. 11.
+[^p206-2]: Ed.: So 1788. The words are from Isa. 60:18, 19, 21, and 61:11.
 
-[^p206-3]: Ed.: Rom. xi. 32.
+[^p206-3]: Ed.: Rom. 11:32.
 
-[^p206-4]: Ed.: Rom. xi. 33.
+[^p206-4]: Ed.: Rom. 11:33.
 
 [^p207-1]: Ed.: Compare Milton, *Paradise Lost* iii. 134: "But mercy first and last shall brightest shine."
 
-[^p207-2]: Ed.: Compare Phil. i. 6.
+[^p207-2]: Ed.: Compare Phil. 1:6.
 
-[^p207-3]: Ed.: Compare also Rev. xix. 6.
+[^p207-3]: Ed.: Compare also Rev. 19:6.

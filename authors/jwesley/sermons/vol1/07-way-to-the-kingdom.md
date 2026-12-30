@@ -6,15 +6,15 @@ title: "Sermon 7. The Way to the Kingdom"
 
 ## Sermon 7. The Way to the Kingdom
 
-[[Mark]{.sc} i. 15.]{.epi}[^p135-1]
+[[Mark]{.sc} 1:15.]{.epi}[^p135-1]
 
 *The kingdom of God is at hand: repent ye, and believe the gospel.*[^p135-2]
 
 These words naturally lead us to consider, first, The nature of true religion, here termed by our Lord, *The kingdom of God,* which, saith he, *is at hand:* and secondly, The way thereto, which he points out in those words, *Repent ye, and believe the gospel.*[^p135-3]
 
-[]{#s7-1-1}I. 1. We are, first, to consider, The nature of true religion, here term'd by our Lord, *The kingdom of God.* The same expression the great apostle uses in his epistle to the *Romans,* where he likewise explains his Lord's words, saying, *The kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost.* Chap. xiv. 17.
+[]{#s7-1-1}I. 1. We are, first, to consider, The nature of true religion, here term'd by our Lord, *The kingdom of God.* The same expression the great apostle uses in his epistle to the *Romans,* where he likewise explains his Lord's words, saying, *The kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost.* [Chap. 14:17]{.iref to="Rom. 14:17"}.
 
-[]{#s7-1-2}2. *The kingdom of God,* or true religion, *is not meat and drink.*[^p135-4] It is well known, that not only the unconverted Jews, but great numbers of those who had received the faith of Christ, were notwithstanding *zealous of the law, (Acts* xxi. 20.) even the ceremonial law of []{.pb n="136"}*Moses.* Whatsoever therefore they found written therein, either concerning meat and drink-offerings, or the distinction between clean and unclean meats, they not only observed themselves, but vehemently pressed the same, even on those *among the Gentiles* (or Heathens) *who were turned to God.*[^p136-1] Yea, to such a degree, that some of them taught, wheresoever they came among them, *Except ye be circumcised, and keep the law,*[^p136-2] (the whole ritual law) *ye cannot be saved,* Acts xv. 1, 24.
+[]{#s7-1-2}2. *The kingdom of God,* or true religion, *is not meat and drink.*[^p135-4] It is well known, that not only the unconverted Jews, but great numbers of those who had received the faith of Christ, were notwithstanding *zealous of the law, (Acts* 21:20.) even the ceremonial law of []{.pb n="136"}*Moses.* Whatsoever therefore they found written therein, either concerning meat and drink-offerings, or the distinction between clean and unclean meats, they not only observed themselves, but vehemently pressed the same, even on those *among the Gentiles* (or Heathens) *who were turned to God.*[^p136-1] Yea, to such a degree, that some of them taught, wheresoever they came among them, *Except ye be circumcised, and keep the law,*[^p136-2] (the whole ritual law) *ye cannot be saved,* Acts 15:1, 24.
 
 []{#s7-1-3}3. In opposition to these, the apostle declares, both here and in many other places, that true religion does not consist in *meat* and *drink,* or in any ritual observances: nor indeed in any outward thing whatever, in any thing exterior to the heart; the whole substance thereof lying in *righteousness, peace, and joy in the Holy Ghost.*[^p136-3]
 
@@ -39,7 +39,7 @@ These words naturally lead us to consider, first, The nature of true religion, h
 | "Everlasting life is won:
 | Glory is on earth begun:"[^p142-7]
 
-According to the constant tenor of scripture, which every where bears record, *God hath given []{.pb n="143"}unto us eternal, life and this life is in his Son. He that hath the Son*[^p143-1] (reigning in his heart) *hath life,* (even life everlasting) 1 *John* v. 11, 12. *For this is life eternal, to know thee, the only true God, and Jesus Christ whom thou hast sent,* John xvii. 3. And they to whom this is given, may confidently address God, tho' they were in the midst of a fiery furnace,
+According to the constant tenor of scripture, which every where bears record, *God hath given []{.pb n="143"}unto us eternal, life and this life is in his Son. He that hath the Son*[^p143-1] (reigning in his heart) *hath life,* (even life everlasting) 1 *John* 5:11, 12. *For this is life eternal, to know thee, the only true God, and Jesus Christ whom thou hast sent,* John 17:3. And they to whom this is given, may confidently address God, tho' they were in the midst of a fiery furnace,
 
 | "Thee—Lord, safe shielded by thy pow'r,
 | Thee, Son of God, *Jehovah,* we adore;
@@ -48,7 +48,7 @@ According to the constant tenor of scripture, which every where bears record, *G
 | Praise, as in heaven thy throne, we offer here;
 | For where thy presence is display'd, is heaven."[^p143-2]
 
-[]{#s7-1-13}13. And this *kingdom of God* or of heaven *is at hand.* As these words were originally spoken, they implied, that *the time* was then *fulfilled,* God being *made manifest in the flesh,*[^p143-3] when he would set-up his kingdom among men, and reign in the hearts of his people. And is not the time now fulfilled? For *lo!* saith he, *I am with you always,* you who preach remission of sins in my name, *even unto the end of the world.* (Matt. xxviii. 20.) Wheresoever therefore the gospel of Christ is preached, this his *kingdom is nigh at hand.* It is not far from every one of you.[^p143-4] Ye may this hour enter thereinto, if so be ye hearken to his voice, *repent ye, and believe the gospel.*[^p143-5]
+[]{#s7-1-13}13. And this *kingdom of God* or of heaven *is at hand.* As these words were originally spoken, they implied, that *the time* was then *fulfilled,* God being *made manifest in the flesh,*[^p143-3] when he would set-up his kingdom among men, and reign in the hearts of his people. And is not the time now fulfilled? For *lo!* saith he, *I am with you always,* you who preach remission of sins in my name, *even unto the end of the world.* (Matt. 28:20.) Wheresoever therefore the gospel of Christ is preached, this his *kingdom is nigh at hand.* It is not far from every one of you.[^p143-4] Ye may this hour enter thereinto, if so be ye hearken to his voice, *repent ye, and believe the gospel.*[^p143-5]
 
 []{#s7-2-1}[]{.pb n="144"}II. 1. This is the way. Walk ye in it.[^p144-1] And first, repent, that is, know yourselves. This is the first repentance, previous to faith; even conviction, or self-knowledge. Awake then thou that sleepest.[^p144-2] Know thyself to be a sinner, and what manner of sinner thou art. Know that corruption of thy inmost nature, whereby thou art very far gone from original righteousness,[^p144-3] whereby *the flesh lusteth*[^p144-4] always *contrary to the spirit,* through that *carnal mind which is enmity against God,*[^p144-5] which *is not subject to the law of God, neither indeed can be.*[^p144-6] Know that thou art corrupted in every power, in every faculty of thy soul; that thou art totally corrupted in every one of these, all the foundations being out of course.[^p144-7] The eyes of thine understanding are darkned,[^p144-8] so that they cannot discern God or the things of God. The clouds of ignorance and error rest upon thee, and cover thee with the shadow of death. Thou knowest nothing yet, as thou oughtest to know,[^p144-9] neither God, nor the world, nor thyself. Thy will is no longer the will of God, but is utterly perverse and distorted, averse from all good, from all which God loves, and prone to all evil, to every abomination which God hateth. Thy affections are alienated from God, and scattered abroad over all the earth. All thy passions, both thy desires and aversions, thy joys and sorrows, thy hopes and fears, are out of frame, are either undue in their degree, or placed on undue objects. So that there is no []{.pb n="145"}soundness in thy soul; but *from the crown of the head to the sole of the foot*[^p145-1] (to use the strong expression of the prophet) there are only *wounds and bruises and putrifying sores.*[^p145-2]
 
@@ -76,259 +76,259 @@ According to the constant tenor of scripture, which every where bears record, *G
 
 [^p135-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 135-152. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not. 1771 prints no title over the sermon; the title here is that of the earlier printings and of Thomas Jackson's edition of the *Works* (vol. V, London, 1829).
 
-[^p135-2]: Ed.: Mark i. 15.
+[^p135-2]: Ed.: Mark 1:15.
 
-[^p135-3]: Ed.: Mark i. 15.
+[^p135-3]: Ed.: Mark 1:15.
 
-[^p135-4]: Ed.: Rom. xiv. 17.
+[^p135-4]: Ed.: Rom. 14:17.
 
-[^p136-1]: Ed.: Acts xv. 19.
+[^p136-1]: Ed.: Acts 15:19.
 
-[^p136-2]: Ed.: Acts xv. 24.
+[^p136-2]: Ed.: Acts 15:24.
 
-[^p136-3]: Ed.: Rom. xiv. 17.
+[^p136-3]: Ed.: Rom. 14:17.
 
-[^p137-1]: Ed.: Compare Prov. xv. 8.
+[^p137-1]: Ed.: Compare Prov. 15:8.
 
-[^p137-2]: Ed.: James iv. 17.
+[^p137-2]: Ed.: James 4:17.
 
 [^p137-3]: Ed.: 1746 to 1769 read "in the mean Time."
 
-[^p138-1]: Ed.: 2 Thess. ii. 17.
+[^p138-1]: Ed.: 2 Thess. 2:17.
 
-[^p138-2]: Ed.: 1 Pet. iii. 4.
+[^p138-2]: Ed.: 1 Pet. 3:4.
 
-[^p138-3]: Ed.: 1 Pet. iii. 4.
+[^p138-3]: Ed.: 1 Pet. 3:4.
 
-[^p138-4]: Ed.: Rom. xiv. 17.
+[^p138-4]: Ed.: Rom. 14:17.
 
-[^p139-1]: Ed.: Matt. xxii. 40; Mark xii. 30.
+[^p139-1]: Ed.: Matt. 22:40; Mark 12:30.
 
-[^p139-2]: Mark xii. 30.
+[^p139-2]: Mark 12:30.
 
-[^p139-3]: Ed.: Matt. xxii. 38.
+[^p139-3]: Ed.: Matt. 22:38.
 
-[^p139-4]: Ed.: Ps. xxxvii. 4.
+[^p139-4]: Ed.: Ps. 37:4.
 
-[^p139-5]: Ed.: Gen. xv. 1.
+[^p139-5]: Ed.: Gen. 15:1.
 
-[^p139-6]: Ed.: Ps. lxxiii. 25.
+[^p139-6]: Ed.: Ps. 73:25.
 
-[^p139-7]: Ed.: Prov. xxiii. 26.
+[^p139-7]: Ed.: Prov. 23:26.
 
-[^p139-8]: Ed.: Matt. xxii. 39.
+[^p139-8]: Ed.: Matt. 22:39.
 
-[^p139-9]: Ed.: Mark xii. 31.
+[^p139-9]: Ed.: Mark 12:31.
 
 [^p140-1]: Ed.: "Prevents" here means "goes before."
 
-[^p140-2]: Ed.: Matt. v. 44.
+[^p140-2]: Ed.: Matt. 5:44.
 
-[^p140-3]: Ed.: Rom. xiii. 10.
+[^p140-3]: Ed.: Rom. 13:10.
 
-[^p140-4]: Ed.: Col. iii. 12.
+[^p140-4]: Ed.: Col. 3:12.
 
-[^p140-5]: Ed.: 1 Cor. xiii. 4; Col. iii. 12.
+[^p140-5]: Ed.: 1 Cor. 13:4; Col. 3:12.
 
-[^p140-6]: Ed.: 1 Cor. xiii. 5, 7.
+[^p140-6]: Ed.: 1 Cor. 13:5, 7.
 
-[^p140-7]: Ed.: Rom. xiii. 10.
+[^p140-7]: Ed.: Rom. 13:10.
 
-[^p140-8]: Ed.: Titus ii. 14.
+[^p140-8]: Ed.: Titus 2:14.
 
-[^p140-9]: Ed.: Gal. vi. 10.
+[^p140-9]: Ed.: Gal. 6:10.
 
-[^p140-10]: Ed.: James iii. 17.
+[^p140-10]: Ed.: James 3:17.
 
-[^p141-1]: Ed.: Rom. xiv. 17.
+[^p141-1]: Ed.: Rom. 14:17.
 
-[^p141-2]: Ed.: Phil. iv. 7.
+[^p141-2]: Ed.: Phil. 4:7.
 
-[^p141-3]: Ed.: Heb. vi. 5.
+[^p141-3]: Ed.: Heb. 6:5.
 
-[^p141-4]: Ed.: 1 Cor. ii. 14.
+[^p141-4]: Ed.: 1 Cor. 2:14.
 
-[^p141-5]: Ed.: Rom. viii. 16.
+[^p141-5]: Ed.: Rom. 8:16.
 
-[^p141-6]: Ed.: 1 John iv. 18.
+[^p141-6]: Ed.: 1 John 4:18.
 
-[^p141-7]: Ed.: Phil. i. 23.
+[^p141-7]: Ed.: Phil. 1:23.
 
-[^p141-8]: Ed.: Rom. xiv. 17.
+[^p141-8]: Ed.: Rom. 14:17.
 
-[^p141-9]: Ed.: Rom. v. 11.
+[^p141-9]: Ed.: Rom. 5:11.
 
 [^p141-10]: Tr.: "reconciliation," as Wesley says in the next words.
 
-[^p142-1]: Ed.: Ps. xxxii. 1.
+[^p142-1]: Ed.: Ps. 32:1.
 
-[^p142-2]: Ed.: Rom. v. 2.
+[^p142-2]: Ed.: Rom. 5:2.
 
-[^p142-3]: Ed.: Rom. viii. 18.
+[^p142-3]: Ed.: Rom. 8:18.
 
-[^p142-4]: Ed.: 1 Pet. v. 4; i. 4.
+[^p142-4]: Ed.: 1 Pet. 5:4; 1:4.
 
-[^p142-5]: Ed.: Rev. xi. 17.
+[^p142-5]: Ed.: Rev. 11:17.
 
-[^p142-6]: Ed.: Rom. xiv. 17.
+[^p142-6]: Ed.: Rom. 14:17.
 
 [^p142-7]: Ed.: The source of these lines has not been traced.
 
-[^p143-1]: Ed.: 1 John v. 11.
+[^p143-1]: Ed.: 1 John 5:11.
 
-[^p143-2]: Ed.: A verse on Dan. iii. 25. Its source has not been traced.
+[^p143-2]: Ed.: A verse on Dan. 3:25. Its source has not been traced.
 
-[^p143-3]: Ed.: 1 Tim. iii. 16.
+[^p143-3]: Ed.: 1 Tim. 3:16.
 
-[^p143-4]: Ed.: Compare Acts xvii. 27.
+[^p143-4]: Ed.: Compare Acts 17:27.
 
-[^p143-5]: Ed.: Mark i. 15.
+[^p143-5]: Ed.: Mark 1:15.
 
-[^p144-1]: Ed.: Isa. xxx. 21.
+[^p144-1]: Ed.: Isa. 30:21.
 
-[^p144-2]: Ed.: Eph. v. 14.
+[^p144-2]: Ed.: Eph. 5:14.
 
 [^p144-3]: Ed.: Thirty-nine Articles, Article IX, "Of Original or Birth-sin."
 
-[^p144-4]: Ed.: Gal. v. 17.
+[^p144-4]: Ed.: Gal. 5:17.
 
-[^p144-5]: Ed.: Rom. viii. 7.
+[^p144-5]: Ed.: Rom. 8:7.
 
-[^p144-6]: Ed.: Rom. viii. 7.
+[^p144-6]: Ed.: Rom. 8:7.
 
-[^p144-7]: Ed.: Ps. lxxxii. 5.
+[^p144-7]: Ed.: Ps. 82:5.
 
-[^p144-8]: Ed.: Eph. iv. 18.
+[^p144-8]: Ed.: Eph. 4:18.
 
-[^p144-9]: Ed.: 1 Cor. viii. 2.
+[^p144-9]: Ed.: 1 Cor. 8:2.
 
-[^p145-1]: Ed.: Isa. i. 6.
+[^p145-1]: Ed.: Isa. 1:6.
 
-[^p145-2]: Ed.: Isa. i. 6.
+[^p145-2]: Ed.: Isa. 1:6.
 
-[^p145-3]: Ed.: Heb. iii. 12.
+[^p145-3]: Ed.: Heb. 3:12.
 
-[^p145-4]: Ed.: Exod. v. 2; Ps. x. 14 (Prayer Book version).
+[^p145-4]: Ed.: Exod. 5:2; Ps. 10:14 (Prayer Book version).
 
-[^p145-5]: Ed.: Rev. iii. 17.
+[^p145-5]: Ed.: Rev. 3:17.
 
-[^p145-6]: Ed.: 1 John ii. 16.
+[^p145-6]: Ed.: 1 John 2:16.
 
-[^p145-7]: Ed.: 1 Tim. vi. 10.
+[^p145-7]: Ed.: 1 Tim. 6:10.
 
-[^p145-8]: Ed.: 1 Tim. vi. 10, 9.
+[^p145-8]: Ed.: 1 Tim. 6:10, 9.
 
-[^p145-9]: Ed.: Prov. xiii. 10.
+[^p145-9]: Ed.: Prov. 13:10.
 
-[^p146-1]: Ed.: 1 Cor. vi. 19.
+[^p146-1]: Ed.: 1 Cor. 6:19.
 
-[^p146-2]: Ed.: Ps. xl. 12.
+[^p146-2]: Ed.: Ps. 40:12.
 
-[^p146-3]: Ed.: Ecclus. i. 2.
+[^p146-3]: Ed.: Ecclus. 1:2.
 
-[^p146-4]: Ed.: Rom. vi. 23.
+[^p146-4]: Ed.: Rom. 6:23.
 
-[^p146-5]: Ed.: Ezek. xviii. 20.
+[^p146-5]: Ed.: Ezek. 18:20.
 
-[^p146-6]: Ed.: Rev. xxi. 8.
+[^p146-6]: Ed.: Rev. 21:8.
 
-[^p146-7]: Ed.: 2 Thess. i. 9.
+[^p146-7]: Ed.: 2 Thess. 1:9.
 
-[^p146-8]: Tr.: "is liable to the hell of fire." Wesley adapts Matt. v. 22, where the last words are "εἰς τὴν γέενναν τοῦ πυρός."
+[^p146-8]: Tr.: "is liable to the hell of fire." Wesley adapts Matt. 5:22, where the last words are "εἰς τὴν γέενναν τοῦ πυρός."
 
-[^p146-9]: Ed.: Matt. v. 22.
+[^p146-9]: Ed.: Matt. 5:22.
 
-[^p147-1]: Ed.: Compare Num. xvi. 30-33.
+[^p147-1]: Ed.: Compare Num. 16:30-33.
 
-[^p147-2]: Ed.: Mark ix. 43.
+[^p147-2]: Ed.: Mark 9:43.
 
-[^p147-3]: Ed.: Lam. iii. 22.
+[^p147-3]: Ed.: Lam. 3:22.
 
-[^p147-4]: Ed.: Ps. xlix. 8 (Prayer Book version).
+[^p147-4]: Ed.: Ps. 49:8 (Prayer Book version).
 
-[^p148-1]: Ed.: Heb. xii. 1.
+[^p148-1]: Ed.: Heb. 12:1.
 
-[^p148-2]: Ed.: Matt. vii. 18.
+[^p148-2]: Ed.: Matt. 7:18.
 
-[^p148-3]: Ed.: 2 Cor. vii. 10.
+[^p148-3]: Ed.: 2 Cor. 7:10.
 
 [^p148-4]: Ed.: So printed in 1771, without a stop after "affections."
 
-[^p148-5]: Ed.: Jonah ii. 8.
+[^p148-5]: Ed.: Jonah 2:8.
 
-[^p148-6]: Ed.: Heb. x. 27.
+[^p148-6]: Ed.: Heb. 10:27.
 
-[^p149-1]: Ed.: Isa. i. 16, 17.
+[^p149-1]: Ed.: Isa. 1:16, 17.
 
-[^p149-2]: Ed.: Mark xii. 34.
+[^p149-2]: Ed.: Mark 12:34.
 
-[^p149-3]: Ed.: 1 Tim. i. 15.
+[^p149-3]: Ed.: 1 Tim. 1:15.
 
-[^p149-4]: Ed.: John iii. 16.
+[^p149-4]: Ed.: John 3:16.
 
-[^p149-5]: Ed.: Isa. liii. 5.
+[^p149-5]: Ed.: Isa. 53:5.
 
 [^p149-6]: Ed.: *Book of Common Prayer*, the Absolution at Morning Prayer.
 
-[^p149-7]: Ed.: Matt. ix. 2.
+[^p149-7]: Ed.: Matt. 9:2.
 
-[^p150-1]: Ed.: 2 Cor. v. 19.
+[^p150-1]: Ed.: 2 Cor. 5:19.
 
-[^p150-2]: Ed.: Gal. ii. 20.
+[^p150-2]: Ed.: Gal. 2:20.
 
-[^p150-3]: Ed.: Col. i. 20.
+[^p150-3]: Ed.: Col. 1:20.
 
-[^p150-4]: Ed.: Isa. xxxv. 10.
+[^p150-4]: Ed.: Isa. 35:10.
 
-[^p150-5]: Ed.: Ps. lxxxix. 1 (Prayer Book version).
+[^p150-5]: Ed.: Ps. 89:1 (Prayer Book version).
 
-[^p150-6]: Ed.: Heb. ii. 14.
+[^p150-6]: Ed.: Heb. 2:14.
 
-[^p150-7]: Ed.: Luke i. 46.
+[^p150-7]: Ed.: Luke 1:46.
 
-[^p150-8]: Ed.: Col. i. 14.
+[^p150-8]: Ed.: Col. 1:14.
 
-[^p150-9]: Ed.: Rom. viii. 15.
+[^p150-9]: Ed.: Rom. 8:15.
 
-[^p151-1]: Ed.: Wisdom iii. 4.
+[^p151-1]: Ed.: Wisdom 3:4.
 
-[^p151-2]: Ed.: Phil. iii. 14.
+[^p151-2]: Ed.: Phil. 3:14.
 
-[^p151-3]: Ed.: 1 Cor. ii. 9.
+[^p151-3]: Ed.: 1 Cor. 2:9.
 
-[^p151-4]: Ed.: Rom. v. 5.
+[^p151-4]: Ed.: Rom. 5:5.
 
-[^p151-5]: Ed.: 1 John iv. 19.
+[^p151-5]: Ed.: 1 John 4:19.
 
-[^p151-6]: Ed.: Gal. v. 22, 23.
+[^p151-6]: Ed.: Gal. 5:22, 23.
 
-[^p151-7]: Ed.: 2 Cor. iii. 18.
+[^p151-7]: Ed.: 2 Cor. 3:18.
 
-[^p151-8]: Ed.: Acts xx. 24.
+[^p151-8]: Ed.: Acts 20:24.
 
-[^p151-9]: Ed.: 2 Tim. i. 12.
+[^p151-9]: Ed.: 2 Tim. 1:12.
 
-[^p151-10]: Ed.: Rev. iii. 11.
+[^p151-10]: Ed.: Rev. 3:11.
 
-[^p151-11]: Ed.: Phil. iii. 16, 12.
+[^p151-11]: Ed.: Phil. 3:16, 12.
 
-[^p151-12]: Ed.: 2 Pet. i. 4.
+[^p151-12]: Ed.: 2 Pet. 1:4.
 
-[^p152-1]: Ed.: Rom. i. 16.
+[^p152-1]: Ed.: Rom. 1:16.
 
-[^p152-2]: Ed.: Phil. i. 28.
+[^p152-2]: Ed.: Phil. 1:28.
 
 [^p152-3]: Ed.: Jude 10.
 
-[^p152-4]: Ed.: Compare John xvi. 20.
+[^p152-4]: Ed.: Compare John 16:20.
 
-[^p152-5]: Ed.: Heb. xii. 12.
+[^p152-5]: Ed.: Heb. 12:12.
 
-[^p152-6]: Ed.: 2 Tim. i. 7.
+[^p152-6]: Ed.: 2 Tim. 1:7.
 
-[^p152-7]: Ed.: Isa. l. 8; Rom. viii. 33, 34.
+[^p152-7]: Ed.: Isa. 50:8; Rom. 8:33, 34.
 
-[^p152-8]: Ed.: 2 Pet. i. 11.
+[^p152-8]: Ed.: 2 Pet. 1:11.
 
 [^p151-13]: Ed.: 1769 leaves out "the."
 

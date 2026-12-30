@@ -12,9 +12,9 @@ I\. In turning our attention to this scriptural account of the Fall, we inquire,
 
 That this history should be interpreted literally, we infer, first, from the fact that it is regularly connected with a continuous and plain narrative detail of facts. Now, to select from a regularly conducted narrative a particular portion as allegorical, when all the other parts in the connection are admitted to be plain narrative, is contrary to all the []{.pb n="105"}rules of interpretation. If we may make thus free with the third chapter of Genesis, why not the first, and deny the reality of the creation? Why not make a similar disposition of the history of Noah, of Moses, or even of Christ? Indeed, if we are authorized to treat the plain historic record of the Bible thus unceremoniously, we can place little confidence in any thing it contains.
 
-But there is a second argument for the literal interpretation of the account under consideration. If we view it as an allegory, we must set aside the authority of the New Testament; for in several places it alludes to the history of the Fall as a real transaction. In [Matt. xix. 4, 5]{.iref}, our Saviour says: “Have ye not read that he which made them at the beginning, made them male and female; and said, For this cause shall a man leave father and mother, and shall cleave to his wife; and they twain shall be one flesh?” Here, although our Lord does not quote immediately from the history of the Fall, yet he quotes a portion of the same continuous narrative; consequently he must have viewed it as real history. In [2 Cor. xi. 3]{.iref}, St. Paul says: “But I fear lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.” Here the allusion is so plain, that we cannot resist the conviction that the apostle intended to refer to a real transaction.
+But there is a second argument for the literal interpretation of the account under consideration. If we view it as an allegory, we must set aside the authority of the New Testament; for in several places it alludes to the history of the Fall as a real transaction. In [Matt. 19:4, 5]{.iref}, our Saviour says: “Have ye not read that he which made them at the beginning, made them male and female; and said, For this cause shall a man leave father and mother, and shall cleave to his wife; and they twain shall be one flesh?” Here, although our Lord does not quote immediately from the history of the Fall, yet he quotes a portion of the same continuous narrative; consequently he must have viewed it as real history. In [2 Cor. 11:3]{.iref}, St. Paul says: “But I fear lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.” Here the allusion is so plain, that we cannot resist the conviction that the apostle intended to refer to a real transaction.
 
-But there is another passage so positive and definite as to settle the question with all who will acknowledge the inspiration of St. Paul:—[1 Tim. ii. 13, 14]{.iref}: “For Adam was first formed, then Eve. And Adam was not deceived, but the woman, being deceived, was in the transgression.” Thus do we perceive that we are compelled to admit the literal history of the fatal lapse of man, as recorded in the third chapter of Genesis, or discard our confidence in the Bible.
+But there is another passage so positive and definite as to settle the question with all who will acknowledge the inspiration of St. Paul:—[1 Tim. 2:13, 14]{.iref}: “For Adam was first formed, then Eve. And Adam was not deceived, but the woman, being deceived, was in the transgression.” Thus do we perceive that we are compelled to admit the literal history of the fatal lapse of man, as recorded in the third chapter of Genesis, or discard our confidence in the Bible.
 
 II\. In the second place, we inquire concerning *the propriety of the divine administration, as connected with the circumstances of the fall of man.*
 
@@ -50,7 +50,7 @@ Once more: had the command imposed a heavy burden upon man, the offending subjec
 
 Some have thought it strange that God should permit man to be tempted at all. But a temptation to fall, either internal or external, seems to be essential to his character as a probationer. When every inducement is on the side of obedience, the subject must partake of the character of a machine, and there can be no reward for obedience. Perhaps there was this difference between the apostasy of man and that of the fallen angels—the latter originated the temptation within their own nature, whilst the former was tempted from without. It is not essential from what source the temptation originates, but a temptation appears to be necessarily connected with a state of trial. Without it, “what proof can be given of firm allegiance?” As it is impossible for us to know that man would not have originated a temptation within his own nature, even if Satan had not been permitted to attack him, we cannot assail the divine administration as cruel for permitting that attack. Of this much we may be well assured—the temptation was not irresistible. God required obedience; and he gave ability for the same. To have gone farther, would have destroyed the accountability of man, and deranged the principles of the divine government.
 
-Against the *literal* account of the temptation, it has been said that it []{.pb n="110"}is unreasonable to suppose that a “serpent,” or any “beast of the field,” should be sufficiently malicious and sagacious to undertake and succeed in the seduction of man. It is a sufficient reply to this to know that, according to the Scriptures, the prime actor in this temptation was Satan, a fallen spirit. This we learn from various allusions. In [Rev. xii. 9]{.iref}, we read of “that old serpent, called the devil, and Satan.” And in evident allusion to the seduction of man, we read concerning the devil, in [John viii. 44]{.iref}: “He was a murderer from the beginning, and abode not in the truth.”
+Against the *literal* account of the temptation, it has been said that it []{.pb n="110"}is unreasonable to suppose that a “serpent,” or any “beast of the field,” should be sufficiently malicious and sagacious to undertake and succeed in the seduction of man. It is a sufficient reply to this to know that, according to the Scriptures, the prime actor in this temptation was Satan, a fallen spirit. This we learn from various allusions. In [Rev. 12:9]{.iref}, we read of “that old serpent, called the devil, and Satan.” And in evident allusion to the seduction of man, we read concerning the devil, in [John 8:44]{.iref}: “He was a murderer from the beginning, and abode not in the truth.”
 
 If an objection be made from the absurdity or impossibility of a serpent or beast of the field uttering articulate sounds, we reply, that although such creatures may not naturally possess this power, yet it is impossible for us to prove that God might not permit Satan to exercise it through them; and so the objection falls.
 
@@ -128,15 +128,15 @@ We now close this chapter by one observation in reference to the date of this me
 
 :::
 
-[^p104-1]: Ed.: [Gen. ii. 9]{.iref}.
+[^p104-1]: Ed.: [Gen. 2:9]{.iref}.
 
-[^p104-2]: Ed.: [Gen. ii. 17]{.iref}.
+[^p104-2]: Ed.: [Gen. 2:17]{.iref}.
 
 [^p109-1]: Ed.: The text prints “paliation.”
 
-[^p109-2]: Ed.: [Gen. ii. 16, 17]{.iref}.
+[^p109-2]: Ed.: [Gen. 2:16, 17]{.iref}.
 
-[^p112-1]: Ed.: See [2 Pet. iii. 13]{.iref}.
+[^p112-1]: Ed.: See [2 Pet. 3:13]{.iref}.
 
 [^p113-1]: Ed.: The text prints “apppear.”
 

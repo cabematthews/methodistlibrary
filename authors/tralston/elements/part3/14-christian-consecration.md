@@ -14,7 +14,7 @@ I\. The authority for the principle of Christian consecration to the cause of Go
 
 1\. In the second chapter of the Acts of the Apostles we learn that “all that believed were together, and had all things common; and sold their possessions and goods, and parted them to all men as every man had need. And they continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart.”[^p848-1]
 
-In [Acts iv. 32-35]{.iref} we read as follows: “And the multitude of them that believed were of one heart and of one soul; neither said any of []{.pb n="849"}them that aught of the things which he possessed was his own, but they had all things common.... Neither was there any among them that lacked; for as many as were possessors of houses or lands sold them, and brought the prices of the things that were sold, and laid them down at the apostles’ feet; and distribution was made unto every man according as he had need.”
+In [Acts 4:32-35]{.iref} we read as follows: “And the multitude of them that believed were of one heart and of one soul; neither said any of []{.pb n="849"}them that aught of the things which he possessed was his own, but they had all things common.... Neither was there any among them that lacked; for as many as were possessors of houses or lands sold them, and brought the prices of the things that were sold, and laid them down at the apostles’ feet; and distribution was made unto every man according as he had need.”
 
 We see here a picture of the spirit with which the first Christians at Jerusalem consecrated themselves and their substance to the cause of God. All this occurred under the eye, and with the approving coöperation, of the apostles. It is not, however, contended that the example here exhibited, so far as a *community of goods* is concerned, was intended as a precedent for the imitation of the Church in after time. The reverse is evident from the fact that this plan was not adopted in any of the other Churches, and it lasted but a short period at Jerusalem; but yet there are some parts of this history that do exhibit the conduct of these first Christians in the light of an example. They gave “to all men as every man had need.”[^p849-1] “Neither was there any among them that lacked.”[^p849-2] These expressions show that the object in disposing of their possessions was to supply the wants of the needy. To this they were impelled by the principles of that gospel they had received. Perhaps, under their circumstances, this object could in no other way be so well accomplished. If so, we see their obligation to do as they did.
 
@@ -22,33 +22,33 @@ But a change of circumstances, rendering a community of goods inexpedient, canno
 
 2\. But we proceed to show that the principle of entire consecration to the cause of God, so illustriously exhibited by these first Christians, is abundantly taught in various parts of the Scriptures.
 
-Hear some of the words of our Lord: “Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal.” [Matt. vi. 19]{.iref}.
+Hear some of the words of our Lord: “Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal.” [Matt. 6:19]{.iref}.
 
-“No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and Mammon.” [Matt. vi. 24]{.iref}.
+“No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and Mammon.” [Matt. 6:24]{.iref}.
 
-“I say unto you, Make to yourselves friends of the mammon of unrighteousness, that when ye fail they may receive you into everlasting habitations.” [Luke xvi. 9]{.iref}.
+“I say unto you, Make to yourselves friends of the mammon of unrighteousness, that when ye fail they may receive you into everlasting habitations.” [Luke 16:9]{.iref}.
 
-[]{.pb n="850"}“It is easier for a camel to go through the eye of a needle than for a rich man to enter into the kingdom of God.” [Matt. xix. 24]{.iref}.
+[]{.pb n="850"}“It is easier for a camel to go through the eye of a needle than for a rich man to enter into the kingdom of God.” [Matt. 19:24]{.iref}.
 
-St. Paul says: “He which soweth sparingly shall reap also sparingly, and he which soweth bountifully shall reap also bountifully.” [2 Cor. ix. 6, 7]{.iref}.
+St. Paul says: “He which soweth sparingly shall reap also sparingly, and he which soweth bountifully shall reap also bountifully.” [2 Cor. 9:6, 7]{.iref}.
 
-“As we have therefore opportunity, let us do good unto all men, especially unto them who are of the household of faith.” [Gal. vi. 10]{.iref}.
+“As we have therefore opportunity, let us do good unto all men, especially unto them who are of the household of faith.” [Gal. 6:10]{.iref}.
 
-“Godliness with contentment is great gain; for we brought nothing into this world, and it is certain we can carry nothing out.” [1 Tim. vi. 6, 7]{.iref}.
+“Godliness with contentment is great gain; for we brought nothing into this world, and it is certain we can carry nothing out.” [1 Tim. 6:6, 7]{.iref}.
 
-“Charge them that are rich in this world,... that they be ready to distribute, willing to communicate; laying up in store for themselves a good foundation against the time to come, that they may lay hold on eternal life.” [1 Tim. vi. 17, 18, 19]{.iref}.
+“Charge them that are rich in this world,... that they be ready to distribute, willing to communicate; laying up in store for themselves a good foundation against the time to come, that they may lay hold on eternal life.” [1 Tim. 6:17, 18, 19]{.iref}.
 
-“God is not unrighteous to forget your work and labor of love, which ye have showed toward his name in that ye have ministered to the saints, and do minister.” [Heb. vi. 10]{.iref}.
+“God is not unrighteous to forget your work and labor of love, which ye have showed toward his name in that ye have ministered to the saints, and do minister.” [Heb. 6:10]{.iref}.
 
-“To do good, and to communicate, forget not; for with such sacrifices God is well pleased.” [Heb. xiii. 16]{.iref}.
+“To do good, and to communicate, forget not; for with such sacrifices God is well pleased.” [Heb. 13:16]{.iref}.
 
-“For they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition. For the love of money is the root of all evil; which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.” [1 Tim. vi. 9, 10]{.iref}.
+“For they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition. For the love of money is the root of all evil; which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.” [1 Tim. 6:9, 10]{.iref}.
 
-“Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey, whether of sin unto death, or of obedience unto righteousness.” [Rom. vi. 16]{.iref}.
+“Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey, whether of sin unto death, or of obedience unto righteousness.” [Rom. 6:16]{.iref}.
 
-“Ye are not your own, for ye are bought with a price; therefore glorify God in your body and in your spirit, which are God’s.” [1 Cor. vi. 19, 20]{.iref}.
+“Ye are not your own, for ye are bought with a price; therefore glorify God in your body and in your spirit, which are God’s.” [1 Cor. 6:19, 20]{.iref}.
 
-St. John says: “Whoso hath this world’s good, and seeth his brother have need, and shutteth up his bowels of compassion from him, how dwelleth the love of God in him?” [1 John iii. 17]{.iref}.
+St. John says: “Whoso hath this world’s good, and seeth his brother have need, and shutteth up his bowels of compassion from him, how dwelleth the love of God in him?” [1 John 3:17]{.iref}.
 
 None can carefully consider these plain texts of Scripture and not see that it is the duty of the followers of Christ to consecrate themselves, with all they have and are, to the cause of God? They are not allowed to “lay up treasures on earth.” This command is as positive as, “Thou shalt not steal;” and yet how little is it regarded! Mr. Wesley, on this text, says: “If you aim at laying up treasures on earth, you are not barely losing your time, and spending your strength for that which is not bread; for what is the fruit, if you succeed? You []{.pb n="851"}have murdered your own soul. You have thrown away treasure in heaven. God and Christ are lost! You have gained riches and hell fire!”
 
@@ -106,36 +106,36 @@ Religion is intended to unite man to his fellow-man, and all to God. This it is 
 
 :::
 
-[^p848-1]: Ed.: [Acts ii. 44-46]{.iref}.
+[^p848-1]: Ed.: [Acts 2:44-46]{.iref}.
 
-[^p849-1]: Ed.: [Acts ii. 45]{.iref}.
+[^p849-1]: Ed.: [Acts 2:45]{.iref}.
 
-[^p849-2]: Ed.: [Acts iv. 34]{.iref}.
+[^p849-2]: Ed.: [Acts 4:34]{.iref}.
 
-[^p851-1]: Ed.: See [Col. iii. 2]{.iref}.
+[^p851-1]: Ed.: See [Col. 3:2]{.iref}.
 
-[^p851-2]: Ed.: [Col. iii. 1]{.iref}.
+[^p851-2]: Ed.: [Col. 3:1]{.iref}.
 
-[^p852-1]: Ed.: [John vi. 60]{.iref}.
+[^p852-1]: Ed.: [John 6:60]{.iref}.
 
-[^p852-2]: Ed.: See [Phil. iii. 8]{.iref}.
+[^p852-2]: Ed.: See [Phil. 3:8]{.iref}.
 
-[^p852-3]: Ed.: [Dan. vii. 18]{.iref}.
+[^p852-3]: Ed.: [Dan. 7:18]{.iref}.
 
-[^p852-4]: Ed.: See [Rev. vi. 2]{.iref}.
+[^p852-4]: Ed.: See [Rev. 6:2]{.iref}.
 
-[^p853-1]: Ed.: See [Ps. lxviii. 31]{.iref}.
+[^p853-1]: Ed.: See [Ps. 68:31]{.iref}.
 
-[^p853-2]: Ed.: [Isa. xlii. 4]{.iref}.
+[^p853-2]: Ed.: [Isa. 42:4]{.iref}.
 
-[^p853-3]: Ed.: [Isa. xi. 9]{.iref}.
+[^p853-3]: Ed.: [Isa. 11:9]{.iref}.
 
-[^p854-1]: Ed.: See [2 Tim. iii. 12]{.iref}.
+[^p854-1]: Ed.: See [2 Tim. 3:12]{.iref}.
 
-[^p854-2]: Ed.: See [1 Tim. v. 8]{.iref}.
+[^p854-2]: Ed.: See [1 Tim. 5:8]{.iref}.
 
-[^p854-3]: Ed.: See [Isa. lx. 18]{.iref}.
+[^p854-3]: Ed.: See [Isa. 60:18]{.iref}.
 
-[^p854-4]: Ed.: [Isa. lx. 20]{.iref}.
+[^p854-4]: Ed.: [Isa. 60:20]{.iref}.
 
 [^p851-3]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.

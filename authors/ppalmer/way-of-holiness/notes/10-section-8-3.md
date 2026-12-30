@@ -82,7 +82,7 @@ From a review of the circumstances in which this young lady was placed, my mind 
 
 [^p141-1]: Ed.: From Charles Wesley’s hymn “O joyful sound of gospel grace.”
 
-[^p143-1]: Ed.: See Matt. xxii. 4; Luke xiv. 17.
+[^p143-1]: Ed.: See Matt. 22:4; Luke 14:17.
 
 [^p145-1]: Ed.: From Thomas Olivers’s hymn “O thou God of my salvation.”
 
@@ -90,10 +90,10 @@ From a review of the circumstances in which this young lady was placed, my mind 
 
 [^p146-2]: Ed.: The closing quotation mark is not in the printing of 1845.
 
-[^p147-1]: Ed.: See Gen. xxxii. 26.
+[^p147-1]: Ed.: See Gen. 32:26.
 
-[^p148-1]: Ed.: 2 Cor. xii. 9.
+[^p148-1]: Ed.: 2 Cor. 12:9.
 
-[^p154-1]: Ed.: Matt. vii. 20.
+[^p154-1]: Ed.: Matt. 7:20.
 
 [^p154-2]: Ed.: The first edition (1843, p. 167) goes on: “I have deeply felt of late the responsibility resting upon Sabbath School Teachers. How many seem to be but little aware of the importance of the duty thus imposed upon them, by having souls entrusted to their culture. The seed, whether of lax Christian principle, or of ardent, enlightened piety, seems to take root so readily and surely when sown by the hand of the Sabbath school teacher. I shall never forget the ardent love, and the idea of perfection in religion and manners, with which I regarded my Sabbath school teacher. And it was doubtless the seed sown thus, when probably not more than seven or eight years old, that the Lord caused to spring up, when I first received the *assurance,* that the Saviour took me as one of the lambs of the flock to the bosom of his love, which was four or five years afterward.”

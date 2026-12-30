@@ -34,12 +34,12 @@ From that moment she became more understandingly convinced than ever, that there
 | Is this vile world a friend to grace,
 | To help me on to God?”[^p84-3]
 
-[^p82-1]: Ed.: See Isa. i. 18.
+[^p82-1]: Ed.: See Isa. 1:18.
 
-[^p83-1]: Ed.: See Col. i. 23.
+[^p83-1]: Ed.: See Col. 1:23.
 
-[^p84-1]: Ed.: See Phil. iii. 8.
+[^p84-1]: Ed.: See Phil. 3:8.
 
-[^p84-2]: Ed.: See 1 Cor. xvi. 9.
+[^p84-2]: Ed.: See 1 Cor. 16:9.
 
 [^p84-3]: Ed.: From Isaac Watts’s hymn “Am I a soldier of the cross.”

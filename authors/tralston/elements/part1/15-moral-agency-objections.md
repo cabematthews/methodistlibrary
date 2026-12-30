@@ -126,9 +126,9 @@ We think we have said enough to show that the argument against free agency from 
 
 :::
 
-[^p182-1]: Ed.: [Eph. i. 11]{.iref}.
+[^p182-1]: Ed.: [Eph. 1:11]{.iref}.
 
-[^p188-1]: Ed.: [Isa. ii. 20]{.iref}.
+[^p188-1]: Ed.: [Isa. 2:20]{.iref}.
 
 [^p188-2]: Ed.: The mark here is broken in the printed page. An exclamation mark is supplied.
 

@@ -12,7 +12,7 @@ As baptism was substituted for circumcision, so the Lord’s Supper was put by o
 
 On the night when the first-born of Egypt were slain, the children of Israel were commanded to take a lamb for every house, to kill it, and to sprinkle the blood upon the posts of their doors, so that the destroying angel might *pass over* the houses of all who had attended to this injunction.[^e445-2] Not only were the first-born children thus preserved alive, but the effect was the deliverance of the whole nation from their bondage in Egypt, and their becoming the visible Church and people of God by virtue of a special []{.pb n="446"}covenant. In commemoration of these events, the feast of the Passover was made annual, and at that time all the males of Judea assembled before the Lord in Jerusalem; a lamb was provided for every house; the blood was poured under the altar by the Priests, and the lamb was eaten by the people in their tents or houses. At this domestic and religious feast, every master of a family took the cup of thanksgiving, and gave thanks with his family to the God of Israel. As soon, therefore, as our Lord, acting as the master of his family, the disciples, had finished this the usual paschal ceremony, he proceeded to a new and distinct action: “He took bread,” the bread then on the table, “and gave thanks, and brake it, and gave it to them, saying, This is my body which is given for you; this do in remembrance of me. Likewise also the cup after supper,” the cup with the wine which had been used in the paschal supper, “saying, This cup is the New Testament in my blood, which is shed for you;”[^e446-1] or, as it is expressed by St. Matthew, “and he took the cup and gave thanks, and gave it to them, saying, Drink ye all of it; for this is my blood of the New Testament, which is shed for many for the remission of sins.”[^e446-2]
 
-That this was the institution of a standing rite, and not a temporary action to be confined to the disciples then present with him, is made certain from 1 Cor. xi. 23–26: “For I have received of the Lord that which also I delivered to you, that the Lord Jesus, the same night in which he was betrayed, took bread, and when he had given thanks he brake it, and said, Take, eat, this is my body, which is broken for you; this do in remembrance of me. After the same manner also he took the cup, when he had supped, saying, This cup is the New Testament in my blood; this do ye, as oft as ye drink it, in remembrance of me. For as often as ye eat this bread, and drink this cup, ye do show the Lord’s death till he come.” From these words we learn, 1. That St. Paul received a special revelation as to this ordinance, which must have had a higher object than the mere commemoration of an historical fact, and must be supposed to have been made for the purpose of enjoining it upon him to establish this rite in the Churches raised up by him, and of enabling him rightly to understand its authority and purport, where he found it already appointed by the first founders of the first Churches. 2. That the command of Christ, “This do in remembrance of me,” which was originally given to the disciples present with Christ at the last passover, is laid by St. Paul []{.pb n="447"}upon the Corinthians. 3. That he regarded the Lord’s Supper as a rite to be “*often*” celebrated, and that in all future time until the Lord himself should “come” to judge the world. The perpetual obligation of this ordinance cannot therefore be reasonably disputed.
+That this was the institution of a standing rite, and not a temporary action to be confined to the disciples then present with him, is made certain from 1 Cor. 11:23–26: “For I have received of the Lord that which also I delivered to you, that the Lord Jesus, the same night in which he was betrayed, took bread, and when he had given thanks he brake it, and said, Take, eat, this is my body, which is broken for you; this do in remembrance of me. After the same manner also he took the cup, when he had supped, saying, This cup is the New Testament in my blood; this do ye, as oft as ye drink it, in remembrance of me. For as often as ye eat this bread, and drink this cup, ye do show the Lord’s death till he come.” From these words we learn, 1. That St. Paul received a special revelation as to this ordinance, which must have had a higher object than the mere commemoration of an historical fact, and must be supposed to have been made for the purpose of enjoining it upon him to establish this rite in the Churches raised up by him, and of enabling him rightly to understand its authority and purport, where he found it already appointed by the first founders of the first Churches. 2. That the command of Christ, “This do in remembrance of me,” which was originally given to the disciples present with Christ at the last passover, is laid by St. Paul []{.pb n="447"}upon the Corinthians. 3. That he regarded the Lord’s Supper as a rite to be “*often*” celebrated, and that in all future time until the Lord himself should “come” to judge the world. The perpetual obligation of this ordinance cannot therefore be reasonably disputed.
 
 Of the [nature]{.sc} of this great and affecting rite of Christianity, different and very opposite opinions have been formed, arising partly from the elliptical and figurative modes of expression adopted by Christ at its institution; but more especially from the influence of superstition upon some, and the extreme of affected rationalism upon others.
 
@@ -32,7 +32,7 @@ With much truth, this opinion falls short of the whole truth, and therefore it h
 
 The fourth opinion is that of the Reformed Churches, and was taught with great success by Calvin. It has been thus well epitomized by Dr. Hill:—
 
-“He knew that former attempts to reconcile the systems of Luther and Zuinglius had proved fruitless. But he saw the importance of uniting Protestants upon a point, with respect to which they agreed in condemning the errors of the Church of Rome; and his zeal in renewing the attempt was probably quickened by the sincere friendship which he entertained for Melancthon, who was the successor of Luther, while he himself had succeeded Zuinglius in conducting the Reformation in Switzerland. He thought that the system of Zuinglius did not come up to the force of the expressions used in Scripture; and, although he did not approve of the manner in which the Lutherans explain these expressions, it appeared to him that there was a sense in which the full significancy of them might be preserved, and a great part of the Lutheran language might continue to be used. As he agreed with Zuinglius, in thinking that the bread and wine were the signs of the body and blood of Christ, which were not locally present, he renounced both transubstantiation and consubstantiation. He agreed farther with Zuinglius, in thinking that the use of these signs, being a memorial of the sacrifice once offered on the cross, was intended to produce a moral effect. But he taught, that to all who remember the death of Christ in a proper manner, Christ, by the use of these signs, is spiritually present,—present to their minds; and he considered this spiritual presence as giving a significancy, that goes far beyond the []{.pb n="452"}Socinian sense, to these words of Paul: ‘The cup of blessing which we bless, is it not the communion of the blood of Christ? the bread which we break, is it not the communion of the body of Christ?’[^e452-1] It is not the blessing pronounced which makes any change upon the cup; but to all who join with becoming affection in the thanksgiving then uttered in the name of the congregation, Christ is spiritually present, so that they may emphatically be said to partake, [κοινωνειν,]{lang=grc} [μετεχειν,]{lang=grc}[^e452-2] of his body and blood; because his body and blood, being spiritually present, convey the same nourishment to their souls, the same quickening to the spiritual life, as bread and wine do to the natural life. Hence Calvin was led to connect the discourse in John vi. with the Lord’s Supper; not in that literal sense which is agreeable to Popish and Lutheran ideas, as if the body of Christ was really eaten, and his blood really drunk, by any; but in a sense agreeable to the expression of our Lord in the conclusion of that discourse, ‘The words that I speak unto you, they are spirit and they are life;’[^e452-3] that is, When I say to you, ‘Whoso eateth my flesh and drinketh my blood, dwelleth in me and I in him; he shall live by me, for my flesh is meat indeed,’[^e452-4] you are to understand these words, not in a literal but in a spiritual sense. The spiritual sense adopted by the Socinians is barely this, that the doctrine of Christ is the food of the soul, by cherishing a life of virtue here, and the hope of a glorious life hereafter. The Calvinists think, that into the full meaning of the figure used in these words, there enter not merely the exhortations and instructions which a belief of the Gospel affords, but also that union between Christ and his people which is the consequence of faith, and that communication of grace and strength by which they are quickened in well-doing, and prepared for the discharge of every duty.
+“He knew that former attempts to reconcile the systems of Luther and Zuinglius had proved fruitless. But he saw the importance of uniting Protestants upon a point, with respect to which they agreed in condemning the errors of the Church of Rome; and his zeal in renewing the attempt was probably quickened by the sincere friendship which he entertained for Melancthon, who was the successor of Luther, while he himself had succeeded Zuinglius in conducting the Reformation in Switzerland. He thought that the system of Zuinglius did not come up to the force of the expressions used in Scripture; and, although he did not approve of the manner in which the Lutherans explain these expressions, it appeared to him that there was a sense in which the full significancy of them might be preserved, and a great part of the Lutheran language might continue to be used. As he agreed with Zuinglius, in thinking that the bread and wine were the signs of the body and blood of Christ, which were not locally present, he renounced both transubstantiation and consubstantiation. He agreed farther with Zuinglius, in thinking that the use of these signs, being a memorial of the sacrifice once offered on the cross, was intended to produce a moral effect. But he taught, that to all who remember the death of Christ in a proper manner, Christ, by the use of these signs, is spiritually present,—present to their minds; and he considered this spiritual presence as giving a significancy, that goes far beyond the []{.pb n="452"}Socinian sense, to these words of Paul: ‘The cup of blessing which we bless, is it not the communion of the blood of Christ? the bread which we break, is it not the communion of the body of Christ?’[^e452-1] It is not the blessing pronounced which makes any change upon the cup; but to all who join with becoming affection in the thanksgiving then uttered in the name of the congregation, Christ is spiritually present, so that they may emphatically be said to partake, [κοινωνειν,]{lang=grc} [μετεχειν,]{lang=grc}[^e452-2] of his body and blood; because his body and blood, being spiritually present, convey the same nourishment to their souls, the same quickening to the spiritual life, as bread and wine do to the natural life. Hence Calvin was led to connect the discourse in John 6 with the Lord’s Supper; not in that literal sense which is agreeable to Popish and Lutheran ideas, as if the body of Christ was really eaten, and his blood really drunk, by any; but in a sense agreeable to the expression of our Lord in the conclusion of that discourse, ‘The words that I speak unto you, they are spirit and they are life;’[^e452-3] that is, When I say to you, ‘Whoso eateth my flesh and drinketh my blood, dwelleth in me and I in him; he shall live by me, for my flesh is meat indeed,’[^e452-4] you are to understand these words, not in a literal but in a spiritual sense. The spiritual sense adopted by the Socinians is barely this, that the doctrine of Christ is the food of the soul, by cherishing a life of virtue here, and the hope of a glorious life hereafter. The Calvinists think, that into the full meaning of the figure used in these words, there enter not merely the exhortations and instructions which a belief of the Gospel affords, but also that union between Christ and his people which is the consequence of faith, and that communication of grace and strength by which they are quickened in well-doing, and prepared for the discharge of every duty.
 
 “According to this system, the full benefit of the Lord’s Supper is peculiar to those who partake worthily. For while all who eat the bread and drink the wine may be said to show the Lord’s death, and may also receive some devout impressions, they only to whom Jesus is spiritually present share in that spiritual nourishment which arises from partaking of his body and blood. According to this system, eating and drinking unworthily has a further sense than enters into the Socinian system; and it becomes the duty of every Christian to examine himself, not only with regard to his knowledge, but also with regard to his general conduct, before he eats of that bread and drinks of that cup. It becomes also the duty of those who have the inspection of Christian []{.pb n="453"}societies, to exclude from this ordinance persons, of whom there is every reason to believe that they are strangers to the sentiments which it presupposes, and without which none are prepared for holding that communion with Jesus which it implies.”[^p453-6]
 
@@ -62,11 +62,11 @@ We may conclude this view by a few general observations.
 
 [^e445-1]: Ed.: *Larger Catechism,* Questions 176 and 177, abridged.
 
-[^e445-2]: Ed.: [Exod. xii. 3–13]{.iref}.
+[^e445-2]: Ed.: [Exod. 12:3–13]{.iref}.
 
-[^e446-1]: Ed.: [Luke xxii. 19, 20]{.iref}.
+[^e446-1]: Ed.: [Luke 22:19, 20]{.iref}.
 
-[^e446-2]: Ed.: [Matt. xxvi. 27, 28]{.iref}.
+[^e446-2]: Ed.: [Matt. 26:27, 28]{.iref}.
 
 [^p448-4]: Bishop [Tomline]{.sc} *On the Articles.*
 
@@ -76,55 +76,55 @@ We may conclude this view by a few general observations.
 
 [^e449-9]: Ed.: Watson does not name the writer. The passage reads on into the account quoted below from Dr. Hill (p. 451), and is probably also his.
 
-[^p450-5]: Exod. xii. 11.
+[^p450-5]: Exod. 12:11.
 
-[^e450-1]: Ed.: [Luke xxii. 20]{.iref}.
+[^e450-1]: Ed.: [Luke 22:20]{.iref}.
 
-[^e450-2]: Ed.: [Heb. iii. 1]{.iref}.
+[^e450-2]: Ed.: [Heb. 3:1]{.iref}.
 
 [^e451-1]: Tr.: Not “by the act done,” but “by the act of the doer:” see p. 385.
 
-[^e452-1]: Ed.: [1 Cor. x. 16]{.iref}.
+[^e452-1]: Ed.: [1 Cor. 10:16]{.iref}.
 
 [^e452-2]: Tr.: “To have communion in,” “to have a share in.”
 
-[^e452-3]: Ed.: [John vi. 63]{.iref}.
+[^e452-3]: Ed.: [John 6:63]{.iref}.
 
-[^e452-4]: Ed.: [John vi. 55–57]{.iref}, abridged.
+[^e452-4]: Ed.: [John 6:55–57]{.iref}, abridged.
 
 [^p453-6]: *Theological Lectures.* \[Ed.: George Hill, *Lectures in Divinity.*\]
 
 [^p453-7]: *Exposition of the Articles.*
 
-[^e453-1]: Ed.: Compare [Luke xxii. 19]{.iref}.
+[^e453-1]: Ed.: Compare [Luke 22:19]{.iref}.
 
-[^e454-1]: Ed.: [Heb. xiii. 20]{.iref}.
+[^e454-1]: Ed.: [Heb. 13:20]{.iref}.
 
-[^e454-2]: Ed.: [Rom. iii. 25]{.iref}.
+[^e454-2]: Ed.: [Rom. 3:25]{.iref}.
 
-[^e455-1]: Ed.: [John iii. 16]{.iref}.
+[^e455-1]: Ed.: [John 3:16]{.iref}.
 
-[^e455-2]: Ed.: [1 Pet. iii. 18]{.iref}.
+[^e455-2]: Ed.: [1 Pet. 3:18]{.iref}.
 
 [^e455-3]: Tr.: From the Greek for “thanksgiving.”
 
 [^e456-9]: Ed.: Printed “repentacce.”
 
-[^e456-2]: Ed.: Compare [Heb. xiii. 10]{.iref}.
+[^e456-2]: Ed.: Compare [Heb. 13:10]{.iref}.
 
-[^e456-3]: Ed.: [1 Cor. xi. 29, 34]{.iref}.
+[^e456-3]: Ed.: [1 Cor. 11:29, 34]{.iref}.
 
-[^e456-4]: Ed.: Compare [Zech. xii. 10]{.iref}.
+[^e456-4]: Ed.: Compare [Zech. 12:10]{.iref}.
 
-[^e456-5]: Ed.: Compare [Eph. iv. 30]{.iref}.
+[^e456-5]: Ed.: Compare [Eph. 4:30]{.iref}.
 
-[^e456-6]: Ed.: [1 Tim. v. 22]{.iref}.
+[^e456-6]: Ed.: [1 Tim. 5:22]{.iref}.
 
 [^e456-7]: Ed.: From the invitation in the Communion Office of the Book of Common Prayer.
 
-[^e457-1]: Ed.: [Acts xx. 21]{.iref}.
+[^e457-1]: Ed.: [Acts 20:21]{.iref}.
 
-[^e457-2]: Ed.: [1 Cor. xi. 26]{.iref}.
+[^e457-2]: Ed.: [1 Cor. 11:26]{.iref}.
 
 [^e457-9]: Ed.: “An” is wanting in the original.
 

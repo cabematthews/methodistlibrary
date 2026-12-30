@@ -16,7 +16,7 @@ book: "Book VIII, Part I. Of the Rulers of the United States of America"
 
 > II. Obedience to magistrates and the government of the land is made part of the Christian law: expressly included in his ethics by our Lord on the broad ground of the duty to “render therefore unto Cæsar the things that are Cæsar’s,”[^e502-3] though the Cæsar of that day held the land in bondage. St. Paul recognized in his own person, and commands all men to recognize, what was at best a despotic and cruel authority.
 
-> 1. The duty of submission is, first, in a certain sense, passive. “Whosoever, []{.pb n="503"}therefore, resisteth the power, resisteth the ordinance of God; and they that resist shall receive to themselves damnation” [judgment,[^e503-1] condemnation]. This forbids, negatively, personal insurrection and resistance. How far submission is to be carried, at what point resistance is permitted—not to the individual as such, but to a people—is a question which our present ethics do not contemplate. *Inter arma leges silent*.[^e503-2] The obligation comes in, however, before the arms are taken up. No individual Christian may resist without betraying his trust, and losing the meekness of his wisdom. When the question is “concerning the law of his God” ([Dan. vi. 5]{.iref}), the servant of Jehovah must resist, but not until submission has had its perfect work.
+> 1. The duty of submission is, first, in a certain sense, passive. “Whosoever, []{.pb n="503"}therefore, resisteth the power, resisteth the ordinance of God; and they that resist shall receive to themselves damnation” [judgment,[^e503-1] condemnation]. This forbids, negatively, personal insurrection and resistance. How far submission is to be carried, at what point resistance is permitted—not to the individual as such, but to a people—is a question which our present ethics do not contemplate. *Inter arma leges silent*.[^e503-2] The obligation comes in, however, before the arms are taken up. No individual Christian may resist without betraying his trust, and losing the meekness of his wisdom. When the question is “concerning the law of his God” ([Dan. 6:5]{.iref}), the servant of Jehovah must resist, but not until submission has had its perfect work.
 
 > 2. Positively, obedience to the government requires that diligence be given to uphold the honor of the law at all points, and that *for conscience’ sake*. Much emphasis is laid both by our Lord and by his apostles on paying tribute to whom tribute is due: a principle which involves very important issues. “For this cause pay ye tribute also.”[^e503-3] Let it be observed that St. Paul’s ethics of submission to government follow, and are, as it were, incorporated with, his sublimest and most comprehensive doctrine of Christian morality.
 
@@ -28,7 +28,7 @@ book: "Book VIII, Part I. Of the Rulers of the United States of America"
 ::: tigert
 [Dr. Charles Hodge, in substantial harmony with Dr. Pope, but from a cis-Atlantic stand-point, and in somewhat closer sympathy with American ideas and institutions, treats the subject as follows:
 
-> The whole theory of civil government and the duty of citizens to their rulers are comprehensively stated by the apostle in [Romans xiii. 1–5]{.iref}. It is there taught: (1) That all authority is of God. (2) That civil magistrates are ordained of God. (3) That resistance to them is resistance to him; they are ministers exercising his authority among men. (4) That obedience to them must be rendered as a matter of conscience, as a part of our obedience to God.
+> The whole theory of civil government and the duty of citizens to their rulers are comprehensively stated by the apostle in [Romans 13:1–5]{.iref}. It is there taught: (1) That all authority is of God. (2) That civil magistrates are ordained of God. (3) That resistance to them is resistance to him; they are ministers exercising his authority among men. (4) That obedience to them must be rendered as a matter of conscience, as a part of our obedience to God.
 
 > From this it appears: First, that civil government is a divine ordinance. It is not merely an optional human institution; something which men are free to have or not to have, as they see fit. It is not founded on any social compact; it is something which God commands. The Bible, however, does not teach that there is any one form of civil government which is always and everywhere obligatory. The form of government is determined by the providence of God and the will of the people. It changes as the state of society changes. Much less is it implied in the proposition that government is a divine institution, that God designates []{.pb n="504"}the persons who are to exercise the various functions of the government; or the mode of their appointment; or the extent of their powers.
 
@@ -47,32 +47,32 @@ book: "Book VIII, Part I. Of the Rulers of the United States of America"
 
 [^p502-1]: Man is by nature a social and political animal, as Aristotle phrases it, and thus the Creator has grounded government in man’s constitution and in the nature of things. Moreover all civil rule is ordained of God, nor did government as such originate in voluntary social compact. This is a mere theory devoid of historical foundation. All of this, however, is consistent with that other truth that existing particular governments derive their just powers from the tacit or express consent of the governed.—T.
 
-[^e502-1]: Ed.: See [Rom. xiii. 4, 6]{.iref}.
+[^e502-1]: Ed.: See [Rom. 13:4, 6]{.iref}.
 
 [^e502-2]: Tr.: “Ministers,” the word used in the sixth verse.
 
-[^e502-3]: Ed.: [Matt. xxii. 21]{.iref}.
+[^e502-3]: Ed.: [Matt. 22:21]{.iref}.
 
-[^e503-1]: Ed.: [Rom. xiii. 2]{.iref}.
+[^e503-1]: Ed.: [Rom. 13:2]{.iref}.
 
 [^e503-2]: Tr.: “In time of war the laws are silent.”
 
-[^e503-3]: Ed.: [Rom. xiii. 6]{.iref}.
+[^e503-3]: Ed.: [Rom. 13:6]{.iref}.
 
 [^p503-1]: Pope, “Compendium,” etc., Vol. III., pp. 251–253.
 
-[^e504-1]: Ed.: [1 Pet. ii. 13]{.iref}.
+[^e504-1]: Ed.: [1 Pet. 2:13]{.iref}.
 
-[^e504-2]: Ed.: [Rom. xiii. 5]{.iref}.
+[^e504-2]: Ed.: [Rom. 13:5]{.iref}.
 
-[^e504-3]: Ed.: [Rom. xiii. 1, 2]{.iref}.
+[^e504-3]: Ed.: [Rom. 13:1, 2]{.iref}.
 
-[^e504-4]: Ed.: [Prov. viii. 15]{.iref}.
+[^e504-4]: Ed.: [Prov. 8:15]{.iref}.
 
-[^e504-5]: Ed.: See [Ps. lxxv. 7]{.iref}.
+[^e504-5]: Ed.: See [Ps. 75:7]{.iref}.
 
-[^e504-6]: Ed.: [Ex. xx. 13]{.iref}.
+[^e504-6]: Ed.: [Ex. 20:13]{.iref}.
 
-[^e505-1]: Ed.: So printed. It was Shadrach, Meshach, and Abednego who refused ([Dan. iii.]{.iref}); Daniel’s own refusal was to cease from prayer ([Dan. vi.]{.iref}).
+[^e505-1]: Ed.: So printed. It was Shadrach, Meshach, and Abednego who refused ([Dan. 3]{.iref}); Daniel’s own refusal was to cease from prayer ([Dan. 6]{.iref}).
 
 [^p505-1]: “Systematic Theology,” Vol. III., pp. 357–360.

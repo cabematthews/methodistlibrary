@@ -6,7 +6,7 @@ title: "Part Second, Chapter II. Attributes of God: Unity, Spirituality"
 
 ## Chapter II. Attributes of God: Unity, Spirituality[^p373-6]
 
-[The]{.sc} existence of a Supreme Creator and First Cause of all things, himself uncaused and independent, and therefore self-existent, having been proved, the next question is, whether there exists more than one such being, or, in other words, whether we are to ascribe to him an absolute *unity* or *soleness.* On this point the testimony of the Scriptures is express and unequivocal. “The Lord our God is [one]{.sc} Lord.” ([Deut. vi. 4.]{.iref}) “The Lord he is God, there is [none else]{.sc} beside him.” ([Deut. iv. 35.]{.iref}) “Thou art God [alone]{.sc}.” (Psalm lxxxvi. 10.) “We know that an idol is nothing in the world, and there is none other God but [one]{.sc}.”[^e373-1] Nor is this stated in Scripture, merely to exclude all other creators, governors, and deities, in connexion with men, and the system of created things which we behold; but *absolutely,* so as to exclude the idea of the existence, anywhere, of more than one Divine nature.
+[The]{.sc} existence of a Supreme Creator and First Cause of all things, himself uncaused and independent, and therefore self-existent, having been proved, the next question is, whether there exists more than one such being, or, in other words, whether we are to ascribe to him an absolute *unity* or *soleness.* On this point the testimony of the Scriptures is express and unequivocal. “The Lord our God is [one]{.sc} Lord.” ([Deut. 6:4.]{.iref}) “The Lord he is God, there is [none else]{.sc} beside him.” ([Deut. 4:35.]{.iref}) “Thou art God [alone]{.sc}.” (Psalm 86:10.) “We know that an idol is nothing in the world, and there is none other God but [one]{.sc}.”[^e373-1] Nor is this stated in Scripture, merely to exclude all other creators, governors, and deities, in connexion with men, and the system of created things which we behold; but *absolutely,* so as to exclude the idea of the existence, anywhere, of more than one Divine nature.
 
 Of this Unity, the proper Scripture notion may be thus expressed: Some things are one by virtue of composition, but God hath no parts, nor is he compounded; but is a pure simple being. Some are one in kind, but admit many individuals of the same kind, as men, angels, and other creatures; but God is so one, that there are no other Gods, though there are other beings. Some things are so one, as that there exists no other of the same kind, as are one sun, one moon, one world, one heaven; yet there might have been more, if it had pleased God so to will it. But God is so one, that there is not, there *cannot be,* another *God.* He is one only, and takes up the Deity so fully as to admit no fellow.[^p373-7]
 
@@ -102,9 +102,9 @@ On a subject which arises out of the foregoing discussion, a single observation 
 
 [^p373-7]: [Lawson]{.sc}’s *Theo-Politica.*
 
-[^e373-1]: Ed.: [1 Cor. viii. 4]{.iref}.
+[^e373-1]: Ed.: [1 Cor. 8:4]{.iref}.
 
-[^e374-1]: Ed.: [Heb. vi. 18]{.iref}.
+[^e374-1]: Ed.: [Heb. 6:18]{.iref}.
 
 [^p375-8]: *Demonstration, Prop. 7.*
 
@@ -120,17 +120,17 @@ On a subject which arises out of the foregoing discussion, a single observation 
 
 [^p380-5]: [Abernethy]{.sc}’s *Sermons.*
 
-[^e381-1]: Ed.: [John iv. 24]{.iref}.
+[^e381-1]: Ed.: [John 4:24]{.iref}.
 
-[^e381-2]: Ed.: [Col. i. 15]{.iref}; [1 Tim. vi. 16]{.iref}.
+[^e381-2]: Ed.: [Col. 1:15]{.iref}; [1 Tim. 6:16]{.iref}.
 
-[^e381-3]: Ed.: [Heb. xii. 9]{.iref}.
+[^e381-3]: Ed.: [Heb. 12:9]{.iref}.
 
-[^e381-4]: Ed.: [Num. xvi. 22; xxvii. 16]{.iref}.
+[^e381-4]: Ed.: [Num. 16:22; 27:16]{.iref}.
 
 [^e381-5]: Ed.: The 1829 printing omits the closing quotation mark after “spirits.” It is supplied here.
 
-[^e385-1]: Ed.: [Gen. ii. 7]{.iref}; the Authorized Version has “the breath of life,” but the Hebrew word is plural.
+[^e385-1]: Ed.: [Gen. 2:7]{.iref}; the Authorized Version has “the breath of life,” but the Hebrew word is plural.
 
 [^p386-6]: *Recherches sur la Vie et la Mort.*
 
@@ -152,6 +152,6 @@ On a subject which arises out of the foregoing discussion, a single observation 
 
 [^p392-4]: [Stewart]{.sc}’s *Essays.*
 
-[^e393-1]: Ed.: See [Eccles. iii. 21]{.iref}.
+[^e393-1]: Ed.: See [Eccles. 3:21]{.iref}.
 
-[^e393-2]: Ed.: [Eccles. iii. 21]{.iref}.
+[^e393-2]: Ed.: [Eccles. 3:21]{.iref}.

@@ -6,7 +6,7 @@ title: "Sermon 42. Satan's Devices"
 
 ## Sermon 42. Satan's Devices
 
-[2 [Cor.]{.sc} ii. 11.]{.epi}[^p232-1]
+[2 [Cor.]{.sc} 2:11.]{.epi}[^p232-1]
 
 *We are not ignorant of his devices.*[^p232-2]
 
@@ -66,242 +66,242 @@ title: "Sermon 42. Satan's Devices"
 
 [^p232-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 232-251. The sermon was first printed in *Sermons on Several Occasions*, vol. III (1750), and the text has been compared with that volume. Differences of wording are given in the notes.
 
-[^p232-2]: Ed.: 2 Cor. ii. 11.
+[^p232-2]: Ed.: 2 Cor. 2:11.
 
-[^p232-3]: Ed.: 2 Cor. iv. 4.
+[^p232-3]: Ed.: 2 Cor. 4:4.
 
-[^p232-4]: Ed.: Compare Heb. xii. 1.
+[^p232-4]: Ed.: Compare Heb. 12:1.
 
-[^p232-5]: Ed.: Compare Mark i. 15.
+[^p232-5]: Ed.: Compare Mark 1:15.
 
-[^p232-6]: Ed.: Rom. xiv. 17.
+[^p232-6]: Ed.: Rom. 14:17.
 
-[^p232-7]: Ed.: Compare Rom. viii. 23.
+[^p232-7]: Ed.: Compare Rom. 8:23.
 
-[^p233-1]: Ed.: Compare Mark xii. 30.
+[^p233-1]: Ed.: Compare Mark 12:30.
 
-[^p233-2]: Ed.: 1 Thess. v. 16-18.
+[^p233-2]: Ed.: 1 Thess. 5:16-18.
 
-[^p233-3]: Ed.: Compare 1 John iv. 18.
+[^p233-3]: Ed.: Compare 1 John 4:18.
 
-[^p233-4]: Ed.: Compare 1 John i. 7.
+[^p233-4]: Ed.: Compare 1 John 1:7.
 
-[^p233-5]: Ed.: Phil. ii. 5.
+[^p233-5]: Ed.: Phil. 2:5.
 
-[^p233-6]: Ed.: Compare 1 John iii. 16.
+[^p233-6]: Ed.: Compare 1 John 3:16.
 
-[^p233-7]: Ed.: Compare Ezek. xxxvi. 25.
+[^p233-7]: Ed.: Compare Ezek. 36:25.
 
-[^p233-8]: Ed.: Compare 2 Cor. vii. 1.
+[^p233-8]: Ed.: Compare 2 Cor. 7:1.
 
-[^p233-9]: Ed.: Compare Ezek. xxxvi. 29.
+[^p233-9]: Ed.: Compare Ezek. 36:29.
 
-[^p233-10]: Ed.: Compare 1 John iii. 3.
+[^p233-10]: Ed.: Compare 1 John 3:3.
 
-[^p233-11]: Ed.: Compare Tit. i. 2.
+[^p233-11]: Ed.: Compare Tit. 1:2.
 
-[^p233-12]: Ed.: Compare Matt. vi. 10.
+[^p233-12]: Ed.: Compare Matt. 6:10.
 
-[^p233-13]: Ed.: Col. iv. 6.
+[^p233-13]: Ed.: Col. 4:6.
 
-[^p233-14]: Ed.: Eph. iv. 29.
+[^p233-14]: Ed.: Eph. 4:29.
 
-[^p234-1]: Ed.: Compare 1 Cor. x. 31.
+[^p234-1]: Ed.: Compare 1 Cor. 10:31.
 
-[^p234-2]: Ed.: Compare Col. iii. 17.
+[^p234-2]: Ed.: Compare Col. 3:17.
 
-[^p235-1]: Ed.: Compare Hab. i. 13.
+[^p235-1]: Ed.: Compare Hab. 1:13.
 
-[^p235-2]: Ed.: Compare 2 Cor. vi. 14.
+[^p235-2]: Ed.: Compare 2 Cor. 6:14.
 
-[^p235-3]: Ed.: Compare Phil. iii. 14.
+[^p235-3]: Ed.: Compare Phil. 3:14.
 
-[^p236-1]: Ed.: 1 Cor. iii. 11.
+[^p236-1]: Ed.: 1 Cor. 3:11.
 
-[^p236-2]: Ed.: Compare Rom. iii. 24.
+[^p236-2]: Ed.: Compare Rom. 3:24.
 
-[^p236-3]: Ed.: Compare Matt. xii. 33.
+[^p236-3]: Ed.: Compare Matt. 12:33.
 
-[^p236-4]: Ed.: Compare Phil. ii. 5.
+[^p236-4]: Ed.: Compare Phil. 2:5.
 
-[^p236-5]: Ed.: Compare Rom. vi. 11.
+[^p236-5]: Ed.: Compare Rom. 6:11.
 
-[^p236-6]: Ed.: Compare Phil. iii. 10.
+[^p236-6]: Ed.: Compare Phil. 3:10.
 
-[^p236-7]: Ed.: Compare Acts xxvi. 18.
+[^p236-7]: Ed.: Compare Acts 26:18.
 
-[^p236-8]: Ed.: Compare Heb. xii. 14.
+[^p236-8]: Ed.: Compare Heb. 12:14.
 
-[^p237-1]: Ed.: Compare Isa. xlix. 4.
+[^p237-1]: Ed.: Compare Isa. 49:4.
 
-[^p237-2]: Ed.: Compare 1 Cor. xv. 17.
+[^p237-2]: Ed.: Compare 1 Cor. 15:17.
 
-[^p237-3]: Ed.: Compare Heb. ii. 15.
+[^p237-3]: Ed.: Compare Heb. 2:15.
 
-[^p237-4]: Ed.: Compare 1 Tim. vi. 12.
+[^p237-4]: Ed.: Compare 1 Tim. 6:12.
 
-[^p238-1]: Ed.: Compare Heb. xii. 12.
+[^p238-1]: Ed.: Compare Heb. 12:12.
 
-[^p238-2]: Ed.: Compare Isa. xxvi. 3.
+[^p238-2]: Ed.: Compare Isa. 26:3.
 
 [^p238-3]: Ed.: 1771 prints "scarce possibly"; corrected from 1750.
 
-[^p238-4]: Ed.: Compare Ps. xl. 2; lxix. 2.
+[^p238-4]: Ed.: Compare Ps. 40:2; 69:2.
 
-[^p239-1]: Ed.: Compare Gal. ii. 20.
+[^p239-1]: Ed.: Compare Gal. 2:20.
 
-[^p239-2]: Ed.: 1 John iv. 19.
+[^p239-2]: Ed.: 1 John 4:19.
 
-[^p239-3]: Ed.: Compare Eph. vi. 12.
+[^p239-3]: Ed.: Compare Eph. 6:12.
 
-[^p240-1]: Ed.: Compare Matt. v. 6.
+[^p240-1]: Ed.: Compare Matt. 5:6.
 
-[^p240-2]: Ed.: So 1771 and 1750. Compare, on the other side, Matt. xix. 26; Luke i. 37.
+[^p240-2]: Ed.: So 1771 and 1750. Compare, on the other side, Matt. 19:26; Luke 1:37.
 
-[^p240-3]: Ed.: Compare Phil. iv. 13.
+[^p240-3]: Ed.: Compare Phil. 4:13.
 
-[^p240-4]: Ed.: Compare Heb. x. 36.
+[^p240-4]: Ed.: Compare Heb. 10:36.
 
-[^p240-5]: Ed.: Compare Heb. iii. 14.
+[^p240-5]: Ed.: Compare Heb. 3:14.
 
-[^p240-6]: Ed.: Compare Rom. viii. 21.
+[^p240-6]: Ed.: Compare Rom. 8:21.
 
-[^p240-7]: Ed.: 1750 reads "the glory which shall hereafter be revealed." Compare Rom. viii. 18.
+[^p240-7]: Ed.: 1750 reads "the glory which shall hereafter be revealed." Compare Rom. 8:18.
 
-[^p241-1]: Ed.: Compare 2 Tim. iv. 8.
+[^p241-1]: Ed.: Compare 2 Tim. 4:8.
 
-[^p241-2]: Ed.: Compare 1 Pet. i. 4.
+[^p241-2]: Ed.: Compare 1 Pet. 1:4.
 
-[^p241-3]: Ed.: Compare Heb. xi. 25, 26.
+[^p241-3]: Ed.: Compare Heb. 11:25, 26.
 
-[^p241-4]: Ed.: Compare Heb. xii. 2.
+[^p241-4]: Ed.: Compare Heb. 12:2.
 
-[^p241-5]: Ed.: Compare Matt. vi. 34.
+[^p241-5]: Ed.: Compare Matt. 6:34.
 
-[^p242-1]: Ed.: Rom. v. 5.
+[^p242-1]: Ed.: Rom. 5:5.
 
-[^p242-2]: Ed.: Compare Matt. xxv. 18, 25.
+[^p242-2]: Ed.: Compare Matt. 25:18, 25.
 
-[^p242-3]: Ed.: Compare 2 Pet. i. 4.
+[^p242-3]: Ed.: Compare 2 Pet. 1:4.
 
-[^p242-4]: Ed.: Compare Ps. xlii. 1.
+[^p242-4]: Ed.: Compare Ps. 42:1.
 
-[^p242-5]: Ed.: Compare Judg. v. 28.
+[^p242-5]: Ed.: Compare Judg. 5:28.
 
-[^p243-1]: Ed.: Compare Matt. xii. 45.
+[^p243-1]: Ed.: Compare Matt. 12:45.
 
-[^p243-2]: Ed.: 2 Pet. ii. 21.
+[^p243-2]: Ed.: 2 Pet. 2:21.
 
-[^p243-3]: Ed.: Compare Num. xiii. 32; xiv. 37.
+[^p243-3]: Ed.: Compare Num. 13:32; 14:37.
 
 [^p244-1]: Ed.: 1771 misnumbers this page 224.
 
-[^p244-2]: Ed.: Compare Gal. iii. 17; Rom. iv. 14.
+[^p244-2]: Ed.: Compare Gal. 3:17; Rom. 4:14.
 
-[^p244-3]: Ed.: Compare Rom. iii. 4.
+[^p244-3]: Ed.: Compare Rom. 3:4.
 
-[^p244-4]: Ed.: Compare Isa. xl. 8.
+[^p244-4]: Ed.: Compare Isa. 40:8.
 
-[^p244-5]: Ed.: Compare 1 Thess. v. 24; Heb. x. 23.
+[^p244-5]: Ed.: Compare 1 Thess. 5:24; Heb. 10:23.
 
-[^p244-6]: Ed.: Compare Col. i. 23.
+[^p244-6]: Ed.: Compare Col. 1:23.
 
-[^p244-7]: Ed.: Compare Heb. xii. 14.
+[^p244-7]: Ed.: Compare Heb. 12:14.
 
-[^p245-1]: Ed.: Compare Ps. cxxxix. 22.
+[^p245-1]: Ed.: Compare Ps. 139:22.
 
-[^p245-2]: Ed.: Compare Ps. lxviii. 2, *Prayer Book* version.
+[^p245-2]: Ed.: Compare Ps. 68:2, *Prayer Book* version.
 
-[^p245-3]: Ed.: Compare Hab. iii. 18.
+[^p245-3]: Ed.: Compare Hab. 3:18.
 
-[^p245-4]: Ed.: Compare Tit. iii. 5.
+[^p245-4]: Ed.: Compare Tit. 3:5.
 
-[^p245-5]: Ed.: Compare Eph. i. 6.
+[^p245-5]: Ed.: Compare Eph. 1:6.
 
-[^p245-6]: Ed.: Compare Phil. iii. 9.
+[^p245-6]: Ed.: Compare Phil. 3:9.
 
-[^p245-7]: Ed.: Compare Prov. iii. 3; Deut. vi. 8.
+[^p245-7]: Ed.: Compare Prov. 3:3; Deut. 6:8.
 
-[^p246-1]: Ed.: Rom. iii. 24.
+[^p246-1]: Ed.: Rom. 3:24.
 
-[^p246-2]: Ed.: Compare Eph. ii. 8.
+[^p246-2]: Ed.: Compare Eph. 2:8.
 
-[^p246-3]: Ed.: Compare John iii. 16.
+[^p246-3]: Ed.: Compare John 3:16.
 
-[^p246-4]: Ed.: Compare Isa. lxvi. 12.
+[^p246-4]: Ed.: Compare Isa. 66:12.
 
-[^p246-5]: Ed.: Compare Zech. iv. 7.
+[^p246-5]: Ed.: Compare Zech. 4:7.
 
-[^p246-6]: Ed.: Compare 2 Pet. iii. 8.
+[^p246-6]: Ed.: Compare 2 Pet. 3:8.
 
-[^p246-7]: Ed.: Compare Phil. iv. 6.
+[^p246-7]: Ed.: Compare Phil. 4:6.
 
-[^p246-8]: Ed.: Compare Ps. xxxiv. 10, *Prayer Book* version.
+[^p246-8]: Ed.: Compare Ps. 34:10, *Prayer Book* version.
 
-[^p246-9]: Ed.: Compare Phil. iii. 16.
+[^p246-9]: Ed.: Compare Phil. 3:16.
 
-[^p246-10]: Ed.: Compare 2 Tim. i. 6.
+[^p246-10]: Ed.: Compare 2 Tim. 1:6.
 
-[^p247-1]: Ed.: 1 John ii. 1.
+[^p247-1]: Ed.: 1 John 2:1.
 
-[^p247-2]: Ed.: Gal. ii. 20.
+[^p247-2]: Ed.: Gal. 2:20.
 
-[^p247-3]: Ed.: Compare 1 Thess. ii. 19.
+[^p247-3]: Ed.: Compare 1 Thess. 2:19.
 
-[^p247-4]: Ed.: Compare Rev. iii. 11.
+[^p247-4]: Ed.: Compare Rev. 3:11.
 
-[^p247-5]: Ed.: Compare Job xix. 25.
+[^p247-5]: Ed.: Compare Job 19:25.
 
-[^p247-6]: Ed.: Compare Eph. i. 7.
+[^p247-6]: Ed.: Compare Eph. 1:7.
 
-[^p247-7]: Ed.: Compare Rom. xv. 13.
+[^p247-7]: Ed.: Compare Rom. 15:13.
 
-[^p247-8]: Ed.: Compare Col. iii. 10.
+[^p247-8]: Ed.: Compare Col. 3:10.
 
-[^p247-9]: Ed.: Compare Phil. iii. 14.
+[^p247-9]: Ed.: Compare Phil. 3:14.
 
-[^p247-10]: Ed.: Compare 2 Thess. ii. 16.
+[^p247-10]: Ed.: Compare 2 Thess. 2:16.
 
-[^p247-11]: Ed.: Compare Heb. xii. 3.
+[^p247-11]: Ed.: Compare Heb. 12:3.
 
-[^p248-1]: Ed.: Compare Eph. iv. 32.
+[^p248-1]: Ed.: Compare Eph. 4:32.
 
-[^p248-2]: Ed.: Compare Heb. xii. 22-24.
+[^p248-2]: Ed.: Compare Heb. 12:22-24.
 
-[^p248-3]: Ed.: Compare Rev. xxii. 1.
+[^p248-3]: Ed.: Compare Rev. 22:1.
 
-[^p248-4]: Ed.: Compare Heb. vi. 5. 1771 prints "the good word and and the powers," with the second "and" at the start of a new line.
+[^p248-4]: Ed.: Compare Heb. 6:5. 1771 prints "the good word and and the powers," with the second "and" at the start of a new line.
 
-[^p248-5]: Ed.: Compare Col. i. 12.
+[^p248-5]: Ed.: Compare Col. 1:12.
 
-[^p249-1]: Ed.: Compare Rom. xiii. 11.
+[^p249-1]: Ed.: Compare Rom. 13:11.
 
-[^p249-2]: Ed.: Compare Heb. x. 37.
+[^p249-2]: Ed.: Compare Heb. 10:37.
 
-[^p249-3]: Ed.: Ps. xxvii. 16, *Prayer Book* version.
+[^p249-3]: Ed.: Ps. 27:16, *Prayer Book* version.
 
-[^p249-4]: Ed.: Compare 1 Cor. xii. 26.
+[^p249-4]: Ed.: Compare 1 Cor. 12:26.
 
-[^p249-5]: Ed.: Compare Phil. iii. 12.
+[^p249-5]: Ed.: Compare Phil. 3:12.
 
 [^p250-1]: Ed.: So numbered in 1771, though the paragraph before is also 6.
 
-[^p250-2]: Ed.: Compare Eph. v. 16.
+[^p250-2]: Ed.: Compare Eph. 5:16.
 
-[^p250-3]: Ed.: Compare Matt. vi. 34.
+[^p250-3]: Ed.: Compare Matt. 6:34.
 
-[^p250-4]: Ed.: Compare 1 Pet. iv. 10.
+[^p250-4]: Ed.: Compare 1 Pet. 4:10.
 
-[^p250-5]: Ed.: Compare 2 Pet. i. 5-7.
+[^p250-5]: Ed.: Compare 2 Pet. 1:5-7.
 
-[^p250-6]: Ed.: Compare 2 Pet. i. 8, 11.
+[^p250-6]: Ed.: Compare 2 Pet. 1:8, 11.
 
-[^p250-7]: Ed.: Compare 1 Pet. i. 15, 16.
+[^p250-7]: Ed.: Compare 1 Pet. 1:15, 16.
 
-[^p250-8]: Ed.: Heb. vi. 11.
+[^p250-8]: Ed.: Heb. 6:11.
 
-[^p250-9]: Ed.: Compare Heb. vi. 1.
+[^p250-9]: Ed.: Compare Heb. 6:1.
 
-[^p251-1]: Ed.: Compare Ps. lxxxiv. 7.
+[^p251-1]: Ed.: Compare Ps. 84:7.
 
-[^p251-2]: Ed.: Heb. xii. 2.
+[^p251-2]: Ed.: Heb. 12:2.

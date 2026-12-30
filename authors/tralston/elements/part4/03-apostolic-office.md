@@ -24,7 +24,7 @@ On the subject now before us we may farther remark that, although we must date t
 
 In the establishment of his kingdom our Saviour advanced step by step, unfolding to his apostles the great mysteries of his gospel and the ground-plot of the new institution, as they were able to understand and prepared to receive them. Hence it appears that even up to the hour of our Saviour’s crucifixion his apostles were greatly ignorant with regard to the laws and institutions of that kingdom, for the establishment of which they had been chosen and ordained as prime ministers.
 
-Subsequent to our Saviour’s resurrection farther light was shed upon this subject. We read ([Matt. xxviii. 18-20]{.iref}): “Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth. Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost; teaching them to observe all things whatsoever I have commanded you; and, lo, I am with you alway, even unto the end of the world.” It is recorded ([Mark xvi. 15]{.iref}): “And he said unto them, Go ye into all the world, and preach the gospel to every creature,” etc. In [John xx. 21-23]{.iref}, we read: “Then said Jesus to them again, Peace be unto you; as my Father hath sent me, even so send I you. And when he had said this he breathed on them, and saith unto them, Receive ye the Holy Ghost: whosesoever sins ye remit, they are remitted unto them; and whosesoever sins ye retain, they are retained.”
+Subsequent to our Saviour’s resurrection farther light was shed upon this subject. We read ([Matt. 28:18-20]{.iref}): “Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth. Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost; teaching them to observe all things whatsoever I have commanded you; and, lo, I am with you alway, even unto the end of the world.” It is recorded ([Mark 16:15]{.iref}): “And he said unto them, Go ye into all the world, and preach the gospel to every creature,” etc. In [John 20:21-23]{.iref}, we read: “Then said Jesus to them again, Peace be unto you; as my Father hath sent me, even so send I you. And when he had said this he breathed on them, and saith unto them, Receive ye the Holy Ghost: whosesoever sins ye remit, they are remitted unto them; and whosesoever sins ye retain, they are retained.”
 
 From the scriptures above quoted, it appears that after our Saviour’s resurrection from the dead he enlarged the boundaries, and more fully explained the character of the apostolic mission. Hitherto the apostles had been restricted in their labors to the Jews, but now the “middle wall of partition,” which had separated the Gentile from the Jew, is demolished, and “all the world” is the divinely-assigned field of apostolic evangelism and jurisdiction. The plenary powers of the apostles are here distinctly and emphatically stated. The words of the Saviour are: “As my Father hath sent me, *even so send I you.*” The Father had sent the Son, clothed with “all power in heaven and in earth,” “even so” doth the Son “send” the apostles. So that as the Son was invested with all the authority of the Father, in like manner were the apostles invested with all the authority of the Son; hence it is clear []{.pb n="869"}that all the acts and doings of the apostles, under the commission in question, are of divine authority.
 
@@ -76,28 +76,28 @@ It will be readily perceived how utterly inconsistent with the foregoing scriptu
 
 :::
 
-[^p866-1]: Ed.: [Mark xvi. 15]{.iref}.
+[^p866-1]: Ed.: [Mark 16:15]{.iref}.
 
-[^p866-2]: Ed.: [Acts i. 17]{.iref}.
+[^p866-2]: Ed.: [Acts 1:17]{.iref}.
 
-[^p866-3]: Ed.: See [Acts i. 20]{.iref}.
+[^p866-3]: Ed.: See [Acts 1:20]{.iref}.
 
-[^p867-1]: Ed.: See [Acts i. 24, 25]{.iref}.
+[^p867-1]: Ed.: See [Acts 1:24, 25]{.iref}.
 
-[^p867-2]: Ed.: [Matt. x. 7, 8]{.iref}.
+[^p867-2]: Ed.: [Matt. 10:7, 8]{.iref}.
 
-[^p867-3]: Ed.: [Matt. x. 40]{.iref}.
+[^p867-3]: Ed.: [Matt. 10:40]{.iref}.
 
-[^p867-4]: Ed.: [Mark iii. 14, 15]{.iref}.
+[^p867-4]: Ed.: [Mark 3:14, 15]{.iref}.
 
-[^p868-1]: Ed.: [Matt. x. 5, 6]{.iref}.
+[^p868-1]: Ed.: [Matt. 10:5, 6]{.iref}.
 
-[^p869-1]: Ed.: [Matt. xxviii. 19]{.iref}.
+[^p869-1]: Ed.: [Matt. 28:19]{.iref}.
 
-[^p869-2]: Ed.: See [Matt. xxviii. 20]{.iref}.
+[^p869-2]: Ed.: See [Matt. 28:20]{.iref}.
 
-[^p870-1]: Ed.: [Luke xxiv. 49]{.iref}.
+[^p870-1]: Ed.: [Luke 24:49]{.iref}.
 
-[^p871-1]: Ed.: [1 Cor. ix. 16]{.iref}.
+[^p871-1]: Ed.: [1 Cor. 9:16]{.iref}.
 
 [^p867-5]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a colon, as the sense requires.

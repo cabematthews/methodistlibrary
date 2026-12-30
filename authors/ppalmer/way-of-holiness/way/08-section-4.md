@@ -28,14 +28,14 @@ But she did not at the moment regard the state into which she had been brought a
 
 And now the eyes of her understanding were more fully opened, and founded on eternal faithfulness did she find the words of the Saviour, “*If any man will do his will he shall know of the doctrine.*”[^p33-2]
 
-[^p30-1]: Ed.: Rom. vi. 11.
+[^p30-1]: Ed.: Rom. 6:11.
 
-[^p30-2]: Ed.: See Luke xiv. 28.
+[^p30-2]: Ed.: See Luke 14:28.
 
-[^p30-3]: Ed.: See Phil. iii. 8–10.
+[^p30-3]: Ed.: See Phil. 3:8–10.
 
-[^p31-1]: Ed.: See Ps. xxxiv. 7.
+[^p31-1]: Ed.: See Ps. 34:7.
 
-[^p33-1]: Ed.: Rom. iv. 8.
+[^p33-1]: Ed.: Rom. 4:8.
 
-[^p33-2]: Ed.: John vii. 17.
+[^p33-2]: Ed.: John 7:17.

@@ -6,7 +6,7 @@ title: "Sermon 32. Upon Our Lord's Sermon on the Mount, Discourse XII"
 
 ## Sermon 32. Upon Our Lord's Sermon on the Mount, Discourse XII
 
-[[Matt.]{.sc} vii. 15—20.]{.epi}[^p18-1]
+[[Matt.]{.sc} 7:15—20.]{.epi}[^p18-1]
 
 *Beware of false prophets, which come to you in sheeps cloathing, but inwardly they are ravening wolves.*[^p18-2]
 
@@ -66,7 +66,7 @@ Our blessed Lord saw how needful it was for all men to know *false prophets,* ho
 
 []{#s32-3-3}3. You may easily observe, secondly, What are the fruits of their doctrine, as to those that hear them? In many, at least, tho' not in all: []{.pb n="26"}for the apostles themselves did not convert all that heard them. Have these the mind that was in Christ? And do they walk as he also walked?[^p26-1] And was it by hearing these men, that they began so to do? Were they inwardly and outwardly wicked, till they heard them? If so, it is a manifest proof, that those are true prophets, teachers sent of God.[^p26-2] But if it is not so, if they do not effectually teach either themselves or others to love and serve God; it is a manifest proof, that they are false prophets; that God hath not sent them.
 
-[]{#s32-3-4}4. An hard saying this! How few can bear it?[^p26-3] This our Lord was sensible of, and therefore condescends to prove it at large, by several clear and convincing arguments. *Do men,* says he, *gather grapes of thorns or figs of thistles?* [ver. 16.]{.iref to="Matt. vii. 16"} Do you expect that these evil men should bring forth good fruit? As well might you expect that thorns should bring forth grapes, or that figs should grow upon thistles! *Every good tree bringeth forth good fruit: but a corrupt tree bringeth forth evil fruit.* [ver. 17.]{.iref to="Matt. vii. 17"} Every true prophet, every teacher whom I have sent, bringeth forth the good fruit of holiness. But a false prophet, a teacher whom I have not sent, brings forth only sin and wickedness. *A good tree cannot bring forth evil fruit, neither can a corrupt tree bring forth good fruit.*[^p26-4] A true prophet, a teacher sent from God, does not bring forth good fruit, []{.pb n="27"}sometimes only, but always; not accidentally, but by a kind of necessity. In like manner, a false prophet, one whom God hath not sent, does not bring forth evil fruit, accidentally or sometimes only, but always and of necessity. *Every tree that bringeth not forth good fruit, is hewn down and cast into the fire.* [ver. 19.]{.iref to="Matt. vii. 19"} Such infallibly will be the lot of those prophets, who bring not forth good fruit, who do not save souls from sin, who do not bring sinners to repentance. *Wherefore* let this stand as an eternal rule, *By their fruits ye shall know them.* [ver. 20.]{.iref to="Matt. vii. 20"} They who in fact bring the proud, passionate, unmerciful lovers of the world, to be lowly, gentle lovers of God and man: they are true prophets, they are sent from God, who therefore confirms their word. On the other hand, they whose hearers, if unrighteous before, remain unrighteous still, or at least, void of any righteousness which *exceeds the righteousness of the Scribes and Pharisees:*[^p27-1] they are false prophets; they are not sent of God; therefore their word falls to the ground. And without a miracle of grace they and their hearers together, will fall into the bottomless pit.
+[]{#s32-3-4}4. An hard saying this! How few can bear it?[^p26-3] This our Lord was sensible of, and therefore condescends to prove it at large, by several clear and convincing arguments. *Do men,* says he, *gather grapes of thorns or figs of thistles?* [ver. 16.]{.iref to="Matt. 7:16"} Do you expect that these evil men should bring forth good fruit? As well might you expect that thorns should bring forth grapes, or that figs should grow upon thistles! *Every good tree bringeth forth good fruit: but a corrupt tree bringeth forth evil fruit.* [ver. 17.]{.iref to="Matt. 7:17"} Every true prophet, every teacher whom I have sent, bringeth forth the good fruit of holiness. But a false prophet, a teacher whom I have not sent, brings forth only sin and wickedness. *A good tree cannot bring forth evil fruit, neither can a corrupt tree bring forth good fruit.*[^p26-4] A true prophet, a teacher sent from God, does not bring forth good fruit, []{.pb n="27"}sometimes only, but always; not accidentally, but by a kind of necessity. In like manner, a false prophet, one whom God hath not sent, does not bring forth evil fruit, accidentally or sometimes only, but always and of necessity. *Every tree that bringeth not forth good fruit, is hewn down and cast into the fire.* [ver. 19.]{.iref to="Matt. 7:19"} Such infallibly will be the lot of those prophets, who bring not forth good fruit, who do not save souls from sin, who do not bring sinners to repentance. *Wherefore* let this stand as an eternal rule, *By their fruits ye shall know them.* [ver. 20.]{.iref to="Matt. 7:20"} They who in fact bring the proud, passionate, unmerciful lovers of the world, to be lowly, gentle lovers of God and man: they are true prophets, they are sent from God, who therefore confirms their word. On the other hand, they whose hearers, if unrighteous before, remain unrighteous still, or at least, void of any righteousness which *exceeds the righteousness of the Scribes and Pharisees:*[^p27-1] they are false prophets; they are not sent of God; therefore their word falls to the ground. And without a miracle of grace they and their hearers together, will fall into the bottomless pit.
 
 []{#s32-3-5}5. O *beware of* these *false prophets!* For though they *come in sheeps cloathing,* yet *inwardly they are ravening wolves.*[^p27-2] They only destroy and devour the flock: they tear them in pieces, if there is none to help them.[^p27-3] They will not, cannot []{.pb n="28"}lead you in the way to heaven. How should they? When they know it not themselves. O beware they do not turn you out of the way, and cause you to *lose what you have wrought.*[^p28-1]
 
@@ -90,162 +90,162 @@ Our blessed Lord saw how needful it was for all men to know *false prophets,* ho
 
 [^p18-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 18-34. The sermon was first printed in *Sermons on Several Occasions*, vol. III (1750), and the text has been compared with that volume. Differences of wording are given in the notes.
 
-[^p18-2]: Ed.: Matt. vii. 15.
+[^p18-2]: Ed.: Matt. 7:15.
 
-[^p18-3]: Ed.: Matt. vii. 16.
+[^p18-3]: Ed.: Matt. 7:16.
 
-[^p18-4]: Ed.: Matt. vii. 17.
+[^p18-4]: Ed.: Matt. 7:17.
 
-[^p18-5]: Ed.: Matt. vii. 18.
+[^p18-5]: Ed.: Matt. 7:18.
 
-[^p18-6]: Ed.: Matt. vii. 19.
+[^p18-6]: Ed.: Matt. 7:19.
 
-[^p18-7]: Ed.: Matt. vii. 20.
+[^p18-7]: Ed.: Matt. 7:20.
 
-[^p19-1]: Ed.: Compare Isa. lviii. 1.
+[^p19-1]: Ed.: Compare Isa. 58:1.
 
-[^p19-2]: Ed.: Compare Rom. xii. 2.
+[^p19-2]: Ed.: Compare Rom. 12:2.
 
-[^p19-3]: Ed.: Compare Jer. xiv. 14; xxiii. 26.
+[^p19-3]: Ed.: Compare Jer. 14:14; 23:26.
 
-[^p19-4]: Ed.: Compare Jer. xxiii. 13, 32.
+[^p19-4]: Ed.: Compare Jer. 23:13, 32.
 
-[^p20-1]: Ed.: Compare Exod. x. 5.
+[^p20-1]: Ed.: Compare Exod. 10:5.
 
-[^p20-2]: Ed.: Matt. vii. 15.
+[^p20-2]: Ed.: Matt. 7:15.
 
-[^p20-3]: Ed.: Compare 2 Pet. iii. 16.
+[^p20-3]: Ed.: Compare 2 Pet. 3:16.
 
-[^p20-4]: Ed.: Heb. x. 25.
+[^p20-4]: Ed.: Heb. 10:25.
 
-[^p20-5]: Ed.: Rom. xvi. 18.
+[^p20-5]: Ed.: Rom. 16:18.
 
-[^p22-1]: Ed.: Compare 2 Tim. iii. 4.
+[^p22-1]: Ed.: Compare 2 Tim. 3:4.
 
-[^p22-2]: Ed.: Compare Matt. v. 10.
+[^p22-2]: Ed.: Compare Matt. 5:10.
 
-[^p23-1]: Ed.: Compare Rev. ix. 11.
+[^p23-1]: Ed.: Compare Rev. 9:11.
 
-[^p23-2]: Ed.: Isa. xiv. 9.
+[^p23-2]: Ed.: Isa. 14:9.
 
-[^p23-3]: Ed.: Matt. vii. 15.
+[^p23-3]: Ed.: Matt. 7:15.
 
-[^p24-1]: Ed.: Acts x. 38.
+[^p24-1]: Ed.: Acts 10:38.
 
-[^p24-2]: Ed.: Compare 1 John v. 10.
+[^p24-2]: Ed.: Compare 1 John 5:10.
 
-[^p24-3]: Ed.: Eccles. vii. 16.
+[^p24-3]: Ed.: Eccles. 7:16.
 
-[^p25-1]: Ed.: Matt. vii. 16.
+[^p25-1]: Ed.: Matt. 7:16.
 
-[^p25-2]: Ed.: Compare Eph. i. 4; Col. i. 22.
+[^p25-2]: Ed.: Compare Eph. 1:4; Col. 1:22.
 
-[^p25-3]: Ed.: Compare Phil. ii. 5.
+[^p25-3]: Ed.: Compare Phil. 2:5.
 
-[^p25-4]: Ed.: Tit. ii. 14.
+[^p25-4]: Ed.: Tit. 2:14.
 
-[^p26-1]: Ed.: Compare 1 John ii. 6.
+[^p26-1]: Ed.: Compare 1 John 2:6.
 
-[^p26-2]: Ed.: Compare John iii. 2.
+[^p26-2]: Ed.: Compare John 3:2.
 
-[^p26-3]: Ed.: Compare John vi. 60.
+[^p26-3]: Ed.: Compare John 6:60.
 
-[^p26-4]: Ed.: Matt. vii. 18.
+[^p26-4]: Ed.: Matt. 7:18.
 
-[^p27-1]: Ed.: Compare Matt. v. 20.
+[^p27-1]: Ed.: Compare Matt. 5:20.
 
-[^p27-2]: Ed.: Matt. vii. 15.
+[^p27-2]: Ed.: Matt. 7:15.
 
-[^p27-3]: Ed.: Compare Ps. vii. 2, *Prayer Book* version; 1. 22.
+[^p27-3]: Ed.: Compare Ps. 7:2, *Prayer Book* version; 1. 22.
 
 [^p28-1]: Ed.: Compare 2 John 8.
 
-[^p28-2]: Ed.: Matt. xxiii. 1, 2.
+[^p28-2]: Ed.: Matt. 23:1, 2.
 
-[^p28-3]: Ed.: Matt. xxiii. 3.
+[^p28-3]: Ed.: Matt. 23:3.
 
-[^p28-4]: Ed.: Matt. xxiii. 3.
+[^p28-4]: Ed.: Matt. 23:3.
 
-[^p29-1]: Ed.: Matt. xxiii. 3.
+[^p29-1]: Ed.: Matt. 23:3.
 
-[^p29-2]: Ed.: Matt. xxiii. 3.
+[^p29-2]: Ed.: Matt. 23:3.
 
-[^p29-3]: Ed.: Compare James iii. 10.
+[^p29-3]: Ed.: Compare James 3:10.
 
 [^p29-4]: Ed.: 1750 reads "sacraments."
 
-[^p30-1]: Ed.: 1 Cor. x. 16.
+[^p30-1]: Ed.: 1 Cor. 10:16.
 
-[^p30-2]: Ed.: 1 Cor. x. 16.
+[^p30-2]: Ed.: 1 Cor. 10:16.
 
-[^p30-3]: Ed.: Compare Phil. ii. 12.
+[^p30-3]: Ed.: Compare Phil. 2:12.
 
-[^p30-4]: Ed.: Compare 2 Thess. ii. 11.
+[^p30-4]: Ed.: Compare 2 Thess. 2:11.
 
-[^p31-1]: Ed.: Compare Ps. xciv. 10; li. 6.
+[^p31-1]: Ed.: Compare Ps. 94:10; 51:6.
 
-[^p31-2]: Ed.: Isa. viii. 20.
+[^p31-2]: Ed.: Isa. 8:20.
 
-[^p31-3]: Ed.: Compare Lev. xxvii. 25.
+[^p31-3]: Ed.: Compare Lev. 27:25.
 
 [^p31-4]: Ed.: 1750 reads "by plain passages."
 
-[^p31-5]: Ed.: Compare Ezek. xxxvii. 4.
+[^p31-5]: Ed.: Compare Ezek. 37:4.
 
-[^p31-6]: Ed.: Compare Ezek. xiii. 7.
+[^p31-6]: Ed.: Compare Ezek. 13:7.
 
-[^p31-7]: Ed.: Acts xiii. 10.
+[^p31-7]: Ed.: Acts 13:10.
 
-[^p31-8]: Ed.: Compare Isa. v. 20.
+[^p31-8]: Ed.: Compare Isa. 5:20.
 
-[^p31-9]: Ed.: Compare Matt. xxiii. 13, 16; xv. 14.
+[^p31-9]: Ed.: Compare Matt. 23:13, 16; 15:14.
 
-[^p32-1]: Ed.: Compare Matt. v. 6.
+[^p32-1]: Ed.: Compare Matt. 5:6.
 
-[^p32-2]: Ed.: Eccles. vii. 16.
+[^p32-2]: Ed.: Eccles. 7:16.
 
-[^p32-3]: Ed.: Compare Amos v. 2.
+[^p32-3]: Ed.: Compare Amos 5:2.
 
-[^p32-4]: Ed.: Compare Ps. xxx. 9.
+[^p32-4]: Ed.: Compare Ps. 30:9.
 
-[^p32-5]: Ed.: Compare Ezek. iii. 18.
+[^p32-5]: Ed.: Compare Ezek. 3:18.
 
-[^p32-6]: Ed.: Compare Isa. i. 12.
+[^p32-6]: Ed.: Compare Isa. 1:12.
 
-[^p32-7]: Ed.: Compare 2 Thess. ii. 11.
+[^p32-7]: Ed.: Compare 2 Thess. 2:11.
 
-[^p32-8]: Ed.: 2 Thess. ii. 11.
+[^p32-8]: Ed.: 2 Thess. 2:11.
 
-[^p32-9]: Ed.: Compare Isa. liii. 10.
+[^p32-9]: Ed.: Compare Isa. 53:10.
 
-[^p32-10]: Ed.: Compare Isa. xliv. 26; Mark xvi. 20.
+[^p32-10]: Ed.: Compare Isa. 44:26; Mark 16:20.
 
-[^p33-1]: Ed.: Matt. vii. 16.
+[^p33-1]: Ed.: Matt. 7:16.
 
-[^p33-2]: Ed.: Compare Luke xiii. 7.
+[^p33-2]: Ed.: Compare Luke 13:7.
 
-[^p33-3]: Ed.: Matt. vii. 17.
+[^p33-3]: Ed.: Matt. 7:17.
 
-[^p33-4]: Ed.: Matt. iii. 10.
+[^p33-4]: Ed.: Matt. 3:10.
 
-[^p33-5]: Ed.: Ps. xcv. 8.
+[^p33-5]: Ed.: Ps. 95:8.
 
-[^p33-6]: Ed.: Compare Matt. viii. 12.
+[^p33-6]: Ed.: Compare Matt. 8:12.
 
-[^p33-7]: Ed.: Compare Jer. xxiii. 21.
+[^p33-7]: Ed.: Compare Jer. 23:21.
 
-[^p33-8]: Ed.: Compare 1 Cor. ix. 7.
+[^p33-8]: Ed.: Compare 1 Cor. 9:7.
 
-[^p33-9]: Ed.: Compare Gal. v. 6.
+[^p33-9]: Ed.: Compare Gal. 5:6.
 
-[^p33-10]: Ed.: Compare Rom. v. 3.
+[^p33-10]: Ed.: Compare Rom. 5:3.
 
-[^p34-1]: Ed.: 1 Pet. iv. 14.
+[^p34-1]: Ed.: 1 Pet. 4:14.
 
-[^p34-2]: Ed.: 2 Tim. iv. 5.
+[^p34-2]: Ed.: 2 Tim. 4:5.
 
-[^p34-3]: Ed.: Jer. xxiii. 29.
+[^p34-3]: Ed.: Jer. 23:29.
 
-[^p34-4]: Ed.: Compare Isa. viii. 18.
+[^p34-4]: Ed.: Compare Isa. 8:18.
 
-[^p34-5]: Ed.: Dan. xii. 3.
+[^p34-5]: Ed.: Dan. 12:3.

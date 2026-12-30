@@ -62,24 +62,24 @@ I feel that I have been greatly deficient, and have lost inconceivably, by not e
 
 June 17. I have of late been enabled, by the help of the Spirit, to improve in experience, and I have found it good to appeal to Him who can be touched with the feelings of my infirmities. He knows the strength and sincerity of my desires to serve him fully. I have been pleading []{.pb n="122"}the promise, “They shall all be taught of God.”[^p122-1] I triumph in the expectation that I shall be enabled, through the Spirit’s influence, to perfect holiness in the fear of God.
 
-[^p115-1]: Ed.: Heb. vi. 1.
+[^p115-1]: Ed.: Heb. 6:1.
 
 [^p115-2]: Ed.: From Henry F. Lyte’s hymn “Jesus, I my cross have taken.”
 
-[^p116-1]: Ed.: Acts x. 34.
+[^p116-1]: Ed.: Acts 10:34.
 
-[^p117-1]: Ed.: Deut. viii. 2.
+[^p117-1]: Ed.: Deut. 8:2.
 
-[^p118-1]: Ed.: 2 Pet. i. 4.
+[^p118-1]: Ed.: 2 Pet. 1:4.
 
-[^p118-2]: Ed.: See Eph. iii. 18.
+[^p118-2]: Ed.: See Eph. 3:18.
 
-[^p120-1]: Ed.: See 1 Cor. iii. 19.
+[^p120-1]: Ed.: See 1 Cor. 3:19.
 
-[^p120-2]: Ed.: Isa. liii. 3.
+[^p120-2]: Ed.: Isa. 53:3.
 
-[^p120-3]: Ed.: Rom. iv. 18.
+[^p120-3]: Ed.: Rom. 4:18.
 
-[^p121-1]: Ed.: Ezek. xxxvi. 25.
+[^p121-1]: Ed.: Ezek. 36:25.
 
-[^p122-1]: Ed.: John vi. 45.
+[^p122-1]: Ed.: John 6:45.

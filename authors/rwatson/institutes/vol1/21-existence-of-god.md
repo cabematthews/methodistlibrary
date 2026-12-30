@@ -150,7 +150,7 @@ The proof that the original cause of all things is an intelligent Being, alluded
 
 “And let them that understand any thing of the composition of a human body (or indeed of any living creature) but bethink themselves whether there be not equal contrivance, at least, appearing in the composure of that admirable fabric, as of any the most admired machine or engine devised and made by human skill and wit. If we pitch upon any thing of known and common use, as suppose again, a clock or watch, which is no sooner seen than it is acknowledged (as hath been said) the effect of a designing cause; will we not confess as much of the body of a man? Yea, what comparison is there, when in the structure of some one single member, as a hand, a foot, an eye, or ear, there appears, upon a diligent search, unspeakably greater curiosity, whether we consider the variety of parts, their exquisite figuration, or their apt disposition to the distinct uses and ends these members serve for, than is to be seen in any clock or watch? Concerning which uses of the several parts in man’s body, Galen, so largely discoursing in seventeen books, inserts, on the leg, this epiphonema, upon the mention of one particular instance of our most wise Maker’s provident care: ‘Unto whom,’ saith he, ‘I compose these Commentaries,’ (meaning his present work of unfolding the useful figuration of the human body,) ‘as certain hymns, or songs of praise, esteeming true piety rather to consist in this, that I first may know, and then declare to others, his wisdom, power, providence, and goodness, than in sacrificing to him many hecatombs; and in the ignorance whereof there is greatest impiety, rather than in abstaining from sacrifice.’ ‘Nor’ (as he adds in the close of that excellent work) ‘is the most perfect natural artifice to be seen in man only, but you may find the like industrious design and wisdom of the author in any living creature which you shall please to dissect; and by how much the less it is, so much the greater []{.pb n="331"}admiration shall it excite in you; which those artists show, that describe some great thing (contractedly) in a very small space: As that person who lately engraved Phaeton carried in his chariot with his four horses upon a little ring,—a most incredible sight! But there is nothing in matters of this nature, more strange than in the structure of the leg of a flea.’ How much more might it be said of all its inward parts! ‘Therefore,’ as he adds, ‘the greatest commodity of such a work accrues not to Physicians, but to them who are studious of nature, namely, the knowledge of our Maker’s perfection, and that’ (as he had said a little above) ‘it establishes the principle of the most perfect theology; which theology is much more excellent than all medicine.’
 
-“It were too great an undertaking, and beyond the designed limits of this discourse, (though it would be to excellent purpose, if it could be done with amusing terms,[^e331-1] and in that easy, familiar way as to be capable of common use,) to pursue and trace distinctly the prints and footsteps of the admirable wisdom which appears in the structure and frame of this outer temple. For even our bodies themselves are said to be the temples of the Holy Ghost. ([1 Cor. vi. 19.]{.iref}) And, to dwell awhile in the contemplation and discovery of those numerous instances of most apparent, ungainsayable sagacity and providence which offer themselves to view in every part and particle of this fabric: How most commodiously all things are ordered in it! with how strangely cautious circumspection and foresight, not only destructive, but even (perpetually) vexatious and afflicting, incongruities are avoided and provided against, to pose ourselves upon the sundry obvious questions that might be put for the evincing of such provident foresight! As for instance: How comes it to pass that the several parts which we find to be *double* in our bodies, are not *single* only? Is this altogether by chance,—that there are two eyes, ears, nostrils, hands, feet? &c. What a miserable, shiftless creature had man been, if there had only been allowed him one foot! A seeing, hearing, talking, unmoving statue:—That the hand is divided into fingers?—those so conveniently situate, one in so fitly opposite a posture to the rest?
+“It were too great an undertaking, and beyond the designed limits of this discourse, (though it would be to excellent purpose, if it could be done with amusing terms,[^e331-1] and in that easy, familiar way as to be capable of common use,) to pursue and trace distinctly the prints and footsteps of the admirable wisdom which appears in the structure and frame of this outer temple. For even our bodies themselves are said to be the temples of the Holy Ghost. ([1 Cor. 6:19.]{.iref}) And, to dwell awhile in the contemplation and discovery of those numerous instances of most apparent, ungainsayable sagacity and providence which offer themselves to view in every part and particle of this fabric: How most commodiously all things are ordered in it! with how strangely cautious circumspection and foresight, not only destructive, but even (perpetually) vexatious and afflicting, incongruities are avoided and provided against, to pose ourselves upon the sundry obvious questions that might be put for the evincing of such provident foresight! As for instance: How comes it to pass that the several parts which we find to be *double* in our bodies, are not *single* only? Is this altogether by chance,—that there are two eyes, ears, nostrils, hands, feet? &c. What a miserable, shiftless creature had man been, if there had only been allowed him one foot! A seeing, hearing, talking, unmoving statue:—That the hand is divided into fingers?—those so conveniently situate, one in so fitly opposite a posture to the rest?
 
 “And what, if some one pair or other of these parts had been universally wanting? the hands, the feet, the eyes, the ears? How great a misery had it inferred upon mankind! And is it only a casualty that it is not so? that the back-bone is composed of so many joints, (twenty-four, besides those of that which is the basis and sustainer of the whole,) and is not all of a piece, by which stooping, []{.pb n="332"}or any motion of the head or neck, diverse from that of the whole body, had been altogether impossible; that there is such variety and curiosity in the ways of joining the bones together in that, and other parts of the body, that in some parts they are joined by mere adherence of one to another, either with or without an intervening medium, and both these ways so diversely; that others are fastened together by proper jointing, so as to suit and be accompanied with motion, either more obscure or more manifest, and this, either by a deeper or more superficial insertion of one bone into another, or by a mutual insertion, and that in different ways; and that all these should be so exactly accommodated to the several parts and uses to which they belong and serve;—was all this without design? Who that views the curious and apt texture of the eye, can think it was not made on purpose to see with; and the ear, upon the like view, for hearing; when so many things must concur that these actions might be performed by these organs, and are found to do so? Or who can think that the sundry little engines belonging to the eye were not made with design to move it upwards, downwards, to this side or that, or whirl it about, as there should be occasion; without which instruments and their appendages, no such motion could have been? Who, that is not stupidly perverse, can think that the sundry inward parts (which it would require a volume distinctly to speak of, and but to mention them and their uses would too unproportionably swell this part of this discourse) were not made purposely by a designing agent, for the ends they so aptly and constantly serve for? The want of some one among divers whereof, or but a little misplacing, or if things had been but a little otherwise than they are, had inferred an impossibility that such a creature as man could have subsisted, or been propagated, upon the face of the earth. As what, if there had not been such a receptacle prepared as the stomach is, and so formed, and placed as it is, to receive and digest necessary nutriment; had not the whole frame of man besides been in vain? Or what, if the passage from it downward had not been made somewhat a little ascending, so as to detain a convenient time what it received, but that what was taken in were suddenly transmitted? It is evident the whole structure had been ruined as soon as made. What, (to instance in what seems so small a matter,) if that little cover had been wanting at the entrance of that through which we breathe; (the depression whereof by the weight of what we eat or drink, shuts it and prevents meat and drink from going down that way;) had not []{.pb n="333"}unavoidable suffocation ensued? And who can number the instances that can be given besides? Now, when there is a concurrence of so many things absolutely necessary, (concerning which the common saying is as applicable, more frequently wont to be applied to matters of morality,—‘ Goodness is from the concurrence of all causes, evil, from any defect,’) *each* so aptly and opportunely serving its own proper use, and *all,* one common end, certainly to say that so manifold, so regular and stated a subserviency to that end, and the end itself, were undesigned, and things casually fell out thus, is to say we know or care not what.
 
@@ -346,75 +346,75 @@ Equally unsatisfactory, and therefore quite as little calculated to serve the ca
 
 The proof of the *Being* of a God reposes wholly then upon arguments *a posteriori,* and it needs no other; though we shall see as we proceed, that even these arguments, strong and irrefutable as they are when rightly applied, have been used to prove more as to some of the *attributes* of God, than can satisfactorily be drawn from them. Even with this safe and convincing process of reasoning at our command, we shall find, at every step of an inquiry into the Divine Nature, our entire dependence upon Divine revelation for our *primary* light: That must both originate our investigations, and conduct them to a satisfactory result.
 
-[^p290-1]: Exodus xxxiv.
+[^p290-1]: Exodus 34.
 
-[^e290-1]: Ed.: [Exod. xxxiv. 6, 7]{.iref}.
+[^e290-1]: Ed.: [Exod. 34:6, 7]{.iref}.
 
-[^e290-2]: Ed.: The 1829 printing has [חמת]{lang=he}, a slip of the type for [אמת]{lang=he}, “truth,” the word in [Exod. xxxiv. 6]{.iref}.
+[^e290-2]: Ed.: The 1829 printing has [חמת]{lang=he}, a slip of the type for [אמת]{lang=he}, “truth,” the word in [Exod. 34:6]{.iref}.
 
 [^p291-2]: Dr. A. [Clarke]{.sc} in loc.
 
-[^e292-1]: Ed.: [1 Thess. iv. 17]{.iref}.
+[^e292-1]: Ed.: [1 Thess. 4:17]{.iref}.
 
-[^e292-2]: Ed.: See [Gen. xv. 16]{.iref}; [Matt. xxiii. 32]{.iref}.
+[^e292-2]: Ed.: See [Gen. 15:16]{.iref}; [Matt. 23:32]{.iref}.
 
-[^e292-3]: Ed.: [Exod. xxxiv. 7]{.iref}.
+[^e292-3]: Ed.: [Exod. 34:7]{.iref}.
 
-[^e292-4]: Ed.: [Rom. xv. 8]{.iref}.
+[^e292-4]: Ed.: [Rom. 15:8]{.iref}.
 
-[^e293-1]: Ed.: [John iv. 24]{.iref}.
+[^e293-1]: Ed.: [John 4:24]{.iref}.
 
-[^e293-2]: Ed.: [Ps. xc. 2]{.iref}.
+[^e293-2]: Ed.: [Ps. 90:2]{.iref}.
 
-[^e293-3]: Ed.: [1 Tim. i. 17]{.iref}.
+[^e293-3]: Ed.: [1 Tim. 1:17]{.iref}.
 
-[^e293-4]: Ed.: [Job xxvi. 14]{.iref}.
+[^e293-4]: Ed.: [Job 26:14]{.iref}.
 
-[^e293-5]: Ed.: [Job xxxvii. 23]{.iref}.
+[^e293-5]: Ed.: [Job 37:23]{.iref}.
 
-[^e293-6]: Ed.: [James i. 17]{.iref}.
+[^e293-6]: Ed.: [James 1:17]{.iref}.
 
-[^e293-7]: Ed.: See [Ps. xxxvi. 9]{.iref}.
+[^e293-7]: Ed.: See [Ps. 36:9]{.iref}.
 
-[^e293-8]: Ed.: [1 Tim. vi. 16]{.iref}.
+[^e293-8]: Ed.: [1 Tim. 6:16]{.iref}.
 
-[^e293-9]: Ed.: [Col. i. 16]{.iref}.
+[^e293-9]: Ed.: [Col. 1:16]{.iref}.
 
-[^e293-10]: Ed.: [Col. i. 17]{.iref}; [Heb. i. 3]{.iref}.
+[^e293-10]: Ed.: [Col. 1:17]{.iref}; [Heb. 1:3]{.iref}.
 
-[^e293-11]: Ed.: [Jer. xxiii. 24]{.iref}.
+[^e293-11]: Ed.: [Jer. 23:24]{.iref}.
 
-[^e294-1]: Ed.: [Heb. iv. 13]{.iref}.
+[^e294-1]: Ed.: [Heb. 4:13]{.iref}.
 
-[^e294-2]: Ed.: See [Deut. x. 14]{.iref}.
+[^e294-2]: Ed.: See [Deut. 10:14]{.iref}.
 
-[^e294-3]: Ed.: [Ps. xxiv. 1; lxxxix. 11]{.iref}.
+[^e294-3]: Ed.: [Ps. 24:1; 89:11]{.iref}.
 
-[^e294-4]: Ed.: [Dan. iv. 35]{.iref}.
+[^e294-4]: Ed.: [Dan. 4:35]{.iref}.
 
-[^e294-5]: Ed.: [Matt. x. 30, 29]{.iref}.
+[^e294-5]: Ed.: [Matt. 10:30, 29]{.iref}.
 
-[^e294-6]: Ed.: [Isa. vi. 3]{.iref}.
+[^e294-6]: Ed.: [Isa. 6:3]{.iref}.
 
-[^e294-7]: Ed.: [Deut. xxxii. 4]{.iref}.
+[^e294-7]: Ed.: [Deut. 32:4]{.iref}.
 
-[^e294-8]: Ed.: [Hab. i. 13]{.iref}.
+[^e294-8]: Ed.: [Hab. 1:13]{.iref}.
 
-[^e294-9]: Ed.: [Gen. xviii. 25]{.iref}.
+[^e294-9]: Ed.: [Gen. 18:25]{.iref}.
 
-[^e294-10]: Ed.: [Ps. xcvii. 2]{.iref}.
+[^e294-10]: Ed.: [Ps. 97:2]{.iref}.
 
-[^e294-11]: Ed.: [Rom. xi. 33]{.iref}.
+[^e294-11]: Ed.: [Rom. 11:33]{.iref}.
 
-[^e294-12]: Ed.: See [Ps. cvi. 1]{.iref}.
+[^e294-12]: Ed.: See [Ps. 106:1]{.iref}.
 
-[^e294-13]: Ed.: [Ps. cxlv. 9]{.iref}.
+[^e294-13]: Ed.: [Ps. 145:9]{.iref}.
 
-[^e294-14]: Ed.: [Eph. ii. 4, 5]{.iref}.
+[^e294-14]: Ed.: [Eph. 2:4, 5]{.iref}.
 
-[^e294-15]: Ed.: [2 Cor. v. 19]{.iref}.
+[^e294-15]: Ed.: [2 Cor. 5:19]{.iref}.
 
-[^e294-16]: Ed.: [1 John v. 11]{.iref}.
+[^e294-16]: Ed.: [1 John 5:11]{.iref}.
 
 [^e294-17]: Ed.: “It it thus” in the 1829 printing, a slip.
 
@@ -426,7 +426,7 @@ The proof of the *Being* of a God reposes wholly then upon arguments *a posterio
 
 [^e296-1]: Ed.: “assume it is” in the 1829 printing. The New York printing and the *Works* have “as,” which the sense requires.
 
-[^e297-1]: Ed.: [Heb. i. 1]{.iref}.
+[^e297-1]: Ed.: [Heb. 1:1]{.iref}.
 
 [^p300-6]: Vide Part I., c. iv.
 
@@ -446,11 +446,11 @@ The proof of the *Being* of a God reposes wholly then upon arguments *a posterio
 
 [^e303-1]: Ed.: “such” in the 1829 printing. The New York printing and the *Works* have “much,” which the sense requires.
 
-[^e303-2]: Ed.: [Ps. xix. 1]{.iref}.
+[^e303-2]: Ed.: [Ps. 19:1]{.iref}.
 
-[^e304-1]: Ed.: [Rom. i. 20]{.iref}.
+[^e304-1]: Ed.: [Rom. 1:20]{.iref}.
 
-[^e304-2]: Ed.: Wisdom xiii. 5.
+[^e304-2]: Ed.: Wisdom 13:5.
 
 [^e304-3]: Tr.: “Nothing is more disgraceful to a philosopher than to say that any thing comes to pass without a cause.” After Cicero, *De Finibus,* i. 6, where the reading is “physico,” a natural philosopher.
 
@@ -472,7 +472,7 @@ The proof of the *Being* of a God reposes wholly then upon arguments *a posterio
 
 [^p308-4]: Dr. [Samuel Clarke]{.sc}.
 
-[^e309-1]: Ed.: [Col. i. 17]{.iref}.
+[^e309-1]: Ed.: [Col. 1:17]{.iref}.
 
 [^p310-5]: “The language of every nation is formed on the connexion between cause and effect. For in every language there are not only many words directly expressing ideas of this subject, such as cause, efficiency, effect, production, produce, effectuate, create, generate, &c., or words equivalent to these; but every verb in every language, except the intransitive impersonal verbs, and the verb substantive, involves of course causation or efficiency, and refers always to an agent, or cause, in such a manner, that without the operation of this cause or agent, the verb would have no meaning.—All mankind, except a few atheistical and sceptical philosophers, have thus agreed in acknowledging this connexion, and they have acknowledged it as fully as others in their customary language. They have spoken exactly as other men speak, and the connexion between cause and effect is as often declared in their conversation and writings, and as much *relied* on, as in those of other men.”—[Dwight]{.sc}’s *Theology,* Vol. I. p. 5.
 
@@ -488,9 +488,9 @@ The proof of the *Being* of a God reposes wholly then upon arguments *a posterio
 
 [^e331-1]: NY: “without amusing terms,” which is probably what Howe meant, since “amusing” in his day could mean “perplexing.”
 
-[^e334-1]: Ed.: [Ps. cxxxix. 14]{.iref}.
+[^e334-1]: Ed.: [Ps. 139:14]{.iref}.
 
-[^e337-1]: Ed.: [Exod. iii. 2]{.iref}.
+[^e337-1]: Ed.: [Exod. 3:2]{.iref}.
 
 [^p345-1]: See note page 312.
 
@@ -498,11 +498,11 @@ The proof of the *Being* of a God reposes wholly then upon arguments *a posterio
 
 [^e361-2]: Tr.: “out of things that are not.”
 
-[^e366-1]: Ed.: [Heb. xi. 3]{.iref}.
+[^e366-1]: Ed.: [Heb. 11:3]{.iref}.
 
 [^p368-2]: *Demonstration* 1.
 
-[^e368-1]: Ed.: [Exod. iii. 14]{.iref}.
+[^e368-1]: Ed.: [Exod. 3:14]{.iref}.
 
 [^p369-3]: [Gretton]{.sc}’s *Review of the Argument* a priori.
 

@@ -21,7 +21,7 @@ Yes, Jesus loves me. I know it—I feel it. What can I want besides? O, may I ev
 
 July 9. The weather of late has been very oppressive, and my health infirm. Last night, on retiring, I felt the spirit willing, but the flesh weak. During the hours of sleep, Satan seemed to be chiding me with a want of energy, when the word of the Lord was applied with such power and sweetness to my mind, that it awoke me. “He that keepeth Israel, neither slumbereth nor sleepeth.”[^p176-1] I rejoiced and gave thanks to the God of my salvation.
 
-David says, “At midnight I will arise and give thanks unto thee, because of thy righteous judgments.”[^p176-2] Psalm cxix, 62. I have found it very profitable to follow his example. O! with what nearness of access have I been permitted to approach the throne at this hallowed hour! At times it seems as if faith had almost turned to sight.
+David says, “At midnight I will arise and give thanks unto thee, because of thy righteous judgments.”[^p176-2] Psalm 119:62. I have found it very profitable to follow his example. O! with what nearness of access have I been permitted to approach the throne at this hallowed hour! At times it seems as if faith had almost turned to sight.
 
 August. Have met with some friends on the []{.pb n="177"}heavenly way of late, in whom I have been much interested, especially at our recent camp meeting. One, the Rev. Mr. M——, pastor of a Congregational Church, I shall doubtless ever remember from the manner in which the Lord made him instrumental in communicating a lesson, which has been rendered a great blessing to me. I met him first on the morning of the day, at a social meeting in one of the tents, where Jesus was eminently present. He spoke with such power and sweetness of the deep things of God, as conveyed a conviction to the hearts of the friends of Jesus, that the secret of the Lord was with him. I was also greatly blessed in my own soul, and was permitted to feel sweet freedom of spirit, while conversing on the things of God. After the meeting closed, we were introduced, and permitted to take sweet counsel together. This was previous to the morning exercises from the stand. At noon, he came to our tent, and to my surprise and sorrow saluted me thus: “Well, Mrs. ——, if I should be saying something very good about you, I should be praising you; should I not?” Contemplating a religious compliment, which I most conscientiously disapprove, and disappointed that I had, as I conceived, made miscalculations in reference to the depth of his know []{.pb n="178"}ledge in the things of God, I looked up at him reprovingly, and with evident displeasure said, “I suppose it would be called so.” He hesitated a moment, long enough to let me form enduring conceptions of the trial, and then, with childlike sweetness, said, “Let us speak good of God.” Then turning to the company, with a beseeching look and tone, he added, “Come, let us all speak well of the name of the Lord. *He* has done much for us. *He* will not be offended, for he hath said, ‘Whoso offereth *praise, glorifieth me.*’” Many Scriptural exhortations to *praise* the Lord were then brought forward, and we had a blessed season in speaking well of the name of the Lord. I have not been perplexed in any degree with the temptation since, that I am talking about *myself,* when I am telling what the *Lord has done for me.* I feel that *praising* the Lord is by far the most effectual way of disclaiming the work, which some, untaught in the things of God, might conceive to be inherent good in the creature; and I have since felt and cherished an increased longing to communicate, to the *praise of God,* the work of his Spirit on my heart. The proper principle of *humility* has thus, by this trial, been brought with such tangibility within my grasp, as to leave a continual and blessed certainty on []{.pb n="179"}my mind, that God has indeed given me the grace of perfect humility. I joyfully acknowledge it, to the glory of his grace. If God has given it, it is *his gift. I* have not *given it to myself.* O, how much I love to praise his name! Well may the poet say,—
 
@@ -104,39 +104,39 @@ After I had finished, a brother arose and confessed that, some years since, he h
 
 [^p174-1]: Ed.: This heading is not in the book, where Section VIII runs on from p. 115 to the end without a break. It is divided here where the author’s Contents begins a new group of topics; the title is the first topic of that group.
 
-[^p176-1]: Ed.: See Ps. cxxi. 4.
+[^p176-1]: Ed.: See Ps. 121:4.
 
-[^p176-2]: Ed.: Ps. cxix. 62.
+[^p176-2]: Ed.: Ps. 119:62.
 
 [^p179-1]: Ed.: See Joseph Addison’s hymn “When all thy mercies, O my God.”
 
-[^p180-1]: Ed.: Mark ix. 23.
+[^p180-1]: Ed.: Mark 9:23.
 
-[^p182-1]: Ed.: 1 Cor. xii. 6.
+[^p182-1]: Ed.: 1 Cor. 12:6.
 
-[^p184-1]: Ed.: Acts ii. 2.
+[^p184-1]: Ed.: Acts 2:2.
 
-[^p184-2]: Ed.: John xvi. 23.
+[^p184-2]: Ed.: John 16:23.
 
-[^p185-1]: Ed.: Lam. iii. 33.
+[^p185-1]: Ed.: Lam. 3:33.
 
 [^p192-1]: Ed.: From the hymn “O that thou wouldst the heavens rent,” no. 68 in the *Collection of Hymns* of the Methodist Episcopal Church (1847).
 
-[^p192-2]: Ed.: Rev. xix. 6.
+[^p192-2]: Ed.: Rev. 19:6.
 
-[^p199-1]: Ed.: Eccles. v. 5.
+[^p199-1]: Ed.: Eccles. 5:5.
 
-[^p200-1]: Ed.: Phil. iv. 13.
+[^p200-1]: Ed.: Phil. 4:13.
 
-[^p201-1]: Ed.: See Neh. vi. 3.
+[^p201-1]: Ed.: See Neh. 6:3.
 
-[^p201-2]: Ed.: Matt. xxiii. 23.
+[^p201-2]: Ed.: Matt. 23:23.
 
-[^p202-1]: Ed.: 1 Cor. xiv. 40.
+[^p202-1]: Ed.: 1 Cor. 14:40.
 
-[^p203-1]: Ed.: 1 Tim. vi. 15.
+[^p203-1]: Ed.: 1 Tim. 6:15.
 
-[^p203-2]: Ed.: Eccles. v. 1.
+[^p203-2]: Ed.: Eccles. 5:1.
 
 [^p204-1]: Ed.: The comma after “time” is not in the printing of 1845.
 

@@ -6,11 +6,11 @@ title: "Sermon 35. The Law Established Thro' Faith, Discourse I"
 
 ## Sermon 35. The Law Established thro' Faith: Discourse I
 
-[[Rom.]{.sc} iii. 31.]{.epi}[^p77-1]
+[[Rom.]{.sc} 3:31.]{.epi}[^p77-1]
 
 *Do we then make void the law thro' Faith? God forbid. Yea, we establish the law.*[^p77-2]
 
-[]{#s35-0-1}1. Saint *Paul* having in the beginning of this epistle, laid down his general proposition, namely, That *the gospel of Christ is the power of God unto salvation, to every one that believeth:*[^p77-3] the powerful means, whereby God makes every believer a partaker of present and eternal salvation, goes on to shew, that there is no other way under heaven, whereby men can be saved.[^p77-4] He speaks particularly of salvation from the guilt of sin, which he commonly terms justification. And that all men stood in need of this, that none could plead their own innocence, he proves at large by various arguments, addrest to the Jews as well as the Heathens. Hence he infers (in the 19th verse of this chapter) *That every mouth,* whether of Jew or Heathen, must []{.pb n="78"}*be stopt* from excusing or justifying himself, *and all the world become guilty before God. Therefore,*[^p78-1] saith he, by his own obedience, *by the works of the law, shall no flesh be justified in his sight,* [ver. 20.]{.iref to="Rom. iii. 20"} *But now the righteousness of God without the law,* without our previous obedience thereto, *is manifested,* [ver. 21.]{.iref to="Rom. iii. 21"} *Even the righteousness of God, which is by faith of Jesus Christ, unto all and upon all that believe,* [ver. 22.]{.iref to="Rom. iii. 22"} *For there is no difference,* as to their need of justification, or the manner wherein they attain it. *For all have sinned and come short of the glory of God,* ([ver. 23.]{.iref to="Rom. iii. 23"}) the glorious image of God wherein they were created: and all (who attain) *are justified freely by his grace, through the redemption that is in Jesus Christ:* [ver. 24.]{.iref to="Rom. iii. 24"} *Whom God hath set forth to be a propitiation thro' faith in his blood*—[ver. 25.]{.iref to="Rom. iii. 25"} *That he might be just, and yet the justifier of him which believeth in Jesus;* [ver. 26.]{.iref to="Rom. iii. 26"}[^p78-2] that without any impeachment to his justice, he might shew him mercy, for the sake of that propitiation. *Therefore we conclude,* (which was the grand position he had undertaken to establish) *That a man is justified by faith, without the works of the law,*[^p78-3] [ver. 28.]{.iref to="Rom. iii. 28"}
+[]{#s35-0-1}1. Saint *Paul* having in the beginning of this epistle, laid down his general proposition, namely, That *the gospel of Christ is the power of God unto salvation, to every one that believeth:*[^p77-3] the powerful means, whereby God makes every believer a partaker of present and eternal salvation, goes on to shew, that there is no other way under heaven, whereby men can be saved.[^p77-4] He speaks particularly of salvation from the guilt of sin, which he commonly terms justification. And that all men stood in need of this, that none could plead their own innocence, he proves at large by various arguments, addrest to the Jews as well as the Heathens. Hence he infers (in the 19th verse of this chapter) *That every mouth,* whether of Jew or Heathen, must []{.pb n="78"}*be stopt* from excusing or justifying himself, *and all the world become guilty before God. Therefore,*[^p78-1] saith he, by his own obedience, *by the works of the law, shall no flesh be justified in his sight,* [ver. 20.]{.iref to="Rom. 3:20"} *But now the righteousness of God without the law,* without our previous obedience thereto, *is manifested,* [ver. 21.]{.iref to="Rom. 3:21"} *Even the righteousness of God, which is by faith of Jesus Christ, unto all and upon all that believe,* [ver. 22.]{.iref to="Rom. 3:22"} *For there is no difference,* as to their need of justification, or the manner wherein they attain it. *For all have sinned and come short of the glory of God,* ([ver. 23.]{.iref to="Rom. 3:23"}) the glorious image of God wherein they were created: and all (who attain) *are justified freely by his grace, through the redemption that is in Jesus Christ:* [ver. 24.]{.iref to="Rom. 3:24"} *Whom God hath set forth to be a propitiation thro' faith in his blood*—[ver. 25.]{.iref to="Rom. 3:25"} *That he might be just, and yet the justifier of him which believeth in Jesus;* [ver. 26.]{.iref to="Rom. 3:26"}[^p78-2] that without any impeachment to his justice, he might shew him mercy, for the sake of that propitiation. *Therefore we conclude,* (which was the grand position he had undertaken to establish) *That a man is justified by faith, without the works of the law,*[^p78-3] [ver. 28.]{.iref to="Rom. 3:28"}
 
 []{#s35-0-2}2. It was easy to foresee an objection which might be made, and which has in fact been made in all ages: namely, That to say *we are justified without the works of the law,* is to abolish the law. The apostle, without entering into a formal dispute, simply denies the charge. *Do we then,* []{.pb n="79"}says he, *make void the law through faith? God forbid! Yea, we establish the law.*[^p79-1]
 
@@ -30,17 +30,17 @@ title: "Sermon 35. The Law Established Thro' Faith, Discourse I"
 
 []{#s35-1-4}4. “But altho' there is no command in scripture, to offer Christ to the careless sinner, yet are there not scriptural precedents for it?” I think []{.pb n="82"}not: I know not any. I believe you can't produce one, either from the four Evangelists, or the *Acts of the Apostles.*[^p82-1] Neither can you prove this to have been the practice of any of the apostles, from any passage in all their writings.
 
-[]{#s35-1-5}5. “Nay, does not the apostle *Paul* say, in his former Epistle to the *Corinthians, We preach Christ crucified?* [ch. i. ver. 23.]{.iref to="1 Cor. i. 23"} And in his latter, *We preach not ourselves, but Christ Jesus the Lord?* [ch. v. ver. 4.]{.iref to="2 Cor. iv. 5"}[^p82-2]”
+[]{#s35-1-5}5. “Nay, does not the apostle *Paul* say, in his former Epistle to the *Corinthians, We preach Christ crucified?* [ch. 1 ver. 23.]{.iref to="1 Cor. 1:23"} And in his latter, *We preach not ourselves, but Christ Jesus the Lord?* [ch. 5 ver. 4.]{.iref to="2 Cor. 4:5"}[^p82-2]”
 
 We consent to rest the cause on this issue: to tread in his steps, to follow his example. Only preach you, just as *Paul* preached, and the dispute is at an end.
 
 For altho' we are certain he *preached Christ,* in as perfect a manner as the very chief of the apostles,[^p82-3] yet who *preached the law* more than St. *Paul?* Therefore he did not think the gospel answered the same end.
 
-[]{#s35-1-6}6. The very first sermon of St. *Paul's,* which is recorded, concludes in these words. *By him all that believe are justified from all things, from which they could not[^p82-4] be justified by the law of Moses. Beware therefore lest that come upon you which is spoken of in the Prophets, Behold ye despisers and wonder and perish. For I work a work in your days, a work which you will in no wise believe, tho' a man declare it unto you,* [Acts xiii. 39, &c.]{.iref} Now it is manifest, all this is *preaching the law,* in the sense wherein you understand the term: even altho' great part of, if not all his hearers, []{.pb n="83"}were either *Jews or religious proselytes,* [ver. 43.]{.iref to="Acts xiii. 43"} and therefore probably many of them, in some degree at least, convinced of sin already. He first reminds them, That they could not be justified by the law of *Moses,* but only by faith in Christ: and then severely threatens them with the judgments of God, which is in the strongest sense *preaching the law.*
+[]{#s35-1-6}6. The very first sermon of St. *Paul's,* which is recorded, concludes in these words. *By him all that believe are justified from all things, from which they could not[^p82-4] be justified by the law of Moses. Beware therefore lest that come upon you which is spoken of in the Prophets, Behold ye despisers and wonder and perish. For I work a work in your days, a work which you will in no wise believe, tho' a man declare it unto you,* [Acts 13:39, &c.]{.iref} Now it is manifest, all this is *preaching the law,* in the sense wherein you understand the term: even altho' great part of, if not all his hearers, []{.pb n="83"}were either *Jews or religious proselytes,* [ver. 43.]{.iref to="Acts 13:43"} and therefore probably many of them, in some degree at least, convinced of sin already. He first reminds them, That they could not be justified by the law of *Moses,* but only by faith in Christ: and then severely threatens them with the judgments of God, which is in the strongest sense *preaching the law.*
 
-[]{#s35-1-7}7. In his next discourse, that to the Heathens at *Lystra,* ([ch. xiv. ver. 15, &c.]{.iref to="Acts xiv. 15"}) we do not find so much as the name of Christ. The whole purport of it is, That they should *turn from those vain idols, unto the living God.*[^p83-1] Now confess the truth. Do not you think, If you had been there, you could have preached much better than he? I should not wonder, if you thought too, That his *preaching so ill,* occasioned his being *so ill treated:* and that his being *stoned,*[^p83-2] was a just judgment upon him, for not *preaching Christ!*
+[]{#s35-1-7}7. In his next discourse, that to the Heathens at *Lystra,* ([ch. 14 ver. 15, &c.]{.iref to="Acts 14:15"}) we do not find so much as the name of Christ. The whole purport of it is, That they should *turn from those vain idols, unto the living God.*[^p83-1] Now confess the truth. Do not you think, If you had been there, you could have preached much better than he? I should not wonder, if you thought too, That his *preaching so ill,* occasioned his being *so ill treated:* and that his being *stoned,*[^p83-2] was a just judgment upon him, for not *preaching Christ!*
 
-[]{#s35-1-8}8. To the jailor indeed, when *he sprang in and came trembling, and fell down before* Paul *and* Silas, *and said, Sirs, What must I do to be saved,* he immediately said, *Believe in the Lord Jesus Christ.* ([ch. xvi. ver. 29, &c.]{.iref to="Acts xvi. 29"}) And in the case of one so deeply convinced of sin, who would not have said the same? But to the men of *Athens* you find him speaking in a quite different manner, reproving their superstition, ignorance and idolatry; and strongly moving them to repent, from the consideration of a future judgment, and of the resurrection from the dead, ([ch. xvii. ver. 24.—31.]{.iref to="Acts xvii. 24-31"}) []{.pb n="84"}Likewise *when* Felix *sent for* Paul, on purpose that he might *hear him concerning the faith in Christ;* instead of preaching Christ in *your* sense (which would probably have caused the governor either to mock, or to contradict and blaspheme)[^p84-1] *he reasoned of righteousness, temperance and judgment to come,* till *Felix* (hardened as he was) *trembled.* ([ch. xxiv. ver. 24, 25.]{.iref to="Acts xxiv. 24, 25"}) Go thou and tread in his steps. *Preach* Christ to the careless sinner, by *reasoning of righteousness, temperance and judgment to come!*
+[]{#s35-1-8}8. To the jailor indeed, when *he sprang in and came trembling, and fell down before* Paul *and* Silas, *and said, Sirs, What must I do to be saved,* he immediately said, *Believe in the Lord Jesus Christ.* ([ch. 16 ver. 29, &c.]{.iref to="Acts 16:29"}) And in the case of one so deeply convinced of sin, who would not have said the same? But to the men of *Athens* you find him speaking in a quite different manner, reproving their superstition, ignorance and idolatry; and strongly moving them to repent, from the consideration of a future judgment, and of the resurrection from the dead, ([ch. 17 ver. 24.—31.]{.iref to="Acts 17:24-31"}) []{.pb n="84"}Likewise *when* Felix *sent for* Paul, on purpose that he might *hear him concerning the faith in Christ;* instead of preaching Christ in *your* sense (which would probably have caused the governor either to mock, or to contradict and blaspheme)[^p84-1] *he reasoned of righteousness, temperance and judgment to come,* till *Felix* (hardened as he was) *trembled.* ([ch. 24 ver. 24, 25.]{.iref to="Acts 24:24, 25"}) Go thou and tread in his steps. *Preach* Christ to the careless sinner, by *reasoning of righteousness, temperance and judgment to come!*
 
 []{#s35-1-9}9. If you say, “But he *preached Christ* in a different manner in his epistles;” I answer, He did not there preach at all: not in that sense wherein we speak: for *preaching* in our present question, means, speaking before a congregation. But waving this, I answer, 2. His epistles are directed, not to unbelievers, such as those we are now speaking of, but *to the saints of God in Rome, Corinth, Philippi*[^p84-2] and other places. Now unquestionably he would speak more of Christ to these, than to those who were without God in the world.[^p84-3] And yet, 3. Every one of these is full of the law, even the epistles to the *Romans* and the *Galatians:* in both of which he does what you term preaching the law, and that to believers as well as unbelievers.
 
@@ -72,7 +72,7 @@ This, it must be acknowledged, comes home to the point, and is indeed the main p
 
 []{#s35-3-1}III. 1. There is yet another way of *making void the law thro' faith,* which is more common than either of the former. And that is, the doing it practically: the making it void in *fact,* tho' not in *principle:* the *living,* as if faith was designed to excuse us from holiness.
 
-How earnestly does the Apostle guard us against this; in those well known words: *What then? Shall we sin, because we are not under the law, but under grace?* God *forbid!* [Rom. vi. 15.]{.iref} A caution which it is needful throughly[^p90-1] to consider, because it is of the last importance.
+How earnestly does the Apostle guard us against this; in those well known words: *What then? Shall we sin, because we are not under the law, but under grace?* God *forbid!* [Rom. 6:15.]{.iref} A caution which it is needful throughly[^p90-1] to consider, because it is of the last importance.
 
 []{#s35-3-2}2. The being *under the law* may here mean, 1. The being obliged to observe the ceremonial law. 2. The being obliged to conform to the whole *Mosaic* institution. 3. The being obliged to keep the whole moral law, as the condition of our acceptance with God: and, 4. The being under the wrath and curse of God, under sentence of eternal death; under a sense of guilt and condemnation, full of horror and slavish fear.
 
@@ -98,114 +98,114 @@ Do you now look upon praise as deadly poison, which you can neither give nor rec
 
 [^p77-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 77-95. 
 
-[^p77-2]: Ed.: Rom. iii. 31.
+[^p77-2]: Ed.: Rom. 3:31.
 
-[^p77-3]: Ed.: Rom. i. 16.
+[^p77-3]: Ed.: Rom. 1:16.
 
-[^p77-4]: Ed.: Compare Acts iv. 12.
+[^p77-4]: Ed.: Compare Acts 4:12.
 
-[^p78-1]: Ed.: Rom. iii. 19.
+[^p78-1]: Ed.: Rom. 3:19.
 
 [^p78-2]: Ed.: 1771 misprints this reference as "ver. 36."
 
-[^p78-3]: Ed.: Rom. iii. 28.
+[^p78-3]: Ed.: Rom. 3:28.
 
-[^p79-1]: Ed.: Rom. iii. 31.
+[^p79-1]: Ed.: Rom. 3:31.
 
-[^p79-2]: Ed.: Rom. iii. 28.
+[^p79-2]: Ed.: Rom. 3:28.
 
 [^p79-3]: Ed.: Jude 3.
 
-[^p79-4]: Ed.: Compare 1 Sam. xv. 33.
+[^p79-4]: Ed.: Compare 1 Sam. 15:33.
 
-[^p79-5]: Ed.: Gal. v. 2, 4.
+[^p79-5]: Ed.: Gal. 5:2, 4.
 
-[^p79-6]: Ed.: Compare Rom. x. 2.
+[^p79-6]: Ed.: Compare Rom. 10:2.
 
-[^p80-1]: Ed.: Compare 2 Tim. i. 6.
+[^p80-1]: Ed.: Compare 2 Tim. 1:6.
 
-[^p80-2]: Ed.: Compare Col. ii. 6.
+[^p80-2]: Ed.: Compare Col. 2:6.
 
-[^p80-3]: Ed.: 1 Cor. iii. 1.
+[^p80-3]: Ed.: 1 Cor. 3:1.
 
-[^p80-4]: Ed.: Heb. v. 13.
+[^p80-4]: Ed.: Heb. 5:13.
 
-[^p81-1]: Ed.: Matt. ix. 12.
+[^p81-1]: Ed.: Matt. 9:12.
 
-[^p81-2]: Ed.: Compare Matt. vii. 6.
+[^p81-2]: Ed.: Compare Matt. 7:6.
 
-[^p82-1]: Ed.: John xxi. 25.
+[^p82-1]: Ed.: John 21:25.
 
-[^p82-2]: Ed.: So printed in 1750 and 1771, for ch. iv. ver. 5.
+[^p82-2]: Ed.: So printed in 1750 and 1771, for ch. 4, ver. 5.
 
-[^p82-3]: Ed.: Compare 2 Cor. xi. 5.
+[^p82-3]: Ed.: Compare 2 Cor. 11:5.
 
-[^p82-4]: Ed.: 1750 reads "ye could not," as in Acts xiii. 39.
+[^p82-4]: Ed.: 1750 reads "ye could not," as in Acts 13:39.
 
-[^p83-1]: Ed.: Compare Acts xiv. 15.
+[^p83-1]: Ed.: Compare Acts 14:15.
 
-[^p83-2]: Ed.: Acts xiv. 19.
+[^p83-2]: Ed.: Acts 14:19.
 
-[^p84-1]: Ed.: Compare Acts xiii. 45.
+[^p84-1]: Ed.: Compare Acts 13:45.
 
-[^p84-2]: Ed.: Compare Rom. i. 7; 1 Cor. i. 2; Phil. i. 1.
+[^p84-2]: Ed.: Compare Rom. 1:7; 1 Cor. 1:2; Phil. 1:1.
 
-[^p84-3]: Ed.: Eph. ii. 12.
+[^p84-3]: Ed.: Eph. 2:12.
 
-[^p85-1]: Ed.: Compare 2 Thess. i. 7, 8.
+[^p85-1]: Ed.: Compare 2 Thess. 1:7, 8.
 
-[^p85-2]: Ed.: Ps. ix. 17, *Prayer Book* version.
+[^p85-2]: Ed.: Ps. 9:17, *Prayer Book* version.
 
-[^p85-3]: Ed.: John i. 29.
+[^p85-3]: Ed.: John 1:29.
 
 [^p85-4]: Ed.: So numbered in 1771, though the paragraph before is also numbered 10.
 
-[^p86-1]: Ed.: Compare Eph. ii. 8.
+[^p86-1]: Ed.: Compare Eph. 2:8.
 
-[^p87-1]: Ed.: Compare Gal. v. 6.
+[^p87-1]: Ed.: Compare Gal. 5:6.
 
-[^p88-1]: Ed.: Rom. iii. 28.
+[^p88-1]: Ed.: Rom. 3:28.
 
-[^p88-2]: Ed.: Compare 1 Cor. xv. 17.
+[^p88-2]: Ed.: Compare 1 Cor. 15:17.
 
-[^p89-1]: Ed.: Compare Matt. vii. 18.
+[^p89-1]: Ed.: Compare Matt. 7:18.
 
-[^p89-2]: Ed.: Compare Matt. iii. 15.
+[^p89-2]: Ed.: Compare Matt. 3:15.
 
 [^p90-1]: Ed.: 1750 reads "thoroughly."
 
-[^p90-2]: Ed.: 1 Cor. ix. 21.
+[^p90-2]: Ed.: 1 Cor. 9:21.
 
-[^p91-1]: Ed.: Heb. ii. 15.
+[^p91-1]: Ed.: Heb. 2:15.
 
-[^p91-2]: Ed.: Compare John iii. 21.
+[^p91-2]: Ed.: Compare John 3:21.
 
-[^p92-1]: Ed.: 1 John ii. 16.
+[^p92-1]: Ed.: 1 John 2:16.
 
-[^p92-2]: Ed.: Compare John v. 44.
+[^p92-2]: Ed.: Compare John 5:44.
 
-[^p93-1]: Ed.: Compare Eph. iv. 29.
+[^p93-1]: Ed.: Compare Eph. 4:29.
 
-[^p93-2]: Ed.: Compare Luke xvi. 9-11.
+[^p93-2]: Ed.: Compare Luke 16:9-11.
 
-[^p93-3]: Ed.: Compare Ps. lxix. 23, *Prayer Book* version.
+[^p93-3]: Ed.: Compare Ps. 69:23, *Prayer Book* version.
 
 [^p93-4]: Ed.: Jude 4.
 
-[^p94-1]: Ed.: Compare Gal. iii. 4.
+[^p94-1]: Ed.: Compare Gal. 3:4.
 
-[^p94-2]: Ed.: Compare Heb. x. 27.
+[^p94-2]: Ed.: Compare Heb. 10:27.
 
-[^p94-3]: Ed.: Compare Isa. lviii. 1.
+[^p94-3]: Ed.: Compare Isa. 58:1.
 
-[^p94-4]: Ed.: Compare Acts xvii. 23.
+[^p94-4]: Ed.: Compare Acts 17:23.
 
-[^p95-1]: Ed.: Compare Mark viii. 38.
+[^p95-1]: Ed.: Compare Mark 8:38.
 
-[^p95-2]: Ed.: Compare 1 John v. 4.
+[^p95-2]: Ed.: Compare 1 John 5:4.
 
 [^p95-3]: Ed.: So printed in 1750 and 1771, where one expects "are you less zealous."
 
-[^p95-4]: Ed.: Compare Rev. ii. 4, 5.
+[^p95-4]: Ed.: Compare Rev. 2:4, 5.
 
-[^p95-5]: Ed.: Luke xii. 46.
+[^p95-5]: Ed.: Luke 12:46.

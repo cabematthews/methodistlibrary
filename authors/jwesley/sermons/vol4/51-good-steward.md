@@ -6,7 +6,7 @@ title: "Sermon 51. The Good Steward"
 
 ## Sermon 51. The Good Steward
 
-[[Luke]{.sc} xvi. 2.]{.epi}[^p61-1]
+[[Luke]{.sc} 16:2.]{.epi}[^p61-1]
 
 *Give an account of thy stewardship; for thou canst be no longer steward.*
 
@@ -73,7 +73,7 @@ So much however we may learn from *Solomon's* words, that *that there is no* suc
 
 []{#s51-2-12}12. But although all these, although both our knowledge and senses, our memory and understanding, together with our will, our love, hate, and all our affections, remain after the body is dropt off, yet in this respect they are as though they were not, we are no longer stewards of them. The things continue, but our stewardship does not: we no more act in that capacity. Even the *grace* which was formerly intrusted with us, in order to enable us to be faithful and wise stewards, is now no longer intrusted for that purpose. The days of our stewardship are ended.
 
-[]{#s51-3-1}III. 1. It now remains, that being *no longer stewards,* we *give an account* of our *stewardship.* Some have imagined, this is to be done immediately after death, as soon as we enter into the world of spirits. Nay, the church of *Rome* does absolutely assert this; yea, makes it an article of faith.[^p74-1] And thus much we may allow, the moment a soul drops the body, and stands naked before God, it cannot but know what its portion will be to all eternity. It will have full in its view, either everlasting joy, or everlasting torment: as it is no longer possible for us to be deceived,[^p74-2] in the judgment which we pass upon []{.pb n="75"}ourselves. But the scripture gives us no reason to believe, that God will then sit in judgment upon us. There is no passage in all the oracles of God, which affirms any such thing. That which has been frequently alledged for this purpose, seems rather to prove the contrary: namely, (*Heb.* ix. 27.) *It is appointed for men once to die, and after this, the judgment.* For in all reason, the word *once* is here to be applied, to judgment as well as death. So that the fair inference to be drawn from this very text, is, not that there are two judgments, a particular and a general:[^p75-1] but that we are to be judged as well as to die, once only: not once immediately after death, and again after the general resurrection; but then only *when the Son of Man shall come in his glory, and all his holy angels with him.*[^p75-2] The imagination therefore of one judgment at death, and another at the end of the world, can have no place with those who make the written word of God, the whole and sole standard of their faith.
+[]{#s51-3-1}III. 1. It now remains, that being *no longer stewards,* we *give an account* of our *stewardship.* Some have imagined, this is to be done immediately after death, as soon as we enter into the world of spirits. Nay, the church of *Rome* does absolutely assert this; yea, makes it an article of faith.[^p74-1] And thus much we may allow, the moment a soul drops the body, and stands naked before God, it cannot but know what its portion will be to all eternity. It will have full in its view, either everlasting joy, or everlasting torment: as it is no longer possible for us to be deceived,[^p74-2] in the judgment which we pass upon []{.pb n="75"}ourselves. But the scripture gives us no reason to believe, that God will then sit in judgment upon us. There is no passage in all the oracles of God, which affirms any such thing. That which has been frequently alledged for this purpose, seems rather to prove the contrary: namely, (*Heb.* 9:27.) *It is appointed for men once to die, and after this, the judgment.* For in all reason, the word *once* is here to be applied, to judgment as well as death. So that the fair inference to be drawn from this very text, is, not that there are two judgments, a particular and a general:[^p75-1] but that we are to be judged as well as to die, once only: not once immediately after death, and again after the general resurrection; but then only *when the Son of Man shall come in his glory, and all his holy angels with him.*[^p75-2] The imagination therefore of one judgment at death, and another at the end of the world, can have no place with those who make the written word of God, the whole and sole standard of their faith.
 
 []{#s51-3-2}2. The time then when we are to give this account, is when the *great white throne comes down from heaven, and he that sitteth thereon, from whose face the heavens and the earth flee away, and there is found no place for them.*[^p75-3] It is then *the dead, small and great,*[^p75-4] will *stand before God: and the books*[^p75-5] will be *opened;* the book of scripture, to them who were entrusted therewith, the book of conscience to all mankind. The *book of remembrance*[^p75-6] likewise, (to use another []{.pb n="76"}scriptural expression) which had been written from the foundation of the world, will then be laid open to the view of all the children of men. Before all these, even the whole human race, before the devil and his angels, before an innumerable company of holy angels, and before God, the Judge of all: thou wilt appear, without any shelter or covering, without any possibility of disguise, to give a particular account of the manner wherein thou hast employed all thy Lord's goods.
 
@@ -102,49 +102,49 @@ How deeply does it concern every child of man, to let none of these run to waste
 
 [^p61-1]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 61-83. The sermon was first printed by itself in 1768, and the text has been compared with three printings of that year and with one of 1769. Differences of wording are given in the notes, where "all four pamphlets" means these. This sermon is not one of the forty-four.
 
-[^p61-2]: Ed.: Compare Phil. ii. 7.
+[^p61-2]: Ed.: Compare Phil. 2:7.
 
-[^p63-1]: Ed.: Luke xvi. 12. The translations here and below are Wesley's own.
+[^p63-1]: Ed.: Luke 16:12. The translations here and below are Wesley's own.
 
-[^p63-2]: Ed.: The accent is irregular in 1771 and is given here in the usual form. In Luke xvi. 12 the word is "τὸ ὑμέτερον," "that which is your own."
+[^p63-2]: Ed.: The accent is irregular in 1771 and is given here in the usual form. In Luke 16:12 the word is "τὸ ὑμέτερον," "that which is your own."
 
-[^p64-1]: Ed.: Compare Phil. iv. 7.
+[^p64-1]: Ed.: Compare Phil. 4:7.
 
 [^p64-2]: Ed.: 1769 reads "hereby only."
 
-[^p65-1]: Ed.: Compare Ps. cxxxix. 14.
+[^p65-1]: Ed.: Compare Ps. 139:14.
 
 [^p65-2]: Ed.: 1769 reads "according to our will."
 
 [^p65-3]: Ed.: All four pamphlets read "has imparted."
 
-[^p65-4]: Ed.: The words are close to Ecclus. li. 22, "The Lord hath given me a tongue for my reward, and I will praise him therewith."
+[^p65-4]: Ed.: The words are close to Ecclus. 51:22, "The Lord hath given me a tongue for my reward, and I will praise him therewith."
 
-[^p65-5]: Ed.: Compare Ps. xii. 4.
+[^p65-5]: Ed.: Compare Ps. 12:4.
 
-[^p65-6]: Ed.: Compare Ps. c. 3.
+[^p65-6]: Ed.: Compare Ps. 100:3.
 
-[^p65-7]: Ed.: Compare Ps. xii. 4.
+[^p65-7]: Ed.: Compare Ps. 12:4.
 
-[^p66-1]: Ed.: Compare Rom. vi. 13.
+[^p66-1]: Ed.: Compare Rom. 6:13.
 
-[^p66-2]: Ed.: Compare Luke xii. 42.
+[^p66-2]: Ed.: Compare Luke 12:42.
 
-[^p67-1]: Ed.: Compare Gen. xiv. 19.
+[^p67-1]: Ed.: Compare Gen. 14:19.
 
-[^p67-2]: Ed.: Compare Eccles. xii. 7.
+[^p67-2]: Ed.: Compare Eccles. 12:7.
 
 [^p67-3]: Ed.: 1769 reads "any longer."
 
-[^p68-1]: Ed.: Compare Job xxx. 23.
+[^p68-1]: Ed.: Compare Job 30:23.
 
-[^p68-2]: Ed.: Compare Eccles. ix. 6.
+[^p68-2]: Ed.: Compare Eccles. 9:6.
 
 [^p68-3]: Ed.: All four pamphlets read "the flesh, the sinews, the bones."
 
-[^p68-4]: Ed.: Compare Eccles. ix. 6.
+[^p68-4]: Ed.: Compare Eccles. 9:6.
 
-[^p68-5]: Ed.: Eccles. ix. 4.
+[^p68-5]: Ed.: Eccles. 9:4.
 
 [^p69-1]: Tr.: "a thin sound." Wesley's own words go on to explain it. The editor has not found the poet's lines.
 
@@ -154,29 +154,29 @@ How deeply does it concern every child of man, to let none of these run to waste
 
 [^p70-2]: Ed.: The editor has not found the source of this line.
 
-[^p70-3]: Ed.: Eccles. ix. 10.
+[^p70-3]: Ed.: Eccles. 9:10.
 
 [^p71-1]: Ed.: Abraham Cowley, in the ode "Life." The source is given from memory.
 
 [^p71-2]: Ed.: So in 1771 and in one of the printings of 1768. The others have "that" only once.
 
-[^p71-3]: Ed.: Compare Eccles. ix. 10.
+[^p71-3]: Ed.: Compare Eccles. 9:10.
 
-[^p71-4]: Ed.: Compare 2 Cor. vi. 2.
+[^p71-4]: Ed.: Compare 2 Cor. 6:2.
 
-[^p71-5]: Ed.: Ps. viii. 5; Heb. ii. 7.
+[^p71-5]: Ed.: Ps. 8:5; Heb. 2:7.
 
-[^p72-1]: Ed.: Ps. lxxxviii. 12.
+[^p72-1]: Ed.: Ps. 88:12.
 
-[^p72-2]: Ed.: Ps. lxxxviii. 12, in the *Book of Common Prayer.*
+[^p72-2]: Ed.: Ps. 88:12, in the *Book of Common Prayer.*
 
-[^p72-3]: Ed.: Ps. lxxxviii. 12.
+[^p72-3]: Ed.: Ps. 88:12.
 
 [^p72-4]: Tr.: "It is human to err and to be ignorant." Wesley paraphrases it in what follows.
 
 [^p73-1]: Ed.: One of the printings of 1768, and that of 1769, read "hold no longer."
 
-[^p73-2]: Ed.: Wisd. ix. 15.
+[^p73-2]: Ed.: Wisd. 9:15.
 
 [^p73-3]: Ed.: The editor has not found who this writer was.
 
@@ -190,35 +190,35 @@ How deeply does it concern every child of man, to let none of these run to waste
 
 [^p75-1]: Ed.: One of the printings of 1768 reads "a particular and general."
 
-[^p75-2]: Ed.: Compare Matt. xxv. 31.
+[^p75-2]: Ed.: Compare Matt. 25:31.
 
-[^p75-3]: Ed.: Compare Rev. xx. 11.
+[^p75-3]: Ed.: Compare Rev. 20:11.
 
-[^p75-4]: Ed.: Compare Rev. xx. 12.
+[^p75-4]: Ed.: Compare Rev. 20:12.
 
-[^p75-5]: Ed.: Rev. xx. 12.
+[^p75-5]: Ed.: Rev. 20:12.
 
-[^p75-6]: Ed.: Mal. iii. 16.
+[^p75-6]: Ed.: Mal. 3:16.
 
-[^p77-1]: Ed.: 1 Tim. vi. 9.
+[^p77-1]: Ed.: 1 Tim. 6:9.
 
-[^p77-2]: Ed.: Compare Phil. iv. 8.
+[^p77-2]: Ed.: Compare Phil. 4:8.
 
-[^p77-3]: Ed.: Compare Luke ii. 14.
+[^p77-3]: Ed.: Compare Luke 2:14.
 
 [^p77-4]: Ed.: Two of the printings of 1768, and that of 1769, read "Thy Lord."
 
-[^p78-1]: Ed.: Eph. iv. 29.
+[^p78-1]: Ed.: Eph. 4:29.
 
-[^p78-2]: Ed.: Compare Eph. ii. 3, in the margin of the Authorized Version.
+[^p78-2]: Ed.: Compare Eph. 2:3, in the margin of the Authorized Version.
 
 [^p78-3]: Ed.: One of the printings of 1768 reads "thy vile nature."
 
 [^p78-4]: Ed.: One of the printings of 1768 reads "the thoughts to which thy reason or fancy lead thee."
 
-[^p78-5]: Ed.: Compare John vi. 38.
+[^p78-5]: Ed.: Compare John 6:38.
 
-[^p78-6]: Ed.: Compare Rom. vi. 13.
+[^p78-6]: Ed.: Compare Rom. 6:13.
 
 [^p78-7]: Ed.: One of the printings of 1768 reads "any happiness."
 
@@ -226,13 +226,13 @@ How deeply does it concern every child of man, to let none of these run to waste
 
 [^p80-1]: Ed.: One of the printings of 1768 reads "not in pleasure which perished."
 
-[^p80-2]: Ed.: Compare Rom. xiii. 14.
+[^p80-2]: Ed.: Compare Rom. 13:14.
 
-[^p81-1]: Ed.: Compare Rom. viii. 15.
+[^p81-1]: Ed.: Compare Rom. 8:15.
 
-[^p81-2]: Ed.: Compare Gal. iv. 6.
+[^p81-2]: Ed.: Compare Gal. 4:6.
 
-[^p81-3]: Ed.: Matt. xxv. 21.
+[^p81-3]: Ed.: Matt. 25:21.
 
 [^p81-4]: Ed.: One of the printings of 1768, and that of 1769, read "those plain considerations."
 
@@ -240,14 +240,14 @@ How deeply does it concern every child of man, to let none of these run to waste
 
 [^p82-1]: Ed.: 1769 reads "but improve them all."
 
-[^p82-2]: Ed.: Compare Luke xvi. 12.
+[^p82-2]: Ed.: Compare Luke 16:12.
 
-[^p82-3]: Ed.: 1 Cor. iii. 8.
+[^p82-3]: Ed.: 1 Cor. 3:8.
 
-[^p83-1]: Ed.: Compare James iii. 13.
+[^p83-1]: Ed.: Compare James 3:13.
 
-[^p83-2]: Ed.: Compare Mark ix. 23.
+[^p83-2]: Ed.: Compare Mark 9:23.
 
-[^p83-3]: Ed.: Compare Rom. xiii. 14; Eph. vi. 11.
+[^p83-3]: Ed.: Compare Rom. 13:14; Eph. 6:11.
 
-[^p83-4]: Ed.: One or more of the printings of 1768, and that of 1769, read "every thought into the obedience of Christ." Compare 2 Cor. x. 5.
+[^p83-4]: Ed.: One or more of the printings of 1768, and that of 1769, read "every thought into the obedience of Christ." Compare 2 Cor. 10:5.

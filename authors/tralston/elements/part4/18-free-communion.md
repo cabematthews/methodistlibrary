@@ -14,7 +14,7 @@ If it be admitted, as we have proved, that it is the duty and privilege of all C
 
 We may farther argue the right of all Christians to the communion of the Lord’s-supper from the *origin* of the institution itself. It was not established by the founder of a sect or party. It originated not with any of the ancient Fathers. It was not set up by any of the Popes or councils of Papal Rome. Neither Martin Luther nor John Calvin, neither Cranmer nor John Knox, neither John Wesley nor Andrew Fuller, nor any other reformer or leader of a party, ever pretended to have originated this institution. They knew their places—they knew the Scriptures better. Hence, we affirm that this is no *sectarian* or *denominational* institution. The very idea of an Episcopalian, a Methodist, a Presbyterian, or a Baptist communion-table, is absurd and monstrous; it is a burlesque upon the institution itself! This holy ordinance claims paternity in no denomination of Christians. It was instituted and ordained by the *one* Christ and Lord, the Saviour of all his people, and for and in behalf of all his followers of every name and order, wherever found or however circumstanced. With what propriety, therefore, can any *one party or denomination* of Christians claim the right to exclude any of God’s children from *his own* table? Who gave them that right? Where, in all the book of God, do they find authority for this lofty prerogative? Were it a Presbyterian or a Baptist table—were it a mere *denominational* arrangement—had it originated with a sect or party, the assumption might be less unreasonable; but, as it is, it is perfectly absurd and ridiculous! The scriptures we have adduced, establishing the *right* of all the children of God to the table of the Lord, are abundant and explicit. If they do not establish that point beyond doubt or cavil it will be difficult to place any sensible comment upon them. How, then, we ask, can we admit that any man is a child of God, and yet deny him the privilege of partaking of that one loaf in the Supper? To proceed thus is not to be guided by the Scriptures, but audaciously to push them aside!
 
-Where, we may well inquire, is any divine authority for any man, or set of men, to sit in judgment on the case of others, to determine whether they may be admitted or not to the Lord’s-table? The apostolic rule on the subject is, “Let a man examine *himself,* and so let him eat of that bread and drink of that cup.” [1 Cor. xi. 28]{.iref}. Paul is not to examine Peter; and Peter, John; and John, James, etc.; but Paul, Peter, John, James, and all the rest, must each one *examine himself.* For self-examination, in view of the Lord’s-supper, there is express Bible warrant; []{.pb n="1007"}but for brother examining brother, there is *none.* Whoever assumes this prerogative has usurped an authority for which he can show no credentials.
+Where, we may well inquire, is any divine authority for any man, or set of men, to sit in judgment on the case of others, to determine whether they may be admitted or not to the Lord’s-table? The apostolic rule on the subject is, “Let a man examine *himself,* and so let him eat of that bread and drink of that cup.” [1 Cor. 11:28]{.iref}. Paul is not to examine Peter; and Peter, John; and John, James, etc.; but Paul, Peter, John, James, and all the rest, must each one *examine himself.* For self-examination, in view of the Lord’s-supper, there is express Bible warrant; []{.pb n="1007"}but for brother examining brother, there is *none.* Whoever assumes this prerogative has usurped an authority for which he can show no credentials.
 
 We know that close communionists plead that *baptism is an indispensable prerequisite to the Lord’s-supper, and that immersion is essential to baptism,* and that, therefore, they cannot, conscientiously, commune with unimmersed persons.
 
@@ -36,7 +36,7 @@ He argues that “baptism was established *prior* to the Lord’s-supper, theref
 
 John’s baptism preceded the institution of the Supper, and so did the baptism our Saviour authorized his disciples to perform at the commencement of his ministry. John was a mere harbinger. His ministry preceded the Christian dispensation and passed away. His baptism, and that of the disciples of Christ before his crucifixion, were “unto repentance;” but the *Christian* baptism was “in the name of the Father, and of the Son, and of the Holy Ghost”—or more briefly, “into the name of Christ.”
 
-The Christian baptism was instituted by the Saviour after his resurrection from the dead, in his grand commission to the apostles. ([Matt. xxviii. 18-20]{.iref}.) Without delaying to argue so plain a point, we observe that it is only necessary to know that John’s disciples were rebaptized when they embraced the gospel, as may be seen from apostolic history, and its *essential* difference from Christian baptism must be admitted. (See [Acts xix. 1-5]{.iref}.)
+The Christian baptism was instituted by the Saviour after his resurrection from the dead, in his grand commission to the apostles. ([Matt. 28:18-20]{.iref}.) Without delaying to argue so plain a point, we observe that it is only necessary to know that John’s disciples were rebaptized when they embraced the gospel, as may be seen from apostolic history, and its *essential* difference from Christian baptism must be admitted. (See [Acts 19:1-5]{.iref}.)
 
 Thus it appears that the argument for the indispensable precedence of baptism to the communion of the Supper, based upon the supposed priority of the former institution, rests entirely on a false assumption. The truth is, the Supper was instituted before the crucifixion, and the Christian baptism not till after the resurrection of Christ. When the institution of the holy Supper was originally founded, the Christian baptism had never been heard of on earth. It only existed in the mind of Him who knew all things. And of all that company to whom the Saviour himself administered the holy Supper, though they were a band of ministers, *not one of them had then received the Christian baptism!* []{.pb n="1010"}And yet it is argued that Christian baptism must, in all cases, precede the Supper! Is this following the example of Christ? Is it not inverting the order he established? Is it not subverting the order of things as they came fresh from heaven, and practicing upon a plan directly opposite to the example of him who was the founder of both institutions?
 
@@ -92,15 +92,15 @@ It is only necessary for the great body of lay members, united with close commun
 
 :::
 
-[^p1005-1]: Ed.: [Gal. iii. 26]{.iref}.
+[^p1005-1]: Ed.: [Gal. 3:26]{.iref}.
 
-[^p1012-1]: Ed.: [Luke v. 1]{.iref}; [Acts xiii. 7]{.iref}; [Acts xiii. 44]{.iref}.
+[^p1012-1]: Ed.: [Luke 5:1]{.iref}; [Acts 13:7]{.iref}; [Acts 13:44]{.iref}.
 
-[^p1013-1]: Ed.: [Rom. xiv. 4]{.iref}.
+[^p1013-1]: Ed.: [Rom. 14:4]{.iref}.
 
-[^p1014-1]: Ed.: [Matt. xviii. 6]{.iref}.
+[^p1014-1]: Ed.: [Matt. 18:6]{.iref}.
 
-[^p1015-1]: Ed.: [Acts v. 29]{.iref}.
+[^p1015-1]: Ed.: [Acts 5:29]{.iref}.
 
 [^p1007-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

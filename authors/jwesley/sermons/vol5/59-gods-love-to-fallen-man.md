@@ -6,7 +6,7 @@ title: "Sermon 59. God's Love to Fallen Man"
 
 ## Sermon 59. God's Love to Fallen Man
 
-[[Romans]{.sc} v. 15.]{.epi}[^p87-1]
+[[Romans]{.sc} 5:15.]{.epi}[^p87-1]
 
 *Not as the transgression, so is the free gift.*
 
@@ -29,7 +29,7 @@ First, of being more holy and happy on earth, and
 
 Secondly, of being more happy in heaven, than otherwise they could have been.
 
-[]{#s59-0-1b}1. And, first, mankind in general have gained by the fall of Adam, a capacity of attaining more holiness and happiness on earth, than it would have been possible for them to attain, if Adam had not fallen. For if Adam had not fallen, Christ had not died. Nothing can be more clear than this: nothing more undeniable: the more thoroughly we consider the []{.pb n="90"}point, the more deeply shall we be convinced of it. Unless all the partakers of human nature had received that deadly wound in Adam, it would not have been needful for the Son of God to take our nature upon him. Do you not see, that this was the very ground of his coming into the world? *By one man sin entered into the world, and death by sin. And thus death passed upon all*[^p90-1] through him, *in whom all men sinned,* Rom. v. 12. Was it not to remedy this very thing, that *the word was[^p90-2] made flesh?*[^p90-3] that *as in Adam all died, so in Christ all might be made alive?*[^p90-4] Unless then *many* had been made sinners by the disobedience of one, by the obedience of one *many* would not have been *made righteous,* ver. 18. So there would have been no room for that amazing display of the Son of God's love to mankind. There would have been no[^p90-5] such occasion for such *an Advocate with the Father,* as *Jesus Christ the righteous:*[^p90-6] neither for his appearing *at the right hand of God, to make intercession for us.*[^p90-7]
+[]{#s59-0-1b}1. And, first, mankind in general have gained by the fall of Adam, a capacity of attaining more holiness and happiness on earth, than it would have been possible for them to attain, if Adam had not fallen. For if Adam had not fallen, Christ had not died. Nothing can be more clear than this: nothing more undeniable: the more thoroughly we consider the []{.pb n="90"}point, the more deeply shall we be convinced of it. Unless all the partakers of human nature had received that deadly wound in Adam, it would not have been needful for the Son of God to take our nature upon him. Do you not see, that this was the very ground of his coming into the world? *By one man sin entered into the world, and death by sin. And thus death passed upon all*[^p90-1] through him, *in whom all men sinned,* Rom. 5:12. Was it not to remedy this very thing, that *the word was[^p90-2] made flesh?*[^p90-3] that *as in Adam all died, so in Christ all might be made alive?*[^p90-4] Unless then *many* had been made sinners by the disobedience of one, by the obedience of one *many* would not have been *made righteous,* ver. 18. So there would have been no room for that amazing display of the Son of God's love to mankind. There would have been no[^p90-5] such occasion for such *an Advocate with the Father,* as *Jesus Christ the righteous:*[^p90-6] neither for his appearing *at the right hand of God, to make intercession for us.*[^p90-7]
 
 []{#s59-0-2b}2. What is the necessary consequence of this? It is this, there could then have been no such []{.pb n="91"}thing as faith in God *thus loving the world,*[^p91-1] giving his only Son for us men and for our salvation.[^p91-2] There could have been no such thing as faith in the Son of God, *as loving us and giving himself for us.*[^p91-3] There could have been no faith in the Spirit of God, as renewing the image of God in our hearts, as raising us from the death of sin, unto the life of righteousness. Indeed the whole privilege of justification by faith could have had no existence; there could have been no redemption in the blood of Christ: neither could Christ have been *made of God unto us, either wisdom, righteousness, sanctification*[^p91-4] or *redemption.*
 
@@ -101,164 +101,164 @@ If God had prevented the fall of man, *The word* had never been *made flesh:* no
 
 [^p87-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 87-101; the title stands on a page of its own, p. 85. The number is that of Thomas Jackson's edition of the *Works* (1829). The sermon was first printed in the *Arminian Magazine,* vol. V (1782), pp. 453-459 and 509-515, and the text has been compared with that printing. It is dated there at the end, "Birmingham, July 9, 1782."
 
-[^p87-2]: Ed.: Rom. v. 12, 19.
+[^p87-2]: Ed.: Rom. 5:12, 19.
 
-[^p87-3]: Tr.: "The many." Rom. v. 19.
+[^p87-3]: Tr.: "The many." Rom. 5:19.
 
 [^p87-4]: Ed.: 1782 has "and in."
 
 [^p88-1]: Ed.: Compare Milton, *Paradise Lost* i. 3.
 
-[^p88-2]: Ed.: Acts xv. 18.
+[^p88-2]: Ed.: Acts 15:18.
 
-[^p88-3]: Tr.: "From eternity." Acts xv. 18.
+[^p88-3]: Tr.: "From eternity." Acts 15:18.
 
-[^p88-4]: Ed.: Compare Matt. xxviii. 18.
+[^p88-4]: Ed.: Compare Matt. 28:18.
 
-[^p89-1]: Ed.: Rom. v. 20.
+[^p89-1]: Ed.: Rom. 5:20.
 
 [^p89-2]: Ed.: 1782 has "on."
 
 [^p89-3]: Ed.: Compare Milton, *Paradise Lost* i. 25-26. 1782 has "man."
 
-[^p89-4]: Ed.: Compare Eph. i. 18.
+[^p89-4]: Ed.: Compare Eph. 1:18.
 
-[^p90-1]: Ed.: Rom. v. 12.
+[^p90-1]: Ed.: Rom. 5:12.
 
 [^p90-2]: Ed.: 1782 has "is."
 
-[^p90-3]: Ed.: John i. 14.
+[^p90-3]: Ed.: John 1:14.
 
-[^p90-4]: Ed.: 1 Cor. xv. 22.
+[^p90-4]: Ed.: 1 Cor. 15:22.
 
 [^p90-5]: Ed.: 1782 has here a longer text: "There would have been no occasion for his *being obedient unto death, even the death upon the cross.* It could not then have been said, to the astonishment of all the hosts of heaven, *God so loved the world,* yea, the ungodly world, which had no thought or desire of returning to him, *that he gave his Son* out of his bosom, his only begotten Son, *to the end that whosoever believeth on him, should not perish but have everlasting life.* Neither could we then have said, *God was in Christ reconciling the world unto himself:* or that *he made him to be sin,* (that is, a sin-offering) *for us, who knew no sin, that we might be made the righteousness of God through him.* There would have been no such occasion."
 
-[^p90-6]: Ed.: 1 John ii. 1.
+[^p90-6]: Ed.: 1 John 2:1.
 
-[^p90-7]: Ed.: Rom. viii. 34.
+[^p90-7]: Ed.: Rom. 8:34.
 
-[^p91-1]: Ed.: John iii. 16.
+[^p91-1]: Ed.: John 3:16.
 
 [^p91-2]: Ed.: From the Nicene Creed.
 
-[^p91-3]: Ed.: Eph. v. 2.
+[^p91-3]: Ed.: Eph. 5:2.
 
-[^p91-4]: Ed.: 1 Cor. i. 30.
+[^p91-4]: Ed.: 1 Cor. 1:30.
 
-[^p91-5]: Ed.: Ps. viii. 9, 1.
+[^p91-5]: Ed.: Ps. 8:9, 1.
 
-[^p91-6]: Ed.: Rom. viii. 32.
+[^p91-6]: Ed.: Rom. 8:32.
 
-[^p91-7]: Ed.: Heb. i. 3.
+[^p91-7]: Ed.: Heb. 1:3.
 
 [^p91-8]: Ed.: 1782 has "than of."
 
-[^p91-9]: Ed.: 1 Pet. ii. 24.
+[^p91-9]: Ed.: 1 Pet. 2:24.
 
 [^p91-10]: Ed.: Compare the Prayer of Consecration in the *Book of Common Prayer,* which has "a full, perfect, and sufficient sacrifice, oblation, and satisfaction, for the sins of the whole world."
 
-[^p91-11]: Ed.: Phil. iii. 10.
+[^p91-11]: Ed.: Phil. 3:10.
 
-[^p92-1]: Ed.: Compare 1 Pet. ii. 9.
+[^p92-1]: Ed.: Compare 1 Pet. 2:9.
 
-[^p92-2]: Ed.: Compare Eph. iv. 30.
+[^p92-2]: Ed.: Compare Eph. 4:30.
 
-[^p92-3]: Ed.: James i. 27.
+[^p92-3]: Ed.: James 1:27.
 
-[^p92-4]: Ed.: Eph. ii. 8; 1 Cor. i. 30.
+[^p92-4]: Ed.: Eph. 2:8; 1 Cor. 1:30.
 
-[^p92-5]: Ed.: Isa. liii. 5.
+[^p92-5]: Ed.: Isa. 53:5.
 
-[^p92-6]: Ed.: Compare Rev. i. 5.
+[^p92-6]: Ed.: Compare Rev. 1:5.
 
-[^p92-7]: Ed.: 1 John iv. 19.
+[^p92-7]: Ed.: 1 John 4:19.
 
-[^p93-1]: Ed.: 1 John iv. 11.
+[^p93-1]: Ed.: 1 John 4:11.
 
-[^p93-2]: Ed.: 1 John iii. 1.
+[^p93-2]: Ed.: 1 John 3:1.
 
-[^p93-3]: Ed.: Compare John xvii. 5.
+[^p93-3]: Ed.: Compare John 17:5.
 
-[^p93-4]: Ed.: Phil. ii. 8.
+[^p93-4]: Ed.: Phil. 2:8.
 
 [^p93-5]: Ed.: 1782 has "yea."
 
-[^p93-6]: Ed.: Phil. ii. 8.
+[^p93-6]: Ed.: Phil. 2:8.
 
-[^p93-7]: Ed.: John xiii. 34; xv. 12.
+[^p93-7]: Ed.: John 13:34; 15:12.
 
-[^p93-8]: Ed.: Rom. v. 12.
+[^p93-8]: Ed.: Rom. 5:12.
 
-[^p94-1]: Ed.: 1 Cor. xiii. 7.
+[^p94-1]: Ed.: 1 Cor. 13:7.
 
-[^p94-2]: Ed.: 1 Sam. iii. 18; Job ii. 10.
+[^p94-2]: Ed.: 1 Sam. 3:18; Job 2:10.
 
 [^p94-3]: Tr.: "Behold, a sight worthy of God!" Compare Seneca, *De Providentia* ii. 9.
 
-[^p94-4]: Ed.: John xviii. 11.
+[^p94-4]: Ed.: John 18:11.
 
-[^p94-5]: Ed.: Job xiii. 15.
+[^p94-5]: Ed.: Job 13:15.
 
-[^p95-1]: Ed.: Rom. xii. 21.
+[^p95-1]: Ed.: Rom. 12:21.
 
-[^p96-1]: Ed.: From a hymn of Charles Wesley on Titus ii. 14. The source is given from memory.
+[^p96-1]: Ed.: From a hymn of Charles Wesley on Titus 2:14. The source is given from memory.
 
 [^p96-2]: Ed.: Compare George Herbert, *The Temple,* "The Church-porch," lines 329-330: "All worldly joyes go lesse / To the one joy of doing kindnesses."
 
-[^p96-3]: Ed.: Gal. vi. 10.
+[^p96-3]: Ed.: Gal. 6:10.
 
-[^p96-4]: Ed.: Compare Isa. lviii. 7; Ezek. xviii. 7.
+[^p96-4]: Ed.: Compare Isa. 58:7; Ezek. 18:7.
 
-[^p96-5]: Ed.: Compare Matt. xxv. 35, 36.
+[^p96-5]: Ed.: Compare Matt. 25:35, 36.
 
 [^p96-6]: Ed.: 1782 has "the present world; the greater recompense."
 
-[^p96-7]: Ed.: 1 Pet. i. 8.
+[^p96-7]: Ed.: 1 Pet. 1:8.
 
-[^p97-1]: Ed.: 1 Pet. iv. 14.
+[^p97-1]: Ed.: 1 Pet. 4:14.
 
-[^p97-2]: Ed.: 1 Cor. xv. 41.
+[^p97-2]: Ed.: 1 Cor. 15:41.
 
-[^p97-3]: Ed.: 1 Cor. iii. 8.
+[^p97-3]: Ed.: 1 Cor. 3:8.
 
-[^p97-4]: Ed.: Matt. xvi. 27. 1782 has "works."
+[^p97-4]: Ed.: Matt. 16:27. 1782 has "works."
 
-[^p98-1]: Ed.: 2 Cor. iv. 17.
+[^p98-1]: Ed.: 2 Cor. 4:17.
 
 [^p98-2]: Ed.: From a hymn of the Wesleys. The source is given from memory. 1788 has no quotation marks.
 
-[^p98-3]: Ed.: Compare Ps. xvi. 11.
+[^p98-3]: Ed.: Compare Ps. 16:11.
 
-[^p98-4]: Ed.: Ezek. xviii. 20.
+[^p98-4]: Ed.: Ezek. 18:20.
 
-[^p99-1]: Ed.: Compare Heb. v. 2.
+[^p99-1]: Ed.: Compare Heb. 5:2.
 
 [^p99-2]: Ed.: From a hymn of Charles Wesley. The source is given from memory.
 
-[^p99-3]: Ed.: Isa. i. 2.
+[^p99-3]: Ed.: Isa. 1:2.
 
 [^p99-4]: Ed.: Charles Wesley, *Hymns for those that seek and those that have Redemption* (1747). The source is given from memory. 1788 has no opening quotation mark.
 
-[^p99-5]: Ed.: John i. 14.
+[^p99-5]: Ed.: John 1:14.
 
-[^p99-6]: Ed.: 1 Pet. i. 12.
+[^p99-6]: Ed.: 1 Pet. 1:12.
 
-[^p100-1]: Ed.: Rom. v. 18.
+[^p100-1]: Ed.: Rom. 5:18.
 
-[^p100-2]: Ed.: Eph. iii. 8.
+[^p100-2]: Ed.: Eph. 3:8.
 
 [^p100-3]: Ed.: 1782 has "and in."
 
 [^p100-4]: Ed.: 1782 has "that."
 
-[^p100-5]: Ed.: Compare James ii. 13.
+[^p100-5]: Ed.: Compare James 2:13.
 
-[^p100-6]: Ed.: Compare Isa. xxxiii. 14.
+[^p100-6]: Ed.: Compare Isa. 33:14.
 
-[^p100-7]: Ed.: Matt. xxv. 41.
+[^p100-7]: Ed.: Matt. 25:41.
 
-[^p101-1]: Ed.: Rom. xi. 33.
+[^p101-1]: Ed.: Rom. 11:33.
 
-[^p101-2]: Ed.: Eph. i. 11.
+[^p101-2]: Ed.: Eph. 1:11.
 
-[^p101-3]: Ed.: Rom. v. 19.
+[^p101-3]: Ed.: Rom. 5:19.

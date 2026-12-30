@@ -72,7 +72,7 @@ It is more difficult to explain that part of the Mosaic relation which represent
 
 “Sir William Herschel,” says Mr. Granville Penn, “has discovered, that the *body* of the sun is an *opaque substance;* and that the splendid matter which dispenses to the world *light* and *heat,* is a *luminous atmosphere*[^p278-7] attached to its surface, figuratively, though not physically, as *flame* is attached to the wick of *a lamp* or a *torch.* So that the *creation of the sun,* as a part of ‘*the host of heaven,*’ does not necessarily imply the *creation of light;* and, conversely, the *creation of light* does not necessarily imply the *creation of the body of the sun.* In the first creation of *the heaven and the earth,* therefore, not the *planetary orbs* only, but the *solar orb itself,* was created in *darkness;* awaiting the light, which by one simple Divine operation, was to be communicated at once to all. When then the Almighty Word, in commanding *light,* commanded the *first illumination* of the solar atmosphere, its new light was immediately caught, and reflected throughout space, by all the members of the planetary system. And well may we imagine, that, in that *first,* sudden, and magnificent illumination of the universe, *the morning stars sang together, and the sons of God shouted for joy.*”[^p278-8]
 
-[]{.pb n="279"}But if the discovery of Herschel be real, the passage just quoted supposes the solar orb to have been invested with its luminous atmosphere on the first day, and the difficulty in question still remains untouched; though it admirably explains how “the heavens,” that is, our solar system, should be created by one act, and yet that it should require a second fiat to invest them with light. Another way of meeting the difficulty is, that the lights which are said to have been *made* on the fourth day, were not on that day actually *created,* but determined to certain uses. Thus Rosenmuller: “If any one, who is conversant with the genius of the Hebrew, and free from any previous bias of his judgment, will read the words of this article in their natural connexion, he will immediately perceive, that they import *the direction or determination of the heavenly bodies, to certain uses which they were to supply to the earth.* The words [יהי מארת]{lang=he},[^e279-1] are not to be separated from the rest, or to be rendered [*fiant luminaria,*]{lang=la}—*let there be lights;* i. e. *let lights be made;* but rather, *let lights be,* that is, *serve in the expanse of heaven,*—[*inserviant in expanso cælorum,*]{lang=la}—*for distinguishing between day and night; and let them be,* or *serve, for signs, &c.* For we are to observe, that the verb [היה]{lang=he} *to be,* in construction with the prefix [ל]{lang=he}, *for,* is generally employed to express the *direction* or *determination of a thing to an end;* and not the *production of the thing:* e. g., Num. x. 31, Zech. viii. 19, and in many other places.”
+[]{.pb n="279"}But if the discovery of Herschel be real, the passage just quoted supposes the solar orb to have been invested with its luminous atmosphere on the first day, and the difficulty in question still remains untouched; though it admirably explains how “the heavens,” that is, our solar system, should be created by one act, and yet that it should require a second fiat to invest them with light. Another way of meeting the difficulty is, that the lights which are said to have been *made* on the fourth day, were not on that day actually *created,* but determined to certain uses. Thus Rosenmuller: “If any one, who is conversant with the genius of the Hebrew, and free from any previous bias of his judgment, will read the words of this article in their natural connexion, he will immediately perceive, that they import *the direction or determination of the heavenly bodies, to certain uses which they were to supply to the earth.* The words [יהי מארת]{lang=he},[^e279-1] are not to be separated from the rest, or to be rendered [*fiant luminaria,*]{lang=la}—*let there be lights;* i. e. *let lights be made;* but rather, *let lights be,* that is, *serve in the expanse of heaven,*—[*inserviant in expanso cælorum,*]{lang=la}—*for distinguishing between day and night; and let them be,* or *serve, for signs, &c.* For we are to observe, that the verb [היה]{lang=he} *to be,* in construction with the prefix [ל]{lang=he}, *for,* is generally employed to express the *direction* or *determination of a thing to an end;* and not the *production of the thing:* e. g., Num. 10:31, Zech. 8:19, and in many other places.”
 
 To this there is an obvious objection, that it does not assign any *work,* properly speaking, to the fourth day; and how, when neither *being* was on that day given to them, nor any change effected in their qualities or relations, the lights could be determined to certain uses, except by giving information of their uses to men, cannot be conceived; and as yet man was not created. Mr. Penn, indeed, supposes that the heavenly bodies had been hid from the earth till the fourth day by vapours; that then they were for the first time dispelled, and, as he eloquently says, “the amazing *Calendar of the Heavens,* ordained to serve for the notation of time in all human concerns, civil and religious, so long as time and man should continue, was therefore to be now first unfolded to the earth, with all the visible *indices of time* by which its measures were thereafter to be marked, distinguished, and computed; and the splendid *cause,* which had hitherto issued its effect of light through an interposed *medium,* was to dispense that light to the earth immediately, in the full manifestation of its effulgence.”
 
@@ -130,17 +130,17 @@ This argument is largely supported and illustrated in the work; and thus by refe
 
 []{.pb n="288"}“Within the limits of this *General Scheme* all speculations must be confined which would aspire to the quality of *sound Geology;* yet vast and sublime is the field which it lays open, to exercise the intelligence and experience of sober and philosophical Mineralogy and Chemistry. Upon this legitimate ground, those many valuable writers, who have unwarily lent their science to uphold and propagate the vicious doctrine of a *chaotic geogony,* may geologize with full security; and may there concur to promote that true advancement of *natural* philosophy, which Newton holds to be inseparable from a proportionate advancement of the *moral.* They must thus at length succeed in perfecting a *true philosophical Geology;* which never can exist, unless the principle of Newton form the *foundation,* and the relation of Moses, the *working plan.*”
 
-[^e259-1]: Ed.: [2 Tim. iii. 13]{.iref}.
+[^e259-1]: Ed.: [2 Tim. 3:13]{.iref}.
 
 [^p260-6]: Dr. [Olinthus Gregory]{.sc}.
 
-[^e262-1]: Ed.: [Deut. xxi. 18–21]{.iref}.
+[^e262-1]: Ed.: [Deut. 21:18–21]{.iref}.
 
-[^e262-2]: Ed.: [Heb. xi. 17–19]{.iref}. The offering of Isaac is in [Gen. xxii.]{.iref}
+[^e262-2]: Ed.: [Heb. 11:17–19]{.iref}. The offering of Isaac is in [Gen. 22.]{.iref}
 
-[^e263-1]: Ed.: [2 Sam. xii. 31]{.iref}.
+[^e263-1]: Ed.: [2 Sam. 12:31]{.iref}.
 
-[^e263-2]: Ed.: [1 Kings ii. 5–9]{.iref}.
+[^e263-2]: Ed.: [1 Kings 2:5–9]{.iref}.
 
 [^p264-7]: See also a copious collection of these supposed contradictions, with judicious explanations, in the Appendix to Vol. i. of [Horne]{.sc}’s *Introduction,* &c.
 
@@ -148,15 +148,15 @@ This argument is largely supported and illustrated in the work; and thus by refe
 
 [^p267-9]: *Comparative Estimate of the Mineral and Mosaic Geologies.*
 
-[^e268-1]: Ed.: [Gen. i. 26]{.iref}.
+[^e268-1]: Ed.: [Gen. 1:26]{.iref}.
 
-[^e269-1]: Ed.: [Ps. viii. 4]{.iref}.
+[^e269-1]: Ed.: [Ps. 8:4]{.iref}.
 
-[^e269-2]: Ed.: [Matt. vi. 30; x. 29, 30]{.iref}.
+[^e269-2]: Ed.: [Matt. 6:30; 10:29, 30]{.iref}.
 
 [^p270-1]: “In this our first period of existence, our eye cannot penetrate beyond the present scene, and the human race appears one great and separate community; but with other worlds, and other communities, we probably may, and every argument for the truth of our religion gives us reason to think that we shall, be connected hereafter. And if by our behaviour we may, even while here, as our Lord positively affirms, heighten in some degree the felicity of angels, our salvation may hereafter be a matter of importance, not to us only, but to many other orders of immortal beings. They, it is true, will not suffer for our guilt, nor be rewarded for our obedience. But it is not absurd to imagine, that our fall and recovery may be useful to them as an example; and that the Divine grace manifested in our redemption may raise their adoration and gratitude into higher raptures, and quicken their ardour to inquire, with ever new delight, into the dispensations of Infinite Wisdom. This is not mere conjecture. It derives plausibility from many analogies in nature; as well as from Holy Writ, which represents the mystery of our redemption as an object of curiosity to superior beings, and our repentance as an occasion of their joy.”—Dr. [Beattie]{.sc}’s *Evidences of the Christian Religion.* See also Dr. [Chalmers]{.sc}’s *Discourses on the Modern Astronomy.*
 
-[^e270-1]: Ed.: [Eph. iii. 10]{.iref}.
+[^e270-1]: Ed.: [Eph. 3:10]{.iref}.
 
 [^p271-2]: [Cuvier]{.sc}’s *Theory of the Earth.*
 
@@ -176,37 +176,37 @@ This argument is largely supported and illustrated in the work; and thus by refe
 
 [^p275-1]: Dr. A. [Clarke]{.sc} *in loc.*
 
-[^p275-2]: This view is totally inconsistent with the favourite notion of certain modern Geologists of a primitive chaotic ocean, containing, like that of the heathen poets, the elements of all things; a notion which those who wish to reconcile the account of Genesis with the modern Geology have been willing to concede to them, on the ground that Moses has said that the earth was “*without form and void.*” \[Ed.: [Gen. i. 2]{.iref}.\] But they have not considered, that it was “*the earth,*” not a liquid mass, which is thus characterized; circumfused with water, it is true, but not mingled with it. The LXX render the phrase [תהו ובהו]{lang=he} *tohu vabohu,* [αορατος, και ακατασκευαστος]{lang=grc}, *invisible and unfurnished,*—invisible both because of the darkness, and the water which covered it, and unfurnished because destitute as yet of vegetables and animals. “It is wonderful,” says Rosenmuller, “how so many interpreters could imagine that a chaos was described in the words [תהו ובהו]{lang=he} *tohu vabohu.* This notion unquestionably took its origin from the fictions of the Greek and Latin poets, which were transferred, by those interpreters, to Moses.” Those fictions ground themselves, we may add, upon traditions received from the earliest times; but the *additions* of poetic fancy are not to be applied to interpret the Scriptures.
+[^p275-2]: This view is totally inconsistent with the favourite notion of certain modern Geologists of a primitive chaotic ocean, containing, like that of the heathen poets, the elements of all things; a notion which those who wish to reconcile the account of Genesis with the modern Geology have been willing to concede to them, on the ground that Moses has said that the earth was “*without form and void.*” \[Ed.: [Gen. 1:2]{.iref}.\] But they have not considered, that it was “*the earth,*” not a liquid mass, which is thus characterized; circumfused with water, it is true, but not mingled with it. The LXX render the phrase [תהו ובהו]{lang=he} *tohu vabohu,* [αορατος, και ακατασκευαστος]{lang=grc}, *invisible and unfurnished,*—invisible both because of the darkness, and the water which covered it, and unfurnished because destitute as yet of vegetables and animals. “It is wonderful,” says Rosenmuller, “how so many interpreters could imagine that a chaos was described in the words [תהו ובהו]{lang=he} *tohu vabohu.* This notion unquestionably took its origin from the fictions of the Greek and Latin poets, which were transferred, by those interpreters, to Moses.” Those fictions ground themselves, we may add, upon traditions received from the earliest times; but the *additions* of poetic fancy are not to be applied to interpret the Scriptures.
 
-[^e275-1]: Ed.: [Heb. xi. 3]{.iref}; the Greek that follows is the end of the same verse.
+[^e275-1]: Ed.: [Heb. 11:3]{.iref}; the Greek that follows is the end of the same verse.
 
-[^e275-2]: Ed.: [Gen. i. 1]{.iref}.
+[^e275-2]: Ed.: [Gen. 1:1]{.iref}.
 
 [^p276-3]: Theory, by [Jameson]{.sc}, page 41—47.
 
 [^p276-4]: Mons. L. A. [Necker de Saussure]{.sc}, (*Voyage en Ecosse,*) speaking of the disputes between the Wernerians and Huttonians, says, “The former availed them selves of the ascendancy which a more minute study of minerals afforded, to depreciate the observations of their adversaries. They denied the existence of *facts* which the latter had discovered, or they tried to sink their importance. Hence it happened that phenomena, important to the natural history of the earth, have never been made known and appreciated as they ought to have been, by Geologists most capable of estimating their consequences.”
 
-[^e276-1]: Ed.: [Prov. xxi. 30]{.iref}: “There is no wisdom nor understanding nor counsel against the LORD.”
+[^e276-1]: Ed.: [Prov. 21:30]{.iref}: “There is no wisdom nor understanding nor counsel against the LORD.”
 
 [^p277-5]: See Note A, at the end of the Chapter.
 
 [^p277-6]: A Scientific Journal of great reputation, edited at the Royal Institution, has made an honourable disclaimer of those theories which contradict the Scriptures, and speaks in commendation of the work of Mr. Penn:—“We are not inclined, even if we had time, to enter into the comparative merits of the fire and water fancies, miscalled theories; but we have certain old-fashioned prejudices, which, in these *enlightened* days of *scepticism* and *infidelity,* will no doubt be set down as mightily ridiculous, but which, nevertheless, induce us to pause before we acquiesce either in the one or the other. There is another mode of accounting for the present state of the earth’s structure, on principles at least as rational, in a philosophical light, as either the Plutonian or Neptunian; and inasmuch as it is more consistent with, and founded on, Sacred History, incomparably superior. See Mr. [Granville Penn]{.sc}’s *Comparative Estimate of the Mineral and Mosaical Geologies.*”
 
-[^e277-1]: Ed.: [Gen. i. 9]{.iref}.
+[^e277-1]: Ed.: [Gen. 1:9]{.iref}.
 
-[^e277-2]: Ed.: [Gen. vii. 11]{.iref}.
+[^e277-2]: Ed.: [Gen. 7:11]{.iref}.
 
-[^e277-3]: Ed.: [Gen. i. 6, 7]{.iref}.
+[^e277-3]: Ed.: [Gen. 1:6, 7]{.iref}.
 
 [^p278-7]: *Phil. Trans.* for 1795, p. 46; and 1801, p. 265.
 
-[^p278-8]: Job xxxviii. 7.
+[^p278-8]: Job 38:7.
 
-[^e279-1]: Ed.: [Gen. i. 14]{.iref}.
+[^e279-1]: Ed.: [Gen. 1:14]{.iref}.
 
 [^e280-1]: Ed.: “that” in the 1829 printing. The New York printing and the *Works* have “than,” which the sense requires.
 
-[^e280-2]: Ed.: [Gen. i. 14]{.iref}.
+[^e280-2]: Ed.: [Gen. 1:14]{.iref}.
 
 [^p281-9]: [Kirwan]{.sc}’s *Geological Essays.*
 
@@ -214,27 +214,27 @@ This argument is largely supported and illustrated in the work; and thus by refe
 
 [^e281-1]: Ed.: “by” in the 1829 printing. The New York printing and the *Works* have “but,” which the sense requires.
 
-[^e281-2]: Ed.: [Gen. vii. 11]{.iref}.
+[^e281-2]: Ed.: [Gen. 7:11]{.iref}.
 
-[^e281-3]: Ed.: [Gen. i. 9]{.iref}.
+[^e281-3]: Ed.: [Gen. 1:9]{.iref}.
 
-[^e281-4]: Ed.: The words recall [Gen. viii. 3]{.iref}, “the waters returned from off the earth,” and [Joel ii. 14]{.iref}, “leave a blessing behind him.”
+[^e281-4]: Ed.: The words recall [Gen. 8:3]{.iref}, “the waters returned from off the earth,” and [Joel 2:14]{.iref}, “leave a blessing behind him.”
 
 [^e282-1]: Ed.: “Keil” in the 1829 printing; the *Works* has “Keill.” John Keill (1671–1721) examined the deluge theories of Burnet and Whiston.
 
-[^e282-2]: Ed.: Adapted from [Isa. xi. 6]{.iref}.
+[^e282-2]: Ed.: Adapted from [Isa. 11:6]{.iref}.
 
-[^e283-1]: Ed.: [Acts x. 12]{.iref}. The 1829 printing has “beast;” the New York printing and the *Works* have “beasts,” as the Greek and the English Bible do.
+[^e283-1]: Ed.: [Acts 10:12]{.iref}. The 1829 printing has “beast;” the New York printing and the *Works* have “beasts,” as the Greek and the English Bible do.
 
 [^e283-2]: Tr.: “four-footed beasts of various kinds.”
 
-[^e284-1]: Ed.: [2 Pet. ii. 5]{.iref}.
+[^e284-1]: Ed.: [2 Pet. 2:5]{.iref}.
 
-[^e284-2]: Ed.: [Heb. xi. 7]{.iref}.
+[^e284-2]: Ed.: [Heb. 11:7]{.iref}.
 
 [^p285-2]: *D’Aubuisson,* i. pp. 326, 7.
 
-[^e285-1]: Ed.: [Luke xxiii. 34]{.iref}.
+[^e285-1]: Ed.: [Luke 23:34]{.iref}.
 
 [^p286-3]: *D’Aubuisson,* i. p. 272.
 

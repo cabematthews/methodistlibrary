@@ -6,7 +6,7 @@ title: "Sermon 11. The Witness of the Spirit, Discourse II"
 
 ## Sermon 11. The Witness of the Spirit, Discourse II
 
-[[Rom.]{.sc} viii. 16.]{.epi}[^p216-1]
+[[Rom.]{.sc} 8:16.]{.epi}[^p216-1]
 
 *The Spirit itself beareth witness with our spirit, that we are the children of God.*[^p216-2]
 
@@ -18,7 +18,7 @@ title: "Sermon 11. The Witness of the Spirit, Discourse II"
 
 []{#s11-1-4}4. It more nearly concerns the *Methodists,* so called, clearly to understand, explain and defend this doctrine, because it is one grand part of the testimony, which God has given them to bear to all mankind. It is by his peculiar blessing[^p217-1] upon them in searching the scriptures, confirmed by the experience of his children, that this great evangelical truth has been recovered, which had been for many years well nigh lost and forgotten.
 
-[]{#s11-2-1}II. 1. But what is *the witness of the Spirit?* The original word [μαρτυρία,]{lang=grc} may be[^p217-2] rendered either, (as it is in several places,) *the witness,* or less ambiguously, *the testimony* or *the record:* so it is rendered in our translation, 1 *John* v. 11. *This is the record* (the testimony, the sum of what God testifies in all the inspired writings) []{.pb n="218"}*that God hath given unto us eternal life, and this life is in his Son.*[^p218-1] The testimony now under consideration is given by the Spirit of God to and with our spirit. He is the person testifying. What he testifies to us is, *that we are the children of God.*[^p218-2] The immediate result of this testimony, is *the fruit of the Spirit;* namely, *love, joy, peace; long-suffering, gentleness, goodness.*[^p218-3] And without these the testimony itself cannot continue. For it is inevitably destroyed, not only by the commission of any outward sin, or the omission of known duty, but by giving way to any inward sin: in a word, by whatever grieves the Holy Spirit of God.[^p218-4]
+[]{#s11-2-1}II. 1. But what is *the witness of the Spirit?* The original word [μαρτυρία,]{lang=grc} may be[^p217-2] rendered either, (as it is in several places,) *the witness,* or less ambiguously, *the testimony* or *the record:* so it is rendered in our translation, 1 *John* 5:11. *This is the record* (the testimony, the sum of what God testifies in all the inspired writings) []{.pb n="218"}*that God hath given unto us eternal life, and this life is in his Son.*[^p218-1] The testimony now under consideration is given by the Spirit of God to and with our spirit. He is the person testifying. What he testifies to us is, *that we are the children of God.*[^p218-2] The immediate result of this testimony, is *the fruit of the Spirit;* namely, *love, joy, peace; long-suffering, gentleness, goodness.*[^p218-3] And without these the testimony itself cannot continue. For it is inevitably destroyed, not only by the commission of any outward sin, or the omission of known duty, but by giving way to any inward sin: in a word, by whatever grieves the Holy Spirit of God.[^p218-4]
 
 []{#s11-2-2}2. I observed many years ago,[^p218-5] “It is hard to find words in the language of men, to explain the deep things of God. Indeed there are none that will adequately express, what the Spirit of God works in his children. But perhaps one might say (desiring any who are taught of God, to correct, soften or strengthen the expression) By *the testimony of the Spirit* I mean, an inward impression of the soul, whereby the Spirit of God immediately and directly witnesses to my spirit, that I am a child of God, that *Jesus Christ hath loved me, and given himself for me.*[^p218-6] That all my sins are blotted out, and I, even I am reconciled to God.”
 
@@ -40,7 +40,7 @@ title: "Sermon 11. The Witness of the Spirit, Discourse II"
 
 []{#s11-3-3}3. What then is the other witness? This might easily be learned, if the text itself were not sufficiently clear, from the verse immediately preceding. *Ye have received, not the Spirit of bondage,* but *the Spirit of adoption, whereby we cry, Abba, Father.*[^p222-2] It follows, *The Spirit itself beareth witness with our spirit, that we are the children of God.*[^p222-3]
 
-[]{#s11-3-4}4. This is farther explained by the parallel text, *Gal.* iv. 6. *Because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying Abba, Father.*[^p222-4] Is not this something *immediate* and *direct,* not the result of reflection or argumentation? Does not this Spirit cry *Abba, Father, in our hearts,* the moment it is given? Antecedently to any reflection upon our sincerity, yea, to any reasoning whatsoever? And is not this the plain, natural sense of the words, which strikes any one, as soon as he hears them? All these texts then, in their most obvious meaning, describe a direct testimony of the Spirit.
+[]{#s11-3-4}4. This is farther explained by the parallel text, *Gal.* 4:6. *Because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying Abba, Father.*[^p222-4] Is not this something *immediate* and *direct,* not the result of reflection or argumentation? Does not this Spirit cry *Abba, Father, in our hearts,* the moment it is given? Antecedently to any reflection upon our sincerity, yea, to any reasoning whatsoever? And is not this the plain, natural sense of the words, which strikes any one, as soon as he hears them? All these texts then, in their most obvious meaning, describe a direct testimony of the Spirit.
 
 []{#s11-3-5}5. That *the testimony of the Spirit of God,* must in the very nature of things, be antecedent to *the testimony of our own spirit,* may appear from this single []{.pb n="223"}consideration. We must be holy in heart and life, before we can be conscious that we are so. But we must love God before we can be holy at all, this being the root of all holiness. Now we cannot love God, 'till we know he loves us: *we love him, because he first loved us.*[^p223-1] And we cannot know his love to us, 'till his Spirit witnesses it to our spirit. 'Till then we cannot believe it: we cannot say, *the life which I now live, I live by faith in the Son of God, who loved me, and gave himself for me.*[^p223-2]
 
@@ -113,79 +113,79 @@ The preceding objections are the most considerable that I have heard, and I beli
 
 [^p216-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 216-235. The sermon was first printed by itself in 1767, and the text has been compared with that pamphlet and with two different printings of 1769. The scan of the pamphlet of 1767 is hard to read in places. Differences of wording are given in the notes. This sermon is not one of the forty-four.
 
-[^p216-2]: Ed.: Rom. viii. 16.
+[^p216-2]: Ed.: Rom. 8:16.
 
-[^p216-3]: Ed.: 2 Tim. iii. 5.
+[^p216-3]: Ed.: 2 Tim. 3:5.
 
 [^p217-1]: Ed.: One of the printings of 1769 reads "his particular blessing."
 
 [^p217-2]: Tr.: "witness," or "testimony."
 
-[^p218-1]: Ed.: 1 John v. 11.
+[^p218-1]: Ed.: 1 John 5:11.
 
-[^p218-2]: Ed.: Rom. viii. 16.
+[^p218-2]: Ed.: Rom. 8:16.
 
-[^p218-3]: Ed.: Gal. v. 22.
+[^p218-3]: Ed.: Gal. 5:22.
 
-[^p218-4]: Ed.: Compare Eph. iv. 30.
+[^p218-4]: Ed.: Compare Eph. 4:30.
 
 [^p218-5]: Ed.: In Sermon 10, *The Witness of the Spirit*, Discourse I., i. 7.
 
-[^p218-6]: Ed.: Compare Gal. ii. 20.
+[^p218-6]: Ed.: Compare Gal. 2:20.
 
-[^p219-1]: Ed.: Rom. iv. 7.
+[^p219-1]: Ed.: Rom. 4:7.
 
-[^p220-1]: Ed.: Compare Job xiv. 2, in the words of the Burial Service.
+[^p220-1]: Ed.: Compare Job 14:2, in the words of the Burial Service.
 
-[^p221-1]: Ed.: Rom. viii. 16.
+[^p221-1]: Ed.: Rom. 8:16.
 
 [^p221-2]: Ed.: Thomas Sherlock (1678-1761), Bishop of London from 1748. The name is supplied from memory.
 
-[^p221-3]: Ed.: 2 Cor. i. 12.
+[^p221-3]: Ed.: 2 Cor. 1:12.
 
 [^p222-1]: Ed.: One printing of 1769 reads "our own spirit."
 
-[^p222-2]: Ed.: Rom. viii. 15.
+[^p222-2]: Ed.: Rom. 8:15.
 
-[^p222-3]: Ed.: Rom. viii. 16.
+[^p222-3]: Ed.: Rom. 8:16.
 
-[^p222-4]: Ed.: Gal. iv. 6.
+[^p222-4]: Ed.: Gal. 4:6.
 
-[^p223-1]: Ed.: 1 John iv. 19.
+[^p223-1]: Ed.: 1 John 4:19.
 
-[^p223-2]: Ed.: Gal. ii. 20.
+[^p223-2]: Ed.: Gal. 2:20.
 
 [^p223-3]: Ed.: Charles Wesley, "Spirit of faith, come down." The source is given from memory.
 
-[^p223-4]: Ed.: Compare Rev. vii. 9.
+[^p223-4]: Ed.: Compare Rev. 7:9.
 
 [^p223-5]: Ed.: 1767 and one printing of 1769 omit "a."
 
 [^p224-1]: Ed.: Charles Wesley, "O what shall I do my Saviour to praise." The source is given from memory. 1771 prints each line in two halves, which explains the capital in "Sprung."
 
-[^p224-2]: Ed.: Compare John iii. 36.
+[^p224-2]: Ed.: Compare John 3:36.
 
-[^p224-3]: Ed.: Heb. viii. 12.
+[^p224-3]: Ed.: Heb. 8:12.
 
-[^p224-4]: Ed.: Compare Rom. viii. 7.
+[^p224-4]: Ed.: Compare Rom. 8:7.
 
-[^p224-5]: Ed.: Compare Rom. xiv. 17.
+[^p224-5]: Ed.: Compare Rom. 14:17.
 
-[^p224-6]: Ed.: Compare Matt. xxvi. 38.
+[^p224-6]: Ed.: Compare Matt. 26:38.
 
-[^p224-7]: Ed.: Compare Isa. lvii. 20.
+[^p224-7]: Ed.: Compare Isa. 57:20.
 
-[^p225-1]: Ed.: Rom. iv. 5.
+[^p225-1]: Ed.: Rom. 4:5.
 
-[^p225-2]: Ed.: Rom. iii. 28.
+[^p225-2]: Ed.: Rom. 3:28.
 
-[^p225-3]: Ed.: Compare Luke vii. 42.
+[^p225-3]: Ed.: Compare Luke 7:42.
 
-[^p225-4]: Ed.: Rom. iii. 24.
+[^p225-4]: Ed.: Rom. 3:24.
 
 [^p225-5]: Ed.: Charles Wesley, "Jesu, the sinner's friend, to thee." The source is given from memory.
 
-[^p226-1]: Ed.: 2 Pet. i. 9. Wesley gives the translation in the next words.
+[^p226-1]: Ed.: 2 Pet. 1:9. Wesley gives the translation in the next words.
 
 [^p227-1]: Ed.: Protestant refugees from the Cevennes who came to London in 1706, and who claimed prophecy and other signs. The dates are given from memory.
 
@@ -193,46 +193,46 @@ The preceding objections are the most considerable that I have heard, and I beli
 
 [^p228-1]: Ed.: 1767 and both printings of 1769 read "contended for, as to prove."
 
-[^p228-2]: Ed.: Rom. iii. 24.
+[^p228-2]: Ed.: Rom. 3:24.
 
-[^p229-1]: Ed.: Luke xi. 13.
+[^p229-1]: Ed.: Luke 11:13.
 
-[^p229-2]: Ed.: Compare Luke xi. 13; Matt. vii. 11.
+[^p229-2]: Ed.: Compare Luke 11:13; Matt. 7:11.
 
 [^p229-3]: Ed.: 1767 and both printings of 1769 read "more abundantly demonstrated."
 
-[^p229-4]: Ed.: Compare Matt. xii. 33; 1 Thess. v. 21; 1 John iv. 1; 2 Cor. xiii. 5.
+[^p229-4]: Ed.: Compare Matt. 12:33; 1 Thess. 5:21; 1 John 4:1; 2 Cor. 13:5.
 
-[^p229-5]: Ed.: 1 John v. 10.
+[^p229-5]: Ed.: 1 John 5:10.
 
-[^p229-6]: Ed.: Matt. xii. 33.
+[^p229-6]: Ed.: Matt. 12:33.
 
-[^p229-7]: Ed.: Compare 2 Cor. xiii. 5.
+[^p229-7]: Ed.: Compare 2 Cor. 13:5.
 
 [^p230-1]: Ed.: Both printings of 1769 read "by inward consciousness."
 
-[^p230-2]: Ed.: Matt. xix. 6.
+[^p230-2]: Ed.: Matt. 19:6.
 
-[^p230-3]: Ed.: Compare 2 Cor. xiii. 1.
+[^p230-3]: Ed.: Compare 2 Cor. 13:1.
 
-[^p231-1]: Ed.: Compare Matt. xi. 29.
+[^p231-1]: Ed.: Compare Matt. 11:29.
 
 [^p231-2]: Ed.: The editor has not found the source of this line.
 
-[^p233-1]: Ed.: 2 Cor. xiii. 5.
+[^p233-1]: Ed.: 2 Cor. 13:5.
 
-[^p233-2]: Ed.: Compare Gal. v. 22, 23.
+[^p233-2]: Ed.: Compare Gal. 5:22, 23.
 
-[^p233-3]: Ed.: Compare Luke xxii. 31.
+[^p233-3]: Ed.: Compare Luke 22:31.
 
-[^p234-1]: Ed.: Compare Luke xxii. 53.
+[^p234-1]: Ed.: Compare Luke 22:53.
 
-[^p234-2]: Ed.: 1 Pet. i. 8.
+[^p234-2]: Ed.: 1 Pet. 1:8.
 
-[^p234-3]: Ed.: Col. i. 14.
+[^p234-3]: Ed.: Col. 1:14.
 
-[^p234-4]: Ed.: Eph. i. 6.
+[^p234-4]: Ed.: Eph. 1:6.
 
 [^p234-5]: Ed.: Both printings of 1769 read "that peace."
 
-[^p235-1]: Ed.: Compare Eph. iv. 24.
+[^p235-1]: Ed.: Compare Eph. 4:24.

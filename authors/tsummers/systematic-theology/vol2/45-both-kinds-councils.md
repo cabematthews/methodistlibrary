@@ -29,4 +29,4 @@ It seems impossible to produce a case in which the word of God is more obviously
 
 We shall see [in the succeeding chapter] by what argument Romanists defend this sacrilegious invasion of Christ’s authority and this mutilation of his ordinance.
 
-[^e453-1]: Ed.: See [Mark vii. 13]{.iref}.
+[^e453-1]: Ed.: See [Mark 7:13]{.iref}.

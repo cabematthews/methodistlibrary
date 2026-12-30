@@ -13,21 +13,21 @@ Romanists say that though Christ administered to the apostles in both kinds, yet
 
 ## § 2. Romish Claim of Christ’s Administration at Emmaus
 
-Romanists say Christ administered the sacrament in one kind to the disciples at Emmaus after his resurrection; for Luke says, he took bread, and blessed it, and brake and gave to them. ([Luke xxiv. 30.]{.iref}) But this was an ordinary meal. He did as he had been accustomed to do, and as the heads of families among the Jews were accustomed to do, namely, bless or give thanks over the food, and break and distribute it. (*Cf*. [Matt. xiv. 19; xv. 36.]{.iref})
+Romanists say Christ administered the sacrament in one kind to the disciples at Emmaus after his resurrection; for Luke says, he took bread, and blessed it, and brake and gave to them. ([Luke 24:30.]{.iref}) But this was an ordinary meal. He did as he had been accustomed to do, and as the heads of families among the Jews were accustomed to do, namely, bless or give thanks over the food, and break and distribute it. (*Cf*. [Matt. 14:19; 15:36.]{.iref})
 
 ## § 3. Romish Claim Based on Passages in the Acts
 
-But Romanists say the communing in the Acts of the Apostles is spoken of as “the breaking of bread.” ([Acts ii.; xx.]{.iref}) What then? Did the apostles celebrate the eucharist without wine? Do Romanists allow this? Does not everybody know that breaking bread is a familiar way of speaking of a repast, where []{.pb n="455"}there is abundance of other provisions besides bread, and no lack of wine?
+But Romanists say the communing in the Acts of the Apostles is spoken of as “the breaking of bread.” ([Acts 2; 20]{.iref}) What then? Did the apostles celebrate the eucharist without wine? Do Romanists allow this? Does not everybody know that breaking bread is a familiar way of speaking of a repast, where []{.pb n="455"}there is abundance of other provisions besides bread, and no lack of wine?
 
-## § 4. Romish Use of 1 Cor. xi. 27 and John vi. 51
+## § 4. Romish Use of 1 Cor. 11:27 and John 6:51 {#romish-use-of-1-cor.-xi.-27-and-john-vi.-51}
 
-The Romanists absurdly adduce [1 Cor. xi. 27]{.iref} in support of their error: “Whosoever shall eat this bread *or* drink this cup of the Lord unworthily shall be guilty of the body and blood of the Lord.” Admitting that “or” is the true reading, what does it prove? Why simply this, that the profane use of either the bread or the wine in this ordinance is a grievous sin. Some of the Corinthians to whom the apostle was writing were guilty of this very sin: they ate to gluttony, they drank to drunkenness. They certainly used “both kinds.” Alford well remarks:
+The Romanists absurdly adduce [1 Cor. 11:27]{.iref} in support of their error: “Whosoever shall eat this bread *or* drink this cup of the Lord unworthily shall be guilty of the body and blood of the Lord.” Admitting that “or” is the true reading, what does it prove? Why simply this, that the profane use of either the bread or the wine in this ordinance is a grievous sin. Some of the Corinthians to whom the apostle was writing were guilty of this very sin: they ate to gluttony, they drank to drunkenness. They certainly used “both kinds.” Alford well remarks:
 
 > The Romanists absurdly enough defend by this [ἡ]{lang=grc} their practice of communicating only in one kind. Translated into common language, and applied to the ordinary sustenance of the body, their reasoning stands thus: “Whoever eats to excess, *or* drinks to excess, is guilty of sin; therefore eating, without drinking, will sustain life.”
 
 In five other places in this and the preceding chapter the apostle speaks of eating *and* drinking, and it is very clear the Corinthians did both. We are ashamed to reply to such sophistry; it is evident that sensible Romanists are ashamed of it themselves.
 
-So of the reference to [John vi. 51]{.iref}, “If any man eat of this bread he shall live forever,” in which there is no reference to the eucharist. But if there were, it would be all the worse for their cause, for the Saviour immediately adds, when the Jews said, “How can this man give us his flesh to eat?” “Verily,[^e455-1] verily, I say unto you, Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you.” If this refers to the sacrament, every lay Romanist is damned, for not one ever drinks the blood.
+So of the reference to [John 6:51]{.iref}, “If any man eat of this bread he shall live forever,” in which there is no reference to the eucharist. But if there were, it would be all the worse for their cause, for the Saviour immediately adds, when the Jews said, “How can this man give us his flesh to eat?” “Verily,[^e455-1] verily, I say unto you, Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you.” If this refers to the sacrament, every lay Romanist is damned, for not one ever drinks the blood.
 
 ## § 5. Thomas Aquinas’s Doctrine of “Concomitance.”
 
@@ -47,7 +47,7 @@ Pope Innocent VIII. allowed the Norwegians to celebrate without wine, because th
 
 Although the Councils of Constance and Trent admit that the Apostolic and Primitive Church communed in both kinds, yet Eckius, Harding, Bellarmin, and some other Romanists, assert that this was not the universal custom. But Bona, one of their greatest authorities, conclusively shows that it was universal. He says, however, that “out of the time of sacrifice, and out of the Church, it was customary always and everywhere to communicate in one kind.” But Bingham (“Antiquities” xv. v. 1, 2) shows that he was mistaken in this by the examples furnished by Gregory Nazianzen, Ambrose, Justin Martyr, Chrysostom, and others. Both the bread and wine were sent to the communicants, and sometimes reserved by them, when they could not attend the public celebration.
 
-[]{.pb n="458"}In the Gothic version of Ulphilas, in the fourth century, there is this remarkable addition in [1 Cor. x. 17]{.iref}: “We are all partakers of that one bread *and that one cup*.” The partaking of the cup must have been common among the Goths at that time. It is further worthy of remark that D and F, the Sixtine Vulgate, and some other Latin versions, have this reading.
+[]{.pb n="458"}In the Gothic version of Ulphilas, in the fourth century, there is this remarkable addition in [1 Cor. 10:17]{.iref}: “We are all partakers of that one bread *and that one cup*.” The partaking of the cup must have been common among the Goths at that time. It is further worthy of remark that D and F, the Sixtine Vulgate, and some other Latin versions, have this reading.
 
 ## § 8. The Hussite Wars
 
@@ -73,11 +73,11 @@ In view of these facts and authorities, Dr. Adam Clarke seems warranted in sayin
 
 [^e454-2]: Ed.: The text prints no closing quotation mark for the quotation beginning “Eat and drink.”
 
-[^e455-1]: Ed.: [John vi. 52, 53]{.iref}.
+[^e455-1]: Ed.: [John 6:52, 53]{.iref}.
 
-[^e456-1]: Ed.: [Matt. xxvi. 27, 28]{.iref}.
+[^e456-1]: Ed.: [Matt. 26:27, 28]{.iref}.
 
-[^e456-2]: Ed.: [Mark xiv. 23]{.iref}.
+[^e456-2]: Ed.: [Mark 14:23]{.iref}.
 
 [^e456-3]: Tr.: “For this is my body.”
 

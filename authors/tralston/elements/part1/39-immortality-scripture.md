@@ -89,47 +89,47 @@ Having called attention to some of the principal arguments in favor of a future 
 
 We here premise that all those scriptures which speak of the resurrection of the body, establish also the immortality of the soul. These two doctrines hang together, imparting to each other mutual support and confirmation. “The body without the spirit is dead;”[^p491-1] and to suppose a resurrection of the material part of our nature, without connecting with it the immaterial conscious self by which it is now inhabited, would overthrow every thing connected with the resurrection, of which we can conceive as desirable, or of any substantial benefit. If my soul—my conscious self—is to pass into nonentity when my body dies, of what consequence can the material particles laid in the grave then be to me? They could be no more to me, either *then or now,* than the dust beneath my feet. And according to that hypothesis, the idea of deriving any encouraging hope from such a resurrection is perfectly preposterous. But let us inquire, What were the views and hopes of the Old Testament worthies on this subject?
 
-Hear the solemn strain of triumph poured from the lips of the afflicted saint of Uz: “O that my words were now written! (for they are too weighty to be allowed to perish with the voice as it dies away upon the air;) O that they were printed in a book! (that they might []{.pb n="492"}be circulated throughout all lands and among all peoples.) That they were graven with an iron pen and lead in the rock forever! (that they might remain an enduring monument to testify to the latest generations this solemn confession of my faith and hope.) For I know that my Redeemer liveth, and that he shall stand at the latter day upon the earth; and though after my skin worms destroy this body, yet in my flesh shall I see God: whom I shall see for myself, and mine eyes shall behold, and not another; though my reins be consumed within me.” [Job. xix. 23-27]{.iref}.
+Hear the solemn strain of triumph poured from the lips of the afflicted saint of Uz: “O that my words were now written! (for they are too weighty to be allowed to perish with the voice as it dies away upon the air;) O that they were printed in a book! (that they might []{.pb n="492"}be circulated throughout all lands and among all peoples.) That they were graven with an iron pen and lead in the rock forever! (that they might remain an enduring monument to testify to the latest generations this solemn confession of my faith and hope.) For I know that my Redeemer liveth, and that he shall stand at the latter day upon the earth; and though after my skin worms destroy this body, yet in my flesh shall I see God: whom I shall see for myself, and mine eyes shall behold, and not another; though my reins be consumed within me.” [Job. 19:23-27]{.iref}.
 
-On this subject, hear also the exultant language of the sweet singer of Israel: “My strength and my heart faileth; (that is, my body tendeth to the tomb;) but God is the strength of my heart, and my portion forever.” [Ps. lxxiii. 26]{.iref}. That is, when my body dies, God will still be the comfort and the “portion” of my soul. Again: “As for me, I will behold thy face in righteousness: I shall be satisfied when I awake with thy likeness.” [Ps. xvii. 15]{.iref}. “My flesh also shall rest in hope; for thou wilt not leave my soul in hell, (the grave,) neither wilt thou suffer thine Holy One to see corruption. Thou wilt show me the path of life: in thy presence is fullness of joy; at thy right hand there are pleasures *forevermore.*” [Ps. xvi. 9-11]{.iref}.
+On this subject, hear also the exultant language of the sweet singer of Israel: “My strength and my heart faileth; (that is, my body tendeth to the tomb;) but God is the strength of my heart, and my portion forever.” [Ps. 73:26]{.iref}. That is, when my body dies, God will still be the comfort and the “portion” of my soul. Again: “As for me, I will behold thy face in righteousness: I shall be satisfied when I awake with thy likeness.” [Ps. 17:15]{.iref}. “My flesh also shall rest in hope; for thou wilt not leave my soul in hell, (the grave,) neither wilt thou suffer thine Holy One to see corruption. Thou wilt show me the path of life: in thy presence is fullness of joy; at thy right hand there are pleasures *forevermore.*” [Ps. 16:9-11]{.iref}.
 
-Once more: “Yea, though I walk through the valley of the shadow of death, I will fear no evil; for thou art with me; thy rod and thy staff they comfort me.” “Surely goodness and mercy shall follow me all the days of my life; and (after the dissolution of my body) I will dwell in the house of the Lord *forever.*” [Ps. xxiii. 4, 6]{.iref}[^p492-1]. “Thou shalt guide me with thy counsel, and afterward receive me to glory.” [Ps. lxxiii. 24]{.iref}.
+Once more: “Yea, though I walk through the valley of the shadow of death, I will fear no evil; for thou art with me; thy rod and thy staff they comfort me.” “Surely goodness and mercy shall follow me all the days of my life; and (after the dissolution of my body) I will dwell in the house of the Lord *forever.*” [Ps. 23:4, 6]{.iref}[^p492-1]. “Thou shalt guide me with thy counsel, and afterward receive me to glory.” [Ps. 73:24]{.iref}.
 
 In reference to the passages already quoted, we undertake to say that no sane, unbiased mind, willing to be governed by common sense, can understand them to teach otherwise than that these Old Testament saints comforted their hearts amid the afflictions and tribulations of this life, with the hope of happiness in the next. Hence, if these hopes were not all delusive, which the fact of their inspiration will not admit, then it inevitably follows that the soul of the Christian does not go out like an extinguished taper at death, but will live on in a state of endless fruition.[^p492-2]
 
-We next adduce the testimony of the Prophet Daniel: “They that be wise shall shine as the brightness of the firmament, and they that turn many to righteousness as the stars *forever and ever.*” [Dan. xii. 3]{.iref}. Now, as the body cannot live here “forever and ever,” this must refer to the future state. Many other proofs of the point in question might []{.pb n="493"}be brought from the Old Testament; but if those offered are not satisfactory, more would be useless.
+We next adduce the testimony of the Prophet Daniel: “They that be wise shall shine as the brightness of the firmament, and they that turn many to righteousness as the stars *forever and ever.*” [Dan. 12:3]{.iref}. Now, as the body cannot live here “forever and ever,” this must refer to the future state. Many other proofs of the point in question might []{.pb n="493"}be brought from the Old Testament; but if those offered are not satisfactory, more would be useless.
 
 2\. We *now turn to the New Testament.*
 
 \(1) We present testimony from the words of our Lord.
 
-“Fear not them which kill the body, but are not able to kill the soul; but rather fear him which is able to destroy both soul and body in hell.” [Matt. x. 28]{.iref}.
+“Fear not them which kill the body, but are not able to kill the soul; but rather fear him which is able to destroy both soul and body in hell.” [Matt. 10:28]{.iref}.
 
 It is plain, from this text, that though men have power to kill the body, they *cannot* kill the soul. From this it follows that the soul is neither a function of the brain, nor does it die with the body; for if so, men, in *killing* the body, would necessarily kill the soul also, which the text denies them the power to do.
 
-“But as touching the resurrection of the dead, have ye not read that which was spoken unto you by God, saying, I am the God of Abraham, and the God of Isaac, and the God of Jacob? God is not the God of the dead, but of the living.” [Matt. xxii. 31, 32]{.iref}.
+“But as touching the resurrection of the dead, have ye not read that which was spoken unto you by God, saying, I am the God of Abraham, and the God of Isaac, and the God of Jacob? God is not the God of the dead, but of the living.” [Matt. 22:31, 32]{.iref}.
 
 It is undeniable, from this text, that the soul still lives after the body dies. The bodies of these patriarchs had been buried for centuries, and yet our Saviour teaches that their souls were still living, and that God was still their God.
 
-The account given by our Saviour of the “rich man” and Lazarus, ([Luke xvi. 22, 23]{.iref},) whether we view it as a parable or a history, demonstrates the existence of the soul, in a state of conscious happiness or misery, after the death of the body.
+The account given by our Saviour of the “rich man” and Lazarus, ([Luke 16:22, 23]{.iref},) whether we view it as a parable or a history, demonstrates the existence of the soul, in a state of conscious happiness or misery, after the death of the body.
 
-The words of Christ to the thief on the cross, “To-day shalt thou be with me in paradise,” ([Luke xxiii. 43]{.iref},) are proof to the same effect. It was not the dead body, but the surviving soul, that went immediately to paradise.
+The words of Christ to the thief on the cross, “To-day shalt thou be with me in paradise,” ([Luke 23:43]{.iref},) are proof to the same effect. It was not the dead body, but the surviving soul, that went immediately to paradise.
 
-Our Saviour’s discourse, in the sixth chapter of John, is most palpable proof of the immortality of the soul. Among other expressions, note the following: “I am the living bread which came down from heaven: if any man eat of this bread, *he shall live forever.*”[^p493-1] Many more proofs equally conclusive might be adduced from our Lord’s discourses, but it is needless: we have given enough to satisfy such as are willing to be governed by his sayings. Yet we must be allowed to add one more: “In my Father’s house are many mansions: if it were not so, I would have told you. I go to prepare a place for you. And if I go and prepare a place for you, I will come again, and receive you unto myself; that where I am, there ye may be also.” [John xiv. 2, 3]{.iref}.
+Our Saviour’s discourse, in the sixth chapter of John, is most palpable proof of the immortality of the soul. Among other expressions, note the following: “I am the living bread which came down from heaven: if any man eat of this bread, *he shall live forever.*”[^p493-1] Many more proofs equally conclusive might be adduced from our Lord’s discourses, but it is needless: we have given enough to satisfy such as are willing to be governed by his sayings. Yet we must be allowed to add one more: “In my Father’s house are many mansions: if it were not so, I would have told you. I go to prepare a place for you. And if I go and prepare a place for you, I will come again, and receive you unto myself; that where I am, there ye may be also.” [John 14:2, 3]{.iref}.
 
 \(2) *Evidence on the subject given by the apostles.*
 
-“For we know that if our earthly house of this tabernacle were dissolved, []{.pb n="494"}we have a building of God, a house not made with hands, eternal in the heavens.”[^p494-1] “Therefore we are always confident, knowing that while we are at home in the body, we are absent from the Lord.” “We are confident, I say, willing rather to be absent from the body and to be present with the Lord.” [2 Cor. v. 1, 6, 8]{.iref}.
+“For we know that if our earthly house of this tabernacle were dissolved, []{.pb n="494"}we have a building of God, a house not made with hands, eternal in the heavens.”[^p494-1] “Therefore we are always confident, knowing that while we are at home in the body, we are absent from the Lord.” “We are confident, I say, willing rather to be absent from the body and to be present with the Lord.” [2 Cor. 5:1, 6, 8]{.iref}.
 
 We cannot conceive how language could be framed to prove more explicitly the point in question, than do these words of St. Paul. After the earthly tabernacle of the body shall be dissolved, he speaks confidently of inhabiting another house “*eternal* in the heavens.” And his language admits of no intermediate space of unconsciousness, or nonentity, between the laying down of the body and the taking possession of the heavenly house. So soon as he is “absent from the body,” he is confident of being “present with the Lord.”
 
-“For to me to live is Christ, and to die is gain.” “For I am in a strait betwixt two, having a desire to depart and be with Christ, which is far better: nevertheless to abide in the flesh is more needful for you.” [Phil. i. 21, 23, 24]{.iref}.
+“For to me to live is Christ, and to die is gain.” “For I am in a strait betwixt two, having a desire to depart and be with Christ, which is far better: nevertheless to abide in the flesh is more needful for you.” [Phil. 1:21, 23, 24]{.iref}.
 
 Now, it is most unquestionable that the apostle expected to “be with Christ,” so soon as death should close his labors with the Church. Hence his language demonstrates that the soul neither dies nor sleeps with the body, in the grave or anywhere else, but is immediately “with Christ, which is far better.”[^p494-2] This implies a state of conscious happiness.
 
-Once more: St. Paul says, “I am now ready to be offered, and the time of my departure is at hand. I have fought a good fight, I have finished my course, I have kept the faith: henceforth there is laid up for me a crown of righteousness, which the Lord the righteous judge shall give me at that day; and not to me only, but unto all them also that love his appearing.” [2 Tim. iv. 6-8]{.iref}.
+Once more: St. Paul says, “I am now ready to be offered, and the time of my departure is at hand. I have fought a good fight, I have finished my course, I have kept the faith: henceforth there is laid up for me a crown of righteousness, which the Lord the righteous judge shall give me at that day; and not to me only, but unto all them also that love his appearing.” [2 Tim. 4:6-8]{.iref}.
 
-St. Peter speaks in tones of exultant joy of his hope of immortal bliss: “Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead, to an inheritance incorruptible and undefiled, and that fadeth not away, reserved in heaven for you; who are kept by the power of God through faith unto salvation, ready to be revealed in the last time.” [1 Pet. i. 3-5]{.iref}.
+St. Peter speaks in tones of exultant joy of his hope of immortal bliss: “Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead, to an inheritance incorruptible and undefiled, and that fadeth not away, reserved in heaven for you; who are kept by the power of God through faith unto salvation, ready to be revealed in the last time.” [1 Pet. 1:3-5]{.iref}.
 
 Upon the hypothesis that the soul ceases to exist when the body dies, or that an immortality of felicity awaits not the righteous after death, how impossible must it be for any sensible construction to be placed upon the scriptures we have presented, and many others that might be produced! We pursue the theme no farther. If the skeptic can gain []{.pb n="495"}delight to his own heart by persuading himself that unconscious[^p495-1] nonentity is his own future heritage, let him—if he *will*—take his dark and gloomy course alone, nor vainly strive to destroy the foundation of the righteous.
 
@@ -171,21 +171,21 @@ Upon the hypothesis that the soul ceases to exist when the body dies, or that an
 
 :::
 
-[^p485-1]: Ed.: [2 Tim. i. 10]{.iref}.
+[^p485-1]: Ed.: [2 Tim. 1:10]{.iref}.
 
-[^p489-1]: Ed.: [Heb. xi. 27]{.iref}.
+[^p489-1]: Ed.: [Heb. 11:27]{.iref}.
 
-[^p489-2]: Ed.: See [1 Thess. i. 3]{.iref}.
+[^p489-2]: Ed.: See [1 Thess. 1:3]{.iref}.
 
-[^p491-1]: Ed.: [James ii. 26]{.iref}.
+[^p491-1]: Ed.: [James 2:26]{.iref}.
 
-[^p492-1]: Ed.: Printed “Ps. xxxiii. 4, 6.” The words are in Ps. xxiii.
+[^p492-1]: Ed.: Printed “Ps. xxxiii. 4, 6.” The words are in Ps. 23.
 
-[^p493-1]: Ed.: [John vi. 51]{.iref}.
+[^p493-1]: Ed.: [John 6:51]{.iref}.
 
-[^p494-1]: Ed.: [2 Cor. v. 1]{.iref}.
+[^p494-1]: Ed.: [2 Cor. 5:1]{.iref}.
 
-[^p494-2]: Ed.: [Phil. i. 23]{.iref}.
+[^p494-2]: Ed.: [Phil. 1:23]{.iref}.
 
 [^p495-1]: Ed.: Printed “unconcious.”
 

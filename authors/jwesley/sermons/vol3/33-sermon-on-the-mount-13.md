@@ -6,7 +6,7 @@ title: "Sermon 33. Upon Our Lord's Sermon on the Mount, Discourse XIII"
 
 ## Sermon 33. Upon Our Lord's Sermon on the Mount, Discourse XIII
 
-[[Matt.]{.sc} vii. 21—27.]{.epi}[^p35-1]
+[[Matt.]{.sc} 7:21—27.]{.epi}[^p35-1]
 
 *Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven: but he that doeth the will of my Father which is in heaven.*[^p35-2]
 
@@ -44,7 +44,7 @@ title: "Sermon 33. Upon Our Lord's Sermon on the Mount, Discourse XIII"
 
 []{#s33-2-2}2. \* How truly wise is this man! He knows himself: an everlasting spirit, which came forth from God, and was sent down into an house of clay,[^p42-16] not to do his own will, but the will of him that sent him.[^p42-17] He knows the world; the place in which he is to pass a few days or years, not as an inhabitant, but a stranger[^p42-18] and sojourner, in his []{.pb n="43"}way to the everlasting habitations:[^p43-1] and accordingly he uses the world, as not abusing it, and as knowing the fashion of it passes away.[^p43-2] He knows God, his Father and his Friend, the parent of all good, the center of the spirits of all flesh,[^p43-3] the sole happiness of all intelligent beings. He sees, clearer than the light of the noon-day sun, that this is the end of man, To glorify him who made him for himself, and to love and enjoy him for ever.[^p43-4] And with equal clearness he sees the means to that end, to the enjoyment of God in glory, even now to know, to love, to imitate God, and to believe in Jesus Christ whom he hath sent.[^p43-5]
 
-[]{#s33-2-3}3. He is a wise man, even in God's account; for *he buildeth his house upon a rock:*[^p43-6] upon the rock of ages, the everlasting rock, the Lord Jesus Christ. Fitly is he so called; for he changeth not.[^p43-7] He is *the same yesterday to-day, and for ever.*[^p43-8] To him both the man of God of old, and the apostle citing his words bear witness, *Thou, Lord, in the beginning hast laid the foundation of the earth, and the heavens are the works of thine hands. They shall perish, but thou remainest; they all shall wax old as doth a garment. And as a vesture shall thou fold them up and they shall be changed: but thou art the same and thy years shall not fail.* [Heb. i. 10, 11, 12.]{.iref} Wise therefore is the man who buildeth on him; who layeth him for his only foundation; who builds only upon his blood and righteousness, upon what he hath done []{.pb n="44"}and suffered for us. On this corner-stone he fixes his faith, and rests the whole weight of his soul upon it. He is taught of God to say, Lord, I have sinned: I deserve the nethermost hell.[^p44-1] But I am *justified freely by thy grace, thro' the redemption that is in Jesus Christ. And the life I now live, I live by faith in him, who loved me and gave himself for me. The life I now live:* namely, a divine, heavenly life; a life, which is *hid with Christ in God.*[^p44-2] I now live even in the flesh, a life of love, of pure love both to God and man: a life of holiness and happiness, praising God and doing all things to his glory.[^p44-3]
+[]{#s33-2-3}3. He is a wise man, even in God's account; for *he buildeth his house upon a rock:*[^p43-6] upon the rock of ages, the everlasting rock, the Lord Jesus Christ. Fitly is he so called; for he changeth not.[^p43-7] He is *the same yesterday to-day, and for ever.*[^p43-8] To him both the man of God of old, and the apostle citing his words bear witness, *Thou, Lord, in the beginning hast laid the foundation of the earth, and the heavens are the works of thine hands. They shall perish, but thou remainest; they all shall wax old as doth a garment. And as a vesture shall thou fold them up and they shall be changed: but thou art the same and thy years shall not fail.* [Heb. 1:10, 11, 12.]{.iref} Wise therefore is the man who buildeth on him; who layeth him for his only foundation; who builds only upon his blood and righteousness, upon what he hath done []{.pb n="44"}and suffered for us. On this corner-stone he fixes his faith, and rests the whole weight of his soul upon it. He is taught of God to say, Lord, I have sinned: I deserve the nethermost hell.[^p44-1] But I am *justified freely by thy grace, thro' the redemption that is in Jesus Christ. And the life I now live, I live by faith in him, who loved me and gave himself for me. The life I now live:* namely, a divine, heavenly life; a life, which is *hid with Christ in God.*[^p44-2] I now live even in the flesh, a life of love, of pure love both to God and man: a life of holiness and happiness, praising God and doing all things to his glory.[^p44-3]
 
 []{#s33-2-4}4. Yet let not such an one think, That he shall not see war any more,[^p44-4] that he is now out of the reach of temptation. It still remains, for God to prove the grace he hath given: he shall be tried as gold in the fire.[^p44-5] He shall be tempted not less, than they who know not God:[^p44-6] perhaps abundantly more. For Satan will not fail to try to the uttermost, those whom he is not able to destroy. Accordingly, *the rain* will impetuously *descend:* only at such times and in such a manner, as seems good, not to the prince of the power of the air,[^p44-7] but to him *whose kingdom ruleth over all. The floods,*[^p44-8] or torrents, *will come;* they will lift up their waves and rage horribly.[^p44-9] But to them also, the Lord that sitteth above the water-floods, that remaineth a King for ever,[^p44-10] will say, *Hitherto shall ye come and no farther: here shall your proud waves be stayed. The winds will blow and beat []{.pb n="45"}upon that house,* as tho' they would tear it up from the foundation. But they cannot prevail: it falleth not: for it is founded upon a rock. He[^p45-1] buildeth on Christ by faith and love: therefore he shall not be cast down. He *shall not fear, tho' the earth be moved, and tho' the hills be carried into the midst of the sea. Tho' the waters thereof rage and swell, and the mountains shake at the tempest of the same:*[^p45-2] still he *dwelleth under the defence of the Most High, and is safe under the shadow of the Almighty.*[^p45-3]
 
@@ -74,284 +74,284 @@ title: "Sermon 33. Upon Our Lord's Sermon on the Mount, Discourse XIII"
 
 [^p35-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 35-52. The sermon was first printed in *Sermons on Several Occasions*, vol. III (1750), and the text has been compared with that volume. Differences of wording are given in the notes.
 
-[^p35-2]: Ed.: Matt. vii. 21.
+[^p35-2]: Ed.: Matt. 7:21.
 
-[^p35-3]: Ed.: Matt. vii. 23.
+[^p35-3]: Ed.: Matt. 7:23.
 
-[^p35-4]: Ed.: Matt. vii. 24.
+[^p35-4]: Ed.: Matt. 7:24.
 
-[^p35-5]: Ed.: Matt. vii. 26.
+[^p35-5]: Ed.: Matt. 7:26.
 
-[^p36-1]: Ed.: So printed in 1771. 1750 reads "counsel"; compare Acts xx. 27.
+[^p36-1]: Ed.: So printed in 1771. 1750 reads "counsel"; compare Acts 20:27.
 
-[^p36-2]: Ed.: Matt. vii. 21.
+[^p36-2]: Ed.: Matt. 7:21.
 
-[^p37-1]: Ed.: Matt. vii. 21.
+[^p37-1]: Ed.: Matt. 7:21.
 
-[^p37-2]: Ed.: Compare Ps. cxi. 8.
+[^p37-2]: Ed.: Compare Ps. 111:8.
 
-[^p37-3]: Ed.: Ps. c. 3, *Prayer Book* version.
+[^p37-3]: Ed.: Ps. 100:3, *Prayer Book* version.
 
-[^p37-4]: Ed.: Compare Ps. cvii. 8.
+[^p37-4]: Ed.: Compare Ps. 107:8.
 
-[^p37-5]: Ed.: Ps. xcvi. 2.
+[^p37-5]: Ed.: Ps. 96:2.
 
-[^p37-6]: Ed.: 1 Cor. ii. 13.
+[^p37-6]: Ed.: 1 Cor. 2:13.
 
-[^p37-7]: Ed.: Compare Eph. iii. 9.
+[^p37-7]: Ed.: Compare Eph. 3:9.
 
-[^p37-8]: Ed.: Compare 1 Cor. xiii. 1.
+[^p37-8]: Ed.: Compare 1 Cor. 13:1.
 
-[^p38-1]: Ed.: 1 Cor. ii. 10.
+[^p38-1]: Ed.: 1 Cor. 2:10.
 
-[^p38-2]: Ed.: John i. 29.
+[^p38-2]: Ed.: John 1:29.
 
-[^p38-3]: Ed.: Compare 1 Cor. ii. 4.
+[^p38-3]: Ed.: Compare 1 Cor. 2:4.
 
-[^p38-4]: Ed.: Compare James v. 20.
+[^p38-4]: Ed.: Compare James 5:20.
 
-[^p38-5]: Ed.: Compare 1 Cor. ix. 27.
+[^p38-5]: Ed.: Compare 1 Cor. 9:27.
 
-[^p38-6]: Ed.: Compare Luke xviii. 13.
+[^p38-6]: Ed.: Compare Luke 18:13.
 
-[^p38-7]: Ed.: Compare Ps. xix. 13.
+[^p38-7]: Ed.: Compare Ps. 19:13.
 
-[^p38-8]: Ed.: John viii. 46.
+[^p38-8]: Ed.: John 8:46.
 
-[^p38-9]: Ed.: Compare Acts xxiv. 16.
+[^p38-9]: Ed.: Compare Acts 24:16.
 
-[^p38-10]: Ed.: Phil. iii. 6.
+[^p38-10]: Ed.: Phil. 3:6.
 
-[^p39-1]: Ed.: Matt. vii. 21.
+[^p39-1]: Ed.: Matt. 7:21.
 
-[^p39-2]: Ed.: Compare Isa. lviii. 7; Ezek. xviii. 7.
+[^p39-2]: Ed.: Compare Isa. 58:7; Ezek. 18:7.
 
-[^p39-3]: Ed.: 1 Cor. xiii. 3.
+[^p39-3]: Ed.: 1 Cor. 13:3.
 
-[^p39-4]: Ed.: Rom. viii. 18.
+[^p39-4]: Ed.: Rom. 8:18.
 
-[^p39-5]: Ed.: Eph. iv. 24.
+[^p39-5]: Ed.: Eph. 4:24.
 
-[^p39-6]: Ed.: Compare Mark iv. 31, 32.
+[^p39-6]: Ed.: Compare Mark 4:31, 32.
 
-[^p40-1]: Ed.: Compare Luke xvii. 21.
+[^p40-1]: Ed.: Compare Luke 17:21.
 
-[^p40-2]: Ed.: Matt. vii. 22.
+[^p40-2]: Ed.: Matt. 7:22.
 
-[^p40-3]: Ed.: Matt. vii. 22.
+[^p40-3]: Ed.: Matt. 7:22.
 
-[^p40-4]: Ed.: 1 Pet. i. 12.
+[^p40-4]: Ed.: 1 Pet. 1:12.
 
-[^p40-5]: Ed.: Compare John v. 25.
+[^p40-5]: Ed.: Compare John 5:25.
 
-[^p40-6]: Ed.: Matt. vii. 23.
+[^p40-6]: Ed.: Matt. 7:23.
 
-[^p41-1]: Ed.: Compare Acts viii. 21.
+[^p41-1]: Ed.: Compare Acts 8:21.
 
-[^p41-2]: Ed.: Compare 1 Pet. i. 16.
+[^p41-2]: Ed.: Compare 1 Pet. 1:16.
 
-[^p41-3]: Tr.: "iniquity," or, as Wesley goes on to explain, transgression of the law. Matt. vii. 23 has the accusative, ἀνομίαν.
+[^p41-3]: Tr.: "iniquity," or, as Wesley goes on to explain, transgression of the law. Matt. 7:23 has the accusative, ἀνομίαν.
 
-[^p41-4]: Ed.: Matt. vii. 24.
+[^p41-4]: Ed.: Matt. 7:24.
 
-[^p41-5]: Ed.: Matt. vii. 21.
+[^p41-5]: Ed.: Matt. 7:21.
 
-[^p42-1]: Ed.: Compare Matt. v. 20.
+[^p42-1]: Ed.: Compare Matt. 5:20.
 
-[^p42-2]: Ed.: Compare Matt. v. 3.
+[^p42-2]: Ed.: Compare Matt. 5:3.
 
-[^p42-3]: Ed.: Compare 1 Cor. xiii. 12.
+[^p42-3]: Ed.: Compare 1 Cor. 13:12.
 
-[^p42-4]: Ed.: Compare John iii. 36.
+[^p42-4]: Ed.: Compare John 3:36.
 
-[^p42-5]: Ed.: Rom. xiv. 17.
+[^p42-5]: Ed.: Rom. 14:17.
 
-[^p42-6]: Ed.: 1 Thess. v. 14.
+[^p42-6]: Ed.: 1 Thess. 5:14.
 
-[^p42-7]: Ed.: Compare 1 Pet. iii. 9.
+[^p42-7]: Ed.: Compare 1 Pet. 3:9.
 
-[^p42-8]: Ed.: Compare Rom. xii. 21.
+[^p42-8]: Ed.: Compare Rom. 12:21.
 
-[^p42-9]: Ed.: Compare Ps. xlii. 2.
+[^p42-9]: Ed.: Compare Ps. 42:2.
 
-[^p42-10]: Ed.: Compare Mark xii. 30.
+[^p42-10]: Ed.: Compare Mark 12:30.
 
-[^p42-11]: Ed.: Compare Gal. vi. 10.
+[^p42-11]: Ed.: Compare Gal. 6:10.
 
-[^p42-12]: Ed.: Compare Isa. liii. 3.
+[^p42-12]: Ed.: Compare Isa. 53:3.
 
-[^p42-13]: Ed.: Compare Matt. v. 12.
+[^p42-13]: Ed.: Compare Matt. 5:12.
 
-[^p42-14]: Ed.: Compare 2 Tim. i. 12.
+[^p42-14]: Ed.: Compare 2 Tim. 1:12.
 
-[^p42-15]: Ed.: So printed in 1771. 1750 reads "eternal weight of glory," as in 2 Cor. iv. 17.
+[^p42-15]: Ed.: So printed in 1771. 1750 reads "eternal weight of glory," as in 2 Cor. 4:17.
 
-[^p42-16]: Ed.: Compare Job iv. 19.
+[^p42-16]: Ed.: Compare Job 4:19.
 
-[^p42-17]: Ed.: Compare John vi. 38.
+[^p42-17]: Ed.: Compare John 6:38.
 
 [^p42-18]: Ed.: 1750 reads "but as a stranger."
 
-[^p43-1]: Ed.: Compare Luke xvi. 9.
+[^p43-1]: Ed.: Compare Luke 16:9.
 
-[^p43-2]: Ed.: Compare 1 Cor. vii. 31.
+[^p43-2]: Ed.: Compare 1 Cor. 7:31.
 
-[^p43-3]: Ed.: Compare Num. xvi. 22.
+[^p43-3]: Ed.: Compare Num. 16:22.
 
 [^p43-4]: Ed.: Compare the first answer of the Westminster *Shorter Catechism*. The identification is from memory.
 
-[^p43-5]: Ed.: Compare John xvii. 3.
+[^p43-5]: Ed.: Compare John 17:3.
 
-[^p43-6]: Ed.: Matt. vii. 24.
+[^p43-6]: Ed.: Matt. 7:24.
 
-[^p43-7]: Ed.: Compare Mal. iii. 6.
+[^p43-7]: Ed.: Compare Mal. 3:6.
 
-[^p43-8]: Ed.: Heb. xiii. 8.
+[^p43-8]: Ed.: Heb. 13:8.
 
-[^p44-1]: Ed.: Compare Ps. lxxxvi. 13, *Prayer Book* version.
+[^p44-1]: Ed.: Compare Ps. 86:13, *Prayer Book* version.
 
-[^p44-2]: Ed.: Col. iii. 3.
+[^p44-2]: Ed.: Col. 3:3.
 
-[^p44-3]: Ed.: Compare 1 Cor. x. 31.
+[^p44-3]: Ed.: Compare 1 Cor. 10:31.
 
-[^p44-4]: Ed.: Compare Jer. xlii. 14.
+[^p44-4]: Ed.: Compare Jer. 42:14.
 
-[^p44-5]: Ed.: Compare Zech. xiii. 9; 1 Pet. i. 7.
+[^p44-5]: Ed.: Compare Zech. 13:9; 1 Pet. 1:7.
 
-[^p44-6]: Ed.: Compare 1 Thess. iv. 5.
+[^p44-6]: Ed.: Compare 1 Thess. 4:5.
 
-[^p44-7]: Ed.: Eph. ii. 2.
+[^p44-7]: Ed.: Eph. 2:2.
 
-[^p44-8]: Ed.: Ps. ciii. 19.
+[^p44-8]: Ed.: Ps. 103:19.
 
-[^p44-9]: Ed.: Compare Ps. xciii. 4, 5, *Prayer Book* version.
+[^p44-9]: Ed.: Compare Ps. 93:4, 5, *Prayer Book* version.
 
-[^p44-10]: Ed.: Compare Ps. xxix. 9, *Prayer Book* version.
+[^p44-10]: Ed.: Compare Ps. 29:9, *Prayer Book* version.
 
-[^p45-1]: Ed.: Matt. vii. 25.
+[^p45-1]: Ed.: Matt. 7:25.
 
-[^p45-2]: Ed.: Ps. xlvi. 2, 3, *Prayer Book* version.
+[^p45-2]: Ed.: Ps. 46:2, 3, *Prayer Book* version.
 
-[^p45-3]: Ed.: Compare Ps. xci. 1, *Prayer Book* version.
+[^p45-3]: Ed.: Compare Ps. 91:1, *Prayer Book* version.
 
 [^p45-4]: Ed.: 1750 reads "entering."
 
-[^p47-1]: Ed.: Matt. xxiii. 23.
+[^p47-1]: Ed.: Matt. 23:23.
 
-[^p47-2]: Ed.: Compare Gal. vi. 10.
+[^p47-2]: Ed.: Compare Gal. 6:10.
 
-[^p47-3]: Ed.: Compare James i. 27.
+[^p47-3]: Ed.: Compare James 1:27.
 
-[^p47-4]: Ed.: Compare Matt. xxv. 35, 36.
+[^p47-4]: Ed.: Compare Matt. 25:35, 36.
 
-[^p47-5]: Ed.: Compare Luke xiv. 10.
+[^p47-5]: Ed.: Compare Luke 14:10.
 
-[^p47-6]: Ed.: Compare Eph. iv. 21.
+[^p47-6]: Ed.: Compare Eph. 4:21.
 
-[^p47-7]: Ed.: Rom. i. 16.
+[^p47-7]: Ed.: Rom. 1:16.
 
-[^p47-8]: Ed.: Acts xxvi. 18.
+[^p47-8]: Ed.: Acts 26:18.
 
-[^p47-9]: Ed.: Eph. ii. 8; Tit. iii. 5.
+[^p47-9]: Ed.: Eph. 2:8; Tit. 3:5.
 
-[^p47-10]: Ed.: Compare Phil. iii. 8.
+[^p47-10]: Ed.: Compare Phil. 3:8.
 
-[^p48-1]: Ed.: Luke xxiii. 42, 43.
+[^p48-1]: Ed.: Luke 23:42, 43.
 
-[^p48-2]: Ed.: Compare Luke vii. 37; viii. 2.
+[^p48-2]: Ed.: Compare Luke 7:37; 8:2.
 
-[^p48-3]: Ed.: Compare Luke xvii. 5.
+[^p48-3]: Ed.: Compare Luke 17:5.
 
-[^p48-4]: Ed.: James ii. 14. 1750 reads "say."
+[^p48-4]: Ed.: James 2:14. 1750 reads "say."
 
-[^p48-5]: Ed.: Compare 1 John iii. 3.
+[^p48-5]: Ed.: Compare 1 John 3:3.
 
-[^p48-6]: Ed.: Compare Ps. li. 5, *Prayer Book* version.
+[^p48-6]: Ed.: Compare Ps. 51:5, *Prayer Book* version.
 
-[^p49-1]: Ed.: 1 Pet. ii. 24.
+[^p49-1]: Ed.: 1 Pet. 2:24.
 
-[^p49-2]: Ed.: Compare Isa. xxvii. 3.
+[^p49-2]: Ed.: Compare Isa. 27:3.
 
-[^p49-3]: Ed.: Compare James iv. 9; John xvi. 20.
+[^p49-3]: Ed.: Compare James 4:9; John 16:20.
 
-[^p49-4]: Ed.: Rom. xii. 15.
+[^p49-4]: Ed.: Rom. 12:15.
 
-[^p49-5]: Ed.: Compare 2 Cor. v. 1.
+[^p49-5]: Ed.: Compare 2 Cor. 5:1.
 
-[^p49-6]: Ed.: Compare Job xxvi. 6.
+[^p49-6]: Ed.: Compare Job 26:6.
 
-[^p49-7]: Ed.: James iii. 13.
+[^p49-7]: Ed.: James 3:13.
 
-[^p49-8]: Ed.: Compare Phil. iv. 11.
+[^p49-8]: Ed.: Compare Phil. 4:11.
 
-[^p49-9]: Ed.: Compare Luke vi. 35.
+[^p49-9]: Ed.: Compare Luke 6:35.
 
-[^p49-10]: Ed.: Matt. v. 22.
+[^p49-10]: Ed.: Matt. 5:22.
 
-[^p50-1]: Ed.: Mark iii. 5.
+[^p50-1]: Ed.: Mark 3:5.
 
-[^p50-2]: Ed.: Eph. iv. 26.
+[^p50-2]: Ed.: Eph. 4:26.
 
-[^p50-3]: Ed.: John vi. 27.
+[^p50-3]: Ed.: John 6:27.
 
-[^p50-4]: Ed.: Compare 1 John ii. 15.
+[^p50-4]: Ed.: Compare 1 John 2:15.
 
-[^p50-5]: Ed.: Matt. viii. 22.
+[^p50-5]: Ed.: Matt. 8:22.
 
-[^p50-6]: Ed.: Compare Ps. cxix. 25.
+[^p50-6]: Ed.: Compare Ps. 119:25.
 
-[^p50-7]: Ed.: Compare 2 Tim. iii. 5.
+[^p50-7]: Ed.: Compare 2 Tim. 3:5.
 
-[^p50-8]: Ed.: Compare John vi. 63.
+[^p50-8]: Ed.: Compare John 6:63.
 
-[^p50-9]: Ed.: Compare 1 John iv. 16.
+[^p50-9]: Ed.: Compare 1 John 4:16.
 
-[^p50-10]: Ed.: Compare Isa. lvii. 15.
+[^p50-10]: Ed.: Compare Isa. 57:15.
 
-[^p50-11]: Ed.: Heb. xii. 24.
+[^p50-11]: Ed.: Heb. 12:24.
 
-[^p50-12]: Ed.: Heb. vi. 19.
+[^p50-12]: Ed.: Heb. 6:19.
 
-[^p50-13]: Ed.: Compare Eph. ii. 6.
+[^p50-13]: Ed.: Compare Eph. 2:6.
 
-[^p50-14]: Ed.: Compare Phil. iv. 13.
+[^p50-14]: Ed.: Compare Phil. 4:13.
 
-[^p50-15]: Ed.: Compare Luke vi. 36.
+[^p50-15]: Ed.: Compare Luke 6:36.
 
-[^p50-16]: Ed.: Lev. xix. 18.
+[^p50-16]: Ed.: Lev. 19:18.
 
-[^p50-17]: Ed.: 1 Cor. xiii. 4.
+[^p50-17]: Ed.: 1 Cor. 13:4.
 
-[^p51-1]: Ed.: 1 Cor. xiii. 6.
+[^p51-1]: Ed.: 1 Cor. 13:6.
 
-[^p51-2]: Ed.: Compare Tit. i. 1.
+[^p51-2]: Ed.: Compare Tit. 1:1.
 
-[^p51-3]: Ed.: 1 Cor. xiii. 7; so Wesley renders it in his *Explanatory Notes*.
+[^p51-3]: Ed.: 1 Cor. 13:7; so Wesley renders it in his *Explanatory Notes*.
 
-[^p51-4]: Ed.: 1 Cor. xiii. 8.
+[^p51-4]: Ed.: 1 Cor. 13:8.
 
-[^p51-5]: Ed.: Matt. v. 8.
+[^p51-5]: Ed.: Matt. 5:8.
 
-[^p51-6]: Ed.: 2 Cor. vii. 1.
+[^p51-6]: Ed.: 2 Cor. 7:1.
 
-[^p51-7]: Ed.: Compare Matt. v. 6.
+[^p51-7]: Ed.: Compare Matt. 5:6.
 
-[^p51-8]: Ed.: Compare Mark xii. 30.
+[^p51-8]: Ed.: Compare Mark 12:30.
 
-[^p51-9]: Ed.: Compare 2 Sam. vi. 22.
+[^p51-9]: Ed.: Compare 2 Sam. 6:22.
 
-[^p51-10]: Ed.: Compare Rom. viii. 39.
+[^p51-10]: Ed.: Compare Rom. 8:39.
 
-[^p52-1]: Ed.: Compare Isa. xxxiii. 14.
+[^p52-1]: Ed.: Compare Isa. 33:14.
 
 [^p52-2]: Ed.: 1750 reads "that all which is in thee."
 
-[^p52-3]: Ed.: Compare Ps. xlii. 2.
+[^p52-3]: Ed.: Compare Ps. 42:2.
 
-[^p52-4]: Ed.: Compare Ps. xvii. 16, *Prayer Book* version.
+[^p52-4]: Ed.: Compare Ps. 17:16, *Prayer Book* version.
 
-[^p52-5]: Ed.: Compare James ii. 18.
+[^p52-5]: Ed.: Compare James 2:18.
 
-[^p52-6]: Ed.: Matt. xii. 50.
+[^p52-6]: Ed.: Matt. 12:50.
 
-[^p52-7]: Ed.: Compare 2 Tim. ii. 12.
+[^p52-7]: Ed.: Compare 2 Tim. 2:12.

@@ -22,7 +22,7 @@ June 18. Of late I have increasingly felt the importance of time. In view of an 
 
 How important, then, that every eternity-winged moment should bear to the abodes of immortality just such a report as may best bear a reviewal in the clear light of eternity.
 
-I have thought that some rules for the regulation of my time, and the distribution of my duties, might be helpful. I will endeavor to rise at four: spend from four to six in reading the Scriptures, and other devotional exercises: half an hour for closet duties at midday. I will resolve, at this season, to bear in special remembrance those who have said, “Pray for me,” not forgetting the exhortation, 1 Tim. ii, 1. If practicable I will get an hour to spend with God at the close of the day.
+I have thought that some rules for the regulation of my time, and the distribution of my duties, might be helpful. I will endeavor to rise at four: spend from four to six in reading the Scriptures, and other devotional exercises: half an hour for closet duties at midday. I will resolve, at this season, to bear in special remembrance those who have said, “Pray for me,” not forgetting the exhortation, 1 Tim. 2:1. If practicable I will get an hour to spend with God at the close of the day.
 
 In order to keep a continuous and comprehensive arrangement of Bible truth before my mind, I will resolve to pursue a systematic []{.pb n="124"}course of reading. I purpose to read, in proper connection, in the Old Testament in the morning; in the Gospels at noon, and in the Epistles in the evening. This I will endeavor to do, with the most careful circumspection, inasmuch as God hath said, “*Search* the Scriptures;” “*Study* to show thyself approved.”[^p124-1]
 
@@ -120,38 +120,38 @@ In reference to my future course, I wish to lie passive in the hands of the Lord
 
 [^p122-1]: Ed.: This heading is not in the book, where Section VIII runs on from p. 115 to the end without a break. It is divided here where the author’s Contents begins a new group of topics; the title is the first topic of that group.
 
-[^p122-2]: Ed.: See Ps. lvii. 7.
+[^p122-2]: Ed.: See Ps. 57:7.
 
-[^p123-1]: Ed.: Eccles. ix. 10.
+[^p123-1]: Ed.: Eccles. 9:10.
 
 [^p123-2]: Ed.: In the first edition (1843, p. 133) the entry of June 18 has neither these lines nor the paragraph after them. It begins: “I have thought, in view of the importance of time, that if governed by some rules, I might, perhaps, better accomplish my intention of devoting it more exclusively to holy purposes, and cause every moment to be more effectually written on the annals of eternity.”
 
-[^p124-1]: Ed.: 2 Tim. ii. 15.
+[^p124-1]: Ed.: 2 Tim. 2:15.
 
-[^p124-2]: Ed.: Ps. xxxii. 8.
+[^p124-2]: Ed.: Ps. 32:8.
 
 [^p124-3]: Ed.: The rules from “I will endeavor to rise at four” to here are different in the first edition (1843, p. 133): “I propose to rise at four; to spend from four to six in devotional exercises, reading the Scriptures, &c.; from six till nine in various necessary domestic arrangements, family devotions; half hour devoted to prayer; till twelve in ———; a season for prayer before dinner; one hour, if possible, from five to six, in devotional exercises—if not practicable, as soon afterward as the time can be obtained; resolved that much pains shall be taken that no encroachments be made on these rules.”
 
-[^p126-1]: Ed.: See 2 Cor. vii. 1.
+[^p126-1]: Ed.: See 2 Cor. 7:1.
 
 [^p127-1]: Ed.: Printed “unseasonablness.”
 
-[^p128-1]: Ed.: See Eph. iv. 1.
+[^p128-1]: Ed.: See Eph. 4:1.
 
-[^p129-1]: Ed.: 1 Pet. i. 8.
+[^p129-1]: Ed.: 1 Pet. 1:8.
 
-[^p130-1]: Ed.: Rom. xiv. 17.
+[^p130-1]: Ed.: Rom. 14:17.
 
 [^p130-2]: Ed.: From the hymn “None is like Jeshurun’s God,” no. 345 in the *Collection of Hymns* of the Methodist Episcopal Church (1847).
 
-[^p130-3]: Ed.: Acts xxi. 14.
+[^p130-3]: Ed.: Acts 21:14.
 
-[^p135-1]: Ed.: Rom. xii. 1.
+[^p135-1]: Ed.: Rom. 12:1.
 
 [^p137-1]: Ed.: From Charles Wesley’s hymn “Saviour of the sin-sick soul.”
 
-[^p137-2]: Ed.: See Exod. xxxiii. 15.
+[^p137-2]: Ed.: See Exod. 33:15.
 
-[^p138-1]: Ed.: 1 John iv. 18.
+[^p138-1]: Ed.: 1 John 4:18.
 
 [^p138-2]: Ed.: From Charles Wesley’s hymn “Come, O ye sinners, to the Lord.”

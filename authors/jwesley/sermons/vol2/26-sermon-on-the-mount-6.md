@@ -6,7 +6,7 @@ title: "Sermon 26. Upon Our Lord's Sermon on the Mount, Discourse VI"
 
 ## Sermon 26. Upon Our Lord's Sermon on the Mount: Discourse VI
 
-[[Matt.]{.sc} vi. 1-15.]{.epi}[^p220-1]
+[[Matt.]{.sc} 6:1-15.]{.epi}[^p220-1]
 
 *Take heed that ye do not your alms before men, to be seen of them: otherwise ye have no reward of your Father which is in heaven.*[^p220-2]
 
@@ -205,374 +205,374 @@ I believe it will not be unacceptable to the serious reader, to subjoin
 
 [^p220-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 220-247. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p220-2]: Ed.: Matt. vi. 1.
+[^p220-2]: Ed.: Matt. 6:1.
 
-[^p220-3]: Ed.: Matt. vi. 2.
+[^p220-3]: Ed.: Matt. 6:2.
 
-[^p220-4]: Ed.: Matt. vi. 3, 4.
+[^p220-4]: Ed.: Matt. 6:3, 4.
 
-[^p220-5]: Ed.: Matt. vi. 5, 2.
+[^p220-5]: Ed.: Matt. 6:5, 2.
 
-[^p221-1]: Ed.: Matt. vi. 6, 18.
+[^p221-1]: Ed.: Matt. 6:6, 18.
 
 [^p221-2]: Ed.: 1797 leaves out "he."
 
-[^p221-3]: Ed.: Matt. vi. 7.
+[^p221-3]: Ed.: Matt. 6:7.
 
-[^p221-4]: Ed.: Matt. vi. 8.
+[^p221-4]: Ed.: Matt. 6:8.
 
-[^p221-5]: Ed.: Matt. vi. 9, 10, 11; Luke xi. 4; Matt. vi. 13.
+[^p221-5]: Ed.: Matt. 6:9, 10, 11; Luke 11:4; Matt. 6:13.
 
-[^p221-6]: Ed.: Matt. vi. 14.
+[^p221-6]: Ed.: Matt. 6:14.
 
-[^p221-7]: Ed.: Matt. vi. 15.
+[^p221-7]: Ed.: Matt. 6:15.
 
-[^p221-8]: Ed.: Heb. xii. 14.
+[^p221-8]: Ed.: Heb. 12:14.
 
-[^p221-9]: Ed.: Heb. xii. 14.
+[^p221-9]: Ed.: Heb. 12:14.
 
-[^p222-1]: Ed.: 1 Pet. iii. 4.
+[^p222-1]: Ed.: 1 Pet. 3:4.
 
 [^p222-2]: Ed.: So printed in 1771 and 1797; the sense seems to ask for "of piety or mercy."
 
-[^p222-3]: Ed.: Matt. vi. 1. Here 1797 repeats "Take heed that ye do not your alms."
+[^p222-3]: Ed.: Matt. 6:1. Here 1797 repeats "Take heed that ye do not your alms."
 
 [^p223-1]: Ed.: 1797 reads "the entertaining."
 
-[^p223-2]: Ed.: Matt. vi. 1.
+[^p223-2]: Ed.: Matt. 6:1.
 
-[^p223-3]: Ed.: Matt. vi. 1.
+[^p223-3]: Ed.: Matt. 6:1.
 
-[^p223-4]: Ed.: Matt. v. 16.
+[^p223-4]: Ed.: Matt. 5:16.
 
-[^p223-5]: Ed.: Rom. ix. 1.
+[^p223-5]: Ed.: Rom. 9:1.
 
-[^p223-6]: Ed.: Matt. v. 16.
+[^p223-6]: Ed.: Matt. 5:16.
 
-[^p224-1]: Ed.: Matt. vi. 1.
+[^p224-1]: Ed.: Matt. 6:1.
 
-[^p224-2]: Ed.: Matt. vi. 2.
+[^p224-2]: Ed.: Matt. 6:2.
 
-[^p224-3]: Ed.: Compare John v. 44.
+[^p224-3]: Ed.: Compare John 5:44.
 
-[^p224-4]: Ed.: Compare 1 Cor. iv. 5.
+[^p224-4]: Ed.: Compare 1 Cor. 4:5.
 
-[^p224-5]: Ed.: Matt. vi. 3.
+[^p224-5]: Ed.: Matt. 6:3.
 
-[^p225-1]: Ed.: Rom. xiv. 5.
+[^p225-1]: Ed.: Rom. 14:5.
 
-[^p225-2]: Ed.: Matt. v. 15.
+[^p225-2]: Ed.: Matt. 5:15.
 
-[^p225-3]: Ed.: Matt. vi. 4.
+[^p225-3]: Ed.: Matt. 6:4.
 
 [^p225-4]: Ed.: 1797 reads "stand."
 
-[^p225-5]: Ed.: Compare Heb. xii. 23.
+[^p225-5]: Ed.: Compare Heb. 12:23.
 
-[^p225-6]: Ed.: Matt. vi. 5.
+[^p225-6]: Ed.: Matt. 6:5.
 
-[^p226-1]: Ed.: Matt. vi. 5.
+[^p226-1]: Ed.: Matt. 6:5.
 
-[^p226-2]: Ed.: Matt. vi. 2.
+[^p226-2]: Ed.: Matt. 6:2.
 
-[^p226-3]: Ed.: Compare Luke xvi. 15.
+[^p226-3]: Ed.: Compare Luke 16:15.
 
-[^p226-4]: Ed.: Matt. vi. 6.
+[^p226-4]: Ed.: Matt. 6:6.
 
-[^p227-1]: Ed.: Compare Ps. xxii. 25.
+[^p227-1]: Ed.: Compare Ps. 22:25.
 
-[^p227-2]: Ed.: Phil. iv. 6.
+[^p227-2]: Ed.: Phil. 4:6.
 
-[^p227-3]: Ed.: Compare Ps. lv. 18, *Prayer Book* version.
+[^p227-3]: Ed.: Compare Ps. 55:18, *Prayer Book* version.
 
-[^p227-4]: Ed.: Matt. vi. 6.
+[^p227-4]: Ed.: Matt. 6:6.
 
-[^p227-5]: Ed.: Matt. vi. 6.
+[^p227-5]: Ed.: Matt. 6:6.
 
-[^p227-6]: Ed.: Ps. lxii. 8.
+[^p227-6]: Ed.: Ps. 62:8.
 
 [^p227-7]: Ed.: 1797 reads "seeth in secret," as in the text of the sermon.
 
-[^p227-8]: Ed.: Matt. vi. 18, 6.
+[^p227-8]: Ed.: Matt. 6:18, 6.
 
-[^p227-9]: Ed.: Matt. vi. 7.
+[^p227-9]: Ed.: Matt. 6:7.
 
-[^p227-10]: Tr.: "Do not babble," or "use not vain repetitions," Matt. vi. 7.
+[^p227-10]: Tr.: "Do not babble," or "use not vain repetitions," Matt. 6:7.
 
-[^p227-11]: Ed.: Matt. vi. 7.
+[^p227-11]: Ed.: Matt. 6:7.
 
-[^p227-12]: Ed.: Matt. xxvi. 44.
+[^p227-12]: Ed.: Matt. 26:44.
 
-[^p228-1]: Ed.: Compare 2 Cor. iv. 4.
+[^p228-1]: Ed.: Compare 2 Cor. 4:4.
 
-[^p228-2]: Ed.: Matt. vi. 8.
+[^p228-2]: Ed.: Matt. 6:8.
 
-[^p228-3]: Ed.: Compare 1 Pet. ii. 3.
+[^p228-3]: Ed.: Compare 1 Pet. 2:3.
 
-[^p228-4]: Ed.: Matt. vi. 8.
+[^p228-4]: Ed.: Matt. 6:8.
 
 [^p228-5]: Ed.: Compare the *Book of Common Prayer,* Collect for the Twelfth Sunday after Trinity: "who art always more ready to hear than we to pray."
 
-[^p229-1]: Ed.: Matt. vi. 9.
+[^p229-1]: Ed.: Matt. 6:9.
 
-[^p229-2]: Luke xi. 2.
+[^p229-2]: Luke 11:2.
 
-[^p229-3]: Ed.: Compare Phil. iv. 8.
+[^p229-3]: Ed.: Compare Phil. 4:8.
 
-[^p229-4]: Ed.: Matt. vi. 9.
+[^p229-4]: Ed.: Matt. 6:9.
 
-[^p230-1]: Ed.: Gen. ii. 7.
+[^p230-1]: Ed.: Gen. 2:7.
 
-[^p230-2]: Ed.: Ps. lxxxiv. 11.
+[^p230-2]: Ed.: Ps. 84:11.
 
-[^p230-3]: Ed.: Compare Job xiv. 15.
+[^p230-3]: Ed.: Compare Job 14:15.
 
-[^p230-4]: Ed.: Acts xvii. 25.
+[^p230-4]: Ed.: Acts 17:25.
 
-[^p230-5]: Ed.: Heb. iv. 16.
+[^p230-5]: Ed.: Heb. 4:16.
 
-[^p230-6]: Ed.: Rom. iii. 24.
+[^p230-6]: Ed.: Rom. 3:24.
 
-[^p230-7]: Ed.: Rom. iii. 24.
+[^p230-7]: Ed.: Rom. 3:24.
 
-[^p230-8]: Ed.: Ps. ciii. 3, *Prayer Book* version; Isa. xliv. 22.
+[^p230-8]: Ed.: Ps. 103:3, *Prayer Book* version; Isa. 44:22.
 
 [^p230-9]: Ed.: *Book of Common Prayer,* Collect for Christmas-day.
 
-[^p230-10]: Ed.: Gal. iv. 6.
+[^p230-10]: Ed.: Gal. 4:6.
 
-[^p231-1]: Ed.: 1 Pet. i. 23.
+[^p231-1]: Ed.: 1 Pet. 1:23.
 
-[^p231-2]: Ed.: Eph. ii. 10.
+[^p231-2]: Ed.: Eph. 2:10.
 
-[^p231-3]: Ed.: Compare John xi. 42.
+[^p231-3]: Ed.: Compare John 11:42.
 
-[^p231-4]: Ed.: 1 Thess. v. 17.
+[^p231-4]: Ed.: 1 Thess. 5:17.
 
-[^p231-5]: Ed.: 1 John iv. 19.
+[^p231-5]: Ed.: 1 John 4:19.
 
-[^p231-6]: Ed.: Num. xvi. 22; compare Heb. xii. 9.
+[^p231-6]: Ed.: Num. 16:22; compare Heb. 12:9.
 
 [^p231-7]: Tr.: "Father of men and of gods," a name of Zeus found again and again in Homer.
 
-[^p231-8]: Ed.: Compare Eph. iii. 15.
+[^p231-8]: Ed.: Compare Eph. 3:15.
 
-[^p231-9]: Ed.: Rom. ii. 11.
+[^p231-9]: Ed.: Rom. 2:11.
 
-[^p231-10]: Ed.: Compare Wisd. xi. 24.
+[^p231-10]: Ed.: Compare Wisd. 11:24.
 
-[^p231-11]: Ed.: Ps. cxlv. 9, *Prayer Book* version.
+[^p231-11]: Ed.: Ps. 145:9, *Prayer Book* version.
 
-[^p231-12]: Ed.: Ps. cxlvii. 11, *Prayer Book* version.
+[^p231-12]: Ed.: Ps. 147:11, *Prayer Book* version.
 
-[^p231-13]: Ed.: Eph. i. 6.
+[^p231-13]: Ed.: Eph. 1:6.
 
-[^p231-14]: Ed.: 1 John iv. 11.
+[^p231-14]: Ed.: 1 John 4:11.
 
 [^p231-15]: Ed.: 1797 reads "Yea, and all mankind."
 
-[^p231-16]: Ed.: John iii. 16.
+[^p231-16]: Ed.: John 3:16.
 
-[^p231-17]: Ed.: John iii. 16.
+[^p231-17]: Ed.: John 3:16.
 
-[^p231-18]: Ed.: Isa. lvii. 15; vi. 1.
+[^p231-18]: Ed.: Isa. 57:15; 6:1.
 
-[^p231-19]: Ed.: Rom. ix. 5.
+[^p231-19]: Ed.: Rom. 9:5.
 
-[^p231-20]: Ed.: Compare Isa. xl. 22.
+[^p231-20]: Ed.: Compare Isa. 40:22.
 
-[^p231-21]: Ed.: Compare Ps. cxiii. 6.
+[^p231-21]: Ed.: Compare Ps. 113:6.
 
-[^p232-1]: Ed.: Acts xv. 18.
+[^p232-1]: Ed.: Acts 15:18.
 
 [^p232-2]: Tr.: "from everlasting." In 1771 the last word is misprinted [αἰῶιος]{lang=grc}.
 
-[^p232-3]: Ed.: Rom. xi. 33.
+[^p232-3]: Ed.: Rom. 11:33.
 
-[^p232-4]: Ed.: Rom. xi. 33.
+[^p232-4]: Ed.: Rom. 11:33.
 
-[^p232-5]: Ed.: 1 Tim. vi. 15.
+[^p232-5]: Ed.: 1 Tim. 6:15.
 
-[^p232-6]: Ed.: Ps. lxv. 6, *Prayer Book* version.
+[^p232-6]: Ed.: Ps. 65:6, *Prayer Book* version.
 
-[^p232-7]: Ed.: Compare Wisd. xii. 18.
+[^p232-7]: Ed.: Compare Wisd. 12:18.
 
-[^p232-8]: Ed.: Isa. lxvi. 1.
+[^p232-8]: Ed.: Isa. 66:1.
 
-[^p232-9]: Ed.: Ps. xxvi. 8, *Prayer Book* version.
+[^p232-9]: Ed.: Ps. 26:8, *Prayer Book* version.
 
-[^p232-10]: Ed.: Jer. xxiii. 24.
+[^p232-10]: Ed.: Jer. 23:24.
 
 [^p232-11]: Ed.: *Book of Common Prayer,* the Communion: "Heaven and earth are full of thy glory: Glory be to thee, O Lord most High."
 
-[^p232-12]: Ed.: Ps. ii. 11, *Prayer Book* version.
+[^p232-12]: Ed.: Ps. 2:11, *Prayer Book* version.
 
 [^p233-1]: Tr.: Wesley translates these words next.
 
-[^p233-2]: Ed.: Rev. i. 8.
+[^p233-2]: Ed.: Rev. 1:8.
 
-[^p233-3]: Ed.: Exod. iii. 14.
+[^p233-3]: Ed.: Exod. 3:14.
 
-[^p233-4]: Ed.: Compare Rom. i. 20.
+[^p233-4]: Ed.: Compare Rom. 1:20.
 
-[^p233-5]: Tr.: "God created," Gen. i. 1.
+[^p233-5]: Tr.: "God created," Gen. 1:1.
 
-[^p233-6]: Ed.: Compare Luke i. 70.
+[^p233-6]: Ed.: Compare Luke 1:70.
 
-[^p233-7]: Ed.: Heb. i. 3.
+[^p233-7]: Ed.: Heb. 1:3.
 
-[^p234-1]: Ed.: Mark i. 15.
+[^p234-1]: Ed.: Mark 1:15.
 
-[^p234-2]: Ed.: John vi. 45.
+[^p234-2]: Ed.: John 6:45.
 
-[^p234-3]: Ed.: 1 Cor. ii. 2.
+[^p234-3]: Ed.: 1 Cor. 2:2.
 
-[^p234-4]: Ed.: John xvii. 3.
+[^p234-4]: Ed.: John 17:3.
 
-[^p234-5]: Ed.: John xvii. 3.
+[^p234-5]: Ed.: John 17:3.
 
-[^p234-6]: Ed.: Rev. xix. 6.
+[^p234-6]: Ed.: Rev. 19:6.
 
-[^p234-7]: Ed.: Compare Rev. xi. 17.
+[^p234-7]: Ed.: Compare Rev. 11:17.
 
-[^p234-8]: Ed.: Phil. iii. 21.
+[^p234-8]: Ed.: Phil. 3:21.
 
-[^p234-9]: Ed.: Rev. vi. 2.
+[^p234-9]: Ed.: Rev. 6:2.
 
-[^p234-10]: Ed.: 1 Cor. xv. 25.
+[^p234-10]: Ed.: 1 Cor. 15:25.
 
-[^p234-11]: Ed.: 2 Cor. x. 5.
+[^p234-11]: Ed.: 2 Cor. 10:5.
 
-[^p234-12]: Ed.: Ps. ii. 8.
+[^p234-12]: Ed.: Ps. 2:8.
 
-[^p234-13]: Ed.: Ps. lxxii. 11, *Prayer Book* version.
+[^p234-13]: Ed.: Ps. 72:11, *Prayer Book* version.
 
-[^p234-14]: Ed.: Isa. ii. 2.
+[^p234-14]: Ed.: Isa. 2:2.
 
-[^p235-1]: Ed.: Rom. xi. 25, 26.
+[^p235-1]: Ed.: Rom. 11:25, 26.
 
-[^p235-2]: Ed.: Ps. xciii. 1, *Prayer Book* version.
+[^p235-2]: Ed.: Ps. 93:1, *Prayer Book* version.
 
-[^p235-3]: Ed.: 2 Tim. iv. 8.
+[^p235-3]: Ed.: 2 Tim. 4:8.
 
-[^p235-4]: Ed.: Rom. xiv. 17.
+[^p235-4]: Ed.: Rom. 14:17.
 
-[^p235-5]: Ed.: 2 Tim. iv. 18.
+[^p235-5]: Ed.: 2 Tim. 4:18.
 
-[^p235-6]: Ed.: Ps. cxlv. 13, *Prayer Book* version.
+[^p235-6]: Ed.: Ps. 145:13, *Prayer Book* version.
 
 [^p235-7]: Ed.: 1797 reads "to all this."
 
 [^p236-1]: Ed.: *Book of Common Prayer,* the Burial of the Dead.
 
-[^p236-2]: Ed.: Matt. vi. 10.
+[^p236-2]: Ed.: Matt. 6:10.
 
-[^p236-3]: Ed.: Matt. vi. 10.
+[^p236-3]: Ed.: Matt. 6:10.
 
-[^p236-4]: Ed.: Compare John iv. 34.
+[^p236-4]: Ed.: Compare John 4:34.
 
-[^p236-5]: Ed.: Rev. iv. 8.
+[^p236-5]: Ed.: Rev. 4:8.
 
-[^p237-1]: Ed.: Eph. i. 11. 1797 reads "counsel."
+[^p237-1]: Ed.: Eph. 1:11. 1797 reads "counsel."
 
-[^p237-2]: Ed.: Job xxv. 5.
+[^p237-2]: Ed.: Job 25:5.
 
-[^p237-3]: Ed.: Compare Job xxxviii. 7.
+[^p237-3]: Ed.: Compare Job 38:7.
 
-[^p237-4]: Ed.: 2 Pet. iii. 14.
+[^p237-4]: Ed.: 2 Pet. 3:14.
 
-[^p237-5]: Ed.: Matt. vi. 10.
+[^p237-5]: Ed.: Matt. 6:10.
 
 [^p237-6]: Ed.: So printed in 1771, for "continually."
 
-[^p238-1]: Ed.: Heb. xiii. 20, 21.
+[^p238-1]: Ed.: Heb. 13:20, 21.
 
-[^p238-2]: Ed.: Compare Rom. xii. 2.
+[^p238-2]: Ed.: Compare Rom. 12:2.
 
-[^p238-3]: Ed.: Matt. vi. 11.
+[^p238-3]: Ed.: Matt. 6:11.
 
-[^p238-4]: Tr.: "the things that pertain to life and godliness," as Wesley goes on to translate; 2 Pet. i. 3.
+[^p238-4]: Tr.: "the things that pertain to life and godliness," as Wesley goes on to translate; 2 Pet. 1:3.
 
-[^p238-5]: Ed.: John vi. 27.
+[^p238-5]: Ed.: John 6:27.
 
-[^p238-6]: Ed.: John vi. 27.
+[^p238-6]: Ed.: John 6:27.
 
-[^p239-1]: Ed.: Compare Matt. xxiv. 12.
+[^p239-1]: Ed.: Compare Matt. 24:12.
 
-[^p239-2]: Ed.: Compare Hos. xiv. 4.
+[^p239-2]: Ed.: Compare Hos. 14:4.
 
-[^p239-3]: Ed.: Compare 2 Pet. i. 5.
+[^p239-3]: Ed.: Compare 2 Pet. 1:5.
 
-[^p239-4]: Ed.: James i. 17.
+[^p239-4]: Ed.: James 1:17.
 
-[^p240-1]: Ed.: Matt. vi. 34.
+[^p240-1]: Ed.: Matt. 6:34.
 
-[^p240-2]: Ed.: Matt. vi. 12.
+[^p240-2]: Ed.: Matt. 6:12.
 
-[^p240-3]: Ed.: Matt. xviii. 24.
+[^p240-3]: Ed.: Matt. 18:24.
 
-[^p240-4]: Ed.: Matt. xviii. 28.
+[^p240-4]: Ed.: Matt. 18:28.
 
-[^p240-5]: Ed.: Compare Luke xv. 13.
+[^p240-5]: Ed.: Compare Luke 15:13.
 
-[^p240-6]: Ed.: Compare Matt. xviii. 34; xxii. 13.
+[^p240-6]: Ed.: Compare Matt. 18:34; 22:13.
 
-[^p241-1]: Ed.: Compare Ps. cvii. 16.
+[^p241-1]: Ed.: Compare Ps. 107:16.
 
-[^p241-2]: Ed.: Compare Prov. vii. 27.
+[^p241-2]: Ed.: Compare Prov. 7:27.
 
-[^p241-3]: Ed.: Luke vii. 42.
+[^p241-3]: Ed.: Luke 7:42.
 
-[^p241-4]: Ed.: Acts xxvi. 18.
+[^p241-4]: Ed.: Acts 26:18.
 
-[^p241-5]: Ed.: Acts xxvi. 18.
+[^p241-5]: Ed.: Acts 26:18.
 
-[^p241-6]: Ed.: Rom. vi. 14.
+[^p241-6]: Ed.: Rom. 6:14.
 
-[^p241-7]: Ed.: Rom. viii. 1.
+[^p241-7]: Ed.: Rom. 8:1.
 
-[^p241-8]: Ed.: Rom. viii. 4.
+[^p241-8]: Ed.: Rom. 8:4.
 
-[^p242-1]: Ed.: Matt. vi. 14, 15.
+[^p242-1]: Ed.: Matt. 6:14, 15.
 
-[^p242-2]: Ed.: Compare Ps. li. 9.
+[^p242-2]: Ed.: Compare Ps. 51:9.
 
-[^p243-1]: Ed.: Compare Ps. lv. 15.
+[^p243-1]: Ed.: Compare Ps. 55:15.
 
-[^p243-2]: Ed.: Compare Matt. xviii. 33.
+[^p243-2]: Ed.: Compare Matt. 18:33.
 
 [^p243-3]: Ed.: 1797 reads "And lead us."
 
-[^p243-4]: Ed.: Luke xi. 4.
+[^p243-4]: Ed.: Luke 11:4.
 
-[^p243-5]: Ed.: James i. 12.
+[^p243-5]: Ed.: James 1:12.
 
-[^p243-6]: Ed.: James i. 13.
+[^p243-6]: Ed.: James 1:13.
 
-[^p243-7]: Chap. i. 12, 13.
+[^p243-7]: [Chap. 1:12, 13.]{.iref to="James 1:12, 13"}
 
 [^p243-8]: Ed.: The words quoted run to verse 14.
 
 [^p243-9]: Tr.: "drawn out," the word Wesley goes on to translate.
 
-[^p243-10]: Ed.: Compare Ps. cxxiv. 6, *Prayer Book* version.
+[^p243-10]: Ed.: Compare Ps. 124:6, *Prayer Book* version.
 
 [^p244-1]: Tr.: "from the evil one. The evil one."
 
-[^p244-2]: Ed.: John xiv. 30; 2 Cor. iv. 4.
+[^p244-2]: Ed.: John 14:30; 2 Cor. 4:4.
 
-[^p244-3]: Ed.: Eph. ii. 2.
+[^p244-3]: Ed.: Eph. 2:2.
 
-[^p244-4]: Ed.: Gal. iii. 26.
+[^p244-4]: Ed.: Gal. 3:26.
 
-[^p244-5]: Ed.: Luke xviii. 7.
+[^p244-5]: Ed.: Luke 18:7.
 
-[^p244-6]: Ed.: 1 Cor. x. 13.
+[^p244-6]: Ed.: 1 Cor. 10:13.
 
-[^p244-7]: Ed.: Compare 1 John v. 18.
+[^p244-7]: Ed.: Compare 1 John 5:18.
 
-[^p244-8]: Ed.: Matt. vi. 13.
+[^p244-8]: Ed.: Matt. 6:13.
 
-[^p244-9]: Ed.: Ps. cxlv. 13; ciii. 22, *Prayer Book* version.
+[^p244-9]: Ed.: Ps. 145:13; 103:22, *Prayer Book* version.
 
 [^p247-1]: Ed.: The poem was first published in John and Charles Wesley's *Hymns and Sacred Poems* (1742). The editor gives this from memory; it has not been checked against a copy.

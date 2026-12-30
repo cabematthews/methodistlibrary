@@ -6,7 +6,7 @@ title: "Sermon 3. Awake, Thou That Sleepest"
 
 ## Sermon 3. Awake, Thou That Sleepest
 
-[[Ephes.]{.sc} v. 14.]{.epi}[^p46-1][^p46-2]
+[[Ephes.]{.sc} 5:14.]{.epi}[^p46-1][^p46-2]
 
 *Awake thou that sleepest, and arise from the dead, and Christ shall give thee light.*[^p46-3]
 
@@ -102,327 +102,327 @@ In discoursing on these words, I shall, with the help of God,
 
 [^p46-2]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 46-66. It has been compared with two early printings of the sermon by itself (1742 and 1743) and with *Sermons on Several Occasions*, vol. I, in the editions of 1746, 1754 and 1769. "1742 to 1769" in these notes means that all five agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not. The sermon is by Charles Wesley; 1771 prints it without a title, and the title here is that of Thomas Jackson's edition of the *Works* (vol. V, London, 1829).
 
-[^p46-3]: Ed.: Eph. v. 14.
+[^p46-3]: Ed.: Eph. 5:14.
 
-[^p46-4]: Ed.: Eph. v. 14.
+[^p46-4]: Ed.: Eph. 5:14.
 
-[^p46-5]: Ed.: Eph. v. 14.
+[^p46-5]: Ed.: Eph. 5:14.
 
 [^p46-6]: Ed.: 1742 and 1743 read "its."
 
-[^p47-1]: Ed.: 1 Thess. v. 7.
+[^p47-1]: Ed.: 1 Thess. 5:7.
 
-[^p47-2]: Ed.: Isa. lx. 2.
+[^p47-2]: Ed.: Isa. 60:2.
 
-[^p47-3]: Ed.: 1 Cor. viii. 2.
+[^p47-3]: Ed.: 1 Cor. 8:2.
 
-[^p47-4]: Ed.: Luke x. 42.
+[^p47-4]: Ed.: Luke 10:42.
 
-[^p47-5]: Ed.: John iii. 3.
+[^p47-5]: Ed.: John 3:3.
 
-[^p47-6]: Ed.: Heb. xii. 14.
+[^p47-6]: Ed.: Heb. 12:14.
 
 [^p47-7]: Ed.: The stars mark what Wesley thought "most worthy of the reader's notice" (preface of 1771). In this paragraph and in 11 the star is printed before the number.
 
-[^p47-8]: Ed.: Ps. cvii. 10.
+[^p47-8]: Ed.: Ps. 107:10.
 
 [^p47-9]: Ed.: 1742 to 1769 read "that he is happy and at Liberty."
 
-[^p47-10]: Ed.: Jer. vi. 14.
+[^p47-10]: Ed.: Jer. 6:14.
 
-[^p47-11]: Ed.: Luke xi. 21.
+[^p47-11]: Ed.: Luke 11:21.
 
-[^p47-12]: Ed.: Isa. xiv. 9.
+[^p47-12]: Ed.: Isa. 14:9.
 
-[^p47-13]: Ed.: Isa. xlii. 25.
+[^p47-13]: Ed.: Isa. 42:25.
 
-[^p48-1]: Ed.: Luke iii. 7.
+[^p48-1]: Ed.: Luke 3:7.
 
-[^p48-2]: Ed.: Acts xvi. 30.
+[^p48-2]: Ed.: Acts 16:30.
 
-[^p48-3]: Ed.: Rev. iii. 15.
+[^p48-3]: Ed.: Rev. 3:15.
 
-[^p48-4]: Ed.: Acts xxvi. 5.
+[^p48-4]: Ed.: Acts 26:5.
 
-[^p48-5]: Ed.: Rom. x. 3.
+[^p48-5]: Ed.: Rom. 10:3.
 
-[^p48-6]: Ed.: 2 Tim. iii. 5.
+[^p48-6]: Ed.: 2 Tim. 3:5.
 
-[^p48-7]: Ed.: Luke xviii. 11.
+[^p48-7]: Ed.: Luke 18:11.
 
 [^p48-8]: Ed.: 1769 reads "in a Week."
 
-[^p48-9]: Ed.: Luke xviii. 12.
+[^p48-9]: Ed.: Luke 18:12.
 
-[^p48-10]: Ed.: Luke xviii. 12.
+[^p48-10]: Ed.: Luke 18:12.
 
-[^p49-1]: Ed.: Phil. iii. 6.
+[^p49-1]: Ed.: Phil. 3:6.
 
-[^p49-2]: Ed.: Luke xvi. 15.
+[^p49-2]: Ed.: Luke 16:15.
 
-[^p49-3]: Ed.: Matt. xxiii. 13.
+[^p49-3]: Ed.: Matt. 23:13.
 
-[^p49-4]: Ed.: Luke xi. 39.
+[^p49-4]: Ed.: Luke 11:39.
 
-[^p49-5]: Ed.: Matt. xxiii. 25.
+[^p49-5]: Ed.: Matt. 23:25.
 
-[^p49-6]: Ed.: Ps. xli. 8.
+[^p49-6]: Ed.: Ps. 41:8.
 
-[^p49-7]: Ed.: Ps. v. 9.
+[^p49-7]: Ed.: Ps. 5:9.
 
-[^p49-8]: Ed.: Matt. xxiii. 27.
+[^p49-8]: Ed.: Matt. 23:27.
 
-[^p49-9]: Ed.: Ezek. xxxvii. 8.
+[^p49-9]: Ed.: Ezek. 37:8.
 
-[^p49-10]: Ed.: Ezek. xxxvii. 8.
+[^p49-10]: Ed.: Ezek. 37:8.
 
-[^p49-11]: Ed.: Rom. viii. 9.
+[^p49-11]: Ed.: Rom. 8:9.
 
-[^p49-12]: Ed.: Eph. ii. 1.
+[^p49-12]: Ed.: Eph. 2:1.
 
-[^p50-1]: Ed.: Rom. viii. 6.
+[^p50-1]: Ed.: Rom. 8:6.
 
-[^p50-2]: Ed.: Rom. v. 12.
+[^p50-2]: Ed.: Rom. 5:12.
 
-[^p50-3]: Ed.: Gen. ii. 17.
+[^p50-3]: Ed.: Gen. 2:17.
 
 [^p50-4]: Ed.: *Book of Common Prayer*, Burial of the Dead: "In the midst of life we are in death."
 
-[^p50-5]: Ed.: 1 Cor. xv. 45.
+[^p50-5]: Ed.: 1 Cor. 15:45.
 
-[^p50-6]: Ed.: John v. 25.
+[^p50-6]: Ed.: John 5:25.
 
-[^p50-7]: Ed.: 2 Cor. i. 9.
+[^p50-7]: Ed.: 2 Cor. 1:9.
 
-[^p50-8]: Ed.: 1 Tim. v. 6.
+[^p50-8]: Ed.: 1 Tim. 5:6.
 
-[^p50-9]: Ed.: Heb. v. 14.
+[^p50-9]: Ed.: Heb. 5:14.
 
-[^p50-10]: Ed.: Heb. v. 14; Mark viii. 18.
+[^p50-10]: Ed.: Heb. 5:14; Mark 8:18.
 
-[^p50-11]: Ed.: Ps. xxxiv. 8.
+[^p50-11]: Ed.: Ps. 34:8.
 
-[^p50-12]: Ed.: John i. 18.
+[^p50-12]: Ed.: John 1:18.
 
-[^p50-13]: Ed.: John v. 37.
+[^p50-13]: Ed.: John 5:37.
 
-[^p51-1]: Ed.: 1 John i. 1.
+[^p51-1]: Ed.: 1 John 1:1.
 
-[^p51-2]: Ed.: Cant. i. 3.
+[^p51-2]: Ed.: Cant. 1:3.
 
-[^p51-3]: Ed.: Ps. xlv. 8.
+[^p51-3]: Ed.: Ps. 45:8.
 
-[^p51-4]: Ed.: 1 Cor. ii. 14.
+[^p51-4]: Ed.: 1 Cor. 2:14.
 
-[^p51-5]: Ed.: John iii. 9.
+[^p51-5]: Ed.: John 3:9.
 
-[^p51-6]: Tr.: "evidence," or "proof, of the Spirit." The two words are not found together in Scripture; compare Heb. xi. 1 and 1 Cor. ii. 4.
+[^p51-6]: Tr.: "evidence," or "proof, of the Spirit." The two words are not found together in Scripture; compare Heb. 11:1 and 1 Cor. 2:4.
 
-[^p51-7]: Ed.: Rom. viii. 16.
+[^p51-7]: Ed.: Rom. 8:16.
 
-[^p52-1]: Ed.: Ezek. xxxvii. 7.
+[^p52-1]: Ed.: Ezek. 37:7.
 
-[^p52-2]: Ed.: Ezek. xxxvii. 7.
+[^p52-2]: Ed.: Ezek. 37:7.
 
-[^p52-3]: Ed.: Ezek. xxxvii. 9.
+[^p52-3]: Ed.: Ezek. 37:9.
 
-[^p52-4]: Ed.: John iii. 18.
+[^p52-4]: Ed.: John 3:18.
 
-[^p52-5]: Ed.: Eph. v. 14.
+[^p52-5]: Ed.: Eph. 5:14.
 
-[^p52-6]: Ed.: Jonah i. 6.
+[^p52-6]: Ed.: Jonah 1:6.
 
 [^p52-7]: Ed.: So spelled in 1771; the earlier printings have "Gulf."
 
-[^p52-8]: Ed.: 1 Cor. xi. 31, 32.
+[^p52-8]: Ed.: 1 Cor. 11:31, 32.
 
-[^p52-9]: Ed.: Isa. li. 17.
+[^p52-9]: Ed.: Isa. 51:17.
 
-[^p52-10]: Ed.: Compare Isa. xxvii. 5; lxiii. 1; Jer. xxiii. 6; Isa. lii. 2.
+[^p52-10]: Ed.: Compare Isa. 27:5; 63:1; Jer. 23:6; Isa. 52:2.
 
 [^p52-11]: Ed.: That is, "gaoler."
 
-[^p52-12]: Ed.: Acts xvi. 30.
+[^p52-12]: Ed.: Acts 16:30.
 
-[^p53-1]: Ed.: Judg. iii. 20.
+[^p53-1]: Ed.: Judg. 3:20.
 
-[^p53-2]: Ed.: Luke iii. 7.
+[^p53-2]: Ed.: Luke 3:7.
 
-[^p53-3]: Ed.: Acts xii. 6.
+[^p53-3]: Ed.: Acts 12:6.
 
-[^p53-4]: Ed.: Rom. xiii. 12.
+[^p53-4]: Ed.: Rom. 13:12.
 
-[^p53-5]: Ed.: Acts xii. 7.
+[^p53-5]: Ed.: Acts 12:7.
 
-[^p53-6]: Ed.: Acts xii. 7.
+[^p53-6]: Ed.: Acts 12:7.
 
 [^p53-7]: Ed.: 1742 to 1769 read "Garment," as in the Authorized Version.
 
-[^p53-8]: Ed.: Acts xii. 8.
+[^p53-8]: Ed.: Acts 12:8.
 
 [^p53-9]: Ed.: Compare Augustine, *Confessions* I. i. 1: "thou hast made us for thyself, and our heart is restless, until it rest in thee."
 
-[^p53-10]: Ed.: Ps. xxxix. 12.
+[^p53-10]: Ed.: Ps. 39:12.
 
-[^p54-1]: Ed.: Hab. i. 13.
+[^p54-1]: Ed.: Hab. 1:13.
 
-[^p54-2]: Ed.: Col. i. 12.
+[^p54-2]: Ed.: Col. 1:12.
 
-[^p54-3]: Ed.: 2 Tim. iv. 7.
+[^p54-3]: Ed.: 2 Tim. 4:7.
 
-[^p54-4]: Ed.: Luke x. 42.
+[^p54-4]: Ed.: Luke 10:42.
 
-[^p54-5]: Ed.: Eph. iv. 24.
+[^p54-5]: Ed.: Eph. 4:24.
 
-[^p54-6]: Ed.: Col. iii. 9.
+[^p54-6]: Ed.: Col. 3:9.
 
-[^p54-7]: Ed.: 2 Cor. v. 2; Rom. xiii. 14.
+[^p54-7]: Ed.: 2 Cor. 5:2; Rom. 13:14.
 
-[^p54-8]: Ed.: Mark xii. 30.
+[^p54-8]: Ed.: Mark 12:30.
 
-[^p54-9]: Ed.: Phil. ii. 5.
+[^p54-9]: Ed.: Phil. 2:5.
 
-[^p54-10]: Ed.: 2 Cor. v. 17.
+[^p54-10]: Ed.: 2 Cor. 5:17.
 
 [^p54-11]: Ed.: 1742 to 1754 omit "a"; 1769 has it.
 
-[^p54-12]: Ed.: 2 Pet. i. 4.
+[^p54-12]: Ed.: 2 Pet. 1:4.
 
-[^p54-13]: Ed.: 1 John iii. 24.
+[^p54-13]: Ed.: 1 John 3:24.
 
-[^p54-14]: Ed.: 1 Cor. vi. 19.
+[^p54-14]: Ed.: 1 Cor. 6:19.
 
-[^p55-1]: Ed.: 1 John v. 10; Eph. i. 14. 1742 to 1769 add here, "Art Thou sealed by that Spirit of Promise, unto the Day of Redemption?" (Eph. i. 13; iv. 30.)
+[^p55-1]: Ed.: 1 John 5:10; Eph. 1:14. 1742 to 1769 add here, "Art Thou sealed by that Spirit of Promise, unto the Day of Redemption?" (Eph. 1:13; 4:30.)
 
-[^p55-2]: Ed.: Ps. cix. 7.
+[^p55-2]: Ed.: Ps. 109:7.
 
 [^p55-3]: Ed.: *Book of Common Prayer*, collect at the beginning of the Lord's Supper: "Cleanse the thoughts of our hearts by the inspiration of thy Holy Spirit".
 
 [^p55-4]: Ed.: 1742 reads "did not."
 
-[^p55-5]: Ed.: Acts xix. 2.
+[^p55-5]: Ed.: Acts 19:2.
 
-[^p55-6]: Ed.: Acts x. 38.
+[^p55-6]: Ed.: Acts 10:38.
 
-[^p55-7]: Ed.: Gal. iv. 19; Col. i. 27.
+[^p55-7]: Ed.: Gal. 4:19; Col. 1:27.
 
-[^p55-8]: Ed.: Luke xvii. 21; Rom. xiv. 17.
+[^p55-8]: Ed.: Luke 17:21; Rom. 14:17.
 
-[^p55-9]: Ed.: Rom. xiv. 17.
+[^p55-9]: Ed.: Rom. 14:17.
 
-[^p55-10]: Ed.: Phil. iv. 7.
+[^p55-10]: Ed.: Phil. 4:7.
 
-[^p55-11]: Ed.: 1 Pet. i. 8.
+[^p55-11]: Ed.: 1 Pet. 1:8.
 
-[^p56-1]: Ed.: Gal. v. 6.
+[^p56-1]: Ed.: Gal. 5:6.
 
 [^p56-2]: Ed.: The older form of "thoroughly," which the earlier printings have.
 
-[^p56-3]: Ed.: Heb. xii. 14.
+[^p56-3]: Ed.: Heb. 12:14.
 
-[^p56-4]: Ed.: Luke xiii. 24. "Agonizing" keeps the Greek word that the Authorized Version translates "strive."
+[^p56-4]: Ed.: Luke 13:24. "Agonizing" keeps the Greek word that the Authorized Version translates "strive."
 
-[^p56-5]: Ed.: 2 Pet. i. 10; Phil. ii. 12; Luke xiii. 24. So printed in 1771; the word is "strait," that is, narrow.
+[^p56-5]: Ed.: 2 Pet. 1:10; Phil. 2:12; Luke 13:24. So printed in 1771; the word is "strait," that is, narrow.
 
-[^p56-6]: Ed.: Ps. lxxi. 4 (Prayer Book version).
+[^p56-6]: Ed.: Ps. 71:4 (Prayer Book version).
 
-[^p56-7]: Ed.: 1 Pet. iii. 15.
+[^p56-7]: Ed.: 1 Pet. 3:15.
 
-[^p56-8]: Ed.: Ps. lxii. 9.
+[^p56-8]: Ed.: Ps. 62:9.
 
-[^p56-9]: Ed.: John xvii. 3.
+[^p56-9]: Ed.: John 17:3.
 
-[^p56-10]: Ed.: Eph. ii. 8, 9.
+[^p56-10]: Ed.: Eph. 2:8, 9.
 
 [^p56-11]: Ed.: 1742 to 1769 add "that."
 
-[^p56-12]: Ed.: 1 Tim. i. 15.
+[^p56-12]: Ed.: 1 Tim. 1:15.
 
-[^p57-1]: Ed.: Luke v. 32.
+[^p57-1]: Ed.: Luke 5:32.
 
-[^p57-2]: Ed.: Matt. v. 3, 4.
+[^p57-2]: Ed.: Matt. 5:3, 4.
 
-[^p57-3]: Ed.: Luke xv. 17.
+[^p57-3]: Ed.: Luke 15:17.
 
-[^p57-4]: Ed.: 2 Tim. iii. 12.
+[^p57-4]: Ed.: 2 Tim. 3:12.
 
-[^p57-5]: Ed.: Matt. v. 11.
+[^p57-5]: Ed.: Matt. 5:11.
 
 [^p57-6]: Ed.: 1742 to 1769 read "Rock," as in the Authorized Version.
 
-[^p57-7]: Ed.: Heb. iii. 15.
+[^p57-7]: Ed.: Heb. 3:15.
 
-[^p57-8]: Ed.: Eph. v. 14.
+[^p57-8]: Ed.: Eph. 5:14.
 
-[^p57-9]: Ed.: Eph. v. 14.
+[^p57-9]: Ed.: Eph. 5:14.
 
-[^p57-10]: Ed.: Luke ix. 60; Acts ii. 40; 2 Cor. vi. 17.
+[^p57-10]: Ed.: Luke 9:60; Acts 2:40; 2 Cor. 6:17.
 
-[^p58-1]: Ed.: Eph. v. 14.
+[^p58-1]: Ed.: Eph. 5:14.
 
-[^p58-2]: Ed.: Ps. lxxxiv. 11.
+[^p58-2]: Ed.: Ps. 84:11.
 
-[^p58-3]: Ed.: 1 Pet. v. 4.
+[^p58-3]: Ed.: 1 Pet. 5:4.
 
-[^p58-4]: Ed.: Isa. lviii. 8.
+[^p58-4]: Ed.: Isa. 58:8.
 
-[^p58-5]: Ed.: 2 Cor. iv. 6.
+[^p58-5]: Ed.: 2 Cor. 4:6.
 
-[^p58-6]: Ed.: Zeph. iii. 16; Isa. lx. 1.
+[^p58-6]: Ed.: Zeph. 3:16; Isa. 60:1.
 
-[^p58-7]: Ed.: Eph. iii. 17.
+[^p58-7]: Ed.: Eph. 3:17.
 
-[^p58-8]: Ed.: Eph. iii. 18. 1742 to 1769 add "that Thou mayst be filled with all the Fulness of God" (Eph. iii. 19).
+[^p58-8]: Ed.: Eph. 3:18. 1742 to 1769 add "that Thou mayst be filled with all the Fulness of God" (Eph. 3:19).
 
-[^p59-1]: Ed.: Eph. ii. 22.
+[^p59-1]: Ed.: Eph. 2:22.
 
-[^p59-2]: Ed.: Rom. i. 7.
+[^p59-2]: Ed.: Rom. 1:7.
 
-[^p59-3]: Ed.: Col. i. 12.
+[^p59-3]: Ed.: Col. 1:12.
 
-[^p59-4]: Ed.: 2 Pet. i. 4.
+[^p59-4]: Ed.: 2 Pet. 1:4.
 
-[^p59-5]: Ed.: 1 Cor. ii. 12.
+[^p59-5]: Ed.: 1 Cor. 2:12.
 
-[^p59-6]: Ed.: 1 Cor. ii. 12.
+[^p59-6]: Ed.: 1 Cor. 2:12.
 
-[^p59-7]: Ezek. xxxvi. 27.
+[^p59-7]: Ezek. 36:27.
 
-[^p59-8]: Isaiah xliv. 3.
+[^p59-8]: Isaiah 44:3.
 
-[^p59-9]: Ed.: Ezek. xxxvi. 27; Isa. xliv. 3.
+[^p59-9]: Ed.: Ezek. 36:27; Isa. 44:3.
 
-[^p59-10]: Ed.: Mark ix. 23; Isa. l. 10.
+[^p59-10]: Ed.: Mark 9:23; Isa. 50:10.
 
-[^p59-11]: Ed.: Isa. l. 10.
+[^p59-11]: Ed.: Isa. 50:10.
 
-[^p60-1]: Ed.: Isa. lix. 1.
+[^p60-1]: Ed.: Isa. 59:1.
 
-[^p60-2]: Ed.: Isa. lxiii. 1.
+[^p60-2]: Ed.: Isa. 63:1.
 
-[^p60-3]: Ed.: Heb. xiii. 8.
+[^p60-3]: Ed.: Heb. 13:8.
 
-[^p60-4]: Ed.: Matt. ix. 2.
+[^p60-4]: Ed.: Matt. 9:2.
 
-[^p60-5]: Ed.: 1 Thess. ii. 13.
+[^p60-5]: Ed.: 1 Thess. 2:13.
 
-[^p60-6]: Ed.: Rom. iii. 24, 28.
+[^p60-6]: Ed.: Rom. 3:24, 28.
 
-[^p60-7]: Ed.: 1 John v. 11.
+[^p60-7]: Ed.: 1 John 5:11.
 
-[^p60-8]: Ed.: Heb. xiii. 22.
+[^p60-8]: Ed.: Heb. 13:22.
 
-[^p60-9]: Ed.: 1 Pet. ii. 3; John xvii. 3.
+[^p60-9]: Ed.: 1 Pet. 2:3; John 17:3.
 
-[^p60-10]: John xiv. 20.
+[^p60-10]: John 14:20.
 
-[^p60-11]: Ed.: John xiv. 20.
+[^p60-11]: Ed.: John 14:20.
 
-[^p61-1]: Ed.: John xiv. 17.
+[^p61-1]: Ed.: John 14:17.
 
-[^p61-2]: Ed.: 1 John iv. 3.
+[^p61-2]: Ed.: 1 John 4:3.
 
-[^p61-3]: Ed.: 1 John iv. 3.
+[^p61-3]: Ed.: 1 John 4:3.
 
 [^p61-4]: Art. 17.
 
@@ -440,64 +440,64 @@ In discoursing on these words, I shall, with the help of God,
 
 [^p62-3]: Order of confirmation.
 
-[^p62-4]: Ed.: Compare Acts viii. 17, 18, and the *Book of Common Prayer*, the Ordering of Priests.
+[^p62-4]: Ed.: Compare Acts 8:17, 18, and the *Book of Common Prayer*, the Ordering of Priests.
 
-[^p62-5]: Ed.: 1 Cor. i. 18-25.
+[^p62-5]: Ed.: 1 Cor. 1:18-25.
 
-[^p62-6]: Ed.: Luke x. 21.
+[^p62-6]: Ed.: Luke 10:21.
 
-[^p62-7]: Ed.: 2 Thess. ii. 3.
+[^p62-7]: Ed.: 2 Thess. 2:3.
 
-[^p62-8]: Ed.: Jer. v. 1.
+[^p62-8]: Ed.: Jer. 5:1.
 
-[^p63-1]: Ed.: 1 John iii. 23.
+[^p63-1]: Ed.: 1 John 3:23.
 
-[^p63-2]: Ed.: 2 Tim. iii. 5.
+[^p63-2]: Ed.: 2 Tim. 3:5.
 
-[^p63-3]: Ed.: Acts xxiii. 6.
+[^p63-3]: Ed.: Acts 23:6.
 
-[^p63-4]: Ed.: Acts xxiii. 8.
+[^p63-4]: Ed.: Acts 23:8.
 
-[^p64-1]: Ed.: Rom. x. 1.
+[^p64-1]: Ed.: Rom. 10:1.
 
-[^p64-2]: Ed.: Job xxxviii. 11.
+[^p64-2]: Ed.: Job 38:11.
 
-[^p64-3]: Ed.: Ps. xiv. 1.
+[^p64-3]: Ed.: Ps. 14:1.
 
-[^p64-4]: Ed.: John iv. 24.
+[^p64-4]: Ed.: John 4:24.
 
-[^p64-5]: Ed.: Ps. lxxviii. 9 (Prayer Book version).
+[^p64-5]: Ed.: Ps. 78:9 (Prayer Book version).
 
-[^p64-6]: Ed.: Matt. v. 13.
+[^p64-6]: Ed.: Matt. 5:13.
 
-[^p64-7]: Ed.: Jer. v. 29, 9.
+[^p64-7]: Ed.: Jer. 5:29, 9.
 
-[^p64-8]: Ed.: Ezek. xiv. 17.
+[^p64-8]: Ed.: Ezek. 14:17.
 
 [^p64-9]: Ed.: 1769 reads "the Heaviest."
 
-[^p65-1]: Ed.: Rev. ii. 5.
+[^p65-1]: Ed.: Rev. 2:5.
 
-[^p65-2]: Ed.: Compare Matt. xxiii. 32; Gen. xv. 16.
+[^p65-2]: Ed.: Compare Matt. 23:32; Gen. 15:16.
 
-[^p65-3]: Ed.: Luke vii. 30.
+[^p65-3]: Ed.: Luke 7:30.
 
-[^p65-4]: Ed.: Hab. iii. 2.
+[^p65-4]: Ed.: Hab. 3:2.
 
-[^p65-5]: Ed.: Micah vi. 9.
+[^p65-5]: Ed.: Micah 6:9.
 
-[^p65-6]: Ed.: Isa. xxvi. 9.
+[^p65-6]: Ed.: Isa. 26:9.
 
-[^p65-7]: Ed.: Rom. xiii. 11.
+[^p65-7]: Ed.: Rom. 13:11.
 
-[^p65-8]: Ed.: Isa. xxvii. 13.
+[^p65-8]: Ed.: Isa. 27:13.
 
-[^p65-9]: Ed.: Luke xix. 42.
+[^p65-9]: Ed.: Luke 19:42.
 
-[^p65-10]: Ed.: Compare Ps. lxxxv. 4 (Prayer Book version); lxxx. 14.
+[^p65-10]: Ed.: Compare Ps. 85:4 (Prayer Book version); [80:14]{.iref to="Ps. 80:14"}.
 
-[^p65-11]: Ed.: Luke xix. 44.
+[^p65-11]: Ed.: Luke 19:44.
 
-[^p65-12]: Ed.: Ps. lxxix. 9; lxxx. 18, 19 (Prayer Book version).
+[^p65-12]: Ed.: Ps. 79:9; 80:18, 19 (Prayer Book version).
 
-[^p66-1]: Ed.: Eph. iii. 20.
+[^p66-1]: Ed.: Eph. 3:20.

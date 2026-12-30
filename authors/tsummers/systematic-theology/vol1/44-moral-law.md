@@ -11,7 +11,7 @@ The fourth section of this article asserts that “no Christian whatsoever is fr
 
 ## § 1. The Ten Commandments
 
-These commandments are those spoken by God on Mount Sinai, and contained in the two tables of the law, written by the finger of God, and deposited in the sacred chest in the Most Holy Place: hence called “the ark of the covenant.” These are called the Decalogue, from the Scripture designation “ten commandments:” Hebrew, “words.” ([Ex. xx.]{.iref}; [Deut. iv. 12, 13; v.; x. 1–5.]{.iref}) Similar precepts, found in the Pentateuch and other parts of Scripture, are, of course, comprised in the moral law, which is thus summarily comprehended by Christ: “Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. This is the first and great commandment. And the second is like unto it, Thou shalt love thy neighbor as thyself. On these two commandments hang all the law and the prophets.” ([Matt. xxii. 37–40.]{.iref})
+These commandments are those spoken by God on Mount Sinai, and contained in the two tables of the law, written by the finger of God, and deposited in the sacred chest in the Most Holy Place: hence called “the ark of the covenant.” These are called the Decalogue, from the Scripture designation “ten commandments:” Hebrew, “words.” ([Ex. 20]{.iref}; [Deut. 4:12, 13; 5; 10:1–5.]{.iref}) Similar precepts, found in the Pentateuch and other parts of Scripture, are, of course, comprised in the moral law, which is thus summarily comprehended by Christ: “Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. This is the first and great commandment. And the second is like unto it, Thou shalt love thy neighbor as thyself. On these two commandments hang all the law and the prophets.” ([Matt. 22:37–40.]{.iref})
 
 ## § 2. Moral and Positive Precepts Discriminated
 
@@ -21,7 +21,7 @@ It needs no argument to prove that all the other nine commandments are moral in 
 
 ## § 3. The Ten Commandments Distinguished from the Political Code
 
-These commandments are distinguished from the political code of the Jews, as a principal part is distinguished from the whole. All the ten commandments are comprehended in the political jurisprudence of the Jews; some of them, as those against polytheism and idolatry and profanity and irreverence, on theocratic grounds, and the rest on more general principles, as nearly all governments interdict murder, adultery, theft, and perjury by severe penalties. Christ and his apostles frequently refer to the moral law: expatiate on its importance, show its spirituality, assert its perpetual obligation, and set forth its important ends. ([Matt. v.; vi.; vii.; xix. 16–19; Rom. vii. 12]{.iref}; []{.pb n="552"}viii. 3, 4; xiii. 9, 10; [1 Tim. i. 5–10; Heb. viii. 10; James ii. 8–12]{.iref}; *et al.*)
+These commandments are distinguished from the political code of the Jews, as a principal part is distinguished from the whole. All the ten commandments are comprehended in the political jurisprudence of the Jews; some of them, as those against polytheism and idolatry and profanity and irreverence, on theocratic grounds, and the rest on more general principles, as nearly all governments interdict murder, adultery, theft, and perjury by severe penalties. Christ and his apostles frequently refer to the moral law: expatiate on its importance, show its spirituality, assert its perpetual obligation, and set forth its important ends. ([Matt. 5; 6; 7; 19:16–19; Rom. 7:12]{.iref}; []{.pb n="552"}8:3, 4; 13:9, 10; [1 Tim. 1:5–10; Heb. 8:10; James 2:8–12]{.iref}; *et al.*)
 
 ## § 4. Christian Functions of the Moral Law
 
@@ -30,7 +30,7 @@ Though no sinner can be justified, that is, gain the forgiveness of his sins, by
 > | Since to convince and to condemn
 > | Is all the law can do,
 
-yet this is an indispensable service—“that every mouth may be stopped, and all the world may become guilty before God.” ([Rom. iii. 19, 20.]{.iref})[^e552-1] This shows us our need of pardon, which can be obtained only through faith in Christ.
+yet this is an indispensable service—“that every mouth may be stopped, and all the world may become guilty before God.” ([Rom. 3:19, 20.]{.iref})[^e552-1] This shows us our need of pardon, which can be obtained only through faith in Christ.
 
 Then the law will always be needed as a rule of life, and finally as a rule of judgment; for though we shall not be rewarded for the merit of our obedience—as in the sight of God it has no merit, being performed by the aid of his grace, and so imperfectly performed that it needs the atoning blood—yet it will be generously rewarded in honor of the Son, through whose merit it is accepted and by whose Spirit it has been performed.
 
@@ -38,6 +38,6 @@ Then the law will always be needed as a rule of life, and finally as a rule of j
 
 This part of the article is directly leveled at the Antinomians, who, as their name imports, opposed the law, as not being binding upon Christians. They are generally traced to John Agricola, A.D. 1538, who held that the law is not necessary under the gospel, that good works do not promote our salvation nor wicked works hinder it, that repentance is not to be preached from the Decalogue, but from the gospel, and the like. Some of the Anabaptists and Quakers and other fanatics, who held to the sufficiency of “the inward light”—especially those who prevailed in England during the Protectorate, and the Calvinists of later times—also held these pernicious views. They were effectually exposed and refuted by John Fletcher in his “Checks to Antinomianism.”
 
-[^e550-1]: Ed.: [Ex. xx. 15]{.iref}.
+[^e550-1]: Ed.: [Ex. 20:15]{.iref}.
 
 [^e552-1]: Ed.: The text prints “iii. 29, 20.”

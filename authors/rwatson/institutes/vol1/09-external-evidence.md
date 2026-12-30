@@ -136,11 +136,11 @@ This metaphysical objection having no foundation in truth, the force of the evid
 
     “Now, since it has been shown that we have no principles of reason upon which to judge beforehand, how it were to be expected revelation should have been left, or what was most suitable to the Divine plan of government, in any of the forementioned respects; it must be quite frivolous to object afterwards as to any of them, against its being left one way rather than another; for this would be to object against things, upon account of their being different from our expectations, which has been shown to be without reason. And thus we see, that the only question concerning the truth of Christianity is, whether it be a real revelation; not whether it be attended with every circumstance which we should have looked for; and concerning the authority of Scripture, whether it be what it claims to be; not whether it be a book of such sort, and so promulged, as weak men are apt to fancy a book containing a Divine Revelation should be. And, therefore, neither obscurity, nor seeming inaccuracy of style, nor various readings, nor early disputes about the authors of particular parts, nor any other things of the like kind, though they had been much more considerable in degree than they are, could overthrow the authority of the Scripture, unless the Prophets, Apostles, or our Lord, had promised that the book, containing the Divine Revelation, should be secure from these things.”—[Butler]{.sc}’s *Analogy.*
 
-[^e72-1]: Ed.: [Matt. xxi. 23]{.iref}; [Mark xi. 28]{.iref}.
+[^e72-1]: Ed.: [Matt. 21:23]{.iref}; [Mark 11:28]{.iref}.
 
-[^e72-2]: Ed.: [Matt. xxi. 23]{.iref}; [Mark xi. 28]{.iref}.
+[^e72-2]: Ed.: [Matt. 21:23]{.iref}; [Mark 11:28]{.iref}.
 
-[^e72-3]: Ed.: [John ii. 18]{.iref}.
+[^e72-3]: Ed.: [John 2:18]{.iref}.
 
 [^p73-1]: The reader may see several of them enumerated and examined in [Doddridge]{.sc}’s *Lectures,* Part 5.
 
@@ -150,7 +150,7 @@ This metaphysical objection having no foundation in truth, the force of the evid
 
     “It is impossible,” says an oracle among modern unbelievers, (Voltaire,) “that a Being, infinitely wise, should make laws in order to violate them. He would not derange the machine of his own construction, unless it were for its improvement. But as a God, he hath, without doubt, made it as perfect as possible; or, if he had foreseen any imperfection likely to result from it, he would surely have provided against it from the beginning, and not be under a necessity of changing it afterwards. He is both unchangeable and omnipotent, and therefore can neither have any desire to alter the course of nature, nor have any need to do so.”
 
-    “This argument,” says Dr. Van Mildert, “is grounded on a misconception or a misrepresentation of the *design* of miracles, which is not the remedy of any *physical* defect, not to rectify any original or accidental imperfections in the laws of nature, but to manifest to the world the interposition of the Almighty, for especial purposes of a *moral* kind. It is simply *to make known to mankind,* that it is He who addresses them, and that whatever is accompanied with this species of evidence, comes from Him, and claims their implicit belief and obedience. The perfection, therefore, or imperfection, of the laws of nature has nothing to do with the question. All nature is subservient to the will of God; and as his *existence* and *attributes* are manifested in ‘by Him all things consist,’ \[Ed.: [Col. i. 17]{.iref}.\] and that ‘for his pleasure they are, and were created.’ \[Ed.: [Rev. iv. 11]{.iref}.\] This seems a sufficient answer to any reasoning *a priori* against miracles, from their supposed inconsistency with the Divine perfections.”
+    “This argument,” says Dr. Van Mildert, “is grounded on a misconception or a misrepresentation of the *design* of miracles, which is not the remedy of any *physical* defect, not to rectify any original or accidental imperfections in the laws of nature, but to manifest to the world the interposition of the Almighty, for especial purposes of a *moral* kind. It is simply *to make known to mankind,* that it is He who addresses them, and that whatever is accompanied with this species of evidence, comes from Him, and claims their implicit belief and obedience. The perfection, therefore, or imperfection, of the laws of nature has nothing to do with the question. All nature is subservient to the will of God; and as his *existence* and *attributes* are manifested in ‘by Him all things consist,’ \[Ed.: [Col. 1:17]{.iref}.\] and that ‘for his pleasure they are, and were created.’ \[Ed.: [Rev. 4:11]{.iref}.\] This seems a sufficient answer to any reasoning *a priori* against miracles, from their supposed inconsistency with the Divine perfections.”
 
 [^p78-4]: [Gleig]{.sc}’s edition of [Stackhouse]{.sc}’s *History* of *the Bible,* vol. iii., p. 241.
 
@@ -170,6 +170,6 @@ This metaphysical objection having no foundation in truth, the force of the evid
 
 [^p90-1]: [Boyle]{.sc}’s *Christian Virtuoso.*
 
-[^p90-2]: Vide [Chapman]{.sc}’s *Eusebius,* p. 158; [Cudworth]{.sc}’s *Intellect. Syst.* p. 866; [Vitringa]{.sc} in Isa. [chap. 41]{.iref to="Isa. xli."}.
+[^p90-2]: Vide [Chapman]{.sc}’s *Eusebius,* p. 158; [Cudworth]{.sc}’s *Intellect. Syst.* p. 866; [Vitringa]{.sc} in Isa. [chap. 41]{.iref to="Isa. 41."}.
 
-[^e90-1]: Ed.: [James i. 17]{.iref}.
+[^e90-1]: Ed.: [James 1:17]{.iref}.

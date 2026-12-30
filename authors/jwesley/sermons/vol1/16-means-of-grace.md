@@ -6,11 +6,11 @@ title: "Sermon 16. The Means of Grace"
 
 ## Sermon 16. The Means of Grace
 
-[[Malachi]{.sc} iii. 7.]{.epi}[^p322-1]
+[[Malachi]{.sc} 3:7.]{.epi}[^p322-1]
 
 *Ye are gone away from mine ordinances, and have not kept them.*[^p322-2]
 
-[]{#s16-1-1}I. 1. But are there any *ordinances* now, since life and immortality were brought to light by the gospel?[^p322-3] Are there under the Christian dispensation, any *means* ordained of God, as the usual channels of his grace? This question could never have been proposed, in the apostolical church, unless by one who openly avowed himself to be a[^p322-6] Heathen; the whole body of Christians being agreed, that Christ had ordained certain outward means, for conveying his grace into the souls of men. Their constant practice set this beyond all dispute; for so long as *all that believed were together, and had all things common,* (Acts ii. 44.) *they continued stedfastly in the teaching of the apostles, and in the breaking of bread and in prayers,* ver. 44.[^p322-4]
+[]{#s16-1-1}I. 1. But are there any *ordinances* now, since life and immortality were brought to light by the gospel?[^p322-3] Are there under the Christian dispensation, any *means* ordained of God, as the usual channels of his grace? This question could never have been proposed, in the apostolical church, unless by one who openly avowed himself to be a[^p322-6] Heathen; the whole body of Christians being agreed, that Christ had ordained certain outward means, for conveying his grace into the souls of men. Their constant practice set this beyond all dispute; for so long as *all that believed were together, and had all things common,* (Acts 2:44.) *they continued stedfastly in the teaching of the apostles, and in the breaking of bread and in prayers,* ver. 44.[^p322-4]
 
 []{#s16-1-2}2. But in process of time, when *the love of many waxed cold,*[^p322-5] some began to mistake the *means* for the *end,* and to place religion, rather in doing those outward works, than in a heart renewed []{.pb n="323"}after the image of God. They forgot, that *the end of* every *commandment is love, out of a pure heart, with faith unfeigned:*[^p323-1] the loving the Lord their God with all their heart, and their neighbour as themselves; and the being purified from pride, anger, and evil desire, by a *faith of the operation of God.*[^p323-2] Others seemed to imagine, that though religion did not principally consist in these outward means, yet there was something in them wherewith God was well pleased, something that would still make them acceptable in his sight, though they were not exact in the weightier matters of the law,[^p323-3] in justice, mercy, and the love of God.
 
@@ -52,17 +52,17 @@ And in fact, he hath not left us undetermined; he hath shewn us the way wherein 
 
 []{#s16-3-1}III. 1. According to this, according to the decision of holy writ, all who desire the grace of God, are to wait for it, in the means which he hath ordained; in using, not in laying them aside.
 
-And first: all who desire the grace of God, are to wait for it in the way of *prayer.* This is the express direction of our Lord himself. In his sermon upon the mount, after explaining at large wherein religion consists, and describing the main branches of it, he adds, *Ask and it shall be given you, seek and ye shall find, knock and it shall be opened unto you. For every one that asketh receiveth, and he that seeketh findeth; and to him that knocketh, it shall be opened.*[^p331-1] (*Matt.* vii. 7, 8.) Here we are in the plainest manner directed to ask, in order to, or as a *means* of receiving; to seek in order to find, the grace of God, the pearl of great price;[^p331-2] and to knock, to continue asking and seeking, if we would enter into his kingdom.
+And first: all who desire the grace of God, are to wait for it in the way of *prayer.* This is the express direction of our Lord himself. In his sermon upon the mount, after explaining at large wherein religion consists, and describing the main branches of it, he adds, *Ask and it shall be given you, seek and ye shall find, knock and it shall be opened unto you. For every one that asketh receiveth, and he that seeketh findeth; and to him that knocketh, it shall be opened.*[^p331-1] (*Matt.* 7:7, 8.) Here we are in the plainest manner directed to ask, in order to, or as a *means* of receiving; to seek in order to find, the grace of God, the pearl of great price;[^p331-2] and to knock, to continue asking and seeking, if we would enter into his kingdom.
 
-[]{#s16-3-2}2. That no doubt might remain, our Lord labours this point in a more peculiar manner. He appeals to every man's own heart. *What man is there of you, who if his son ask bread, will give him a stone? Or if he ask a fish, will he give him a serpent? If ye then being evil know how to give good gifts unto your children, how []{.pb n="332"}much more shall your Father which is in heaven,*[^p332-1] the Father of angels and men, the Father of the spirits of all flesh,[^p332-2] *give good things to them that ask him?*[^p332-3] ver. 9, 10, 11. Or, as he expresses himself on another occasion, including all good things in one, *How much more shall your heavenly Father give the holy Spirit to them that ask him? Luke xi.*[^p332-4] 13. It should be particularly observed here, that the persons directed to ask, had not then received the holy Spirit. Nevertheless our Lord directs them to use this means, and promises that it should be effectual; that upon asking they should receive the holy Spirit, from him whose mercy is over all his works.[^p332-5]
+[]{#s16-3-2}2. That no doubt might remain, our Lord labours this point in a more peculiar manner. He appeals to every man's own heart. *What man is there of you, who if his son ask bread, will give him a stone? Or if he ask a fish, will he give him a serpent? If ye then being evil know how to give good gifts unto your children, how []{.pb n="332"}much more shall your Father which is in heaven,*[^p332-1] the Father of angels and men, the Father of the spirits of all flesh,[^p332-2] *give good things to them that ask him?*[^p332-3] ver. 9, 10, 11. Or, as he expresses himself on another occasion, including all good things in one, *How much more shall your heavenly Father give the holy Spirit to them that ask him? Luke 11:*[^p332-4]13. It should be particularly observed here, that the persons directed to ask, had not then received the holy Spirit. Nevertheless our Lord directs them to use this means, and promises that it should be effectual; that upon asking they should receive the holy Spirit, from him whose mercy is over all his works.[^p332-5]
 
-[]{#s16-3-3}3. The absolute necessity of using this means if we would receive any gift from God, yet farther appears from that remarkable passage which immediately precedes these words: *And he said unto them* (whom he had just been teaching, how to pray) *which of you shall have a friend, and shall go unto him at midnight, and shall say unto him, Friend, lend me three loaves —and he from within shall answer, Trouble me not—I cannot rise and give thee: I say unto you, though he will not rise and give him, because he is his friend, yet because of his importunity he will rise, and give him as many as he needeth. And I say unto you, Ask and it shall be given you,* Luke xi. 5, 7, 8, 9. *Though he will not give him, because he is his friend, yet because of his importunity he will rise and give him as many as he []{.pb n="333"}needeth.* How could our blessed Lord more plainly declare, that we may receive of God, by this means, by importunately asking, what otherwise we should not receive at all!
+[]{#s16-3-3}3. The absolute necessity of using this means if we would receive any gift from God, yet farther appears from that remarkable passage which immediately precedes these words: *And he said unto them* (whom he had just been teaching, how to pray) *which of you shall have a friend, and shall go unto him at midnight, and shall say unto him, Friend, lend me three loaves —and he from within shall answer, Trouble me not—I cannot rise and give thee: I say unto you, though he will not rise and give him, because he is his friend, yet because of his importunity he will rise, and give him as many as he needeth. And I say unto you, Ask and it shall be given you,* Luke 11:5, 7, 8, 9. *Though he will not give him, because he is his friend, yet because of his importunity he will rise and give him as many as he []{.pb n="333"}needeth.* How could our blessed Lord more plainly declare, that we may receive of God, by this means, by importunately asking, what otherwise we should not receive at all!
 
-[]{#s16-3-4}4. *He spake also another parable to this end, that men ought always to pray, and not to faint,*[^p333-1] till through this means they should receive of God, whatsoever petition they asked of him. *There was in a city a judge which feared not God, neither regarded man. And there was a widow in that city, and she came unto him, saying, Avenge me of my adversary. And he would not for a while; but afterwards he said with himself, Though I fear not God, nor regard man, yet because this widow troubleth me I will avenge her, lest by her continual coming she weary me.* Luke xviii. 1—4.[^p333-2] The application of this our Lord himself hath made. *Hear what the unjust judge saith!*[^p333-3] Because she continues to ask, because she will take no denial, therefore I will avenge her. *And shall not God avenge his own elect, which cry day and night unto him? I tell you he will avenge them speedily*[^p333-4]—if they *pray and faint not.*
+[]{#s16-3-4}4. *He spake also another parable to this end, that men ought always to pray, and not to faint,*[^p333-1] till through this means they should receive of God, whatsoever petition they asked of him. *There was in a city a judge which feared not God, neither regarded man. And there was a widow in that city, and she came unto him, saying, Avenge me of my adversary. And he would not for a while; but afterwards he said with himself, Though I fear not God, nor regard man, yet because this widow troubleth me I will avenge her, lest by her continual coming she weary me.* Luke 18:1—4.[^p333-2] The application of this our Lord himself hath made. *Hear what the unjust judge saith!*[^p333-3] Because she continues to ask, because she will take no denial, therefore I will avenge her. *And shall not God avenge his own elect, which cry day and night unto him? I tell you he will avenge them speedily*[^p333-4]—if they *pray and faint not.*
 
-[]{#s16-3-5}5. A direction equally full and express, to wait for the blessings of God in private prayer, together with a positive promise, that by this means we shall obtain the request of our lips, he hath given us in those well-known words: *Enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret, and []{.pb n="334"}thy Father which seeth in secret shall reward thee openly,* Matt. vi. 6.
+[]{#s16-3-5}5. A direction equally full and express, to wait for the blessings of God in private prayer, together with a positive promise, that by this means we shall obtain the request of our lips, he hath given us in those well-known words: *Enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret, and []{.pb n="334"}thy Father which seeth in secret shall reward thee openly,* Matt. 6:6.
 
-[]{#s16-3-6}6. If it be possible for any direction to be more clear, it is that which God hath given us by the apostle, with regard to prayer of every kind, publick or private, and the blessing annext thereto. *If any of you lack wisdom, let him ask of God, that giveth to all men liberally,*[^p334-1] (if they ask; otherwise *ye have not, because ye ask not,* Jam. iv. 2.) *and upbraideth not, and it shall be given him,* ch. i. 5.
+[]{#s16-3-6}6. If it be possible for any direction to be more clear, it is that which God hath given us by the apostle, with regard to prayer of every kind, publick or private, and the blessing annext thereto. *If any of you lack wisdom, let him ask of God, that giveth to all men liberally,*[^p334-1] (if they ask; otherwise *ye have not, because ye ask not,* Jam. 4:2.) *and upbraideth not, and it shall be given him,* [ch. 1:5]{.iref to="James 1:5"}.
 
 If it be objected, "But this is no direction to unbelievers; to them who know not the pardoning grace of God: for the apostle adds, *but let him ask in faith:*[^p334-2] otherwise, *let him not think that he shall receive any thing of the Lord.*[^p334-3] I answer the meaning of the word *faith* in this place, is fixed by the apostle himself, (as if it were on purpose to obviate this objection) in the words immediately following: *Let him ask in faith, nothing wavering,*[^p334-4] nothing *doubting* [μηδὲν διακρινόμενος]{lang=grc}.[^p334-5] Not doubting but God heareth his prayer, and will fulfil the desire of his heart.
 
@@ -70,27 +70,27 @@ The gross, blasphemous absurdity of supposing *faith* in this place to be taken 
 
 []{#s16-3-7}7. *Secondly,* all who desire the grace of God, are to wait for it in *searching the scriptures.*
 
-Our Lord's direction with regard to the use of this means, is likewise plain and clear. *Search the scriptures,* saith he to the unbelieving *Jews,*—*for they testify of me,* John v. 39. And for this very end did he direct them to search the scriptures, that they might *believe in him.*
+Our Lord's direction with regard to the use of this means, is likewise plain and clear. *Search the scriptures,* saith he to the unbelieving *Jews,*—*for they testify of me,* John 5:39. And for this very end did he direct them to search the scriptures, that they might *believe in him.*
 
 The objection, "That this is not a command, but only an assertion, that they did search the scriptures," is shamelesly false. I desire those who urge it, to let us know, how a command can be more clearly expressed, than in those terms, [Ἐρευνᾶτε τὰς γραφάς]{lang=grc}.[^p335-1] It is as peremptory as so many words can make it.
 
-And what a blessing from God attends the use of this means, appears from what is recorded concerning the *Bereans;* who after hearing St. *Paul, searched the scriptures daily, whether those things were so? Therefore many of them believed:*[^p335-2] found the grace of God, in the way which he had ordained. *Acts.* xvii. 12, 13.[^p335-3]
+And what a blessing from God attends the use of this means, appears from what is recorded concerning the *Bereans;* who after hearing St. *Paul, searched the scriptures daily, whether those things were so? Therefore many of them believed:*[^p335-2] found the grace of God, in the way which he had ordained. *Acts.* 17:12, 13.[^p335-3]
 
 It is probable, indeed, that in some of those who had *received the word with all readiness of mind, faith came*[^p335-4] (as the same apostle speaks) *by hearing,* and was only confirmed by *reading* []{.pb n="336"}the scriptures. But it was observed above, that under the general term of *searching the scriptures,* both hearing, reading, and meditating, are contained.
 
-[]{#s16-3-8}8. And that this is a means whereby God not only gives, but also confirms and increases true wisdom, we learn from the words of St. *Paul* to *Timothy: From a child, thou hast known the holy scriptures, which are able to make thee wise unto salvation, thro' faith which is in Christ Jesus,* 2 Tim. iii. 15. The same truth (namely, that this is the great means God has ordained for conveying his manifold grace to man) is delivered, in the fullest manner that can be conceived, in the words which immediately follow: *All scripture is given by inspiration of God;*[^p336-1] (consequently, all scripture is infallibly true;) *and is profitable for doctrine, for reproof, for correction, for instruction in righteousness: to the end that the man of God may be perfect, throughly furnished unto all good works,*[^p336-2] ver. 16, 17.
+[]{#s16-3-8}8. And that this is a means whereby God not only gives, but also confirms and increases true wisdom, we learn from the words of St. *Paul* to *Timothy: From a child, thou hast known the holy scriptures, which are able to make thee wise unto salvation, thro' faith which is in Christ Jesus,* 2 Tim. 3:15. The same truth (namely, that this is the great means God has ordained for conveying his manifold grace to man) is delivered, in the fullest manner that can be conceived, in the words which immediately follow: *All scripture is given by inspiration of God;*[^p336-1] (consequently, all scripture is infallibly true;) *and is profitable for doctrine, for reproof, for correction, for instruction in righteousness: to the end that the man of God may be perfect, throughly furnished unto all good works,*[^p336-2] ver. 16, 17.
 
 []{#s16-3-9}9. It should be observed, that this is spoken primarily and directly, of the scriptures which *Timothy* had *known from a child;* which must have been those of the Old Testament, for the New was not then wrote.[^p336-3] How far then was St. *Paul* (though he was *not a whit behind the very chief of the apostles,*[^p336-4] nor therefore, I presume, behind any man now upon earth) from making light of the Old Testament! Behold []{.pb n="337"}this, lest ye one day *wonder and perish,*[^p337-1] ye who make so small account of one half of the oracles of God! Yea, and that half of which the Holy Ghost expresly declares, that it is *profitable,* as a means ordained of God, for this very thing, *for doctrine, for reproof, for correction, for instruction in righteousness: to the end the man of God may be perfect, throughly furnished unto all good works.*[^p337-2]
 
-[]{#s16-3-10}10. Nor is this profitable only for the men of God, for those who walk already in the light of his countenance;[^p337-3] but also for those who are yet in darkness, seeking him whom they know not. Thus St. *Peter, We have also a more sure word of prophecy:*[^p337-4] literally, *and we have the prophetic word more sure:* [Καὶ ἔχομεν βεβαιότερον τὸν προφητικὸν λόγον]{lang=grc}.[^p337-5] Confirmed by our being *eye witnesses of his Majesty,*[^p337-6] and *hearing the voice which came from the excellent glory) unto which*[^p337-7] (prophetic word; so he stiles the holy scriptures) *ye do well that ye take heed as unto a light that shineth in a dark place, until the day dawn, and the day-star arise in your hearts,* 2 Pet. i. 19. Let all, therefore, who desire that day to dawn upon their hearts, wait for it in *searching the scriptures.*
+[]{#s16-3-10}10. Nor is this profitable only for the men of God, for those who walk already in the light of his countenance;[^p337-3] but also for those who are yet in darkness, seeking him whom they know not. Thus St. *Peter, We have also a more sure word of prophecy:*[^p337-4] literally, *and we have the prophetic word more sure:* [Καὶ ἔχομεν βεβαιότερον τὸν προφητικὸν λόγον]{lang=grc}.[^p337-5] Confirmed by our being *eye witnesses of his Majesty,*[^p337-6] and *hearing the voice which came from the excellent glory) unto which*[^p337-7] (prophetic word; so he stiles the holy scriptures) *ye do well that ye take heed as unto a light that shineth in a dark place, until the day dawn, and the day-star arise in your hearts,* 2 Pet. 1:19. Let all, therefore, who desire that day to dawn upon their hearts, wait for it in *searching the scriptures.*
 
-[]{#s16-3-11}11. *Thirdly,* All who desire an increase of the grace of God, are to wait for it in partaking of the Lord's Supper. For this also is a direction himself hath given. *The same night in which he was betrayed, he took bread, and brake it, and []{.pb n="338"}said, take, eat: this is my body,*[^p338-1] (that is, the sacred sign of my body) *this do in remembrance of me. Likewise, he took the cup, saying, this cup is the new testament, or covenant, in my blood,*[^p338-2] (the sacred sign of that covenant,) *this do ye—in remembrance of me. For as often as ye eat this bread, and drink this cup, ye do shew forth the Lord's death till he come,* 1 Cor. xi. 23, &c. Ye openly exhibit the same, by these visible signs, before God, and angels, and men. Ye manifest your solemn remembrance of his death, till he cometh in the clouds of heaven.[^p338-3]
+[]{#s16-3-11}11. *Thirdly,* All who desire an increase of the grace of God, are to wait for it in partaking of the Lord's Supper. For this also is a direction himself hath given. *The same night in which he was betrayed, he took bread, and brake it, and []{.pb n="338"}said, take, eat: this is my body,*[^p338-1] (that is, the sacred sign of my body) *this do in remembrance of me. Likewise, he took the cup, saying, this cup is the new testament, or covenant, in my blood,*[^p338-2] (the sacred sign of that covenant,) *this do ye—in remembrance of me. For as often as ye eat this bread, and drink this cup, ye do shew forth the Lord's death till he come,* 1 Cor. 11:23, &c. Ye openly exhibit the same, by these visible signs, before God, and angels, and men. Ye manifest your solemn remembrance of his death, till he cometh in the clouds of heaven.[^p338-3]
 
 Only *let a man* first *examine himself,* whether he understand[^p338-10] the nature and design of this holy institution, and whether he really desire to be himself made conformable to the death of Christ:[^p338-4] *and so,* nothing doubting, *let him eat of that bread, and drink of that cup,*[^p338-5] ver. 28.
 
 Here then the direction first given by our Lord, is expresly repeated by the apostle. Let him eat; let him drink: ([ἐσθιέτω· πινέτω]{lang=grc}·[^p338-6] both in the imperative mood.) Words not implying a bare permission only, but a clear, explicit command; a command to all those who either already[^p338-7] are filled with peace and joy in believing, or can truly say,[^p338-8] "The remembrance of our sins is grievous unto us, the burden of them is intolerable."[^p338-9]
 
-[]{#s16-3-12}12. And that this is also an ordinary stated means of receiving the grace of God, is evident []{.pb n="339"}from those words of the apostle, which occur in the preceding chapter? *The cup of blessing which we bless, is it not the communion,*[^p339-1] or communication, *of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?* (1 Cor. x. 16.) Is not the eating of that bread, and the drinking of that cup the outward, visible means whereby God conveys into our souls all that spiritual grace, that righteousness, and peace, and joy in the Holy Ghost, which were[^p339-2] purchased by the body of Christ once broken, and the blood of Christ once shed for us? Let all, therefore who truly desire the grace of God, eat of that bread and drink of that cup.
+[]{#s16-3-12}12. And that this is also an ordinary stated means of receiving the grace of God, is evident []{.pb n="339"}from those words of the apostle, which occur in the preceding chapter? *The cup of blessing which we bless, is it not the communion,*[^p339-1] or communication, *of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?* (1 Cor. 10:16.) Is not the eating of that bread, and the drinking of that cup the outward, visible means whereby God conveys into our souls all that spiritual grace, that righteousness, and peace, and joy in the Holy Ghost, which were[^p339-2] purchased by the body of Christ once broken, and the blood of Christ once shed for us? Let all, therefore who truly desire the grace of God, eat of that bread and drink of that cup.
 
 []{#s16-4-1}IV. 1. But as plainly as God hath pointed out the way, wherein he will be inquired after, innumerable are the objections which men, wise in their own eyes,[^p339-3] have from time to time raised against it. It may be needful to consider a few of these; not because they are of weight in themselves, but because they have so often been used, especially of late years, to turn the lame out of the way;[^p339-4] yea, to trouble and subvert those who did run well,[^p339-5] while Satan appeared[^p339-6] as an angel of light.
 
@@ -110,23 +110,23 @@ I do expect, that he will fulfil his word, that he will meet and bless me in thi
 
 []{#s16-4-3}3. It has been vehemently objected, Thirdly, that Christ is the only means of grace. I answer, this is mere playing upon words. Explain your term, and the objection vanishes away. When we say, "Prayer is a means of grace," we understand, a channel through which the grace of God is conveyed. When you say, "Christ is the means of grace," you under[]{.pb n="342"}stand, the sole price and purchaser of it: or, that *no man cometh unto the Father, but thro' him.*[^p342-1] And who denies it? But this is utterly wide of the question.
 
-[]{#s16-4-4}4. "But does not the scripture (it has been objected, fourthly) direct us to *wait* for salvation? Does not *David* say, *My soul waiteth upon God: for of him cometh my salvation?*[^p342-2] And does not *Isaiah* teach us the same thing, saying, *O Lord, we have waited for thee?*[^p342-3]" All this cannot be denied. Seeing it is the gift of God, we are undoubtedly to *wait* on him for salvation. But how shall we wait? If God himself has appointed a way, can you find a better way of waiting for him? But, that he hath appointed a way, hath been shewn at large, and also what that way is. The very words of the prophet which you cite, put this out of all question. For the whole sentence runs thus; *In the way of thy judgments,* or ordinances, *O Lord, have we waited for thee. (Isaiah*[^p342-4] xxvi. 8.) And in the very same way did *David* wait, as his own words abundantly testify: *I have waited for thy saving health, O Lord, and have kept thy law, teach me, O Lord, the way of thy statutes, and I shall keep it unto the end.*[^p342-5]
+[]{#s16-4-4}4. "But does not the scripture (it has been objected, fourthly) direct us to *wait* for salvation? Does not *David* say, *My soul waiteth upon God: for of him cometh my salvation?*[^p342-2] And does not *Isaiah* teach us the same thing, saying, *O Lord, we have waited for thee?*[^p342-3]" All this cannot be denied. Seeing it is the gift of God, we are undoubtedly to *wait* on him for salvation. But how shall we wait? If God himself has appointed a way, can you find a better way of waiting for him? But, that he hath appointed a way, hath been shewn at large, and also what that way is. The very words of the prophet which you cite, put this out of all question. For the whole sentence runs thus; *In the way of thy judgments,* or ordinances, *O Lord, have we waited for thee. (Isaiah*[^p342-4] 26:8.) And in the very same way did *David* wait, as his own words abundantly testify: *I have waited for thy saving health, O Lord, and have kept thy law, teach me, O Lord, the way of thy statutes, and I shall keep it unto the end.*[^p342-5]
 
 []{#s16-4-5}5. "Yea, say some, but God has appointed another way, *Stand still and see the salvation of God.*[^p342-6]"
 
 Let us examine the scriptures to which you []{.pb n="343"}refer. The first of them, with the context, runs thus:
 
-*And when* Pharaoh *drew nigh, the children of*[^p343-1] Israel *lift up their eyes—and they were sore afraid. And they said unto*[^p343-2] Moses, *because there were no graves in*[^p343-3] Egypt, *hast thou taken us away to die in the wilderness? And*[^p343-4] Moses *said unto the people, fear ye not: stand still, and see the salvation of the Lord. And the Lord said unto*[^p343-5] Moses, *speak unto the children of* Israel, *that they go forward. But lift thou up thy rod, and stretch out thine hand over the sea and divide it. And the children of* Israel *shall go on dry ground through the midst of the sea,* Exod. xiv. 10, *&c.*
+*And when* Pharaoh *drew nigh, the children of*[^p343-1] Israel *lift up their eyes—and they were sore afraid. And they said unto*[^p343-2] Moses, *because there were no graves in*[^p343-3] Egypt, *hast thou taken us away to die in the wilderness? And*[^p343-4] Moses *said unto the people, fear ye not: stand still, and see the salvation of the Lord. And the Lord said unto*[^p343-5] Moses, *speak unto the children of* Israel, *that they go forward. But lift thou up thy rod, and stretch out thine hand over the sea and divide it. And the children of* Israel *shall go on dry ground through the midst of the sea,* Exod. 14:10, *&c.*
 
 This was the *salvation* of God, which they *stood still* to see, by *marching forward* with all their might!
 
-The other passage wherein this expression occurs, stands thus. *There came some that told*[^p343-6] Jehoshaphat *saying, There cometh a great multitude against thee, from beyond the sea. And*[^p343-7] Jehoshaphat *feared, and set himself to seek the Lord, and proclaimed a fast throughout all*[^p343-8] Judah. *And* Judah *gathered themselves together to ask help of the Lord, even out of all the cities they came to seek the Lord. And*[^p343-9] Jehoshaphat *stood in the congregation, in the house of the Lord—Then upon* Jahaziel *came the Spirit of the Lord.—And he said —Be not dismayed by reason of this great multitude—To-morrow go ye down against them; ye shall not need to fight in this battle. Set yourselves: []{.pb n="344"}stand ye still, and see the salvation of the Lord—And they arose early[^p344-1] in the morning and went forth. And when they began to sing and to praise, the Lord set ambushments against the children of* Moab, Ammon, *and* Mount Sier—*and every one helped to destroy another,* 2 Chron. xx. 2, *&c.*
+The other passage wherein this expression occurs, stands thus. *There came some that told*[^p343-6] Jehoshaphat *saying, There cometh a great multitude against thee, from beyond the sea. And*[^p343-7] Jehoshaphat *feared, and set himself to seek the Lord, and proclaimed a fast throughout all*[^p343-8] Judah. *And* Judah *gathered themselves together to ask help of the Lord, even out of all the cities they came to seek the Lord. And*[^p343-9] Jehoshaphat *stood in the congregation, in the house of the Lord—Then upon* Jahaziel *came the Spirit of the Lord.—And he said —Be not dismayed by reason of this great multitude—To-morrow go ye down against them; ye shall not need to fight in this battle. Set yourselves: []{.pb n="344"}stand ye still, and see the salvation of the Lord—And they arose early[^p344-1] in the morning and went forth. And when they began to sing and to praise, the Lord set ambushments against the children of* Moab, Ammon, *and* Mount Sier—*and every one helped to destroy another,* 2 Chron. 20:2, *&c.*
 
 Such was the salvation which the children of *Judah* saw. But how does all this prove, that we ought not to wait for the grace of God, in the means which he hath ordained?
 
 []{#s16-4-6}6. I shall mention but one objection more, which indeed does not properly belong to this head. Nevertheless, because it has been so frequently urged, I may not wholly pass it by.
 
-"Does not St. *Paul* say, *If ye be dead with Christ, why are ye subject to ordinances?* Col. ii. 20. Therefore a Christian, one that is *dead with Christ,* need not use the ordinances any more."
+"Does not St. *Paul* say, *If ye be dead with Christ, why are ye subject to ordinances?* Col. 2:20. Therefore a Christian, one that is *dead with Christ,* need not use the ordinances any more."
 
 So you say, "If I am a Christian, I am not subject to the ordinances of Christ!" Surely, by the absurdity of this, you must see at the first glance, that the ordinances here mentioned cannot be the ordinances of Christ! That they must needs be the *Jewish* ordinances, to which it is certain, a Christian is no longer subject.
 
@@ -156,149 +156,149 @@ Lastly, *After* you have used any of these, take care, how you value yourself th
 
 [^p322-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 322-350. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed as Sermon 12), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not. Sermons 13, 14 and 15, which stand before this one in 1771, were not in that collection.
 
-[^p322-2]: Ed.: Mal. iii. 7.
+[^p322-2]: Ed.: Mal. 3:7.
 
-[^p322-3]: Ed.: 2 Tim. i. 10.
+[^p322-3]: Ed.: 2 Tim. 1:10.
 
 [^p322-4]: Ed.: 1746 to 1769 have, correctly, "ver. 42."
 
-[^p322-5]: Ed.: Matt. xxiv. 12.
+[^p322-5]: Ed.: Matt. 24:12.
 
-[^p323-1]: Ed.: 1 Tim. i. 5.
+[^p323-1]: Ed.: 1 Tim. 1:5.
 
-[^p323-2]: Ed.: Col. ii. 12.
+[^p323-2]: Ed.: Col. 2:12.
 
-[^p323-3]: Ed.: Matt. xxiii. 23.
+[^p323-3]: Ed.: Matt. 23:23.
 
-[^p323-4]: Ed.: *Book of Common Prayer*, Psalm lxix. 23: "let the things that should have been for their wealth be unto them an occasion of falling."
+[^p323-4]: Ed.: *Book of Common Prayer*, Psalm 69:23: "let the things that should have been for their wealth be unto them an occasion of falling."
 
-[^p323-5]: Ed.: Matt. xxiii. 15.
+[^p323-5]: Ed.: Matt. 23:15.
 
-[^p324-1]: Ed.: John v. 35.
+[^p324-1]: Ed.: John 5:35.
 
-[^p324-2]: Ed.: Compare Ezek. xxii. 30.
+[^p324-2]: Ed.: Compare Ezek. 22:30.
 
-[^p324-3]: Ed.: John iv. 24.
+[^p324-3]: Ed.: John 4:24.
 
-[^p324-4]: Ed.: Ps. lxii. 9.
+[^p324-4]: Ed.: Ps. 62:9.
 
-[^p324-5]: Ed.: Compare Prov. xv. 8.
+[^p324-5]: Ed.: Compare Prov. 15:8.
 
 [^p325-1]: Ed.: 1746 to 1769 read "might."
 
-[^p325-2]: Ed.: Heb. xi. 38.
+[^p325-2]: Ed.: Heb. 11:38.
 
-[^p325-3]: Ed.: Compare Ps. xxxviii. 4.
+[^p325-3]: Ed.: Compare Ps. 38:4.
 
-[^p326-1]: Ed.: Hab. ii. 13.
+[^p326-1]: Ed.: Hab. 2:13.
 
 [^p326-2]: Ed.: *Book of Common Prayer*, A General Thanksgiving: "for the means of grace, and for the hope of glory."
 
 [^p326-3]: Ed.: *Book of Common Prayer*, Catechism.
 
-[^p327-1]: Ed.: Isa. xl. 17.
+[^p327-1]: Ed.: Isa. 40:17.
 
-[^p327-2]: Ed.: Isa. i. 13, 14.
+[^p327-2]: Ed.: Isa. 1:13, 14.
 
-[^p327-3]: Ed.: *Book of Common Prayer*, Psalm lxxiv. 13.
+[^p327-3]: Ed.: *Book of Common Prayer*, Psalm 74:13.
 
-[^p328-1]: Ed.: Heb. xiii. 21.
+[^p328-1]: Ed.: Heb. 13:21.
 
-[^p328-2]: Ed.: Gal. iv. 9.
+[^p328-2]: Ed.: Gal. 4:9.
 
-[^p328-3]: Ed.: Matt. xxii. 29.
+[^p328-3]: Ed.: Matt. 22:29.
 
-[^p328-4]: Ed.: James i. 17.
+[^p328-4]: Ed.: James 1:17.
 
-[^p328-5]: Ed.: 1 John ii. 2.
+[^p328-5]: Ed.: 1 John 2:2.
 
-[^p328-6]: Ed.: Zech. xiii. 1.
+[^p328-6]: Ed.: Zech. 13:1.
 
-[^p329-1]: Ed.: 2 Tim. iii. 5.
+[^p329-1]: Ed.: 2 Tim. 3:5.
 
-[^p329-2]: Ed.: Rom. v. 5.
+[^p329-2]: Ed.: Rom. 5:5.
 
-[^p329-3]: Ed.: Eph. ii. 5.
+[^p329-3]: Ed.: Eph. 2:5.
 
-[^p330-1]: Ed.: 1 Cor. xii. 6.
+[^p330-1]: Ed.: 1 Cor. 12:6.
 
-[^p330-2]: Ed.: Acts xvi. 31.
+[^p330-2]: Ed.: Acts 16:31.
 
-[^p330-3]: Ed.: Titus ii. 11.
+[^p330-3]: Ed.: Titus 2:11.
 
 [^p330-4]: Ed.: The Nicene Creed.
 
-[^p331-1]: Ed.: Matt. vii. 7; Luke xi. 10.
+[^p331-1]: Ed.: Matt. 7:7; Luke 11:10.
 
-[^p331-2]: Ed.: Matt. xiii. 46.
+[^p331-2]: Ed.: Matt. 13:46.
 
-[^p332-1]: Ed.: Matt. vii. 9; Luke xi. 11; Matt. vii. 11.
+[^p332-1]: Ed.: Matt. 7:9; Luke 11:11; Matt. 7:11.
 
-[^p332-2]: Ed.: Compare Num. xxvii. 16; Heb. xii. 9.
+[^p332-2]: Ed.: Compare Num. 27:16; Heb. 12:9.
 
-[^p332-3]: Ed.: Matt. vii. 11.
+[^p332-3]: Ed.: Matt. 7:11.
 
-[^p332-4]: Ed.: Luke xi. 13.
+[^p332-4]: Ed.: Luke 11:13.
 
-[^p332-5]: Ed.: Ps. cxlv. 9.
+[^p332-5]: Ed.: Ps. 145:9.
 
-[^p333-1]: Ed.: Luke xviii. 1.
+[^p333-1]: Ed.: Luke 18:1.
 
-[^p333-2]: Ed.: So printed in 1771; the passage quoted is Luke xviii. 1-5.
+[^p333-2]: Ed.: So printed in 1771; the passage quoted is Luke 18:1-5.
 
-[^p333-3]: Ed.: Luke xviii. 6.
+[^p333-3]: Ed.: Luke 18:6.
 
-[^p333-4]: Ed.: Luke xviii. 7, 8.
+[^p333-4]: Ed.: Luke 18:7, 8.
 
-[^p334-1]: Ed.: James i. 5.
+[^p334-1]: Ed.: James 1:5.
 
-[^p334-2]: Ed.: James i. 6.
+[^p334-2]: Ed.: James 1:6.
 
-[^p334-3]: Ed.: James i. 7.
+[^p334-3]: Ed.: James 1:7.
 
-[^p334-4]: Ed.: James i. 6.
+[^p334-4]: Ed.: James 1:6.
 
 [^p334-5]: Tr.: "doubting nothing."
 
 [^p335-1]: Tr.: "Search the scriptures." The form of the verb can be a command or a statement.
 
-[^p335-2]: Ed.: Acts xvii. 11.
+[^p335-2]: Ed.: Acts 17:11.
 
-[^p335-3]: Ed.: So printed in 1771; the words are in Acts xvii. 11, 12.
+[^p335-3]: Ed.: So printed in 1771; the words are in Acts 17:11, 12.
 
-[^p335-4]: Ed.: Acts xvii. 11; Rom. x. 17.
+[^p335-4]: Ed.: Acts 17:11; Rom. 10:17.
 
-[^p336-1]: Ed.: 2 Tim. iii. 16.
+[^p336-1]: Ed.: 2 Tim. 3:16.
 
-[^p336-2]: Ed.: 2 Tim. iii. 16, 17.
+[^p336-2]: Ed.: 2 Tim. 3:16, 17.
 
 [^p336-3]: Ed.: An old form of "written."
 
-[^p336-4]: Ed.: 2 Cor. xi. 5.
+[^p336-4]: Ed.: 2 Cor. 11:5.
 
-[^p337-1]: Ed.: Acts xiii. 41.
+[^p337-1]: Ed.: Acts 13:41.
 
-[^p337-2]: Ed.: 2 Tim. iii. 16, 17.
+[^p337-2]: Ed.: 2 Tim. 3:16, 17.
 
-[^p337-3]: Ed.: Ps. lxxxix. 15.
+[^p337-3]: Ed.: Ps. 89:15.
 
-[^p337-4]: Ed.: 2 Pet. i. 19.
+[^p337-4]: Ed.: 2 Pet. 1:19.
 
 [^p337-5]: Tr.: "And we have the prophetic word more sure."
 
-[^p337-6]: Ed.: 2 Pet. i. 16.
+[^p337-6]: Ed.: 2 Pet. 1:16.
 
-[^p337-7]: Ed.: 2 Pet. i. 17, 18. 1771 closes a parenthesis here that it does not open. It seems to begin at "Confirmed."
+[^p337-7]: Ed.: 2 Pet. 1:17, 18. 1771 closes a parenthesis here that it does not open. It seems to begin at "Confirmed."
 
-[^p338-1]: Ed.: 1 Cor. xi. 23, 24.
+[^p338-1]: Ed.: 1 Cor. 11:23, 24.
 
-[^p338-2]: Ed.: 1 Cor. xi. 24, 25.
+[^p338-2]: Ed.: 1 Cor. 11:24, 25.
 
-[^p338-3]: Ed.: Matt. xxvi. 64.
+[^p338-3]: Ed.: Matt. 26:64.
 
-[^p338-4]: Ed.: Phil. iii. 10.
+[^p338-4]: Ed.: Phil. 3:10.
 
-[^p338-5]: Ed.: 1 Cor. xi. 28.
+[^p338-5]: Ed.: 1 Cor. 11:28.
 
 [^p338-6]: Tr.: "let him eat; let him drink."
 
@@ -308,103 +308,103 @@ Lastly, *After* you have used any of these, take care, how you value yourself th
 
 [^p338-9]: Ed.: *Book of Common Prayer*, the confession at the Lord's Supper.
 
-[^p339-1]: Ed.: 1 Cor. x. 16.
+[^p339-1]: Ed.: 1 Cor. 10:16.
 
-[^p339-2]: Ed.: Rom. xiv. 17.
+[^p339-2]: Ed.: Rom. 14:17.
 
-[^p339-3]: Ed.: Isa. v. 21.
+[^p339-3]: Ed.: Isa. 5:21.
 
-[^p339-4]: Ed.: Heb. xii. 13.
+[^p339-4]: Ed.: Heb. 12:13.
 
-[^p339-5]: Ed.: Gal. v. 7.
+[^p339-5]: Ed.: Gal. 5:7.
 
-[^p339-6]: Ed.: 1746 to 1769 read "till Satan." 2 Cor. xi. 14.
+[^p339-6]: Ed.: 1746 to 1769 read "till Satan." 2 Cor. 11:14.
 
-[^p340-1]: Ed.: Rom. iii. 8.
+[^p340-1]: Ed.: Rom. 3:8.
 
-[^p340-2]: Ed.: Rom. i. 28.
+[^p340-2]: Ed.: Rom. 1:28.
 
-[^p341-1]: Ed.: Compare Rom. iv. 21; Heb. x. 23.
+[^p341-1]: Ed.: Compare Rom. 4:21; Heb. 10:23.
 
-[^p341-2]: Ed.: Matt. iii. 17.
+[^p341-2]: Ed.: Matt. 3:17.
 
-[^p342-1]: Ed.: John xiv. 6.
+[^p342-1]: Ed.: John 14:6.
 
-[^p342-2]: Ed.: Ps. lxii. 1 (Prayer Book version).
+[^p342-2]: Ed.: Ps. 62:1 (Prayer Book version).
 
-[^p342-3]: Ed.: Isa. xxvi. 8.
+[^p342-3]: Ed.: Isa. 26:8.
 
-[^p342-4]: Ed.: Isa. xxvi. 8.
+[^p342-4]: Ed.: Isa. 26:8.
 
-[^p342-5]: Ed.: Ps. cxix. 166 (Prayer Book version: "I have looked for thy saving health"), 33.
+[^p342-5]: Ed.: Ps. 119:166 (Prayer Book version: "I have looked for thy saving health"), 33.
 
-[^p342-6]: Ed.: Exod. xiv. 13.
+[^p342-6]: Ed.: Exod. 14:13.
 
-[^p343-1]: Ed.: Exod. xiv. 10.
+[^p343-1]: Ed.: Exod. 14:10.
 
-[^p343-2]: Ed.: Exod. xiv. 10.
+[^p343-2]: Ed.: Exod. 14:10.
 
-[^p343-3]: Ed.: Exod. xiv. 11.
+[^p343-3]: Ed.: Exod. 14:11.
 
-[^p343-4]: Ed.: Exod. xiv. 11.
+[^p343-4]: Ed.: Exod. 14:11.
 
-[^p343-5]: Ed.: Exod. xiv. 13.
+[^p343-5]: Ed.: Exod. 14:13.
 
-[^p343-6]: Ed.: 2 Chron. xx. 2.
+[^p343-6]: Ed.: 2 Chron. 20:2.
 
-[^p343-7]: Ed.: 2 Chron. xx. 2.
+[^p343-7]: Ed.: 2 Chron. 20:2.
 
-[^p343-8]: Ed.: 2 Chron. xx. 3.
+[^p343-8]: Ed.: 2 Chron. 20:3.
 
-[^p343-9]: Ed.: 2 Chron. xx. 4.
+[^p343-9]: Ed.: 2 Chron. 20:4.
 
 [^p344-1]: Ed.: 1746 to 1769 read "rose," as does the Authorized Version.
 
-[^p344-2]: Ed.: Col. ii. 21.
+[^p344-2]: Ed.: Col. 2:21.
 
-[^p345-1]: Ed.: Ps. x. 4.
+[^p345-1]: Ed.: Ps. 10:4.
 
-[^p345-2]: Ed.: Matt. iii. 7.
+[^p345-2]: Ed.: Matt. 3:7.
 
-[^p346-1]: Ed.: Rom. viii. 26.
+[^p346-1]: Ed.: Rom. 8:26.
 
-[^p346-2]: Ed.: Isa. lvii. 15.
+[^p346-2]: Ed.: Isa. 57:15.
 
-[^p346-3]: Ed.: Ps. xxii. 25.
+[^p346-3]: Ed.: Ps. 22:25.
 
-[^p346-4]: Ed.: Luke xxii. 19.
+[^p346-4]: Ed.: Luke 22:19.
 
-[^p346-5]: Ed.: Luke vii. 50.
+[^p346-5]: Ed.: Luke 7:50.
 
-[^p347-1]: Ed.: Luke xviii. 1.
+[^p347-1]: Ed.: Luke 18:1.
 
-[^p347-2]: Ed.: 2 Cor. vi. 1.
+[^p347-2]: Ed.: 2 Cor. 6:1.
 
-[^p348-1]: Ed.: Rom. xi. 34.
+[^p348-1]: Ed.: Rom. 11:34.
 
-[^p348-2]: Ed.: 1 Sam. iii. 18.
+[^p348-2]: Ed.: 1 Sam. 3:18.
 
 [^p348-3]: Ed.: 1746 and 1754 read "deep."
 
-[^p349-1]: Ed.: Luke xvi. 24.
+[^p349-1]: Ed.: Luke 16:24.
 
-[^p349-2]: Ed.: Ps. lxii. 1.
+[^p349-2]: Ed.: Ps. 62:1.
 
 [^p349-3]: Tr.: "the work done," as Wesley explains.
 
-[^p349-4]: Ed.: Eph. iv. 24.
+[^p349-4]: Ed.: Eph. 4:24.
 
-[^p350-1]: Ed.: Compare Phil. iii. 8.
+[^p350-1]: Ed.: Compare Phil. 3:8.
 
-[^p350-2]: Ed.: Compare Matt. viii. 25.
+[^p350-2]: Ed.: Compare Matt. 8:25.
 
-[^p350-3]: Ed.: Compare Acts vii. 60.
+[^p350-3]: Ed.: Compare Acts 7:60.
 
-[^p350-4]: Ed.: 1 Cor. xv. 28.
+[^p350-4]: Ed.: 1 Cor. 15:28.
 
-[^p350-5]: Ed.: 1 Pet. iv. 11.
+[^p350-5]: Ed.: 1 Pet. 4:11.
 
-[^p350-6]: Ed.: Ps. xxxv. 10; lxxxix. 1 (Prayer Book version).
+[^p350-6]: Ed.: Ps. 35:10; 89:1 (Prayer Book version).
 
 [^p322-6]: Ed.: 1769 reads "an."
 

@@ -24,6 +24,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y pandoc python3-bs4
+      - name: Look for Roman numerals in Scripture references
+        run: python3 site/arabic.py --check
       - name: Build the site
         run: python3 site/build.py
 

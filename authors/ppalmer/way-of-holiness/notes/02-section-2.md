@@ -46,4 +46,4 @@ Though this was in a measure blest to her soul, at the time when given, and tend
 
 [^p79-1]: Ed.: The first edition (1843, p. 81) has another stanza here: “Yes, all seemed dark and sad, / So lone and dreary, / For scarce a kindling ray my pathway crost; / Thick darkness gathered round / My soul so weary, / Without thee all was lost—in night-shade lost.” It also has a note by the author: “Originally suggested from seeing the device on a seal of a man guiding a small boat, with his eye fixed on a star, and this motto, ‘If I lose thee I am lost.’”
 
-[^p80-1]: Ed.: Isa. ix. 6.
+[^p80-1]: Ed.: Isa. 9:6.

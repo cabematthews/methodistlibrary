@@ -21,6 +21,6 @@ The Augsburg Article needed qualifying, and it is qualified in our article. Our 
 
 [^e213-1]: Tr.: “Things to be done” and “things to be believed.”
 
-[^e214-1]: Ed.: See [Eph. iv. 5, 6]{.iref}.
+[^e214-1]: Ed.: See [Eph. 4:5, 6]{.iref}.
 
 [^e214-2]: Tr.: “The visible Church of Christ.”

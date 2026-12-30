@@ -10,3 +10,4 @@
 8. Every correction of the 1856 printing has a footnote.
 9. Arthur's own notes have no prefix. The three that he added in 1859 are given in `Ed.:` footnotes.
 10. The dedication and headings are printed in capitals, and are given here in ordinary letters. The prefaces of the later editions are given separately, with the page numbers of their own editions.
+11. The chapters in references to Scripture, which are Roman in the printed book, are given here in Arabic numerals, for ease of reading: "2 Cor. 9:8" stands for "2 Cor. ix. 8". This is done throughout, without a footnote at each place. The abbreviations for the books of the Bible are those of the printing.

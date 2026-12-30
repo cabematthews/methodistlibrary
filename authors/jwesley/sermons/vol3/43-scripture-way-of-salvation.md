@@ -6,7 +6,7 @@ title: "Sermon 43. The Scripture-Way of Salvation"
 
 ## Sermon 43. The Scripture-Way of Salvation
 
-[[Eph.]{.sc} ii. 8.]{.epi}[^p252-1]
+[[Eph.]{.sc} 2:8.]{.epi}[^p252-1]
 
 *Ye are saved through faith.*
 
@@ -101,79 +101,79 @@ What is the inference we must draw herefrom? Why, that both repentance, rightly 
 
 [^p252-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 252-270. The sermon was first printed by itself in 1765, and the text has been compared with that pamphlet and with printings dated 1769 and 1770. Differences of wording are given in the notes. The scans of 1765 and 1769 are hard to read in places. This sermon is not one of the forty-four.
 
-[^p252-2]: Ed.: Compare Gal. ii. 9.
+[^p252-2]: Ed.: Compare Gal. 2:9.
 
-[^p253-1]: Ed.: Luke xvi. 22.
+[^p253-1]: Ed.: Luke 16:22.
 
 [^p254-1]: Ed.: 1771 prints "consumated."
 
-[^p254-2]: Ed.: Compare John vi. 44.
+[^p254-2]: Ed.: Compare John 6:44.
 
-[^p254-3]: Ed.: Compare John i. 9.
+[^p254-3]: Ed.: Compare John 1:9.
 
-[^p254-4]: Ed.: Mic. vi. 8.
+[^p254-4]: Ed.: Mic. 6:8.
 
-[^p255-1]: Ed.: Compare Isa. liii. 12.
+[^p255-1]: Ed.: Compare Isa. 53:12.
 
-[^p255-2]: Ed.: Compare Phil. iv. 7.
+[^p255-2]: Ed.: Compare Phil. 4:7.
 
-[^p255-3]: Ed.: Compare Rom. v. 2.
+[^p255-3]: Ed.: Compare Rom. 5:2.
 
-[^p255-4]: Ed.: 1 Pet. i. 8.
+[^p255-4]: Ed.: 1 Pet. 1:8.
 
-[^p255-5]: Ed.: Compare John iii. 3, 6.
+[^p255-5]: Ed.: Compare John 3:3, 6.
 
-[^p255-6]: Ed.: Rom. v. 5.
+[^p255-6]: Ed.: Rom. 5:5.
 
-[^p255-7]: Ed.: Compare James iii. 15.
+[^p255-7]: Ed.: Compare James 3:15.
 
-[^p255-8]: Ed.: Compare Phil. ii. 5.
+[^p255-8]: Ed.: Compare Phil. 2:5.
 
-[^p256-1]: Ed.: Compare Gal. v. 17.
+[^p256-1]: Ed.: Compare Gal. 5:17.
 
-[^p256-2]: Ed.: Compare Rom. viii. 16.
+[^p256-2]: Ed.: Compare Rom. 8:16.
 
-[^p256-3]: Ed.: Compare Ps. cxviii. 13.
+[^p256-3]: Ed.: Compare Ps. 118:13.
 
 [^p256-4]: Ed.: From the *Homilies* that go under the name of Macarius of Egypt (fourth century). Wesley had printed extracts from them in the first volume of his *Christian Library.* The source is given from memory, and the wording has not been checked there.
 
-[^p256-5]: Ed.: Compare Rom. viii. 13.
+[^p256-5]: Ed.: Compare Rom. 8:13.
 
-[^p257-1]: Ed.: 1 Thess. v. 22.
+[^p257-1]: Ed.: 1 Thess. 5:22.
 
-[^p257-2]: Ed.: Compare Tit. ii. 14; Gal. vi. 10.
+[^p257-2]: Ed.: Compare Tit. 2:14; Gal. 6:10.
 
-[^p257-3]: Ed.: Compare Heb. vi. 1.
+[^p257-3]: Ed.: Compare Heb. 6:1.
 
-[^p257-4]: Ed.: 1 Thess. v. 16-18.
+[^p257-4]: Ed.: 1 Thess. 5:16-18.
 
-[^p257-5]: Ed.: Heb. xi. 1. The translation is Wesley's own.
+[^p257-5]: Ed.: Heb. 11:1. The translation is Wesley's own.
 
 [^p258-1]: Ed.: The three pamphlets read "speaks sometimes of God's giving light, sometimes a power."
 
-[^p258-2]: Ed.: Compare Rom. v. 2.
+[^p258-2]: Ed.: Compare Rom. 5:2.
 
-[^p258-3]: Ed.: Compare Eph. i. 18.
+[^p258-3]: Ed.: Compare Eph. 1:18.
 
-[^p258-4]: Ed.: Compare 1 Cor. ii. 9.
+[^p258-4]: Ed.: Compare 1 Cor. 2:9.
 
-[^p258-5]: Ed.: 2 Cor. v. 19.
+[^p258-5]: Ed.: 2 Cor. 5:19.
 
-[^p258-6]: Ed.: Compare Gal. ii. 20.
+[^p258-6]: Ed.: Compare Gal. 2:20.
 
-[^p258-7]: Ed.: Compare 1 Cor. i. 30.
+[^p258-7]: Ed.: Compare 1 Cor. 1:30.
 
-[^p259-1]: Ed.: Compare Eph. iv. 4-6.
+[^p259-1]: Ed.: Compare Eph. 4:4-6.
 
-[^p259-2]: Ed.: Compare Gal. ii. 20.
+[^p259-2]: Ed.: Compare Gal. 2:20.
 
-[^p259-3]: Ed.: 1 John v. 10.
+[^p259-3]: Ed.: 1 John 5:10.
 
-[^p259-4]: Ed.: Compare Rom. viii. 16; Gal. iv. 6.
+[^p259-4]: Ed.: Compare Rom. 8:16; Gal. 4:6.
 
-[^p260-1]: Ed.: Compare Matt. iii. 8.
+[^p260-1]: Ed.: Compare Matt. 3:8.
 
-[^p260-2]: Ed.: Compare Isa. i. 16, 17.
+[^p260-2]: Ed.: Compare Isa. 1:16, 17.
 
 [^p261-1]: Ed.: The editor has not found who this writer was.
 
@@ -183,47 +183,47 @@ What is the inference we must draw herefrom? Why, that both repentance, rightly 
 
 [^p262-2]: Ed.: So the pamphlets. 1771 prints "as has not."
 
-[^p262-3]: Ed.: Compare Tit. ii. 14.
+[^p262-3]: Ed.: Compare Tit. 2:14.
 
-[^p262-4]: Ed.: Compare 1 John iv. 18.
+[^p262-4]: Ed.: Compare 1 John 4:18.
 
-[^p262-5]: Ed.: Compare 2 Pet. iii. 18.
+[^p262-5]: Ed.: Compare 2 Pet. 3:18.
 
-[^p263-1]: Ed.: Compare 1 John iv. 18.
+[^p263-1]: Ed.: Compare 1 John 4:18.
 
-[^p263-2]: Ed.: Rom. viii. 7. The translation is Wesley's own.
+[^p263-2]: Ed.: Rom. 8:7. The translation is Wesley's own.
 
 [^p263-3]: Ed.: From the ninth of the Thirty-Nine Articles, "Of Original or Birth Sin": "this infection of nature doth remain, yea, in them that are regenerated."
 
-[^p264-1]: Ed.: Compare Hos. xi. 7.
+[^p264-1]: Ed.: Compare Hos. 11:7.
 
-[^p264-2]: Ed.: Compare Gal. v. 17.
+[^p264-2]: Ed.: Compare Gal. 5:17.
 
-[^p264-3]: Ed.: Compare Heb. iii. 12.
+[^p264-3]: Ed.: Compare Heb. 3:12.
 
-[^p264-4]: Ed.: Compare Ps. cxxx. 3, in the *Book of Common Prayer.*
+[^p264-4]: Ed.: Compare Ps. 130:3, in the *Book of Common Prayer.*
 
-[^p266-1]: Ed.: Compare Matt. xxv. 27.
+[^p266-1]: Ed.: Compare Matt. 25:27.
 
-[^p267-1]: Ed.: Compare Deut. xxx. 6. The three pamphlets add "and with all your mind."
+[^p267-1]: Ed.: Compare Deut. 30:6. The three pamphlets add "and with all your mind."
 
-[^p268-1]: Ed.: Compare Matt. xix. 26.
+[^p268-1]: Ed.: Compare Matt. 19:26.
 
-[^p268-2]: Ed.: Compare Gen. i. 3.
+[^p268-2]: Ed.: Compare Gen. 1:3.
 
-[^p268-3]: Ed.: 2 Cor. vi. 2.
+[^p268-3]: Ed.: 2 Cor. 6:2.
 
-[^p268-4]: Ed.: Compare Heb. iii. 15.
+[^p268-4]: Ed.: Compare Heb. 3:15.
 
-[^p269-1]: Ed.: Matt. ix. 29.
+[^p269-1]: Ed.: Matt. 9:29.
 
-[^p269-2]: Ed.: Compare 1 John i. 9.
+[^p269-2]: Ed.: Compare 1 John 1:9.
 
-[^p269-3]: Ed.: 1 John i. 7.
+[^p269-3]: Ed.: 1 John 1:7.
 
-[^p269-4]: Ed.: Compare 2 Thess. ii. 8.
+[^p269-4]: Ed.: Compare 2 Thess. 2:8.
 
-[^p269-5]: Ed.: Compare Eph. ii. 10.
+[^p269-5]: Ed.: Compare Eph. 2:10.
 
 [^p270-1]: Ed.: 1770 reads "by faith or works."
 
@@ -231,6 +231,6 @@ What is the inference we must draw herefrom? Why, that both repentance, rightly 
 
 [^p270-3]: Ed.: 1770 leaves out "still."
 
-[^p270-4]: Ed.: Rom. v. 6, 8.
+[^p270-4]: Ed.: Rom. 5:6, 8.
 
-[^p270-5]: Ed.: Charles Wesley, "Come, let us, who in Christ believe," with small changes. The source is given from memory. Compare Rev. iii. 20.
+[^p270-5]: Ed.: Charles Wesley, "Come, let us, who in Christ believe," with small changes. The source is given from memory. Compare Rev. 3:20.

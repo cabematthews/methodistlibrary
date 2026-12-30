@@ -178,11 +178,11 @@ And now, adorable Spirit, proceeding from the Father and the Son, descend upon a
 
 [^p307-1]: Ed.: See Kant, *Critique of Judgment*, § 66.
 
-[^p307-2]: Ed.: See [Matt. viii. 25]{.iref}.
+[^p307-2]: Ed.: See [Matt. 8:25]{.iref}.
 
-[^p307-3]: Ed.: [Rev. xxii. 17]{.iref}.
+[^p307-3]: Ed.: [Rev. 22:17]{.iref}.
 
-[^p308-1]: Ed.: See [Luke xxiv. 49]{.iref}; [Matt. iii. 11]{.iref}.
+[^p308-1]: Ed.: See [Luke 24:49]{.iref}; [Matt. 3:11]{.iref}.
 
 [^p308-2]: Ed.: 1859 omits “impelling their emotions.”
 
@@ -190,27 +190,27 @@ And now, adorable Spirit, proceeding from the Father and the Son, descend upon a
 
 [^p309-2]: Ed.: 1885 begins a new section here: “II. The Way to Obtain Power.”
 
-[^p310-1]: Ed.: [Acts i. 14]{.iref}.
+[^p310-1]: Ed.: [Acts 1:14]{.iref}.
 
 [^p310-2]: Ed.: 1859 reads “examples.”
 
-[^p311-1]: Ed.: [Rev. v. 6]{.iref}.
+[^p311-1]: Ed.: [Rev. 5:6]{.iref}.
 
-[^p312-1]: Ed.: See [1 Cor. ii. 4]{.iref}.
+[^p312-1]: Ed.: See [1 Cor. 2:4]{.iref}.
 
 [^p315-1]: Tr.: “I believe,” the first word of the Creed in Latin.
 
-[^p316-1]: Ed.: See [Jer. xxxi. 34]{.iref}.
+[^p316-1]: Ed.: See [Jer. 31:34]{.iref}.
 
 [^p316-2]: Ed.: 1859 reads “thus.”
 
-[^p316-3]: Ed.: [Rev. iii. 8]{.iref}.
+[^p316-3]: Ed.: [Rev. 3:8]{.iref}.
 
-[^p318-1]: Ed.: See [Eph. v. 4]{.iref}.
+[^p318-1]: Ed.: See [Eph. 5:4]{.iref}.
 
-[^p318-2]: Ed.: See [Acts ii. 13]{.iref}.
+[^p318-2]: Ed.: See [Acts 2:13]{.iref}.
 
-[^p318-3]: Ed.: [Eph. v. 18]{.iref}.
+[^p318-3]: Ed.: [Eph. 5:18]{.iref}.
 
 [^p320-1]: Ed.: For “Under that idea, utterance especially is” 1859 reads “In the New Testament, utterance especially is taken to be.”
 
@@ -236,15 +236,15 @@ And now, adorable Spirit, proceeding from the Father and the Son, descend upon a
 
 [^p326-2]: Tr.: “History of Civilisation.”
 
-[^p327-1]: Ed.: [Acts xvi. 30]{.iref}.
+[^p327-1]: Ed.: [Acts 16:30]{.iref}.
 
-[^p328-1]: Ed.: See [2 Cor. vii. 1]{.iref}.
+[^p328-1]: Ed.: See [2 Cor. 7:1]{.iref}.
 
-[^p328-2]: Ed.: [2 Cor. xi. 26]{.iref}.
+[^p328-2]: Ed.: [2 Cor. 11:26]{.iref}.
 
 [^p329-1]: Ed.: For “is it” 1885 reads “it is.”
 
-[^p329-2]: Ed.: See [Luke xxi. 15]{.iref}.
+[^p329-2]: Ed.: See [Luke 21:15]{.iref}.
 
 [^p329-3]: Ed.: 1859 reads “do.”
 
@@ -288,7 +288,7 @@ And now, adorable Spirit, proceeding from the Father and the Son, descend upon a
 
 [^p337-1]: Ed.: 1859 omits “and small resources.”
 
-[^p338-1]: Ed.: [2 Cor. iv. 4]{.iref}.
+[^p338-1]: Ed.: [2 Cor. 4:4]{.iref}.
 
 [^p338-2]: Ed.: For “look upon” 1859 reads “think of.”
 
@@ -306,7 +306,7 @@ And now, adorable Spirit, proceeding from the Father and the Son, descend upon a
 
 [^p342-1]: Ed.: 1859 omits “instructed.”
 
-[^p342-2]: Ed.: [1 Tim. i. 11]{.iref}.
+[^p342-2]: Ed.: [1 Tim. 1:11]{.iref}.
 
 [^p342-3]: Ed.: 1859 omits “all.”
 
@@ -348,45 +348,45 @@ And now, adorable Spirit, proceeding from the Father and the Son, descend upon a
 
 [^p347-5]: Tr.: “genuine,” literally “in good faith.”
 
-[^p348-1]: Ed.: See [Titus ii. 11]{.iref}.
+[^p348-1]: Ed.: See [Titus 2:11]{.iref}.
 
-[^p348-2]: Ed.: [Acts ii. 38]{.iref}.
+[^p348-2]: Ed.: [Acts 2:38]{.iref}.
 
-[^p348-3]: Ed.: [Acts iii. 26]{.iref}.
+[^p348-3]: Ed.: [Acts 3:26]{.iref}.
 
-[^p348-4]: Ed.: See [Acts xvii. 30]{.iref}.
+[^p348-4]: Ed.: See [Acts 17:30]{.iref}.
 
 [^p349-1]: Ed.: 1859 reads “especially.”
 
 [^p349-2]: Ed.: 1885 omits “of.”
 
-[^p349-3]: Ed.: [1 Tim. iv. 10]{.iref}.
+[^p349-3]: Ed.: [1 Tim. 4:10]{.iref}.
 
 [^p349-4]: Ed.: 1859 reads “one.”
 
-[^p349-5]: Ed.: See [Acts xix. 20]{.iref}.
+[^p349-5]: Ed.: See [Acts 19:20]{.iref}.
 
-[^p349-6]: Ed.: [Eph. ii. 7]{.iref}.
+[^p349-6]: Ed.: [Eph. 2:7]{.iref}.
 
 [^p349-7]: Ed.: For “Christ Jesus” 1885 reads “Jesus Christ.”
 
-[^p350-1]: Ed.: [1 Tim. i. 16]{.iref}.
+[^p350-1]: Ed.: [1 Tim. 1:16]{.iref}.
 
 [^p350-2]: Ed.: 1859 reads “future.”
 
-[^p350-3]: Ed.: [Eph. ii. 3]{.iref}.
+[^p350-3]: Ed.: [Eph. 2:3]{.iref}.
 
-[^p350-4]: Ed.: [Eph. ii. 6]{.iref}.
+[^p350-4]: Ed.: [Eph. 2:6]{.iref}.
 
 [^p350-5]: Ed.: For “Christ Jesus” 1885 reads “Jesus Christ.”
 
-[^p351-1]: Ed.: [1 Tim. ii. 1]{.iref}.
+[^p351-1]: Ed.: [1 Tim. 2:1]{.iref}.
 
-[^p351-2]: Ed.: [1 Tim. ii. 2]{.iref}.
+[^p351-2]: Ed.: [1 Tim. 2:2]{.iref}.
 
 [^p352-1]: We give the marginal reading, which is a literal translation; the other is, “to be testified in due time.”
 
-[^p352-2]: Ed.: [1 Tim. ii. 3–6]{.iref}.
+[^p352-2]: Ed.: [1 Tim. 2:3–6]{.iref}.
 
 [^p352-3]: Ed.: 1859 reads “we are right in praying that they may be saved, but that the truth.”
 
@@ -398,7 +398,7 @@ And now, adorable Spirit, proceeding from the Father and the Son, descend upon a
 
 [^p356-1]: Ed.: For “yet” 1859 reads “still.”
 
-[^p357-1]: Ed.: [Eccles. xi. 4]{.iref}.
+[^p357-1]: Ed.: [Eccles. 11:4]{.iref}.
 
 [^p357-2]: Ed.: The full stop is not printed in 1856.
 
@@ -412,18 +412,18 @@ And now, adorable Spirit, proceeding from the Father and the Son, descend upon a
 
 [^p358-3]: Ed.: 1859 reads “of a warning.”
 
-[^p359-1]: Ed.: [Luke i. 17]{.iref}.
+[^p359-1]: Ed.: [Luke 1:17]{.iref}.
 
-[^p359-2]: Ed.: [Acts iv. 14]{.iref}.
+[^p359-2]: Ed.: [Acts 4:14]{.iref}.
 
-[^p359-3]: Ed.: [1 Tim. iv. 16]{.iref}.
+[^p359-3]: Ed.: [1 Tim. 4:16]{.iref}.
 
 [^p360-1]: Ed.: For “the idea” 1859 reads “that.”
 
-[^p361-1]: Ed.: [Mal. ii. 6]{.iref}.
+[^p361-1]: Ed.: [Mal. 2:6]{.iref}.
 
 [^p362-1]: Ed.: 1859 omits “as yet.”
 
 [^p363-1]: Ed.: 1885 reads “glorified.”
 
-[^p363-2]: Ed.: See [James i. 27]{.iref}.
+[^p363-2]: Ed.: See [James 1:27]{.iref}.

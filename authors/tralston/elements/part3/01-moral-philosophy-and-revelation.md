@@ -52,7 +52,7 @@ Next, this position seems inconsistent with the principles of reason, as applica
 
 The extent to which the precepts of the Old Testament are applicable to Christians under the gospel, is rendered very clear by the teachings of Christ and his apostles. To say that no portion of the Mosaic law is binding upon Christians, except what has been formally reënacted, would not only be incorrect, according to our reasoning as above, but it would be contrary to the teachings of the New Testament. Our Saviour and his apostles always referred to the Jewish Scriptures as of binding authority, except such portions as have received their complete fulfillment under the gospel, as being types or shadows of better things to come, and such as were merely ceremonial or political, and only applicable to the Mosaic economy and Jewish polity while they continued. Therefore the correct rule on the subject is, that the Old Testament teachings, embracing the writings of Moses and the prophets, are still in force, so far as they can apply to Christians under the gospel, except so far as they have been repealed or plainly set aside by the teachings and example of Christ and his apostles.
 
-It is very plain, therefore, that the types and shadows under the law have been superseded by the coming of the great Antitype, and the introduction of the substance, or “better things,” under the gospel. But as to the moral law of Moses, the substance of which was comprehensively embraced in the Decalogue, so far from it being superseded by the gospel, it has been abundantly referred to by the Saviour and his apostles—not as being abrogated by the gospel, nor yet as having been formally reënacted, but as still existing, and of binding authority, without any reënactment. In his Sermon on the Mount, in direct reference to the law of Moses, our Saviour says: “Think not that I am come to destroy the law or the prophets: I am not come to destroy, but to fulfill. For verily I say unto you, Till heaven and earth pass, one jot or one tittle shall in no wise pass from the law, till all be fulfilled. Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven; but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.” [Matt. v. 17-19]{.iref}. That this passage had reference to the whole Mosaic law, embracing its sacrificial, ceremonial,[^p739-2] []{.pb n="740"}and moral divisions, is very manifest. Even the types, the sacrifices, and the ceremonies, he came not to destroy—not to overturn or frustrate their design or import—not to pervert their significancy or destroy their intended connection with the great spiritual things in the gospel, of which they were the shadows—but “to fulfill.” And it is this ceremonial law, doubtless, to which he refers, when he says: “One jot or one tittle shall in no wise pass from the law, till all be fulfilled.” But it is equally evident that, when he pronounces condemnation on him who “shall break one of these least commandments,”[^p740-1] and expresses his approval of him who “shall do and teach them,” he refers to the Decalogue. The plain inference therefore is, that this great moral code is in force under the gospel. As no part of the law was to pass till it should be fulfilled, and as the moral law is still as susceptible of being fulfilled under the gospel as it was in the days of Moses, it still must remain alike applicable to all ages, all countries, and all dispensations.
+It is very plain, therefore, that the types and shadows under the law have been superseded by the coming of the great Antitype, and the introduction of the substance, or “better things,” under the gospel. But as to the moral law of Moses, the substance of which was comprehensively embraced in the Decalogue, so far from it being superseded by the gospel, it has been abundantly referred to by the Saviour and his apostles—not as being abrogated by the gospel, nor yet as having been formally reënacted, but as still existing, and of binding authority, without any reënactment. In his Sermon on the Mount, in direct reference to the law of Moses, our Saviour says: “Think not that I am come to destroy the law or the prophets: I am not come to destroy, but to fulfill. For verily I say unto you, Till heaven and earth pass, one jot or one tittle shall in no wise pass from the law, till all be fulfilled. Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven; but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.” [Matt. 5:17-19]{.iref}. That this passage had reference to the whole Mosaic law, embracing its sacrificial, ceremonial,[^p739-2] []{.pb n="740"}and moral divisions, is very manifest. Even the types, the sacrifices, and the ceremonies, he came not to destroy—not to overturn or frustrate their design or import—not to pervert their significancy or destroy their intended connection with the great spiritual things in the gospel, of which they were the shadows—but “to fulfill.” And it is this ceremonial law, doubtless, to which he refers, when he says: “One jot or one tittle shall in no wise pass from the law, till all be fulfilled.” But it is equally evident that, when he pronounces condemnation on him who “shall break one of these least commandments,”[^p740-1] and expresses his approval of him who “shall do and teach them,” he refers to the Decalogue. The plain inference therefore is, that this great moral code is in force under the gospel. As no part of the law was to pass till it should be fulfilled, and as the moral law is still as susceptible of being fulfilled under the gospel as it was in the days of Moses, it still must remain alike applicable to all ages, all countries, and all dispensations.
 
 Again, in his conversation with the rich young nobleman who inquired what he must “do to inherit eternal life,”[^p740-2] our Saviour fully recognizes the authority of the moral law of Moses. He does not intimate that that law was abrogated, but directs the young man to “the commandments;” and, on being asked “which,” the Saviour proceeded to quote several of them, as recorded in the Decalogue, giving evidence that he referred to the Ten Commandments written by “the finger of God” upon the tables of stone.
 
@@ -112,37 +112,37 @@ Another peculiar excellence of the teaching of morals, as exhibited in the Scrip
 
 :::
 
-[^p733-1]: Ed.: [Eccl. xii. 13]{.iref}.
+[^p733-1]: Ed.: [Eccl. 12:13]{.iref}.
 
-[^p735-1]: Ed.: See [Luke xxiv. 5]{.iref}.
+[^p735-1]: Ed.: See [Luke 24:5]{.iref}.
 
-[^p736-1]: Ed.: [Gen. ii. 9]{.iref}.
+[^p736-1]: Ed.: [Gen. 2:9]{.iref}.
 
-[^p736-2]: Ed.: See [2 Tim. iii. 17]{.iref}.
+[^p736-2]: Ed.: See [2 Tim. 3:17]{.iref}.
 
-[^p737-1]: Ed.: See [Rom. i. 25]{.iref}.
+[^p737-1]: Ed.: See [Rom. 1:25]{.iref}.
 
-[^p738-1]: Ed.: [Isa. viii. 20]{.iref}.
+[^p738-1]: Ed.: [Isa. 8:20]{.iref}.
 
-[^p739-1]: Ed.: See [2 Pet. i. 21]{.iref}.
+[^p739-1]: Ed.: See [2 Pet. 1:21]{.iref}.
 
-[^p740-1]: Ed.: [Matt. v. 19]{.iref}.
+[^p740-1]: Ed.: [Matt. 5:19]{.iref}.
 
-[^p740-2]: Ed.: [Luke x. 25]{.iref}; [Luke xviii. 18]{.iref}.
+[^p740-2]: Ed.: [Luke 10:25]{.iref}; [Luke 18:18]{.iref}.
 
-[^p740-3]: Ed.: [Rom. iii. 31]{.iref}.
+[^p740-3]: Ed.: [Rom. 3:31]{.iref}.
 
-[^p740-4]: Ed.: [Matt. xxii. 36]{.iref}.
+[^p740-4]: Ed.: [Matt. 22:36]{.iref}.
 
-[^p740-5]: Ed.: [Matt. xxii. 37-40]{.iref}.
+[^p740-5]: Ed.: [Matt. 22:37-40]{.iref}.
 
-[^p741-1]: Ed.: [Matt. xxii. 40]{.iref}.
+[^p741-1]: Ed.: [Matt. 22:40]{.iref}.
 
-[^p741-2]: Ed.: [John xxi. 25]{.iref}.
+[^p741-2]: Ed.: [John 21:25]{.iref}.
 
-[^p742-1]: Ed.: See [2 Cor. iv. 18]{.iref}.
+[^p742-1]: Ed.: See [2 Cor. 4:18]{.iref}.
 
-[^p742-2]: Ed.: [Phil. iv. 8]{.iref}.
+[^p742-2]: Ed.: [Phil. 4:8]{.iref}.
 
 [^p734-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

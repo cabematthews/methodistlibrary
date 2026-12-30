@@ -6,7 +6,7 @@ title: "Sermon 30. Upon Our Lord's Sermon on the Mount, Discourse X"
 
 ## Sermon 30. Upon Our Lord's Sermon on the Mount: Discourse X
 
-[[Matt.]{.sc} vii. 1—12.]{.epi}[^p335-1]
+[[Matt.]{.sc} 7:1—12.]{.epi}[^p335-1]
 
 *Judge not, that ye be not judged.*[^p335-2]
 
@@ -54,7 +54,7 @@ title: "Sermon 30. Upon Our Lord's Sermon on the Mount, Discourse X"
 
 []{#s30-0-11}11. All this shews a manifest want of that love, which [οὐ λογίζεται κακόν·]{lang=grc}[^p342-3] *thinketh no evil:* which never draws an unjust or unkind conclusion, from any premisses whatsoever. Love will not infer, from a person's falling once into an act of open sin, that he is accustomed so to do, that he is habitually guilty of it. And if he was habitually guilty once, love does not conclude, he is []{.pb n="343"}so still: much less, that if he is now guilty of this, therefore he is guilty of other sins also. These evil reasonings all pertain to that sinful *judging,* which our Lord here guards us against: and which we are in the highest degree concerned to avoid, if we love either God or our own souls.
 
-[]{#s30-0-12}12. But supposing we do not condemn the innocent, neither the guilty any farther than they deserve: still we may not be altogether clear of the snare. For there is a third sort of sinful *judging,* which is the condemning any person at all where there is not a sufficient evidence.[^p343-1] And be the facts we suppose ever so true, yet that does not acquit us. For they ought not to have been supposed but proved, and till they were, we ought to have formed no judgment. I say, till they were: for neither are we excused, altho' the facts admit of ever so strong proof, unless that proof be produced before we pass sentence, and compared with the evidence on the other side. Nor can we be excused, if ever we pass a full sentence, before the accused has spoken for himself. Even a Jew might teach us this, as a mere lesson of justice abstracted from mercy and brotherly love. *Doth our law,* says *Nicodemus, judge any man before it hear him and know what he doth?*[^p343-2] [*John* xvii. 51.]{.iref to="John vii. 51"}[^p343-3] Yea, a Heathen could reply, when the chief of the Jewish nation desired to have judgment against his prisoner, *It is not the manner of the Romans to*[^p343-4] judge *any man, before he that is accused have the accusers face to []{.pb n="344"}face, and have licence to answer for himself, concerning the crime laid against him.*[^p344-1]
+[]{#s30-0-12}12. But supposing we do not condemn the innocent, neither the guilty any farther than they deserve: still we may not be altogether clear of the snare. For there is a third sort of sinful *judging,* which is the condemning any person at all where there is not a sufficient evidence.[^p343-1] And be the facts we suppose ever so true, yet that does not acquit us. For they ought not to have been supposed but proved, and till they were, we ought to have formed no judgment. I say, till they were: for neither are we excused, altho' the facts admit of ever so strong proof, unless that proof be produced before we pass sentence, and compared with the evidence on the other side. Nor can we be excused, if ever we pass a full sentence, before the accused has spoken for himself. Even a Jew might teach us this, as a mere lesson of justice abstracted from mercy and brotherly love. *Doth our law,* says *Nicodemus, judge any man before it hear him and know what he doth?*[^p343-2] [*John* 17:51.]{.iref to="John 7:51"}[^p343-3] Yea, a Heathen could reply, when the chief of the Jewish nation desired to have judgment against his prisoner, *It is not the manner of the Romans to*[^p343-4] judge *any man, before he that is accused have the accusers face to []{.pb n="344"}face, and have licence to answer for himself, concerning the crime laid against him.*[^p344-1]
 
 []{#s30-0-13}13. Indeed we could not easily fall into sinful *judging,* were we only to observe that rule, which[^p344-2] another of those Heathen *Romans* affirms to have been the measure of his own practice. “I am so far, says he, from lightly believing every man's, or any man's evidence against another, that I do not easily or immediately believe a man's evidence against himself. I always allow him second thoughts, and many times council too.”[^p344-3] Go thou who art called a Christian, and do likewise, lest the Heathen[^p344-4] rise and condemn thee in that day.
 
@@ -88,304 +88,304 @@ title: "Sermon 30. Upon Our Lord's Sermon on the Mount, Discourse X"
 
 [^p335-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 335-354. The sermon was first printed in *Sermons on Several Occasions*, vol. III (1750), and the text has been compared with that volume. It has also been compared with the fifth edition of the *Sermons* in four volumes (London, 1797), which reprints the text as it stood before Wesley revised it. Differences of wording are given in the notes.
 
-[^p335-2]: Ed.: Matt. vii. 1.
+[^p335-2]: Ed.: Matt. 7:1.
 
-[^p335-3]: Ed.: Matt. vii. 2.
+[^p335-3]: Ed.: Matt. 7:2.
 
-[^p335-4]: Ed.: Matt. vii. 3.
+[^p335-4]: Ed.: Matt. 7:3.
 
-[^p335-5]: Ed.: Matt. vii. 4.
+[^p335-5]: Ed.: Matt. 7:4.
 
-[^p335-6]: Ed.: Matt. vii. 5.
+[^p335-6]: Ed.: Matt. 7:5.
 
-[^p336-1]: Ed.: Luke xi. 11.
+[^p336-1]: Ed.: Luke 11:11.
 
-[^p336-2]: Ed.: Matt. vii. 11.
+[^p336-2]: Ed.: Matt. 7:11.
 
-[^p336-3]: Ed.: Matt. vii. 12.
+[^p336-3]: Ed.: Matt. 7:12.
 
-[^p336-4]: Ed.: Mark vii. 13.
+[^p336-4]: Ed.: Mark 7:13.
 
-[^p336-5]: Ed.: Heb. xii. 14.
+[^p336-5]: Ed.: Heb. 12:14.
 
-[^p337-1]: Ed.: 1 Pet. iii. 4.
+[^p337-1]: Ed.: 1 Pet. 3:4.
 
-[^p337-2]: Ed.: Compare Phil. iii. 14.
+[^p337-2]: Ed.: Compare Phil. 3:14.
 
-[^p337-3]: Ed.: Matt. vii. 1.
+[^p337-3]: Ed.: Matt. 7:1.
 
-[^p337-4]: Ed.: Matt. vii. 2.
+[^p337-4]: Ed.: Matt. 7:2.
 
 [^p337-5]: Ed.: Compare Jude 6.
 
-[^p337-6]: Ed.: Compare Mark i. 15.
+[^p337-6]: Ed.: Compare Mark 1:15.
 
-[^p337-7]: Ed.: Compare 1 John iv. 18.
+[^p337-7]: Ed.: Compare 1 John 4:18.
 
-[^p338-1]: Ed.: Rom. ii. 5.
+[^p338-1]: Ed.: Rom. 2:5.
 
-[^p338-2]: Ed.: Compare Heb. xii. 12, 13.
+[^p338-2]: Ed.: Compare Heb. 12:12, 13.
 
-[^p338-3]: Ed.: Compare Heb. x. 39.
+[^p338-3]: Ed.: Compare Heb. 10:39.
 
-[^p338-4]: Ed.: Heb. xii. 15.
+[^p338-4]: Ed.: Heb. 12:15.
 
-[^p338-5]: Ed.: Compare 2 Pet. ii. 2.
+[^p338-5]: Ed.: Compare 2 Pet. 2:2.
 
-[^p338-6]: Ed.: James ii. 7.
+[^p338-6]: Ed.: James 2:7.
 
-[^p338-7]: Ed.: Compare 1 Thess. iv. 5.
+[^p338-7]: Ed.: Compare 1 Thess. 4:5.
 
-[^p338-8]: Ed.: Compare John xvii. 16.
+[^p338-8]: Ed.: Compare John 17:16.
 
-[^p338-9]: Ed.: Compare Gal. vi. 10.
+[^p338-9]: Ed.: Compare Gal. 6:10.
 
-[^p338-10]: Ed.: Matt. v. 14.
+[^p338-10]: Ed.: Matt. 5:14.
 
-[^p338-11]: Ed.: Matt. v. 16.
+[^p338-11]: Ed.: Matt. 5:16.
 
-[^p339-1]: Ed.: Compare 1 Cor. xi. 1.
+[^p339-1]: Ed.: Compare 1 Cor. 11:1.
 
-[^p339-2]: Ed.: Compare 2 Tim. iii. 5.
+[^p339-2]: Ed.: Compare 2 Tim. 3:5.
 
-[^p339-3]: Ed.: Luke vi. 41.
+[^p339-3]: Ed.: Luke 6:41.
 
-[^p339-4]: Ed.: Matt. vii. 3.
+[^p339-4]: Ed.: Matt. 7:3.
 
-[^p339-5]: Ed.: Matt. vii. 4.
+[^p339-5]: Ed.: Matt. 7:4.
 
-[^p339-6]: Ed.: John vi. 68.
+[^p339-6]: Ed.: John 6:68.
 
-[^p340-1]: Ed.: Matt. vii. 4.
+[^p340-1]: Ed.: Matt. 7:4.
 
-[^p340-2]: Ed.: Matt. vii. 5.
+[^p340-2]: Ed.: Matt. 7:5.
 
-[^p340-3]: Ed.: Ps. v. 9, *Prayer Book* version.
+[^p340-3]: Ed.: Ps. 5:9, *Prayer Book* version.
 
-[^p340-4]: Ed.: Compare Ps. liii. 1.
+[^p340-4]: Ed.: Compare Ps. 53:1.
 
-[^p340-5]: Ed.: Compare John iii. 36.
+[^p340-5]: Ed.: Compare John 3:36.
 
-[^p340-6]: Ed.: Compare Job xlii. 6.
+[^p340-6]: Ed.: Compare Job 42:6.
 
-[^p340-7]: Ed.: Compare 2 Sam. vi. 22.
+[^p340-7]: Ed.: Compare 2 Sam. 6:22.
 
-[^p340-8]: Ed.: Matt. xvi. 24.
+[^p340-8]: Ed.: Matt. 16:24.
 
-[^p340-9]: Ed.: Luke ix. 23.
+[^p340-9]: Ed.: Luke 9:23.
 
-[^p340-10]: Ed.: John vi. 38.
+[^p340-10]: Ed.: John 6:38.
 
-[^p340-11]: Ed.: 1 John ii. 15.
+[^p340-11]: Ed.: 1 John 2:15.
 
-[^p340-12]: Ed.: Compare Gal. vi. 14.
+[^p340-12]: Ed.: Compare Gal. 6:14.
 
-[^p340-13]: Ed.: Luke x. 42.
+[^p340-13]: Ed.: Luke 10:42.
 
-[^p341-1]: Ed.: Compare Job xiii. 25.
+[^p341-1]: Ed.: Compare Job 13:25.
 
-[^p341-2]: Ed.: Compare James iv. 14; Ps. xxxix. 15, *Prayer Book* version.
+[^p341-2]: Ed.: Compare James 4:14; Ps. 39:15, *Prayer Book* version.
 
-[^p341-3]: Ed.: Matt. vii. 5.
+[^p341-3]: Ed.: Matt. 7:5.
 
-[^p342-1]: Ed.: Rom. viii. 27.
+[^p342-1]: Ed.: Rom. 8:27.
 
-[^p342-2]: Ed.: 2 Cor. i. 12.
+[^p342-2]: Ed.: 2 Cor. 1:12.
 
-[^p342-3]: Tr.: "does not reckon up evil," or, as Wesley goes on to translate, "thinketh no evil"; 1 Cor. xiii. 5.
+[^p342-3]: Tr.: "does not reckon up evil," or, as Wesley goes on to translate, "thinketh no evil"; 1 Cor. 13:5.
 
 [^p343-1]: Ed.: 1750 and 1797 read "not sufficient evidence."
 
-[^p343-2]: Ed.: John vii. 51.
+[^p343-2]: Ed.: John 7:51.
 
-[^p343-3]: Ed.: So printed in 1750 and 1771, for John vii. 51.
+[^p343-3]: Ed.: So printed in 1750 and 1771, for John 7:51.
 
-[^p343-4]: Ed.: Acts xxv. 16.
+[^p343-4]: Ed.: Acts 25:16.
 
-[^p344-1]: Ed.: Acts xxv. 16. The speaker is Festus.
+[^p344-1]: Ed.: Acts 25:16. The speaker is Festus.
 
 [^p344-2]: Seneca.
 
 [^p344-3]: Ed.: The editor has not found this passage in Seneca.
 
-[^p344-4]: Ed.: Compare Luke x. 37; Matt. xii. 41.
+[^p344-4]: Ed.: Compare Luke 10:37; Matt. 12:41.
 
-[^p344-5]: Ed.: Matt. xviii. 15.
+[^p344-5]: Ed.: Matt. 18:15.
 
-[^p344-6]: Ed.: Matt. xviii. 15.
+[^p344-6]: Ed.: Matt. 18:15.
 
-[^p344-7]: Ed.: Matt. xviii. 16.
+[^p344-7]: Ed.: Matt. 18:16.
 
-[^p344-8]: Ed.: Matt. xviii. 17.
+[^p344-8]: Ed.: Matt. 18:17.
 
-[^p345-1]: Ed.: Matt. vii. 5.
+[^p345-1]: Ed.: Matt. 7:5.
 
-[^p345-2]: Ed.: Matt. vii. 6.
+[^p345-2]: Ed.: Matt. 7:6.
 
-[^p345-3]: Ed.: Compare Rom. x. 2.
+[^p345-3]: Ed.: Compare Rom. 10:2.
 
-[^p345-4]: Ed.: Matt. v. 48.
+[^p345-4]: Ed.: Matt. 5:48.
 
-[^p345-5]: Ed.: Heb. vi. 4.
+[^p345-5]: Ed.: Heb. 6:4.
 
-[^p345-6]: Ed.: Heb. xi. 1.
+[^p345-6]: Ed.: Heb. 11:1.
 
 [^p345-7]: Ed.: 1750 and 1797 read "by ill success."
 
-[^p345-8]: Ed.: Compare Isa. xlix. 4.
+[^p345-8]: Ed.: Compare Isa. 49:4.
 
 [^p345-9]: Ed.: 1750 and 1797 read "unto the dogs," here and at the beginning of the next section.
 
-[^p346-1]: Ed.: Matt. vii. 6.
+[^p346-1]: Ed.: Matt. 7:6.
 
-[^p346-2]: Ed.: Compare Acts xiii. 10; Eph. iv. 24.
+[^p346-2]: Ed.: Compare Acts 13:10; Eph. 4:24.
 
-[^p346-3]: Ed.: Matt. vii. 6.
+[^p346-3]: Ed.: Matt. 7:6.
 
-[^p346-4]: Tr.: "the holy thing," as Wesley goes on to translate; Matt. vii. 6.
+[^p346-4]: Tr.: "the holy thing," as Wesley goes on to translate; Matt. 7:6.
 
-[^p346-5]: Ed.: Col. i. 26.
+[^p346-5]: Ed.: Col. 1:26.
 
-[^p346-6]: Ed.: Compare Acts xix. 2.
+[^p346-6]: Ed.: Compare Acts 19:2.
 
-[^p346-7]: Ed.: Compare 2 Cor. v. 20.
+[^p346-7]: Ed.: Compare 2 Cor. 5:20.
 
-[^p346-8]: Ed.: Compare Ps. xl. 9, 10.
+[^p346-8]: Ed.: Compare Ps. 40:9, 10.
 
-[^p346-9]: Ed.: Ezek. ii. 5.
+[^p346-9]: Ed.: Ezek. 2:5.
 
-[^p346-10]: Ed.: Compare Acts xiii. 45.
+[^p346-10]: Ed.: Compare Acts 13:45.
 
-[^p346-11]: Ed.: Compare Mark iv. 33.
+[^p346-11]: Ed.: Compare Mark 4:33.
 
-[^p346-12]: Ed.: Acts ii. 38.
+[^p346-12]: Ed.: Acts 2:38.
 
-[^p347-1]: Ed.: Acts xxiv. 25.
+[^p347-1]: Ed.: Acts 24:25.
 
-[^p347-2]: Ed.: Acts xxiv. 25.
+[^p347-2]: Ed.: Acts 24:25.
 
-[^p347-3]: Ed.: Matt. vii. 6.
+[^p347-3]: Ed.: Matt. 7:6.
 
-[^p347-4]: Ed.: Phil. iii. 19.
+[^p347-4]: Ed.: Phil. 3:19.
 
-[^p347-5]: Ed.: Eph. iv. 19.
+[^p347-5]: Ed.: Eph. 4:19.
 
-[^p347-6]: Ed.: Matt. vii. 6.
+[^p347-6]: Ed.: Matt. 7:6.
 
-[^p347-7]: Ed.: Matt. xiii. 11.
+[^p347-7]: Ed.: Matt. 13:11.
 
-[^p347-8]: Ed.: 1 Cor. ii. 9.
+[^p347-8]: Ed.: 1 Cor. 2:9.
 
-[^p347-9]: Ed.: 1 Cor. ii. 9.
+[^p347-9]: Ed.: 1 Cor. 2:9.
 
-[^p347-10]: Ed.: 2 Pet. i. 4.
+[^p347-10]: Ed.: 2 Pet. 1:4.
 
-[^p347-11]: Ed.: Compare Col. i. 13.
+[^p347-11]: Ed.: Compare Col. 1:13.
 
-[^p347-12]: Ed.: 2 Pet. i. 4.
+[^p347-12]: Ed.: 2 Pet. 1:4.
 
-[^p347-13]: Ed.: 2 Pet. i. 4.
+[^p347-13]: Ed.: 2 Pet. 1:4.
 
-[^p347-14]: Ed.: 1 Cor. ii. 10.
+[^p347-14]: Ed.: 1 Cor. 2:10.
 
-[^p347-15]: Ed.: Matt. vii. 6.
+[^p347-15]: Ed.: Matt. 7:6.
 
 [^p348-1]: Ed.: Compare Jude 10.
 
-[^p348-2]: Ed.: Compare 1 Pet. iii. 9; Ps. cix. 4, *Prayer Book* version.
+[^p348-2]: Ed.: Compare 1 Pet. 3:9; Ps. 109:4, *Prayer Book* version.
 
-[^p348-3]: Ed.: Compare Rom. viii. 7.
+[^p348-3]: Ed.: Compare Rom. 8:7.
 
-[^p348-4]: Ed.: Compare James v. 20.
+[^p348-4]: Ed.: Compare James 5:20.
 
-[^p348-5]: Ed.: Compare Zech. iii. 2; Amos iv. 11.
+[^p348-5]: Ed.: Compare Zech. 3:2; Amos 4:11.
 
-[^p348-6]: Ed.: James iv. 2.
+[^p348-6]: Ed.: James 4:2.
 
-[^p348-7]: Ed.: Compare Matt. xi. 29.
+[^p348-7]: Ed.: Compare Matt. 11:29.
 
-[^p348-8]: Ed.: Rom. xii. 12.
+[^p348-8]: Ed.: Rom. 12:12.
 
-[^p349-1]: Ed.: Luke xi. 9.
+[^p349-1]: Ed.: Luke 11:9.
 
-[^p349-2]: Ed.: 1 Pet. i. 15.
+[^p349-2]: Ed.: 1 Pet. 1:15.
 
-[^p349-3]: Ed.: Compare John v. 39.
+[^p349-3]: Ed.: Compare John 5:39.
 
-[^p349-4]: Ed.: Matt. xiii. 46.
+[^p349-4]: Ed.: Matt. 13:46.
 
-[^p349-5]: Ed.: 1 John v. 4.
+[^p349-5]: Ed.: 1 John 5:4.
 
-[^p349-6]: Ed.: Compare John xiv. 27.
+[^p349-6]: Ed.: Compare John 14:27.
 
-[^p349-7]: Ed.: Compare Eph. i. 14.
+[^p349-7]: Ed.: Compare Eph. 1:14.
 
-[^p349-8]: Ed.: Compare Heb. xii. 3.
+[^p349-8]: Ed.: Compare Heb. 12:3.
 
-[^p349-9]: Ed.: Compare Phil. iii. 14.
+[^p349-9]: Ed.: Compare Phil. 3:14.
 
-[^p349-10]: Ed.: Compare Gen. xxxii. 26.
+[^p349-10]: Ed.: Compare Gen. 32:26.
 
-[^p349-11]: Ed.: Compare Ps. cxviii. 19.
+[^p349-11]: Ed.: Compare Ps. 118:19.
 
-[^p350-1]: Ed.: Luke xviii. 1. The words "to be faint" stand in 1750 as well.
+[^p350-1]: Ed.: Luke 18:1. The words "to be faint" stand in 1750 as well.
 
-[^p350-2]: Ed.: Compare Job xxvi. 11.
+[^p350-2]: Ed.: Compare Job 26:11.
 
-[^p350-3]: Ed.: Compare Matt. xxiv. 35.
+[^p350-3]: Ed.: Compare Matt. 24:35.
 
-[^p350-4]: Ed.: Matt. vii. 9.
+[^p350-4]: Ed.: Matt. 7:9.
 
-[^p350-5]: Ed.: Luke xi. 11.
+[^p350-5]: Ed.: Luke 11:11.
 
-[^p350-6]: Ed.: Matt. vii. 11.
+[^p350-6]: Ed.: Matt. 7:11.
 
-[^p350-7]: Ed.: Luke xi. 13.
+[^p350-7]: Ed.: Luke 11:13.
 
-[^p350-8]: Ed.: Luke xi. 13.
+[^p350-8]: Ed.: Luke 11:13.
 
-[^p351-1]: Ed.: 1 Cor. ii. 9.
+[^p351-1]: Ed.: 1 Cor. 2:9.
 
 [^p351-2]: Ed.: Compare the *Book of Common Prayer,* the Communion Service: "in love and charity with your neighbours."
 
-[^p351-3]: Ed.: Compare 1 Thess. iii. 12.
+[^p351-3]: Ed.: Compare 1 Thess. 3:12.
 
-[^p351-4]: Ed.: 1 John iii. 18.
+[^p351-4]: Ed.: 1 John 3:18.
 
-[^p351-5]: Ed.: Matt. vii. 12.
+[^p351-5]: Ed.: Matt. 7:12.
 
-[^p351-6]: Ed.: Compare James ii. 8.
+[^p351-6]: Ed.: Compare James 2:8.
 
 [^p351-7]: Ed.: The emperor is Alexander Severus, of whom this is told in the *Augustan History* ("Alexander Severus," chap. 51). The source is given from the editor's memory and has not been checked.
 
 [^p351-8]: Ed.: 1750 and 1797 read "minds."
 
-[^p351-9]: Ed.: Compare John i. 9.
+[^p351-9]: Ed.: Compare John 1:9.
 
-[^p351-10]: Ed.: Matt. vii. 12.
+[^p351-10]: Ed.: Matt. 7:12.
 
-[^p352-1]: Ed.: Luke i. 70.
+[^p352-1]: Ed.: Luke 1:70.
 
 [^p352-2]: Ed.: 1797 reads "circumstances."
 
-[^p353-1]: Ed.: Luke x. 28.
+[^p353-1]: Ed.: Luke 10:28.
 
-[^p353-2]: Ed.: Gal. vi. 16.
+[^p353-2]: Ed.: Gal. 6:16.
 
-[^p353-3]: Ed.: Gal. vi. 16.
+[^p353-3]: Ed.: Gal. 6:16.
 
-[^p354-1]: Ed.: Eph. i. 7.
+[^p354-1]: Ed.: Eph. 1:7.
 
-[^p354-2]: Ed.: Compare Rom. viii. 16.
+[^p354-2]: Ed.: Compare Rom. 8:16.
 
-[^p354-3]: Ed.: Acts xvi. 31.
+[^p354-3]: Ed.: Acts 16:31.
 
 [^p354-4]: Ed.: 1750 and 1797 read "that thou mayst be saved."
 
-[^p354-5]: Ed.: Compare Gal. v. 6.
+[^p354-5]: Ed.: Compare Gal. 5:6.
 
-[^p354-6]: Ed.: Compare 1 John iv. 19.
+[^p354-6]: Ed.: Compare 1 John 4:19.
 
-[^p354-7]: Ed.: Matt. xxii. 37, 39.
+[^p354-7]: Ed.: Matt. 22:37, 39.
 
-[^p354-8]: Ed.: Compare 1 Thess. ii. 20.
+[^p354-8]: Ed.: Compare 1 Thess. 2:20.

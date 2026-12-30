@@ -6,7 +6,7 @@ title: "Sermon 20. The Lord Our Righteousness"
 
 ## Sermon 20. The Lord Our Righteousness
 
-[[Jeremiah]{.sc} xxiii. 6.]{.epi}[^p58-1]
+[[Jeremiah]{.sc} 23:6.]{.epi}[^p58-1]
 
 *This is his name, whereby he shall be called,* [The Lord our righteousness.]{.sc}
 
@@ -117,27 +117,27 @@ I would, secondly, add a few words, to you who are fond of these expressions. An
 
 [^p58-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 58-79. The sermon was first printed by itself in 1766. The pamphlets say that it was preached at the chapel in West-Street, Seven Dials, on Sunday, November 24, 1765. The text has been compared with three printings dated 1766 and with one of 1770. Differences of wording are given in the notes, where "all four pamphlets" means these. This sermon is not one of the forty-four.
 
-[^p58-2]: Ed.: Compare Luke xvii. 21.
+[^p58-2]: Ed.: Compare Luke 17:21.
 
-[^p58-3]: Ed.: Rom. xiv. 17.
+[^p58-3]: Ed.: Rom. 14:17.
 
-[^p58-4]: Ed.: Compare Heb. xii. 13.
+[^p58-4]: Ed.: Compare Heb. 12:13.
 
-[^p59-1]: Ed.: Compare Ps. xvi. 3.
+[^p59-1]: Ed.: Compare Ps. 16:3.
 
-[^p59-2]: Ed.: Jer. xiii. 17.
+[^p59-2]: Ed.: Jer. 13:17.
 
-[^p59-3]: Ed.: Compare Ps. xlvi. 9.
+[^p59-3]: Ed.: Compare Ps. 46:9.
 
-[^p59-4]: Ed.: Compare Luke ii. 14.
+[^p59-4]: Ed.: Compare Luke 2:14.
 
-[^p59-5]: Ed.: Isa. ix. 6.
+[^p59-5]: Ed.: Isa. 9:6.
 
-[^p59-6]: Ed.: Rom. xii. 18.
+[^p59-6]: Ed.: Rom. 12:18.
 
 [^p59-7]: Ed.: All four pamphlets read "attacks."
 
-[^p60-1]: Ed.: Compare Eph. iv. 21.
+[^p60-1]: Ed.: Compare Eph. 4:21.
 
 [^p60-2]: Ed.: The saying is commonly given to Luther. It sums up what he often says of justification, but the editor has not found it in these words in his works.
 
@@ -147,37 +147,37 @@ I would, secondly, add a few words, to you who are fond of these expressions. An
 
 [^p61-1]: Ed.: All four pamphlets read "than in language: and a wide difference."
 
-[^p62-1]: Tr.: "He who is." Compare Exod. iii. 14 in the Septuagint, and Rom. ix. 5. The accents are irregular in 1771 and are given here in the usual form.
+[^p62-1]: Tr.: "He who is." Compare Exod. 3:14 in the Septuagint, and Rom. 9:5. The accents are irregular in 1771 and are given here in the usual form.
 
-[^p62-2]: Ed.: Rom. ix. 5.
+[^p62-2]: Ed.: Rom. 9:5.
 
 [^p62-3]: Ed.: From the Athanasian Creed.
 
-[^p62-4]: Ed.: Compare John x. 30.
+[^p62-4]: Ed.: Compare John 10:30.
 
 [^p62-5]: Ed.: So in 1771 and in all four pamphlets. The sense wants "understands."
 
-[^p62-6]: Ed.: 1 Tim. ii. 5.
+[^p62-6]: Ed.: 1 Tim. 2:5.
 
-[^p63-1]: Ed.: 1 Pet. ii. 22.
+[^p63-1]: Ed.: 1 Pet. 2:22.
 
-[^p63-2]: Ed.: Compare Mark vii. 37.
+[^p63-2]: Ed.: Compare Mark 7:37.
 
-[^p63-3]: Ed.: Compare John iv. 34; vi. 38.
+[^p63-3]: Ed.: Compare John 4:34; 6:38.
 
-[^p63-4]: Ed.: Compare Matt. iii. 15.
+[^p63-4]: Ed.: Compare Matt. 3:15.
 
-[^p63-5]: Ed.: 1 Pet. ii. 24.
+[^p63-5]: Ed.: 1 Pet. 2:24.
 
 [^p63-6]: Ed.: All four pamphlets read "at all, either in speaking or even in thinking."
 
-[^p66-1]: Ed.: Job v. 1.
+[^p66-1]: Ed.: Job 5:1.
 
 [^p66-2]: Ed.: Robert Bellarmine (1542-1621), cardinal and controversialist. The story of these dying words was often told by Protestant writers. The editor has not found which of them Wesley follows. The translation is Wesley's own.
 
-[^p66-3]: Ed.: Eph. ii. 8; Tit. iii. 5.
+[^p66-3]: Ed.: Eph. 2:8; Tit. 3:5.
 
-[^p66-4]: Ed.: Compare Rom. iii. 24.
+[^p66-4]: Ed.: Compare Rom. 3:24.
 
 [^p67-1]: Ed.: In *The Doctrine of Salvation, Faith and Good Works,* extracted from the Homilies and first published in 1738. The two passages that follow come, shortened, from the Homily of Salvation. The source is given from memory.
 
@@ -189,9 +189,9 @@ I would, secondly, add a few words, to you who are fond of these expressions. An
 
 [^p68-3]: Ed.: In Sermon 5, "Justification by Faith," i. 8. The page is that of the first collection of the *Sermons.*
 
-[^p68-4]: Ed.: Heb. ii. 9.
+[^p68-4]: Ed.: Heb. 2:9.
 
-[^p68-5]: Ed.: 2 Cor. v. 19.
+[^p68-5]: Ed.: 2 Cor. 5:19.
 
 [^p69-1]: Ed.: *A Treatise on Justification,* 1765, extracted from John Goodwin (died 1665). The title and date are given from memory.
 
@@ -199,23 +199,23 @@ I would, secondly, add a few words, to you who are fond of these expressions. An
 
 [^p69-3]: Ed.: So in 1771 and in all four pamphlets. The sense wants "hath procured."
 
-[^p69-4]: Ed.: Compare Rom. iv. 22-24.
+[^p69-4]: Ed.: Compare Rom. 4:22-24.
 
 [^p70-1]: Ed.: One of the printings of 1766, and that of 1770, read "before recited."
 
-[^p70-2]: Ed.: Compare Mark i. 15.
+[^p70-2]: Ed.: Compare Mark 1:15.
 
-[^p71-1]: Ed.: 2 Cor. i. 9.
+[^p71-1]: Ed.: 2 Cor. 1:9.
 
-[^p71-2]: Ed.: Compare 1 Cor. i. 30.
+[^p71-2]: Ed.: Compare 1 Cor. 1:30.
 
-[^p71-3]: Ed.: Compare Eph. iv. 24; Col. iii. 10.
+[^p71-3]: Ed.: Compare Eph. 4:24; Col. 3:10.
 
 [^p72-1]: Ed.: The editor has not found the source of these lines. They are in the manner of Charles Wesley.
 
-[^p72-2]: Ed.: Compare 2 Pet. i. 16.
+[^p72-2]: Ed.: Compare 2 Pet. 1:16.
 
-[^p73-1]: Ed.: Compare Rom. x. 10.
+[^p73-1]: Ed.: Compare Rom. 10:10.
 
 [^p73-2]: Ed.: William Law (1686-1761).
 
@@ -223,7 +223,7 @@ I would, secondly, add a few words, to you who are fond of these expressions. An
 
 [^p74-1]: Ed.: John Taylor (1694-1761) of Norwich, author of *The Scripture-Doctrine of Original Sin,* which Wesley answered in 1757.
 
-[^p74-2]: Ed.: Eph. ii. 12.
+[^p74-2]: Ed.: Eph. 2:12.
 
 [^p75-1]: Ed.: James Hervey (1714-1758), in *Theron and Aspasio* (1755). The source is given from memory. Wesley's words echo Hervey's again in the next paragraph.
 
@@ -233,22 +233,22 @@ I would, secondly, add a few words, to you who are fond of these expressions. An
 
 [^p76-1]: Ed.: All four pamphlets read "abuse of it."
 
-[^p76-2]: Ed.: Rom. vi. 1.
+[^p76-2]: Ed.: Rom. 6:1.
 
-[^p76-3]: Ed.: Gal. ii. 17.
+[^p76-3]: Ed.: Gal. 2:17.
 
-[^p76-4]: Ed.: Compare Heb. xii. 14.
+[^p76-4]: Ed.: Compare Heb. 12:14.
 
-[^p76-5]: Ed.: Rom. viii. 4.
+[^p76-5]: Ed.: Rom. 8:4.
 
-[^p76-6]: Ed.: Tit. ii. 12.
+[^p76-6]: Ed.: Tit. 2:12.
 
-[^p77-1]: Ed.: 2 Pet. i. 1.
+[^p77-1]: Ed.: 2 Pet. 1:1.
 
-[^p78-1]: Ed.: Gal. vi. 2.
+[^p78-1]: Ed.: Gal. 6:2.
 
-[^p78-2]: Ed.: 1 Cor. iii. 11.
+[^p78-2]: Ed.: 1 Cor. 3:11.
 
 [^p78-3]: Ed.: The three printings of 1766 read "no, not any." That of 1770 agrees with 1771.
 
-[^p79-1]: Ed.: Eph. iv. 5.
+[^p79-1]: Ed.: Eph. 4:5.

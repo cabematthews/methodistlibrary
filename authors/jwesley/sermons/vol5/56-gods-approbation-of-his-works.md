@@ -6,7 +6,7 @@ title: "Sermon 56. God's Approbation of His Works"
 
 ## Sermon 56. God's Approbation of His Works
 
-[[Genesis]{.sc} i. 31.]{.epi}[^p43-1]
+[[Genesis]{.sc} 1:31.]{.epi}[^p43-1]
 
 *And God saw every thing that he had made: and behold, it was very good.*
 
@@ -21,11 +21,11 @@ title: "Sermon 56. God's Approbation of His Works"
 | “He clothed
 | The universal face with pleasant green.”[^p44-5]
 
-He adorned it with flowers of every hue, and []{.pb n="45"}with shrubs and trees of every kind. And every part was fertile as well as beautiful: it was no where deformed by rough or ragged rocks: it did not shock the view with horrid precipices, huge chasms, or dreary caverns: with deep, impassable morasses, or deserts of barren sand. But we have not any authority to say, with some learned and ingenious Authors, That there were no mountains on the original earth, no unevennesses on its surface. It is not easy to reconcile this hypothesis, with those words of *Moses, The waters increased—and all the high hills, that were under the whole heaven were covered. Fifteen cubits upward*[^p45-1] (above the highest) *did the waters prevail; and the mountains were covered,* Gen. vii. 19, 20. We have no reason to believe, that these mountains were produced by the deluge itself. Nor[^p45-2] the least intimation of this is given: therefore we cannot doubt but they existed before it: indeed they answered many excellent purposes, beside greatly increasing the beauty of the creation, by a variety of prospects, which had been totally lost, had the earth been one extended plain. Yet we need not suppose[^p45-3] their sides were abrupt, or difficult of ascent. It is highly probable, that they rose and fell, by almost insensible degrees.
+He adorned it with flowers of every hue, and []{.pb n="45"}with shrubs and trees of every kind. And every part was fertile as well as beautiful: it was no where deformed by rough or ragged rocks: it did not shock the view with horrid precipices, huge chasms, or dreary caverns: with deep, impassable morasses, or deserts of barren sand. But we have not any authority to say, with some learned and ingenious Authors, That there were no mountains on the original earth, no unevennesses on its surface. It is not easy to reconcile this hypothesis, with those words of *Moses, The waters increased—and all the high hills, that were under the whole heaven were covered. Fifteen cubits upward*[^p45-1] (above the highest) *did the waters prevail; and the mountains were covered,* Gen. 7:19, 20. We have no reason to believe, that these mountains were produced by the deluge itself. Nor[^p45-2] the least intimation of this is given: therefore we cannot doubt but they existed before it: indeed they answered many excellent purposes, beside greatly increasing the beauty of the creation, by a variety of prospects, which had been totally lost, had the earth been one extended plain. Yet we need not suppose[^p45-3] their sides were abrupt, or difficult of ascent. It is highly probable, that they rose and fell, by almost insensible degrees.
 
-[]{#s56-0-3}3. As to the internal parts of the earth, even to this day, we have scarce any knowledge of them. Many have supposed the centre of the globe to be surrounded with an abyss of fire. Many others have imagined it to be incompassed with an abyss of water; which they supposed to be termed in scripture, *the great deep,* Gen. vii. 11: all the fountains of which were broken up, in order to the general deluge. But however this was, we are sure all things were disposed therein, with the most perfect order and harmony. []{.pb n="46"}Hence there were no agitations within the bowels of the globe: no violent convulsions: no concussions of the earth; no earthquakes: but all was unmoved as the pillars of heaven. There were then no such thing as eruptions of fire: there were no volcanos, or[^p46-1] burning mountains. Neither Vesuvius, Ætna nor Hecla, if they had any being, then poured out smoke and flame: but were covered with a verdant mantle, from the top to the bottom.
+[]{#s56-0-3}3. As to the internal parts of the earth, even to this day, we have scarce any knowledge of them. Many have supposed the centre of the globe to be surrounded with an abyss of fire. Many others have imagined it to be incompassed with an abyss of water; which they supposed to be termed in scripture, *the great deep,* Gen. 7:11: all the fountains of which were broken up, in order to the general deluge. But however this was, we are sure all things were disposed therein, with the most perfect order and harmony. []{.pb n="46"}Hence there were no agitations within the bowels of the globe: no violent convulsions: no concussions of the earth; no earthquakes: but all was unmoved as the pillars of heaven. There were then no such thing as eruptions of fire: there were no volcanos, or[^p46-1] burning mountains. Neither Vesuvius, Ætna nor Hecla, if they had any being, then poured out smoke and flame: but were covered with a verdant mantle, from the top to the bottom.
 
-[]{#s56-0-4}4. The Element of *Water,* it is probable was then mostly confined within the great abyss. In the new earth (as we are informed by the Apostle, Rev. xxi. 1,) *There will be no more sea:* none covering as now the face of the earth, and rendering so large a part of it uninhabitable by man. Hence it is probable, there was no external sea in the paradisiacal earth: none, until the great deep burst the barriers which were originally appointed for it; indeed there was not then that need of the ocean for navigation, which there is now. For either (as the poet supposes)
+[]{#s56-0-4}4. The Element of *Water,* it is probable was then mostly confined within the great abyss. In the new earth (as we are informed by the Apostle, Rev. 21:1,) *There will be no more sea:* none covering as now the face of the earth, and rendering so large a part of it uninhabitable by man. Hence it is probable, there was no external sea in the paradisiacal earth: none, until the great deep burst the barriers which were originally appointed for it; indeed there was not then that need of the ocean for navigation, which there is now. For either (as the poet supposes)
 
 | *Omnis tulit omnia tellus;*[^p46-2]
 
@@ -61,12 +61,12 @@ There was therefore, then no country that groaned under
 
 There was no violent winter, or sultry summer; no extreme either of heat or cold. No soil was burnt up by the solar heat: none uninhabitable through the want of it. Thus Earth, Water, Air and Fire all conspired together to the welfare and pleasure of man.
 
-[]{#s56-0-7}7. To the same purpose served the grateful vicissitude of light and darkness, day and night. For as the human body, though not liable to death or pain, yet needed continual sustenance by food, so although it was not liable to weariness, yet it[^p48-2] needed continual reparation by sleep. By this the springs of the animal machine were wound up from time to time, and kept always fit for the pleasing labour, for which man was designed by his Creator. Accordingly, *the evening and the morning were the first day,*[^p48-3] before sin or pain was in the world. The first natural day had one part dark, for a season of repose; one part light, for a season of labour. And even in paradise *Adam slept,* (chap. ii. 21,) before he sinned; sleep therefore belonged to innocent human nature. Yet I do not apprehend, it can be inferred from hence, that there is either darkness or sleep in heaven. Surely there is no darkness in that city of God. Is it not expressly said, (Rev. xxii. 5,) *There shall be no night there!* Indeed they have no light from the sun; but *the Lord giveth them light.*[^p48-4] So it is all day in heaven as it is all night in hell. On earth we have a mixture of both. Day and night succeed each other, till earth shall be turned to heaven. Neither can we at all credit the account given by the antient poet, concerning Sleep in heaven; although he allows *cloud-compelling Jove* to re[]{.pb n="49"}main awake, while the inferior gods were sleeping.[^p49-1] 'Tis pity therefore that our great Poet should copy so servilely after the old heathen, as to tell us,
+[]{#s56-0-7}7. To the same purpose served the grateful vicissitude of light and darkness, day and night. For as the human body, though not liable to death or pain, yet needed continual sustenance by food, so although it was not liable to weariness, yet it[^p48-2] needed continual reparation by sleep. By this the springs of the animal machine were wound up from time to time, and kept always fit for the pleasing labour, for which man was designed by his Creator. Accordingly, *the evening and the morning were the first day,*[^p48-3] before sin or pain was in the world. The first natural day had one part dark, for a season of repose; one part light, for a season of labour. And even in paradise *Adam slept,* ([chap. 2:21]{.iref to="Gen. 2:21"},) before he sinned; sleep therefore belonged to innocent human nature. Yet I do not apprehend, it can be inferred from hence, that there is either darkness or sleep in heaven. Surely there is no darkness in that city of God. Is it not expressly said, (Rev. 22:5,) *There shall be no night there!* Indeed they have no light from the sun; but *the Lord giveth them light.*[^p48-4] So it is all day in heaven as it is all night in hell. On earth we have a mixture of both. Day and night succeed each other, till earth shall be turned to heaven. Neither can we at all credit the account given by the antient poet, concerning Sleep in heaven; although he allows *cloud-compelling Jove* to re[]{.pb n="49"}main awake, while the inferior gods were sleeping.[^p49-1] 'Tis pity therefore that our great Poet should copy so servilely after the old heathen, as to tell us,
 
 | “Sleep had sealéd
 | All but the unsleeping eyes of God himself.”[^p49-2]
 
-Not so: they that *are before the throne of God* serve *him day and night,*[^p49-3] (speaking after the manner of men,) *in his temple,* Rev. vii. 15. That is, without any interval. As wicked spirits are tormented day and night, without any intermission of their misery: so holy spirits enjoy God day and night, without any intermission of their happiness.
+Not so: they that *are before the throne of God* serve *him day and night,*[^p49-3] (speaking after the manner of men,) *in his temple,* Rev. 7:15. That is, without any interval. As wicked spirits are tormented day and night, without any intermission of their misery: so holy spirits enjoy God day and night, without any intermission of their happiness.
 
 []{#s56-0-8}8. On the second day God encompassed the terraqueous globe with that noble appendage, the Atmosphere, consisting chiefly of Air, but replete with earthly particles of various kinds, and with huge volumes of water, sometimes invisible, sometimes visible, buoyed up by[^p49-4] that ethereal fire, a particle of which cleaves to every particle of air. By this the water was divided into innumerable drops, which descending, watered the earth and made it very plenteous, without incommoding any of its inhabitants. For there were then no impetuous currents of air, no tempestuous winds; no furious hail, no torrents of rain, no rolling thunders or forky lightnings. One perenial spring was perpetually smiling over the whole surface of the earth.
 
@@ -111,23 +111,23 @@ For although he left man in the hand of his own counsel,[^p55-6] to chuse good o
 
 [^p43-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 43-56; the title stands on a page of its own, p. 41. The number is that of Thomas Jackson's edition of the *Works* (1829). The sermon was first printed in the *Arminian Magazine,* vol. V (1782), pp. 341-346 and 397-403, and the text has been compared with that printing. It has no date there.
 
-[^p43-2]: Ed.: Gen. i. 10, 12, 18, 21, 25.
+[^p43-2]: Ed.: Gen. 1:10, 12, 18, 21, 25.
 
-[^p43-3]: Ed.: Ps. cxi. 4, in the *Book of Common Prayer.*
+[^p43-3]: Ed.: Ps. 111:4, in the *Book of Common Prayer.*
 
-[^p43-4]: Ed.: Compare Job xxxii. 8.
+[^p43-4]: Ed.: Compare Job 32:8.
 
 [^p44-1]: Ed.: John Hutchinson (1674–1737), whose *Works* Wesley read and criticized elsewhere.
 
-[^p44-2]: Ed.: Compare Gen. i. 1.
+[^p44-2]: Ed.: Compare Gen. 1:1.
 
-[^p44-3]: Ed.: Gen. i. 2.
+[^p44-3]: Ed.: Gen. 1:2.
 
-[^p44-4]: Ed.: Gen. i. 3.
+[^p44-4]: Ed.: Gen. 1:3.
 
 [^p44-5]: Ed.: Compare Milton, *Paradise Lost* vii. 315-316.
 
-[^p45-1]: Ed.: Gen. vii. 19.
+[^p45-1]: Ed.: Gen. 7:19.
 
 [^p45-2]: Ed.: 1782 has "Not."
 
@@ -137,11 +137,11 @@ For although he left man in the hand of his own counsel,[^p55-6] to chuse good o
 
 [^p46-2]: Tr.: "Every land bore all things." Compare Virgil, *Eclogues* iv. 39, "omnis feret omnia tellus" ("every land shall bear all things").
 
-[^p46-3]: Ed.: Compare Luke xx. 36.
+[^p46-3]: Ed.: Compare Luke 20:36.
 
-[^p46-4]: Ed.: Compare Heb. i. 7, 14.
+[^p46-4]: Ed.: Compare Heb. 1:7, 14.
 
-[^p46-5]: Ed.: Compare Ps. lxv. 9, in the *Book of Common Prayer.*
+[^p46-5]: Ed.: Compare Ps. 65:9, in the *Book of Common Prayer.*
 
 [^p47-1]: Ed.: Compare Milton, *Paradise Lost* viii. 263.
 
@@ -157,43 +157,43 @@ For although he left man in the hand of his own counsel,[^p55-6] to chuse good o
 
 [^p48-2]: Ed.: 1782 has not "it."
 
-[^p48-3]: Ed.: Gen. i. 5.
+[^p48-3]: Ed.: Gen. 1:5.
 
-[^p48-4]: Ed.: Rev. xxii. 5.
+[^p48-4]: Ed.: Rev. 22:5.
 
 [^p49-1]: Ed.: Compare Homer, *Iliad* ii. 1-2.
 
 [^p49-2]: Ed.: Compare Milton, *Paradise Lost* v. 646-647.
 
-[^p49-3]: Ed.: Rev. vii. 15.
+[^p49-3]: Ed.: Rev. 7:15.
 
 [^p49-4]: Ed.: 1782 has "with."
 
 [^p49-5]: Ed.: 1782 adds: "It pleased him first to clothe 'The universal face with pleasant green.'"
 
-[^p50-1]: Ed.: Compare Gen. i. 16; Ps. cxxxvi. 8, 9, in the *Book of Common Prayer.*
+[^p50-1]: Ed.: Compare Gen. 1:16; Ps. 136:8, 9, in the *Book of Common Prayer.*
 
 [^p50-2]: Ed.: 1782 has "imparting."
 
-[^p50-3]: Ed.: Gen. i. 16.
+[^p50-3]: Ed.: Gen. 1:16.
 
 [^p51-1]: Ed.: 1788 omits the closing bracket.
 
 [^p51-2]: Ed.: Milton, *Paradise Lost* ii. 710-711.
 
-[^p51-3]: Ed.: Compare Gen. i. 20.
+[^p51-3]: Ed.: Compare Gen. 1:20.
 
 [^p52-1]: Ed.: 1782 has "or."
 
 [^p52-2]: Ed.: 1782 has not "then."
 
-[^p52-3]: Ed.: Compare Gen. iii. 1.
+[^p52-3]: Ed.: Compare Gen. 3:1.
 
 [^p52-4]: Ed.: 1788 misprints "too."
 
 [^p53-1]: Ed.: Compare Plato, *Theaetetus* 153c, where he refers to Homer, *Iliad* viii. 19.
 
-[^p53-2]: Ed.: Compare Job xi. 12.
+[^p53-2]: Ed.: Compare Job 11:12.
 
 [^p53-3]: Ed.: 1788 misprints "is."
 
@@ -209,30 +209,30 @@ For although he left man in the hand of his own counsel,[^p55-6] to chuse good o
 
 [^p54-6]: Ed.: Soame Jenyns, in *A Free Inquiry into the Nature and Origin of Evil* (1757).
 
-[^p55-1]: Ed.: Ps. xviii. 30.
+[^p55-1]: Ed.: Ps. 18:30.
 
-[^p55-2]: Ed.: Compare 1 John iii. 8.
+[^p55-2]: Ed.: Compare 1 John 3:8.
 
-[^p55-3]: Ed.: Eccles. vii. 29.
+[^p55-3]: Ed.: Eccles. 7:29.
 
-[^p55-4]: Ed.: Compare Eccles. vii. 29.
+[^p55-4]: Ed.: Compare Eccles. 7:29.
 
 [^p55-5]: Ed.: Compare Milton, *Paradise Lost* i. 26. 1782 has "man."
 
-[^p55-6]: Ed.: Compare Ecclus. xv. 14.
+[^p55-6]: Ed.: Compare Ecclus. 15:14.
 
-[^p55-7]: Ed.: Compare Rom. viii. 22.
+[^p55-7]: Ed.: Compare Rom. 8:22.
 
 [^p55-8]: Ed.: 1782 has "consider that."
 
-[^p55-9]: Ed.: Compare Rom. viii. 28; 2 Cor. iv. 17.
+[^p55-9]: Ed.: Compare Rom. 8:28; 2 Cor. 4:17.
 
-[^p56-1]: Ed.: Rom. xi. 33.
+[^p56-1]: Ed.: Rom. 11:33.
 
 [^p56-2]: Ed.: 1782 has "and of."
 
-[^p56-3]: Ed.: Compare Rom. xi. 33.
+[^p56-3]: Ed.: Compare Rom. 11:33.
 
-[^p56-4]: Ed.: Mark vii. 37.
+[^p56-4]: Ed.: Mark 7:37.
 
-[^p56-5]: Ed.: Compare Rev. v. 13.
+[^p56-5]: Ed.: Compare Rev. 5:13.

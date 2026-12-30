@@ -10,7 +10,7 @@ The divinity of the Bible is a beautiful and harmonious system, consisting of a 
 
 All this will be obvious when it is reflected that regeneration implies what is commonly understood by experimental religion. It contemplates that vital change in the moral character which constitutes the distinctive characteristic of the Christian, and which alone can give a meetness for heaven. He who holds not the essential truth here, errs where error may be tremendously fatal; but he whose theory, experience, and life, accord with the orthodox views of regeneration, may embrace in his system of theology much “wood, hay, and stubble,” which shall be burned, “yet he himself shall be saved.”[^p417-1] In reference to this point especially, every serious inquirer after salvation should prayerfully “search the Scriptures,” in constant remembrance of the divine monition, “He that hath ears to hear, let him hear.”[^p417-2] But he that not only fatally errs on this subject, but “teaches men” to follow him, “It were better for him that a millstone were hanged about his neck, and he were drowned in the midst of the sea.”[^p417-3] May the Spirit of truth enlighten our understandings, that on this important subject we may have correct thoughts and speak right words!
 
-[]{.pb n="418"}I\. *We inquire what is implied in regeneration.* This word occurs but twice in the New Testament—[Matt. xix. 28]{.iref}, and [Titus iii. 5]{.iref}. In the first-mentioned place, the Greek word is [παλιγγενεσία]{lang=grc}, which signifies *reproduction, restoration, or renovation.* In Titus the word is the same, only varying in case, and has the same import. Although the same word, having the same general import, is used in both places, yet the learned have generally agreed that it does not imply, in both cases, a renovation of the same kind.
+[]{.pb n="418"}I\. *We inquire what is implied in regeneration.* This word occurs but twice in the New Testament—[Matt. 19:28]{.iref}, and [Titus 3:5]{.iref}. In the first-mentioned place, the Greek word is [παλιγγενεσία]{lang=grc}, which signifies *reproduction, restoration, or renovation.* In Titus the word is the same, only varying in case, and has the same import. Although the same word, having the same general import, is used in both places, yet the learned have generally agreed that it does not imply, in both cases, a renovation of the same kind.
 
 In Matthew, our Saviour says to the apostles: “Ye which have followed me, in the *regeneration* when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel.”
 
@@ -46,7 +46,7 @@ But we now inquire, *positively, what does regeneration imply?*
 
 1\. Regeneration may be defined to be *a radical change in the moral character from the love, practice, and dominion of sin, to the love of God, and to the internal exercise, and external practice, of holiness.* Or, as Mr. Watson expresses it, it is “deliverance from the bondage of sin, and the power and the will to do all things which are pleasing to God, both as to inward habits and outward acts.”
 
-The above definition, it will readily appear, is sustained by the following passages:—[1 John iii. 9]{.iref}: “Whosoever is born of God doth not commit sin; for his seed remaineth in him; and he cannot sin, because he is born of God.” [Rom. vi. 14]{.iref}: “For sin shall not have dominion over you; for ye are not under the law, but under grace.” [Verse 18]{.iref to="Rom. vi. 18"}: “Being then made free from sin, ye became the servants of righteousness.” [Verse 22]{.iref to="Rom. vi. 22"}: “But now being made free from sin, and become servants to God, ye have your fruit unto holiness; and the end everlasting life.”
+The above definition, it will readily appear, is sustained by the following passages:—[1 John 3:9]{.iref}: “Whosoever is born of God doth not commit sin; for his seed remaineth in him; and he cannot sin, because he is born of God.” [Rom. 6:14]{.iref}: “For sin shall not have dominion over you; for ye are not under the law, but under grace.” [Verse 18]{.iref to="Rom. 6:18"}: “Being then made free from sin, ye became the servants of righteousness.” [Verse 22]{.iref to="Rom. 6:22"}: “But now being made free from sin, and become servants to God, ye have your fruit unto holiness; and the end everlasting life.”
 
 The native state of the heart is hatred to God. “The carnal mind”—that is, the unrenewed sinful nature—“is enmity against God; for it is not subject to the law of God, neither indeed can be. So, then, they that are in the flesh cannot please God.”[^p420-1] It is only divine grace, regenerating the soul, that can slay this enmity, “turn back our nature’s rapid tide,” and cause the affections of the soul to flow out after God and heavenly objects. The Apostle John says: “Every one that loveth is born of God, and knoweth God;”[^p420-2] and, “He that loveth not knoweth not God.”[^p420-3] And again: “We know that we have passed from death unto life, because we love the brethren;”[^p420-4] and farther: “This is the love of God,[^p420-7] that we keep his commandments;”[^p420-5] and, “Every one which doeth righteousness is born of him.”[^p420-6]
 
@@ -56,7 +56,7 @@ From the scriptures adduced we may learn, 1. An unregenerate soul can neither lo
 
 Mr. Wesley says, in his sermon on “The New Birth,” that justification “relates to that great work which God does for us, in forgiving our []{.pb n="421"}sins;” and that regeneration “relates to the great work which God does in us, in renewing our fallen nature.” “In order of time, neither of these is before the other: in the moment we are justified by the grace of God, through the redemption that is in Jesus, we are also ‘born of the Spirit;’ but in order of thinking, as it is termed, justification precedes the new birth. We first conceive his wrath to be turned away, and then his Spirit to work in our hearts.”[^p421-1]
 
-In reference to regeneration, justification, and adoption, Mr. Watson observes: “They occur at the same time, and they all enter into the experience of the same person; so that no man is justified without being regenerated and adopted, and no man is regenerated and made a son of God who is not justified. Whenever they are mentioned in Scripture, they therefore involve and imply each other—a remark which may preserve us from some errors. Thus, with respect to our heirship, and consequent title to eternal life, in [Titus iii. 7]{.iref}, it is grounded upon our justification: ‘That being justified by his grace, we should be made *heirs* according to the hope of eternal life.’ In [1 Peter i. 3]{.iref}, it is connected with our regeneration: ‘Blessed be the God and Father of our Lord Jesus Christ, which, according to his abundant mercy, hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead, to an inheritance,’ etc. Again, in [Rom. viii. 17]{.iref}, it is grounded upon our adoption: ‘If children, then heirs.’ These passages are a sufficient proof that justification, regeneration, and adoption, are not distinct and different titles, but constitute one and the same title, through the gift of God in Christ, to the heavenly inheritance.” (Theological Institutes.)
+In reference to regeneration, justification, and adoption, Mr. Watson observes: “They occur at the same time, and they all enter into the experience of the same person; so that no man is justified without being regenerated and adopted, and no man is regenerated and made a son of God who is not justified. Whenever they are mentioned in Scripture, they therefore involve and imply each other—a remark which may preserve us from some errors. Thus, with respect to our heirship, and consequent title to eternal life, in [Titus 3:7]{.iref}, it is grounded upon our justification: ‘That being justified by his grace, we should be made *heirs* according to the hope of eternal life.’ In [1 Peter 1:3]{.iref}, it is connected with our regeneration: ‘Blessed be the God and Father of our Lord Jesus Christ, which, according to his abundant mercy, hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead, to an inheritance,’ etc. Again, in [Rom. 8:17]{.iref}, it is grounded upon our adoption: ‘If children, then heirs.’ These passages are a sufficient proof that justification, regeneration, and adoption, are not distinct and different titles, but constitute one and the same title, through the gift of God in Christ, to the heavenly inheritance.” (Theological Institutes.)
 
 II\. *We now inquire, How is the blessing of regeneration attained?* By what is the great change which it implies produced? Upon this important subject there are three leading theories.
 
@@ -93,7 +93,7 @@ Many more quotations from the most reputable Calvinistic authorities might be ad
 
 “5. But the inconsistency is not its only, and certainly not its most injurious, characteristic. In the same proportion as men are made to believe that there are no conditions on their part to their regeneration, they will be likely to fall into one of the two extremes of carelessness, or despair; either of which persisted in would be ruinous. I cannot doubt but that, in this way, tens of thousands have been ruined. We should infer that such would be the result of the doctrine from only understanding its character; and I am fully satisfied that, in my own personal acquaintance, I have met with hundreds who have been lulled in the cradle of Antinomianism on the one hand, or paralyzed with despair on the other, by this same doctrine of passive, unconditional regeneration. Calvinists, it is true, tell us this is the abuse of the doctrine; but it appears to me to be the legitimate fruit. What else could we expect? A man might as well attempt to dethrone the Mediator as to do any thing toward his own regeneration. Teach this, and carelessness ensues; Antinomian feelings will follow; or, if you arouse the mind by the curse of the law, and by the fearful doom that awaits the unregenerate, what can he do? Nothing! Hell rises from beneath to meet him, but he can do *nothing.* He looks until he is excited to frenzy, from which he very probably passes over to raving madness, or settles down into a state of gloomy despair.
 
-“6. Another very decisive objection to this doctrine is the frequent, and I may say uniform, language of Scripture. The Scriptures require us to seek, ask, knock, come to Christ, look unto God, repent, believe, open the door of the heart, receive Christ, etc. No one can fail to notice how these instructions are sprinkled over the whole volume of revelation. And, what is specially in point here, all these are spoken of, and urged upon us, as conditions of blessings that shall follow—even the blessings of salvation, of regeneration—and as conditions too, without which we cannot expect these blessings. Take one passage of many: ‘As many as received him, to them gave he power to become the sons of God, even to them that believe on his name.’ If any one doubts whether ‘becoming the sons of God,’ as expressed in this text, means regeneration, the next verse will settle it: ‘Which were *born,* not of blood, nor of the will of the flesh, nor of the will of man, but of God.’ [John i. 12, 13]{.iref}. The latter verse I may have occasion to remark upon hereafter: it is quoted here to show that the new birth is undoubtedly the subject here spoken of. And we are here expressly []{.pb n="426"}taught, in language that will bear no other interpretation, that receiving Christ and believing on his name are the conditions of regeneration. If there were no other passage in the Bible to direct our minds on this subject, this plain, unequivocal text ought to be decisive. But the truth is, this is the uniform language of Scripture. And are there any passages against these? any that say we cannot come, cannot believe, seek, etc.? or any that say this work of personal regeneration is performed independent of conditions? I know of none which will not fairly admit of a different construction. We are often met with this passage: ‘It is not of him that willeth, nor of him that runneth, but of God that showeth mercy.’ (See [Rom. ix. 16]{.iref}.) But whoever interpreteth this of personal and individual regeneration, can hardly have examined the passage carefully and candidly. But we are told, again, it is God that renews the heart; and if it is his work, it is not the work of the sinner. I grant this: this is the very sentiment I mean to maintain; but then there may be conditions—there are conditions—or else we should not hear the Psalmist *praying* for this, in language that has been preserved for the edification of all subsequent generations: ‘Create in me a clean heart, O God, and renew a right spirit within me.’ This is a practical comment on Christ’s conditional salvation: ‘Ask and ye shall receive.’ Since, then, this doctrine of passive unconditional regeneration implies unconditional election—since it is in opposition to those scriptures which teach that the Spirit and grace of God may be resisted and received in vain—since it is a virtual denial of all gracious influences upon the heart before regeneration—since it leads the abettors of the theory into gross contradictions by their endeavors to reconcile the *can* and the *cannot* of their system—since its practical tendency is to make sinners careless, or drive them to despair—and, finally, since it contradicts that numerous class of scriptures, some of which are very unequivocal, that predicate the blessings of regeneration and justification upon certain preparatory and conditional acts of the sinner—therefore we conclude that this theory cannot be true.” (Calvinistic Controversy.)
+“6. Another very decisive objection to this doctrine is the frequent, and I may say uniform, language of Scripture. The Scriptures require us to seek, ask, knock, come to Christ, look unto God, repent, believe, open the door of the heart, receive Christ, etc. No one can fail to notice how these instructions are sprinkled over the whole volume of revelation. And, what is specially in point here, all these are spoken of, and urged upon us, as conditions of blessings that shall follow—even the blessings of salvation, of regeneration—and as conditions too, without which we cannot expect these blessings. Take one passage of many: ‘As many as received him, to them gave he power to become the sons of God, even to them that believe on his name.’ If any one doubts whether ‘becoming the sons of God,’ as expressed in this text, means regeneration, the next verse will settle it: ‘Which were *born,* not of blood, nor of the will of the flesh, nor of the will of man, but of God.’ [John 1:12, 13]{.iref}. The latter verse I may have occasion to remark upon hereafter: it is quoted here to show that the new birth is undoubtedly the subject here spoken of. And we are here expressly []{.pb n="426"}taught, in language that will bear no other interpretation, that receiving Christ and believing on his name are the conditions of regeneration. If there were no other passage in the Bible to direct our minds on this subject, this plain, unequivocal text ought to be decisive. But the truth is, this is the uniform language of Scripture. And are there any passages against these? any that say we cannot come, cannot believe, seek, etc.? or any that say this work of personal regeneration is performed independent of conditions? I know of none which will not fairly admit of a different construction. We are often met with this passage: ‘It is not of him that willeth, nor of him that runneth, but of God that showeth mercy.’ (See [Rom. 9:16]{.iref}.) But whoever interpreteth this of personal and individual regeneration, can hardly have examined the passage carefully and candidly. But we are told, again, it is God that renews the heart; and if it is his work, it is not the work of the sinner. I grant this: this is the very sentiment I mean to maintain; but then there may be conditions—there are conditions—or else we should not hear the Psalmist *praying* for this, in language that has been preserved for the edification of all subsequent generations: ‘Create in me a clean heart, O God, and renew a right spirit within me.’ This is a practical comment on Christ’s conditional salvation: ‘Ask and ye shall receive.’ Since, then, this doctrine of passive unconditional regeneration implies unconditional election—since it is in opposition to those scriptures which teach that the Spirit and grace of God may be resisted and received in vain—since it is a virtual denial of all gracious influences upon the heart before regeneration—since it leads the abettors of the theory into gross contradictions by their endeavors to reconcile the *can* and the *cannot* of their system—since its practical tendency is to make sinners careless, or drive them to despair—and, finally, since it contradicts that numerous class of scriptures, some of which are very unequivocal, that predicate the blessings of regeneration and justification upon certain preparatory and conditional acts of the sinner—therefore we conclude that this theory cannot be true.” (Calvinistic Controversy.)
 
 2\. The *second* theory of regeneration is that which rejects from this work all *direct influence of the Holy Spirit,* and attributes the entire change to a mere intellectual process, by which the truth of the gospel is accredited, and an external obedience rendered, to the rite of baptism.
 
@@ -133,7 +133,7 @@ Such a view of the subject seems more congenial to infidelity than religion; but
 
 \(4) This theory of regeneration, by the mere exercise of our native powers, *contradicts those scriptures that attribute this work directly to God.*[^p431-2]
 
-[]{.pb n="432"}These passages are numerous and explicit. It is said: “But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name; which were born, not *of blood,* nor *of the will of the flesh,* nor *of the will of man,* but *of God.*” [John i. 12, 13]{.iref}. Here “the power to become the sons of God,” or being “born,” is not represented to be by mental or physical influence—it is attributed directly to “God.”
+[]{.pb n="432"}These passages are numerous and explicit. It is said: “But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name; which were born, not *of blood,* nor *of the will of the flesh,* nor *of the will of man,* but *of God.*” [John 1:12, 13]{.iref}. Here “the power to become the sons of God,” or being “born,” is not represented to be by mental or physical influence—it is attributed directly to “God.”
 
 Again: the very terms by which this change is uniformly expressed, if it be not effected by a direct influence of God, are calculated to mislead. It is called a “creation,” a “translation,” “renewal,” and it is repeatedly expressed by the phrase, “born of God.”
 
@@ -233,43 +233,43 @@ From all that has been said, we conclude that regeneration is neither a work of 
 
 :::
 
-[^p417-1]: Ed.: See [1 Cor. iii. 15]{.iref}.
+[^p417-1]: Ed.: See [1 Cor. 3:15]{.iref}.
 
-[^p417-2]: Ed.: [Matt. xi. 15]{.iref}; [Mark iv. 9]{.iref}; [Luke viii. 8]{.iref}; [Luke xiv. 35]{.iref}.
+[^p417-2]: Ed.: [Matt. 11:15]{.iref}; [Mark 4:9]{.iref}; [Luke 8:8]{.iref}; [Luke 14:35]{.iref}.
 
-[^p417-3]: Ed.: [Matt. xviii. 6]{.iref}.
+[^p417-3]: Ed.: [Matt. 18:6]{.iref}.
 
-[^p418-1]: Ed.: [Tit. iii. 5]{.iref}.
+[^p418-1]: Ed.: [Tit. 3:5]{.iref}.
 
-[^p419-1]: Ed.: See [John v. 24]{.iref}.
+[^p419-1]: Ed.: See [John 5:24]{.iref}.
 
-[^p419-2]: Ed.: See [Matt. vii. 21]{.iref}.
+[^p419-2]: Ed.: See [Matt. 7:21]{.iref}.
 
-[^p419-3]: Ed.: See [Rom. vii. 22]{.iref}.
+[^p419-3]: Ed.: See [Rom. 7:22]{.iref}.
 
-[^p420-1]: Ed.: [Rom. viii. 7, 8]{.iref}.
+[^p420-1]: Ed.: [Rom. 8:7, 8]{.iref}.
 
-[^p420-2]: Ed.: [1 John iv. 7]{.iref}.
+[^p420-2]: Ed.: [1 John 4:7]{.iref}.
 
-[^p420-3]: Ed.: [1 John iv. 8]{.iref}.
+[^p420-3]: Ed.: [1 John 4:8]{.iref}.
 
-[^p420-4]: Ed.: [1 John iii. 14]{.iref}.
+[^p420-4]: Ed.: [1 John 3:14]{.iref}.
 
-[^p420-5]: Ed.: [1 John v. 3]{.iref}.
+[^p420-5]: Ed.: [1 John 5:3]{.iref}.
 
-[^p420-6]: Ed.: See [1 John ii. 29]{.iref}.
+[^p420-6]: Ed.: See [1 John 2:29]{.iref}.
 
-[^p421-1]: Ed.: See [John iii. 6]{.iref}.
+[^p421-1]: Ed.: See [John 3:6]{.iref}.
 
 [^p422-1]: Ed.: Printed “Confesssion.”
 
 [^p423-1]: As Dr. Fisk uses “*conversion*” as synonymous with *regeneration,* we have generally substituted *regeneration,* as a term more definite, and less liable to be misunderstood. The Doctor’s remarks only apply to *conversion* in the sense of *regeneration.*
 
-[^p430-1]: Ed.: [Ps. lxxii. 6]{.iref}.
+[^p430-1]: Ed.: [Ps. 72:6]{.iref}.
 
-[^p431-1]: Ed.: [Rom. viii. 14]{.iref}.
+[^p431-1]: Ed.: [Rom. 8:14]{.iref}.
 
-[^p432-1]: Ed.: See [Eph. iii. 20]{.iref}.
+[^p432-1]: Ed.: See [Eph. 3:20]{.iref}.
 
 [^p420-7]: Ed.: No comma can be seen here in the printed page. It is supplied.
 

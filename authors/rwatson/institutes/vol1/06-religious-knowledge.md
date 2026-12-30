@@ -93,21 +93,21 @@ Since, then, these erroneous and mischievous views concerning God, Providence, a
 
 [^p46-9]: [Enfield]{.sc}’s *History of Philosophy,* lib. 2, cap. 9.
 
-[^e46-1]: Ed.: [Ps. ix. 9; xlvi. 1]{.iref}.
+[^e46-1]: Ed.: [Ps. 9:9; 46:1]{.iref}.
 
-[^e46-2]: Ed.: [Heb. xii. 10]{.iref}.
+[^e46-2]: Ed.: [Heb. 12:10]{.iref}.
 
 [^p47-1]: De Leg. lib. 4.
 
-[^p47-2]: The testimony of Missionaries, who see the actual effects of Paganism in the different countries where they labour, is particularly valuable. On the point mentioned in the text, the Wesleyan Missionaries thus speak of the state of the Cingalese:—“We feel ourselves incapable of giving you a full view of the deplorable state of a people, who believe that all things are governed by chance; who find malignant gods, or devils, in every planet, whose influence over mankind they consider to be exceeding great, and the agents who inflict all the evil that men suffer in the world. A people so circumstanced need no addition to their miseries, but are objects toward which Christian pity will extend itself, as far as the voice of their case can reach. They are literally, through fear of death or malignant demons, all their life-time subject to bondage.” \[Ed.: Heb. ii. 15.\]
+[^p47-2]: The testimony of Missionaries, who see the actual effects of Paganism in the different countries where they labour, is particularly valuable. On the point mentioned in the text, the Wesleyan Missionaries thus speak of the state of the Cingalese:—“We feel ourselves incapable of giving you a full view of the deplorable state of a people, who believe that all things are governed by chance; who find malignant gods, or devils, in every planet, whose influence over mankind they consider to be exceeding great, and the agents who inflict all the evil that men suffer in the world. A people so circumstanced need no addition to their miseries, but are objects toward which Christian pity will extend itself, as far as the voice of their case can reach. They are literally, through fear of death or malignant demons, all their life-time subject to bondage.” \[Ed.: Heb. 2:15.\]
 
-[^e47-1]: Ed.: [1 Cor. viii. 5]{.iref}.
+[^e47-1]: Ed.: [1 Cor. 8:5]{.iref}.
 
 [^p49-3]: “Interim tamen vix ulli fuere, (quæ humanæ mentis caligo, atque imbecillitas est,) qui non inciderint in errorem illum de *refusione in Animam mundi.* Nimirum, sicut existimarunt singulorum animas particulas esse animæ mundanæ quarum quælibet suo corpore, ut aqua vase, effluere, ac animæ mundi, e quâ deducta fuerit, iterum uniri.”—[Gassendi]{.sc} *Animadv. in Lib.* 10, \[Tr.: “Meanwhile there have been scarcely any (such is the darkness and weakness of the human mind) who have not fallen into that error of the *refusion into the Soul of the world.* For just as they judged that the souls of individuals were particles of the soul of the world, each of which is enclosed in its own body as water in a vessel, so they judged that each flows out, and is united again to the soul of the world from which it had been drawn.”\] *Diog. Laertii, p.* 550.
 
 [^p50-4]: [Ward]{.sc}’s *View of the Hindoos,* 8vo. vol. ii, p. 177, 178.
 
-[^e50-1]: Ed.: [1 Cor. i. 21]{.iref}.
+[^e50-1]: Ed.: [1 Cor. 1:21]{.iref}.
 
 [^p51-5]: Ep. 9.
 

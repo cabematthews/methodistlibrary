@@ -49,9 +49,9 @@ Even in Protestant countries indulgences are granted, though with more reserve a
 
 It seems useless to enter upon any refutation of the dogma of indulgences; to state it is to refute it.
 
-By referring to [Matt. xvi. 19]{.iref}, “I will give unto thee the keys of the kingdom of heaven,” etc.; [John xxi. 17]{.iref}, “Feed my sheep,” and the like passages of Scripture which have no reference whatever to the subject, Romanists acknowledge that the Bible affords no support to this detestable dogma.
+By referring to [Matt. 16:19]{.iref}, “I will give unto thee the keys of the kingdom of heaven,” etc.; [John 21:17]{.iref}, “Feed my sheep,” and the like passages of Scripture which have no reference whatever to the subject, Romanists acknowledge that the Bible affords no support to this detestable dogma.
 
-[]{.pb n="259"}Thomas Aquinas refers to the history of the adulterous woman (John viii.), the incestuous Corinthians ([1 Cor. v.; 2 Cor. ii.]{.iref})—sinners who were pardoned without making satisfaction. But every sinner is pardoned without making satisfaction—the only satisfaction for sins has been made by Jesus Christ, and is obtained alone by repentance and faith. But the richest argument is that advanced by Aquinas: “The Church general is infallible, and as it sanctions and practices indulgences, indulgences must be valid.” How can any one answer such arguments? The Catholic Church is not infallible; it has greatly erred, and we adduce this dogma of indulgences as a proof of the assertion.
+[]{.pb n="259"}Thomas Aquinas refers to the history of the adulterous woman (John 8), the incestuous Corinthians ([1 Cor. 5; 2 Cor. 2]{.iref})—sinners who were pardoned without making satisfaction. But every sinner is pardoned without making satisfaction—the only satisfaction for sins has been made by Jesus Christ, and is obtained alone by repentance and faith. But the richest argument is that advanced by Aquinas: “The Church general is infallible, and as it sanctions and practices indulgences, indulgences must be valid.” How can any one answer such arguments? The Catholic Church is not infallible; it has greatly erred, and we adduce this dogma of indulgences as a proof of the assertion.
 
 Indulgences are incompatible with the doctrine of justification by faith, the sanctification of the Spirit, a life of penitence and obedience, the promise of free and full pardon to all who truly repent and unfeignedly believe the gospel.
 
@@ -61,6 +61,6 @@ They impiously exalt the hierarchy, miserably delude the besotted people, encour
 
 [^p256-1]: “History of the Reformation,” Book III., chap. 1.
 
-[^e257-1]: Ed.: [Matt. xiii. 16]{.iref}.
+[^e257-1]: Ed.: [Matt. 13:16]{.iref}.
 
 [^p258-1]: “Rome in the Nineteenth Century,” Vol. II., pp. 267–270.

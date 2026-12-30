@@ -52,8 +52,8 @@ This substantially agrees with the creeds of orthodox Protestants generally. Acc
 
 :::
 
-[^p938-1]: Ed.: [Luke xxii. 19]{.iref}; [1 Cor. xi. 24]{.iref}.
+[^p938-1]: Ed.: [Luke 22:19]{.iref}; [1 Cor. 11:24]{.iref}.
 
-[^p938-2]: Ed.: [Matt. xxviii. 19]{.iref}.
+[^p938-2]: Ed.: [Matt. 28:19]{.iref}.
 
 [^p938-3]: Ed.: Printed “exerise.”

@@ -6,7 +6,7 @@ title: "Sermon 22. Upon Our Lord's Sermon on the Mount, Discourse II"
 
 ## Sermon 22. Upon Our Lord's Sermon on the Mount: Discourse II
 
-[[Matt.]{.sc} v. 5, 6, 7.]{.epi}[^p106-1]
+[[Matt.]{.sc} 5:5, 6, 7.]{.epi}[^p106-1]
 
 *Blessed are the meek; for they shall inherit the earth.*[^p106-2]
 
@@ -26,7 +26,7 @@ title: "Sermon 22. Upon Our Lord's Sermon on the Mount, Discourse II"
 
 []{#s22-1-6}6. 'Tis evident,[^p109-1] this divine temper, is not only to abide, but to increase in us day by day. Occasions of exercising, and thereby increasing it, will never be wanting while we remain upon earth. We *have need of patience, that after*[^p109-2] we *have done* and suffered *the will of* God, we *may receive the promise.*[^p109-3] We have need of resignation, that we may in all circumstances say, *Not as I will, but as thou wilt.*[^p109-4] And we have need of *gentleness toward all men;*[^p109-5] but especially toward the evil and unthankful: otherwise we shall be overcome of evil, instead of overcoming evil with good.[^p109-6]
 
-[]{#s22-1-7}7. Nor does meekness restrain only the outward act, as the Scribes and Pharisees taught of old, and the miserable teachers, who are not taught of God, will not fail to do in all ages. Our Lord guards against this, and shews the true extent of it, in the following words: *Ye have heard that it was said by them of old time, Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment,* [ver. 21, &c.]{.iref to="Matt. v. 21"}
+[]{#s22-1-7}7. Nor does meekness restrain only the outward act, as the Scribes and Pharisees taught of old, and the miserable teachers, who are not taught of God, will not fail to do in all ages. Our Lord guards against this, and shews the true extent of it, in the following words: *Ye have heard that it was said by them of old time, Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment,* [ver. 21, &c.]{.iref to="Matt. 5:21"}
 
 *But I say unto you, that whosoever shall be angry with his brother without a cause shall be in danger of the judgment; and whosoever shall say to his brother, Raca, shall be in danger of the council: but whosoever shall say, Thou fool, shall be in danger of hell-fire.*[^p109-7] []{.pb n="110"}
 
@@ -44,7 +44,7 @@ But would not one be inclined to prefer the reading of those copies, which omit 
 
 []{#s22-1-10}10. And whereas men naturally imagine, that God will excuse their defect in some duties, for their exactness in others, our Lord next takes care to cut off that vain, though common imagination. He shews, That it is impossible for any sinner to *commute* with God: who will not accept []{.pb n="112"}one duty for another, nor take a part of obedience for the whole. He warns us, That the performing our duty to God, will not excuse us from our duty to our neighbour: that works of piety, as they are called, will be so far from commending us to God, if we are wanting in charity, that on the contrary, that want of charity will make all those works an abomination to the Lord.
 
-*Therefore, if thou bring thy gift to the altar, and there remembrest that thy brother hath ought against thee,*[^p112-1] on account of thy unkind behaviour toward him, of thy calling him, *Raca,* or *Thou fool;* think not that thy gift will atone for thy anger; or that it will find any acceptance with God, so long as thy conscience is defiled with the guilt of unrepented sin. *Leave there thy gift before the altar, and go thy way, first be reconciled to thy brother,*[^p112-2] (at least, do all that in thee lies toward being reconciled) *and then come and offer thy gift,* [ver. 23, 24.]{.iref to="Matt. v. 23, 24"}
+*Therefore, if thou bring thy gift to the altar, and there remembrest that thy brother hath ought against thee,*[^p112-1] on account of thy unkind behaviour toward him, of thy calling him, *Raca,* or *Thou fool;* think not that thy gift will atone for thy anger; or that it will find any acceptance with God, so long as thy conscience is defiled with the guilt of unrepented sin. *Leave there thy gift before the altar, and go thy way, first be reconciled to thy brother,*[^p112-2] (at least, do all that in thee lies toward being reconciled) *and then come and offer thy gift,* [ver. 23, 24.]{.iref to="Matt. 5:23, 24"}
 
 []{#s22-1-11}11. And let there be no delay in what so nearly concerneth thy soul. *Agree with thine adversary quickly*—Now: upon the spot—*while thou art in the way with him*—If it be possible, before he go out of thy sight—*Lest at any time the adversary deliver thee to the judge*[^p112-3]—Lest he appeal to God, the judge of all,[^p112-4] *and the Judge deliver thee to the officer,*[^p112-5] to *Satan,* the executioner of the wrath of God, *and thou be cast into prison,*[^p112-6] into hell, there to be reserved to the []{.pb n="113"}judgment of the great day. *Verily I say unto thee, thou shalt by no means come out thence, till thou hast paid the uttermost farthing.*[^p113-1] But this it is impossible for thee ever to do; seeing thou hast nothing to pay. Therefore if thou art once in that prison, the smoke of thy torment must *ascend up for ever and ever.*[^p113-2]
 
@@ -122,211 +122,211 @@ The word used by our Lord, more immediately implies, the compassionate, the tend
 
 [^p106-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 106-133. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p106-2]: Ed.: Matt. v. 5.
+[^p106-2]: Ed.: Matt. 5:5.
 
-[^p106-3]: Ed.: Matt. v. 6.
+[^p106-3]: Ed.: Matt. 5:6.
 
-[^p106-4]: Ed.: Matt. v. 7.
+[^p106-4]: Ed.: Matt. 5:7.
 
-[^p106-5]: Ed.: Song of Sol. ii. 11, 12.
+[^p106-5]: Ed.: Song of Sol. 2:11, 12.
 
-[^p106-6]: Ed.: Compare John xiv. 16.
+[^p106-6]: Ed.: Compare John 14:16.
 
-[^p106-7]: Ed.: Luke i. 47.
+[^p106-7]: Ed.: Luke 1:47.
 
-[^p107-1]: Ed.: Matt. v. 5.
+[^p107-1]: Ed.: Matt. 5:5.
 
-[^p108-1]: Ed.: 1 Sam. iii. 18.
+[^p108-1]: Ed.: 1 Sam. 3:18.
 
 [^p108-2]: Ed.: 1797 reads "they can only suffer it."
 
-[^p108-3]: Ed.: Compare 1 Kings xix. 10.
+[^p108-3]: Ed.: Compare 1 Kings 19:10.
 
 [^p108-4]: Ed.: 1797 reads "hatred."
 
 [^p109-1]: Ed.: The 1771 printing numbers this paragraph 9; it stands between 5 and 7.
 
-[^p109-2]: Ed.: Heb. x. 36.
+[^p109-2]: Ed.: Heb. 10:36.
 
-[^p109-3]: Ed.: Heb. x. 36.
+[^p109-3]: Ed.: Heb. 10:36.
 
-[^p109-4]: Ed.: Matt. xxvi. 39.
+[^p109-4]: Ed.: Matt. 26:39.
 
-[^p109-5]: Ed.: Compare 2 Tim. ii. 24; Tit. iii. 2.
+[^p109-5]: Ed.: Compare 2 Tim. 2:24; Tit. 3:2.
 
-[^p109-6]: Ed.: Rom. xii. 21.
+[^p109-6]: Ed.: Rom. 12:21.
 
-[^p109-7]: Ed.: Matt. v. 21, 22.
+[^p109-7]: Ed.: Matt. 5:21, 22.
 
-[^p110-1]: Ed.: Matt. v. 22.
+[^p110-1]: Ed.: Matt. 5:22.
 
-[^p110-2]: Ed.: Matt. v. 21.
+[^p110-2]: Ed.: Matt. 5:21.
 
-[^p110-3]: Tr.: "is liable," which Wesley renders "shall be obnoxious," that is, exposed or liable. The Greek of Matt. v. 22 reads [ἔνοχος ἔσται]{lang=grc}, "shall be liable"; the text here keeps what is printed in 1771.
+[^p110-3]: Tr.: "is liable," which Wesley renders "shall be obnoxious," that is, exposed or liable. The Greek of Matt. 5:22 reads [ἔνοχος ἔσται]{lang=grc}, "shall be liable"; the text here keeps what is printed in 1771.
 
 [^p110-4]: Tr.: "without cause," the word Wesley translates next.
 
-[^p110-5]: Ed.: Eph. iv. 26.
+[^p110-5]: Ed.: Eph. 4:26.
 
-[^p110-6]: Ed.: Mark iii. 5.
+[^p110-6]: Ed.: Mark 3:5.
 
-[^p110-7]: Ed.: Matt. v. 22.
+[^p110-7]: Ed.: Matt. 5:22.
 
 [^p111-1]: Ed.: 1797 reads "shall."
 
-[^p111-2]: Ed.: Matt. v. 22.
+[^p111-2]: Ed.: Matt. 5:22.
 
-[^p111-3]: Ed.: Gen. xviii. 25.
+[^p111-3]: Ed.: Gen. 18:25.
 
-[^p111-4]: Ed.: Matt. v. 22.
+[^p111-4]: Ed.: Matt. 5:22.
 
-[^p111-5]: Ed.: Eph. iv. 27.
+[^p111-5]: Ed.: Eph. 4:27.
 
-[^p111-6]: Ed.: Compare Josh. xv. 8; 2 Kings xxiii. 10.
+[^p111-6]: Ed.: Compare Josh. 15:8; 2 Kings 23:10.
 
 [^p111-7]: Tr.: "the land of Hinnom."
 
-[^p112-1]: Ed.: Matt. v. 23.
+[^p112-1]: Ed.: Matt. 5:23.
 
-[^p112-2]: Ed.: Matt. v. 24.
+[^p112-2]: Ed.: Matt. 5:24.
 
-[^p112-3]: Ed.: Matt. v. 25.
+[^p112-3]: Ed.: Matt. 5:25.
 
-[^p112-4]: Ed.: Heb. xii. 23.
+[^p112-4]: Ed.: Heb. 12:23.
 
-[^p112-5]: Ed.: Luke xii. 58.
+[^p112-5]: Ed.: Luke 12:58.
 
-[^p112-6]: Ed.: Matt. v. 25.
+[^p112-6]: Ed.: Matt. 5:25.
 
-[^p113-1]: Ed.: Matt. v. 25, 26.
+[^p113-1]: Ed.: Matt. 5:25, 26.
 
-[^p113-2]: Ed.: Rev. xiv. 11.
+[^p113-2]: Ed.: Rev. 14:11.
 
-[^p113-3]: Ed.: Ps. xxxvii. 11.
+[^p113-3]: Ed.: Ps. 37:11.
 
-[^p113-4]: Ed.: Ps. lxxvi. 9, *Prayer Book* version.
+[^p113-4]: Ed.: Ps. 76:9, *Prayer Book* version.
 
-[^p113-5]: Ed.: Ps. lxxvi. 10, *Prayer Book* version.
+[^p113-5]: Ed.: Ps. 76:10, *Prayer Book* version.
 
-[^p113-6]: Ed.: Compare 2 Pet. i. 3.
+[^p113-6]: Ed.: Compare 2 Pet. 1:3.
 
-[^p113-7]: Ed.: 1 Tim. vi. 17.
+[^p113-7]: Ed.: 1 Tim. 6:17.
 
-[^p113-8]: Ed.: Luke xxi. 19.
+[^p113-8]: Ed.: Luke 21:19.
 
-[^p114-1]: Ed.: 2 Pet. iii. 13.
+[^p114-1]: Ed.: 2 Pet. 3:13.
 
 [^p114-2]: Ed.: So printed in 1771, for "Revelation."
 
-[^p114-3]: Ed.: Rev. xx. 1, 2, 4.
+[^p114-3]: Ed.: Rev. 20:1, 2, 4.
 
-[^p114-4]: Ed.: Rev. xx. 4.
+[^p114-4]: Ed.: Rev. 20:4.
 
-[^p114-5]: Ed.: Rev. xx. 5, 6.
+[^p114-5]: Ed.: Rev. 20:5, 6.
 
-[^p114-6]: Ed.: Rev. xx. 1, 2, 4, 5, 6, shortened.
+[^p114-6]: Ed.: Rev. 20:1, 2, 4, 5, 6, shortened.
 
 [^p115-1]: Ed.: 1797 reads "which do hunger."
 
-[^p115-2]: Ed.: Matt. v. 6.
+[^p115-2]: Ed.: Matt. 5:6.
 
-[^p115-3]: Ed.: Phil. ii. 5.
+[^p115-3]: Ed.: Phil. 2:5.
 
 [^p115-4]: Ed.: 1797 reads "which do hunger."
 
-[^p115-5]: Ed.: Matt. v. 6.
+[^p115-5]: Ed.: Matt. 5:6.
 
 [^p115-6]: Ed.: So printed in 1771, for "appetites."
 
-[^p116-1]: Ed.: Compare Col. iii. 10.
+[^p116-1]: Ed.: Compare Col. 3:10.
 
-[^p117-1]: Ed.: Ps. xlii. 2, *Prayer Book* version.
+[^p117-1]: Ed.: Ps. 42:2, *Prayer Book* version.
 
-[^p117-2]: Ed.: Job xv. 2.
+[^p117-2]: Ed.: Job 15:2.
 
-[^p117-3]: Ed.: 1 Thess. v. 22.
+[^p117-3]: Ed.: 1 Thess. 5:22.
 
-[^p117-4]: Ed.: Tit. ii. 14.
+[^p117-4]: Ed.: Tit. 2:14.
 
-[^p117-5]: Ed.: Col. iii. 3.
+[^p117-5]: Ed.: Col. 3:3.
 
-[^p117-6]: Ed.: 1 Cor. vi. 17.
+[^p117-6]: Ed.: 1 Cor. 6:17.
 
-[^p117-7]: Ed.: 1 Cor. vi. 17.
+[^p117-7]: Ed.: 1 Cor. 6:17.
 
-[^p117-8]: Ed.: 1 John i. 3.
+[^p117-8]: Ed.: 1 John 1:3.
 
-[^p117-9]: Ed.: 1 John i. 7.
+[^p117-9]: Ed.: 1 John 1:7.
 
-[^p117-10]: Ed.: 1 John i. 7.
+[^p117-10]: Ed.: 1 John 1:7.
 
-[^p117-11]: Ed.: 1 John iii. 3.
+[^p117-11]: Ed.: 1 John 3:3.
 
-[^p118-1]: Ed.: Matt. v. 6.
+[^p118-1]: Ed.: Matt. 5:6.
 
 [^p118-2]: Ed.: 1797 reads "things."
 
-[^p118-3]: Ed.: Eph. iv. 24.
+[^p118-3]: Ed.: Eph. 4:24.
 
-[^p118-4]: Ed.: Ps. xxi. 3, *Prayer Book* version.
+[^p118-4]: Ed.: Ps. 21:3, *Prayer Book* version.
 
-[^p118-5]: Ed.: Ps. cvi. 5, *Prayer Book* version.
+[^p118-5]: Ed.: Ps. 106:5, *Prayer Book* version.
 
-[^p118-6]: Ed.: Ps. cv. 40.
+[^p118-6]: Ed.: Ps. 105:40.
 
-[^p118-7]: Ed.: Ps. xxxvi. 8, *Prayer Book* version.
+[^p118-7]: Ed.: Ps. 36:8, *Prayer Book* version.
 
-[^p118-8]: Ed.: John iv. 14.
+[^p118-8]: Ed.: John 4:14.
 
 [^p118-9]: Ed.: Wesley does not say where these lines come from, and the editor has not found the source.
 
-[^p118-10]: Ed.: Matt. v. 6.
+[^p118-10]: Ed.: Matt. 5:6.
 
-[^p118-11]: Ed.: Compare Mark x. 48.
+[^p118-11]: Ed.: Compare Mark 10:48.
 
-[^p118-12]: Ed.: Luke xvii. 13; compare Mark x. 47, 48.
+[^p118-12]: Ed.: Luke 17:13; compare Mark 10:47, 48.
 
-[^p118-13]: Ed.: 1 Pet. i. 16.
+[^p118-13]: Ed.: 1 Pet. 1:16.
 
-[^p118-14]: Ed.: Isa. lv. 2.
+[^p118-14]: Ed.: Isa. 55:2.
 
-[^p118-15]: Ed.: Isa. lv. 2.
+[^p118-15]: Ed.: Isa. 55:2.
 
-[^p119-1]: Ed.: Compare Phil. iii. 8.
+[^p119-1]: Ed.: Compare Phil. 3:8.
 
-[^p119-2]: Ed.: Phil. iii. 8.
+[^p119-2]: Ed.: Phil. 3:8.
 
-[^p119-3]: Ed.: Phil. iii. 8.
+[^p119-3]: Ed.: Phil. 3:8.
 
-[^p119-4]: Ed.: 2 Tim. iii. 5.
+[^p119-4]: Ed.: 2 Tim. 3:5.
 
-[^p119-5]: Ed.: John vi. 63.
+[^p119-5]: Ed.: John 6:63.
 
-[^p119-6]: Ed.: 1 John iv. 13, 16.
+[^p119-6]: Ed.: 1 John 4:13, 16.
 
-[^p119-7]: Ed.: Heb. xii. 24; vi. 19; x. 19.
+[^p119-7]: Ed.: Heb. 12:24; 6:19; 10:19.
 
-[^p119-8]: Ed.: Eph. ii. 6.
+[^p119-8]: Ed.: Eph. 2:6.
 
-[^p119-9]: Ed.: Eph. ii. 12.
+[^p119-9]: Ed.: Eph. 2:12.
 
-[^p119-10]: Ed.: Eph. ii. 1.
+[^p119-10]: Ed.: Eph. 2:1.
 
-[^p119-11]: Ed.: Matt. v. 7.
+[^p119-11]: Ed.: Matt. 5:7.
 
-[^p120-1]: Ed.: Matt. xxii. 39.
+[^p120-1]: Ed.: Matt. 22:39.
 
-[^p120-2]: Ed.: 1 Cor. xiii. 1, 2.
+[^p120-2]: Ed.: 1 Cor. 13:1, 2.
 
-[^p120-3]: Ed.: 1 Cor. xiii. 3.
+[^p120-3]: Ed.: 1 Cor. 13:3.
 
-[^p120-4]: Ed.: 1 Cor. xiii. 1-3.
+[^p120-4]: Ed.: 1 Cor. 13:1-3.
 
-[^p120-5]: Ed.: 1 Cor. xiii. 4. The rest of this part of the sermon explains verses 4 to 8 of that chapter, phrase by phrase.
+[^p120-5]: Ed.: 1 Cor. 13:4. The rest of this part of the sermon explains verses 4 to 8 of that chapter, phrase by phrase.
 
-[^p120-6]: Ed.: Rom. xii. 20.
+[^p120-6]: Ed.: Rom. 12:20.
 
-[^p121-1]: Ed.: Rom. xii. 21.
+[^p121-1]: Ed.: Rom. 12:21.
 
 [^p121-2]: Tr.: "is kind."
 
@@ -336,144 +336,144 @@ The word used by our Lord, more immediately implies, the compassionate, the tend
 
 [^p122-2]: Ed.: So printed in 1771; 1797 reads "counsel." Wesley does not name the Heathen writer, and the editor has not found the source.
 
-[^p122-3]: Ed.: Rom. xii. 3.
+[^p122-3]: Ed.: Rom. 12:3.
 
-[^p122-4]: Ed.: Rom. xii. 3.
+[^p122-4]: Ed.: Rom. 12:3.
 
-[^p122-5]: Ed.: Rom. xii. 10.
+[^p122-5]: Ed.: Rom. 12:10.
 
-[^p122-6]: Ed.: Rom. xii. 10.
+[^p122-6]: Ed.: Rom. 12:10.
 
-[^p122-7]: Ed.: Phil. ii. 2.
+[^p122-7]: Ed.: Phil. 2:2.
 
-[^p122-8]: Ed.: Phil. ii. 2, 3.
+[^p122-8]: Ed.: Phil. 2:2, 3.
 
-[^p122-9]: Ed.: 1 Cor. xiii. 5.
+[^p122-9]: Ed.: 1 Cor. 13:5.
 
-[^p122-10]: Ed.: Rom. xiii. 7.
+[^p122-10]: Ed.: Rom. 13:7.
 
-[^p123-1]: Ed.: 1 Pet. ii. 17.
+[^p123-1]: Ed.: 1 Pet. 2:17.
 
 [^p123-2]: Ed.: The "late writer" is not named, and the editor has not found the source.
 
-[^p123-3]: Ed.: Rom. xv. 2.
+[^p123-3]: Ed.: Rom. 15:2.
 
-[^p123-4]: Ed.: Rom. xii. 9.
+[^p123-4]: Ed.: Rom. 12:9.
 
-[^p123-5]: Ed.: 1 Cor. ix. 22.
+[^p123-5]: Ed.: 1 Cor. 9:22.
 
-[^p123-6]: Ed.: 1 Cor. ix. 22.
+[^p123-6]: Ed.: 1 Cor. 9:22.
 
-[^p123-7]: Ed.: 1 Cor. xiii. 5.
+[^p123-7]: Ed.: 1 Cor. 13:5.
 
-[^p123-8]: Ed.: Acts xx. 33.
+[^p123-8]: Ed.: Acts 20:33.
 
-[^p123-9]: Ed.: Compare James v. 20.
+[^p123-9]: Ed.: Compare James 5:20.
 
-[^p124-1]: Exod. xxxii. 31, 32.
+[^p124-1]: Exod. 32:31, 32.
 
-[^p124-2]: Ed.: Rom. ix. 3.
+[^p124-2]: Ed.: Rom. 9:3.
 
-[^p124-3]: Rom. ix. 3.
+[^p124-3]: Rom. 9:3.
 
 [^p124-4]: Tr.: "is not provoked."
 
-[^p124-5]: Ed.: Compare Rom. viii. 37.
+[^p124-5]: Ed.: Compare Rom. 8:37.
 
-[^p124-6]: Ed.: John xxi. 25.
+[^p124-6]: Ed.: John 21:25.
 
-[^p124-7]: Acts xv. 39.
+[^p124-7]: Acts 15:39.
 
-[^p125-1]: Ed.: Compare Acts xiii. 2.
+[^p125-1]: Ed.: Compare Acts 13:2.
 
-[^p125-2]: Tr.: "and there arose a paroxysm," as Wesley goes on to translate. The usual Greek text of Acts xv. 39 has [ἐγένετο οὖν παροξυσμός]{lang=grc}, "there arose therefore a paroxysm."
+[^p125-2]: Tr.: "and there arose a paroxysm," as Wesley goes on to translate. The usual Greek text of Acts 15:39 has [ἐγένετο οὖν παροξυσμός]{lang=grc}, "there arose therefore a paroxysm."
 
-[^p125-3]: Ed.: Acts xv. 40.
+[^p125-3]: Ed.: Acts 15:40.
 
-[^p125-4]: Ed.: Acts xv. 40, 41.
+[^p125-4]: Ed.: Acts 15:40, 41.
 
 [^p125-5]: Tr.: "does not reckon the evil."
 
-[^p126-1]: Ed.: 1 Cor. xiii. 6.
+[^p126-1]: Ed.: 1 Cor. 13:6.
 
-[^p127-1]: Ed.: 1 Cor. xiii. 6.
+[^p127-1]: Ed.: 1 Cor. 13:6.
 
-[^p127-2]: Ed.: Tit. i. 1.
+[^p127-2]: Ed.: Tit. 1:1.
 
-[^p127-3]: Tr.: "covers all things"; the common version has "beareth all things," 1 Cor. xiii. 7.
+[^p127-3]: Tr.: "covers all things"; the common version has "beareth all things," 1 Cor. 13:7.
 
 [^p127-4]: Ed.: So printed in 1771; 1797 reads "endureth."
 
-[^p127-5]: Ed.: 1 Cor. xiii. 6.
+[^p127-5]: Ed.: 1 Cor. 13:6.
 
-[^p127-6]: Ed.: 1 Tim. v. 22.
+[^p127-6]: Ed.: 1 Tim. 5:22.
 
-[^p127-7]: Ed.: Matt. xviii. 15.
+[^p127-7]: Ed.: Matt. 18:15.
 
-[^p128-1]: Ed.: Prov. xxvi. 18, 19.
+[^p128-1]: Ed.: Prov. 26:18, 19.
 
 [^p129-9]: Ed.: That is, "lest."
 
-[^p130-1]: Ed.: Isa. lii. 10.
+[^p130-1]: Ed.: Isa. 52:10.
 
-[^p130-2]: Ed.: Luke xv. 7.
+[^p130-2]: Ed.: Luke 15:7.
 
-[^p130-3]: Ed.: Phil. iv. 13.
+[^p130-3]: Ed.: Phil. 4:13.
 
 [^p130-4]: Ed.: 1797 reads "nor impair it."
 
-[^p130-5]: Ed.: Song of Sol. viii. 7.
+[^p130-5]: Ed.: Song of Sol. 8:7.
 
 [^p130-6]: Ed.: Matthew Prior, *Charity: A Paraphrase on the Thirteenth Chapter of the First Epistle to the Corinthians.* The editor gives this source from memory; it has not been checked against a printed copy.
 
-[^p131-1]: Ed.: Compare Ps. lxxix. 12; Luke vi. 38.
+[^p131-1]: Ed.: Compare Ps. 79:12; Luke 6:38.
 
-[^p131-2]: Ed.: 2 Cor. iv. 17.
+[^p131-2]: Ed.: 2 Cor. 4:17.
 
-[^p131-3]: Ed.: Compare Matt. xxv. 34.
+[^p131-3]: Ed.: Compare Matt. 25:34.
 
-[^p131-4]: Ed.: Ps. cxx. 5; the wording is that of the *Prayer Book* version.
+[^p131-4]: Ed.: Ps. 120:5; the wording is that of the *Prayer Book* version.
 
 [^p131-5]: Ed.: Tertullian, *Apology,* chap. 39, where he reports it as what the Heathens said of the Christians.
 
 [^p131-6]: Ed.: 1797 reads "by thousands, yea, by ten thousands."
 
-[^p131-7]: Ed.: Compare Ps. lv. 11.
+[^p131-7]: Ed.: Compare Ps. 55:11.
 
-[^p131-8]: Ed.: 2 Sam. i. 20.
+[^p131-8]: Ed.: 2 Sam. 1:20.
 
-[^p131-9]: Ed.: 2 Sam. i. 20.
+[^p131-9]: Ed.: 2 Sam. 1:20.
 
-[^p132-1]: Ed.: Rev. xvii. 6.
+[^p132-1]: Ed.: Rev. 17:6.
 
-[^p132-2]: Ed.: Rev. xvii. 5.
+[^p132-2]: Ed.: Rev. 17:5.
 
-[^p132-3]: Ed.: Rom. xiv. 19.
+[^p132-3]: Ed.: Rom. 14:19.
 
-[^p132-4]: Ed.: Compare Ps. lxxvii. 8.
+[^p132-4]: Ed.: Compare Ps. 77:8.
 
-[^p132-5]: Ed.: Luke xii. 32.
+[^p132-5]: Ed.: Luke 12:32.
 
-[^p132-6]: Ed.: Rom. iv. 18.
+[^p132-6]: Ed.: Rom. 4:18.
 
-[^p132-7]: Ed.: Ps. civ. 30.
+[^p132-7]: Ed.: Ps. 104:30.
 
-[^p132-8]: Ed.: Isa. xxvi. 9.
+[^p132-8]: Ed.: Isa. 26:9.
 
-[^p132-9]: Ed.: Isa. ii. 4.
+[^p132-9]: Ed.: Isa. 2:4.
 
-[^p132-10]: Ed.: Isa. ii. 4.
+[^p132-10]: Ed.: Isa. 2:4.
 
-[^p132-11]: Ed.: Isa. ii. 2.
+[^p132-11]: Ed.: Isa. 2:2.
 
-[^p132-12]: Ed.: Rev. xi. 15; 1797 reads "kingdoms."
+[^p132-12]: Ed.: Rev. 11:15; 1797 reads "kingdoms."
 
-[^p132-13]: Ed.: Isa. xi. 9.
+[^p132-13]: Ed.: Isa. 11:9.
 
-[^p133-1]: Ed.: Isa. lx. 18.
+[^p133-1]: Ed.: Isa. 60:18.
 
-[^p133-2]: Ed.: Compare Eph. v. 27; 2 Pet. iii. 14.
+[^p133-2]: Ed.: Compare Eph. 5:27; 2 Pet. 3:14.
 
-[^p133-3]: Ed.: Eph. v. 2.
+[^p133-3]: Ed.: Eph. 5:2.
 
-[^p133-4]: Ed.: Compare 1 John iii. 16.
+[^p133-4]: Ed.: Compare 1 John 3:16.

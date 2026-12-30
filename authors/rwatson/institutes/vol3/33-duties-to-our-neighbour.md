@@ -34,7 +34,7 @@ The natural right to *Life,* is guarded by the precept, “Thou shalt not kill;�
 
 In *Property,* lawfully acquired, that is, acquired without injury to others, every man has also a natural right. This right also may be restrained in society without injustice, seeing it is but the price which every man pays for protection, and other advantages of the social state; but here also the necessity of the case, resting upon the benefit of the community, is to be the rule of this modification of the natural claim. The law too must lie equally upon all, *cæteris paribus;*[^e292-1] and every individual whose right of property is thus interfered with, must have his due share of the common advantage. Against individual aggression the right of property is secured by the Divine law, “Thou shalt not steal;”[^e292-2] and by another law which carries the restraint up to the very principle of justice in the heart, “Thou shalt not covet;”[^e292-3] covetousness being that corrupt affection from which injuries done to others in their property arise. The Christian injunction, to be “*content* with such things as we have,”[^e292-4] is another important security. The rule which binds rulers and governments in their interferences with this natural right of property, comes under the head of political justice.
 
-*Liberty* is another natural right, which, by individual authority, at least, cannot be interfered with. Hence “man-stealing,”[^e292-5] the object of which is to reduce another to slavery, by obtaining forcible possession of his person, and compelling his labour, is ranked with crimes of the greatest magnitude in the New Testament; and against it the special vengeance of God is threatened. By the Jewish law also, it was punished with death.[^e292-6] How far the natural right which every man has to his own liberty may, like the natural right to property, be restrained by public authority, is a point on which different opinions have been held. Prisoners of war were formerly considered to be absolute *captives,* the right of which claim is involved in the question of the right of war. Where one can be justified, so may the other; since a surrender of the person in war is the commutation of liberty for life. In the []{.pb n="293"}more humane practice of modern warfare, an exchange of prisoners is effected; but even this supposes an acquired right on each side in the prisoners, and a commutation by an exchange. Should the progeny of such prisoners of war, doomed as by ancient custom to perpetual servitude, be also kept in slavery, and the purchase of slaves also be practised, the question which then arises is one which tries the whole case of slavery, as far as public law is concerned. Among the patriarchs there was a mild species of domestic servitude, distinct from that of captives of war. Among the Jews, a Hebrew might be sold for debt, or sell himself when poor, but only till the year of release. After that, his continuance in a state of slavery was perfectly voluntary. The Jews might, however, hold foreigners as slaves for life. Michaelis has well observed, that, by the restrictions of his law, Moses remarkably mitigated the rigours of slavery. “This is, as it were, the spirit of his laws respecting it. He appears to have regarded it as a hardship, and to have disapproved of its severities. Hence we find him, in Deut. xxiii. 15, 16, ordaining that no foreign servant, who sought for refuge among the Israelites, should be delivered up to his master.”[^p293-3] This view of the case, we may add, will probably afford the reason why slavery was at all allowed under the Jewish dispensation. The general state of society in the surrounding nations might perhaps render it a necessary evil; but in other countries it existed in forms harsh and oppressive, whilst the merciful nature of the Mosaic Institute impressed upon it a mild and mitigated character, in recognition of man’s natural rights, and as an example to other countries. And to show how great a contrast with our modern colonial slavery, the case of slaves among the Jews presented, we may remark, that all foreign slaves were circumcised, and therefore initiated into the true religion; that they had the full and strict advantage of the Sabbath confirmed to them by express statute; that they had access to the solemn religious festivals of the Jews, and partook of the feasts made upon the offerings; that they could possess property, as appears from Lev. xxv. 49, and 2 Sam. ix. 10; and that all the fruits which grew spontaneously during the Sabbatical year were given to them, and to the indigent. Michaelis has also showed, that not only was the ox not muzzled when treading out the corn, but that the slaves and day-labourers might eat without restraint of the fruits they were gathering in their []{.pb n="294"}master’s service, and drink of the wine they pressed from the wine-press.[^p294-4] The Jewish law may therefore be considered not so much as controlling the natural right which man has to liberty, and so authorizing the infraction of that right under certain circumstances, but as coming in to regulate and to soften a state of things already existing, and grown into general practice. All, therefore, that can be fairly inferred from the existence of slavery under that law, is, that a legislature, in certain cases, may be justified in mitigating, rather than abolishing, that evil. But even here, since the Legislator was in fact God, whose right to dispose of his creatures cannot be questioned, and since also the nations neighbouring to the Jews were under a malediction because of their idolatries, the Jewish law can be no *rule* to a Christian state; and all arguments drawn from it in favour of perpetual slavery, suppose that a mere earthly legislature is invested with the powers and prerogatives of the Divine Legislator of the Jews,—which of course vitiates the whole reasoning.
+*Liberty* is another natural right, which, by individual authority, at least, cannot be interfered with. Hence “man-stealing,”[^e292-5] the object of which is to reduce another to slavery, by obtaining forcible possession of his person, and compelling his labour, is ranked with crimes of the greatest magnitude in the New Testament; and against it the special vengeance of God is threatened. By the Jewish law also, it was punished with death.[^e292-6] How far the natural right which every man has to his own liberty may, like the natural right to property, be restrained by public authority, is a point on which different opinions have been held. Prisoners of war were formerly considered to be absolute *captives,* the right of which claim is involved in the question of the right of war. Where one can be justified, so may the other; since a surrender of the person in war is the commutation of liberty for life. In the []{.pb n="293"}more humane practice of modern warfare, an exchange of prisoners is effected; but even this supposes an acquired right on each side in the prisoners, and a commutation by an exchange. Should the progeny of such prisoners of war, doomed as by ancient custom to perpetual servitude, be also kept in slavery, and the purchase of slaves also be practised, the question which then arises is one which tries the whole case of slavery, as far as public law is concerned. Among the patriarchs there was a mild species of domestic servitude, distinct from that of captives of war. Among the Jews, a Hebrew might be sold for debt, or sell himself when poor, but only till the year of release. After that, his continuance in a state of slavery was perfectly voluntary. The Jews might, however, hold foreigners as slaves for life. Michaelis has well observed, that, by the restrictions of his law, Moses remarkably mitigated the rigours of slavery. “This is, as it were, the spirit of his laws respecting it. He appears to have regarded it as a hardship, and to have disapproved of its severities. Hence we find him, in Deut. 23:15, 16, ordaining that no foreign servant, who sought for refuge among the Israelites, should be delivered up to his master.”[^p293-3] This view of the case, we may add, will probably afford the reason why slavery was at all allowed under the Jewish dispensation. The general state of society in the surrounding nations might perhaps render it a necessary evil; but in other countries it existed in forms harsh and oppressive, whilst the merciful nature of the Mosaic Institute impressed upon it a mild and mitigated character, in recognition of man’s natural rights, and as an example to other countries. And to show how great a contrast with our modern colonial slavery, the case of slaves among the Jews presented, we may remark, that all foreign slaves were circumcised, and therefore initiated into the true religion; that they had the full and strict advantage of the Sabbath confirmed to them by express statute; that they had access to the solemn religious festivals of the Jews, and partook of the feasts made upon the offerings; that they could possess property, as appears from Lev. 25:49, and 2 Sam. 9:10; and that all the fruits which grew spontaneously during the Sabbatical year were given to them, and to the indigent. Michaelis has also showed, that not only was the ox not muzzled when treading out the corn, but that the slaves and day-labourers might eat without restraint of the fruits they were gathering in their []{.pb n="294"}master’s service, and drink of the wine they pressed from the wine-press.[^p294-4] The Jewish law may therefore be considered not so much as controlling the natural right which man has to liberty, and so authorizing the infraction of that right under certain circumstances, but as coming in to regulate and to soften a state of things already existing, and grown into general practice. All, therefore, that can be fairly inferred from the existence of slavery under that law, is, that a legislature, in certain cases, may be justified in mitigating, rather than abolishing, that evil. But even here, since the Legislator was in fact God, whose right to dispose of his creatures cannot be questioned, and since also the nations neighbouring to the Jews were under a malediction because of their idolatries, the Jewish law can be no *rule* to a Christian state; and all arguments drawn from it in favour of perpetual slavery, suppose that a mere earthly legislature is invested with the powers and prerogatives of the Divine Legislator of the Jews,—which of course vitiates the whole reasoning.
 
 As to the existence of slavery in Christian states, every government, as soon as it professes to be Christian, binds itself to be regulated by the principles of the New Testament; and though a part of its subjects should at that time be in a state of servitude, and their sudden emancipation might be obviously an injury to society at large, it is bound to show that its spirit and tendency are as inimical to slavery as is the Christianity which it professes. All the injustice and oppression against which it can guard that condition, and all the mitigating regulations it can adopt, are obligatory upon it; and since also every Christian slave is enjoined by Apostolic authority to choose freedom, when it is possible to attain it,[^e294-1] as being a better state and more befitting a Christian man, so is every Christian master bound, by the principle of loving his neighbour, and more especially his “brother in Christ,” as himself, to promote his passing into that better and more Christian state. To the instruction of the slaves in religion would every such Christian government also be bound, and still farther to adopt measures for the final extinction of slavery; the rule of its proceeding in this case being the accomplishment of this object as soon as is compatible with the real welfare of the enslaved portion of its subjects themselves, and not the consideration of the losses which might be sustained by their []{.pb n="295"}proprietors, which, however, ought to be compensated by other means, as far as they are just, and equitably estimated.
 
@@ -86,7 +86,7 @@ The foundation of the marriage union is the will of God that the human race shou
 
 One intention of marriage in its original institution was, the production of the greatest number of healthy children; and that it secures this object is proved from the universal fact, that population increases more, and is of better quality, where marriage is established and its sacred laws are observed, than where the intercourse of the sexes is promiscuous. A second end was the establishment of the interesting and influential relations of acknowledged children and parents, from which the most endearing, meliorating, and pure affections result, and which could not exist without marriage. It is indeed scarcely possible even to sketch the numerous and important effects of this sacred institution, which at once displays, in the most affecting manner, the Divine benevolence and the Divine wisdom. It secures the preservation and tender nurture of children, by concentrating an affection upon them, which is dissipated and lost whenever fornication prevails. It creates conjugal tenderness, filial piety, the attachment of brothers and sisters, and of collateral relations. It softens the feelings, and increases the benevolence of society at large, by bringing all these affections to operate powerfully within each of []{.pb n="309"}those domestic and family circles of which society is composed. It excites industry and economy; and secures the communication of moral knowledge, and the inculcation of civility, and early habits of submission to authority, by which men are fitted to become the subjects of a public government, and without which, perhaps, no government could be sustained but by brute force, or, it may be, not sustained at all. These are some of the innumerable benefits by which marriage promotes human happiness, and the peace and strength of the community at large.
 
-The institution of marriage not only excludes the promiscuous intercourse of the sexes, but polygamy also; a practice almost equally fatal to the kind affections, to education, to morals, and to purity. The argument of our Lord with the Pharisees, on the subject of divorce, Matt. xix., assumes it as even acknowledged by the Jews, that marriage was not only of Divine institution, but that it consisted in the union of two only—“*They twain* shall be one flesh.”[^e309-1] This was the law of marriage given at first, not to Adam and Eve only, but prospectively to all their descendants. The first instance of polygamy was that of Lamech,[^e309-2] and this has no *sanction* from the Scripture; which may be observed of other instances in the Old Testament. They were opposed to the original law, and in all cases appear to have been punished with many afflictive visitations. The Mosaic law, although polygamy appears to have been practised under it, gives no direct countenance to the practice; which intimates that, as in the case of divorce, the connivance was not intended to displace the original institution. Hence, in the language of the Old Testament, as well as of the New, the terms husband and wife in the singular number continually occur; and a passage in the prophet Malachi is so remarkable, as to warrant the conclusion, that among the pious Jews, the original law was never wholly out of sight. “Yet ye say, Wherefore? Because the Lord hath been witness between thee, and the wife of thy youth, against whom thou hast dealt treacherously, yet she is thy companion, and the wife of thy covenant. And did not he make one?”—(one woman)—“Yet had he the residue of the Spirit?”—(and therefore could have made more than one)—“And wherefore one?” “That he might seek a godly seed,”[^e309-9] is the answer, which strongly shows how closely connected in the prophet’s mind were the circumstances of piety in the offspring and the restraint of marriage to one wife only; for he thus glances at one of the obvious []{.pb n="310"}evils of polygamy, its deteriorating moral influence upon children. If, however, in some instances the practice of the Jews fell short of the strictness of the original law of marriage, that law is now fully restored by Christ. In a discourse with the Pharisees, he not only re-enacts that law, but guards against its evasion by the practice of divorce; and asserts the marriage union to be indissoluble by any thing but adultery.[^e310-1] The argument of our Lord in this discourse is, indeed, equally conclusive against polygamy and against the practice of divorce; for “if,” says Dr. Paley, “whoever putteth away his wife and marrieth another committeth adultery, he who marrieth another, the first wife being living, is no less guilty of adultery; because the adultery does not consist in the repudiation of the first wife; for, however cruel and unjust that may be, it is not adultery; but in entering into a second marriage, during the legal existence and obligation of the first.”
+The institution of marriage not only excludes the promiscuous intercourse of the sexes, but polygamy also; a practice almost equally fatal to the kind affections, to education, to morals, and to purity. The argument of our Lord with the Pharisees, on the subject of divorce, Matt. 19, assumes it as even acknowledged by the Jews, that marriage was not only of Divine institution, but that it consisted in the union of two only—“*They twain* shall be one flesh.”[^e309-1] This was the law of marriage given at first, not to Adam and Eve only, but prospectively to all their descendants. The first instance of polygamy was that of Lamech,[^e309-2] and this has no *sanction* from the Scripture; which may be observed of other instances in the Old Testament. They were opposed to the original law, and in all cases appear to have been punished with many afflictive visitations. The Mosaic law, although polygamy appears to have been practised under it, gives no direct countenance to the practice; which intimates that, as in the case of divorce, the connivance was not intended to displace the original institution. Hence, in the language of the Old Testament, as well as of the New, the terms husband and wife in the singular number continually occur; and a passage in the prophet Malachi is so remarkable, as to warrant the conclusion, that among the pious Jews, the original law was never wholly out of sight. “Yet ye say, Wherefore? Because the Lord hath been witness between thee, and the wife of thy youth, against whom thou hast dealt treacherously, yet she is thy companion, and the wife of thy covenant. And did not he make one?”—(one woman)—“Yet had he the residue of the Spirit?”—(and therefore could have made more than one)—“And wherefore one?” “That he might seek a godly seed,”[^e309-9] is the answer, which strongly shows how closely connected in the prophet’s mind were the circumstances of piety in the offspring and the restraint of marriage to one wife only; for he thus glances at one of the obvious []{.pb n="310"}evils of polygamy, its deteriorating moral influence upon children. If, however, in some instances the practice of the Jews fell short of the strictness of the original law of marriage, that law is now fully restored by Christ. In a discourse with the Pharisees, he not only re-enacts that law, but guards against its evasion by the practice of divorce; and asserts the marriage union to be indissoluble by any thing but adultery.[^e310-1] The argument of our Lord in this discourse is, indeed, equally conclusive against polygamy and against the practice of divorce; for “if,” says Dr. Paley, “whoever putteth away his wife and marrieth another committeth adultery, he who marrieth another, the first wife being living, is no less guilty of adultery; because the adultery does not consist in the repudiation of the first wife; for, however cruel and unjust that may be, it is not adultery; but in entering into a second marriage, during the legal existence and obligation of the first.”
 
 Nature itself comes in also as a confirmation of this original law. In births, there is a small surplusage of males over females; which, being reduced by the more precarious life of males, and by the accidents to which more than females they are exposed from wars and dangerous employments, brings the number of males and females to a par, and shows that in the order of providence a man ought to have but one wife; and that where polygamy is not allowed, every woman may have a husband. This equality, too, is found in all countries; although some licentious writers have attempted to deny it upon unsound evidence.
 
@@ -94,17 +94,17 @@ Another end of marriage was, the prevention of fornication; and as this is done,
 
 Whether marriage be a civil or a religious contract has been a subject of dispute. The truth seems to be that it is both. It has its engagements to men, and its vows to God. A Christian State recognises marriage as a branch of public morality, and a source of civil peace and strength. It is connected with the peace of society by assigning one woman to one man, and the state protects him, therefore, in her exclusive possession. Christianity, by allowing divorce in the event of adultery, supposes, also, that the crime must be proved by proper evidence before the civil magistrate; and lest divorce should be the result of unfounded suspicion, or be made a cover for license, the decision of the case could safely be lodged nowhere else. Marriage, too, as placing one human being more completely under the power of another than any other relation, requires laws for the protection of those who are thus so exposed to injury. The distribution of society into families, also, can only be an instrument for promoting the order of the community, by the cognizance which the law takes of the head of a family, and by making him responsible, to a certain extent, for the conduct of those under his influence. Questions of property are also involved in marriage and its issue. The law must, therefore, for these and many other weighty reasons, be cognizant of marriage; must prescribe various regulations respecting it; require publicity of the contract; and guard some of the great injunctions of religion in the matter by penalties. In no well-ordered state can marriage, therefore, be so exclusively left to religion as to shut out the cognizance and control of the state. But then those who would have the whole matter to lie between the parties themselves, and the civil magistrate, appear wholly to forget that marriage is a solemn religious act, in which vows are made to God by both persons, who, when the rite is properly understood, engage to abide by all those laws with which he has guarded the institution; to love and cherish each other; and to []{.pb n="312"}remain faithful to each other until death. For if, at least, they profess belief in Christianity, whatever duties are laid upon husbands and wives in holy Scripture, they engage to obey, by the very act of their contracting marriage. The question then is, whether such vows to God as are necessarily involved in marriage, are to be left between the parties and God privately, or whether they ought to be publicly made before his Ministers and the Church. On this the Scriptures are silent: but though Michaelis has showed[^p312-1] that the Priests under the law were not appointed to celebrate marriage; yet, in the practice of the modern Jews, it is a religious ceremony, the chief Rabbi of the synagogue being present, and prayers being appointed for the occasion.[^p312-2] This renders it probable that the character of the ceremony under the law, from the most ancient times, was a religious one. The more direct connexion of marriage with religion in Christian States, by assigning its celebration to the Ministers of religion, appears to be a very beneficial custom, and one which the state has a right to enjoin. For since the welfare and morals of society are so much interested in the performance of the mutual duties of the married state; and since those duties have a religious as well as a civil character, it is most proper that some provision should be made for explaining those duties; and for this a standing form of marriage is best adapted. By acts of religion, also, they are more solemnly impressed upon the parties. When this is prescribed in any State it becomes a Christian cheerfully, and even thankfully, to comply with a custom of so important a tendency, as matter of conscientious subjection to lawful authority, although no scriptural precept can be pleaded for it. That the ceremony should be confined to the Clergy of an Established Church, is a different consideration. We are inclined to think that the religious effect would be greater, were the Ministers of each religious body to be authorized by the State to celebrate marriages among their own people, due provision being made for the regular and secure registry of them, and to prevent the civil laws respecting marriage from being evaded.
 
-When this important contract is once made, then certain *rights* are acquired by the parties mutually, who are also bound by reciprocal *duties,* in the fulfilment of which the practical “righteousness”[^e312-9] of each consists. Here, also, the superior character of the morals of the New Testament, as well as their higher authority, []{.pb n="313"}is illustrated. It may, indeed, be within the scope of mere moralists to show, that fidelity, and affection, and all the courtesies necessary to maintain affection, are rationally obligatory upon those who are connected by the nuptial bond; but in Christianity that fidelity is guarded by the express law, “Thou shalt not commit adultery;”[^e313-1] and by our Lord’s exposition of the spirit of that law, which forbids the indulgence of loose thoughts and desires, and places the purity of the heart under the guardianship of that hallowed fear which his authority tends to inspire. Affection, too, is made a matter of diligent cultivation upon considerations, and by a standard, peculiar to our religion. Husbands are placed in a relation to their wives, similar to that which Christ bears to his church, and his example is thus made their rule: As Christ “gave himself,” his life, “for the church,” ([Eph. v. 25,]{.iref}) so are they to hazard life for their wives. As Christ saves his church, so is it the bounden duty of husbands, to endeavour, by every possible means, to promote the religious edification and salvation of their wives. The connexion is thus exalted into a religious one; and when love which knows no abatement, protection at the hazard of life, and a tender and constant solicitude for the salvation of a wife, are thus enjoined, the greatest possible security is established for the exercise of kindness and fidelity. The *oneness* of this union is also more forcibly stated in Scripture than anywhere beside. “They twain shall be one flesh.”[^e313-2] “So ought men to love their wives *as their own bodies;* he that loveth his wife *loveth himself.* For no man ever yet hated his own flesh, but nourisheth and cherisheth it, even as the Lord the Church.”[^e313-3] Precept and illustration can go no higher than this; and nothing evidently is wanting either of direction or authority to raise the state of marriage into the highest, most endearing, and sanctified relation in which two human beings can stand to each other. The duties of wives are reciprocal to those of husbands. The outline of the Note below comprises both: it presents a series of obligations which are obviously drawn from the New Testament; but which nothing except that could furnish. The extract is made from an old writer, and, although expressed in homely phrase, will be admired for discrimination and comprehensiveness.[^p313-3]
+When this important contract is once made, then certain *rights* are acquired by the parties mutually, who are also bound by reciprocal *duties,* in the fulfilment of which the practical “righteousness”[^e312-9] of each consists. Here, also, the superior character of the morals of the New Testament, as well as their higher authority, []{.pb n="313"}is illustrated. It may, indeed, be within the scope of mere moralists to show, that fidelity, and affection, and all the courtesies necessary to maintain affection, are rationally obligatory upon those who are connected by the nuptial bond; but in Christianity that fidelity is guarded by the express law, “Thou shalt not commit adultery;”[^e313-1] and by our Lord’s exposition of the spirit of that law, which forbids the indulgence of loose thoughts and desires, and places the purity of the heart under the guardianship of that hallowed fear which his authority tends to inspire. Affection, too, is made a matter of diligent cultivation upon considerations, and by a standard, peculiar to our religion. Husbands are placed in a relation to their wives, similar to that which Christ bears to his church, and his example is thus made their rule: As Christ “gave himself,” his life, “for the church,” ([Eph. 5:25,]{.iref}) so are they to hazard life for their wives. As Christ saves his church, so is it the bounden duty of husbands, to endeavour, by every possible means, to promote the religious edification and salvation of their wives. The connexion is thus exalted into a religious one; and when love which knows no abatement, protection at the hazard of life, and a tender and constant solicitude for the salvation of a wife, are thus enjoined, the greatest possible security is established for the exercise of kindness and fidelity. The *oneness* of this union is also more forcibly stated in Scripture than anywhere beside. “They twain shall be one flesh.”[^e313-2] “So ought men to love their wives *as their own bodies;* he that loveth his wife *loveth himself.* For no man ever yet hated his own flesh, but nourisheth and cherisheth it, even as the Lord the Church.”[^e313-3] Precept and illustration can go no higher than this; and nothing evidently is wanting either of direction or authority to raise the state of marriage into the highest, most endearing, and sanctified relation in which two human beings can stand to each other. The duties of wives are reciprocal to those of husbands. The outline of the Note below comprises both: it presents a series of obligations which are obviously drawn from the New Testament; but which nothing except that could furnish. The extract is made from an old writer, and, although expressed in homely phrase, will be admired for discrimination and comprehensiveness.[^p313-3]
 
 []{.pb n="314"}[The Duties of Children]{.sc} is a branch of Christian morality which receives both illustration and authority in a very remarkable []{.pb n="315"}and peculiar manner from the Scriptures. “*Honour* thy father and thy mother;”[^e315-1] is a precept which occupies a place in those Tables of law which were written at first by the finger of God; and is, as the Apostle Paul notes, “the first commandment with promise.”[^e315-2] The meaning of the term *honour* is comprehensive, and imports, as appears from various passages in which it occurs, reverence, affection, and grateful obedience. It expresses at once a *principle* and a *feeling,* each of which must influence the practice; one binding obedience upon the conscience, the other rendering it the free effusion of the heart; one securing the great []{.pb n="316"}points of duty, and the other giving rise to a thousand tender sentiments and courtesies which mutually ameliorate the temper, and open one of the richest sources of domestic felicity.
 
-The honouring of parents is likewise enforced in Scripture by a temporal promise. This is not peculiar to the Law; for when the Apostle refers to this “as the first commandment with promise,” and adds, “that it may be well with thee, and that thou mayest live long on the earth;” ([Eph. vi. 2, 3;]{.iref})[^e316-9] he clearly intimates that this promise is carried forward into the Christian dispensation; and though it is undoubtedly modified by the circumstances of an economy which is not so much founded upon temporal promises as the Law, it retains its full force as a general declaration of special favour on the part of God. This duty also derives a most influential and affecting illustration from the conduct of our Lord, who was himself an instance of subjection to parents;[^e316-2] of the kindest behaviour to them; and who, amidst his agonies on the cross, commended his weeping mother to the special regard of the beloved disciple, John, charging him with her care and support as a “son,” in his own stead.[^e316-3] In no system of mere Ethics, certainly, is this great duty, on which so much of human interest and felicity depends, and which exerts so much influence upon society, thus illustrated, and thus enforced.
+The honouring of parents is likewise enforced in Scripture by a temporal promise. This is not peculiar to the Law; for when the Apostle refers to this “as the first commandment with promise,” and adds, “that it may be well with thee, and that thou mayest live long on the earth;” ([Eph. 6:2, 3;]{.iref})[^e316-9] he clearly intimates that this promise is carried forward into the Christian dispensation; and though it is undoubtedly modified by the circumstances of an economy which is not so much founded upon temporal promises as the Law, it retains its full force as a general declaration of special favour on the part of God. This duty also derives a most influential and affecting illustration from the conduct of our Lord, who was himself an instance of subjection to parents;[^e316-2] of the kindest behaviour to them; and who, amidst his agonies on the cross, commended his weeping mother to the special regard of the beloved disciple, John, charging him with her care and support as a “son,” in his own stead.[^e316-3] In no system of mere Ethics, certainly, is this great duty, on which so much of human interest and felicity depends, and which exerts so much influence upon society, thus illustrated, and thus enforced.
 
 The duties of children may be thus sketched.
 
 [Love]{.sc}, which is founded upon esteem and reverence, comprises gratitude also; no small degree of which is obligatory upon every child for the unwearied cares, labours, and kindness of parental affection. In the few unhappy instances in which esteem for a parent can have little place, gratitude, at least, ought to remain; nor can any case arise in which the obligation of *filial love* can be cancelled.
 
-[Reverence]{.sc}, which consists in that honourable esteem of parents which children ought to cherish in their hearts, and from which springs on the one hand the desire to please, and on the other the fear to offend. The fear of a child is, however, opposed to the fear of a slave; the latter has respect chiefly to the *punishment* which may be inflicted; but the other, being mixed with love, and the desire to be loved, has respect to the *offence* which may be taken by a parent, his grief and his displeasure. Hence the fear of God, as a grace of the Spirit in the regenerate, is compared to the fear of children. This reverential regard due to parents has its external expression in all honour and civility, whether in words or actions. The behaviour is to []{.pb n="317"}be submissive, the speech respectful; reproof is to be borne by them with meekness, and the impatience of parents sustained in silence. Children are bound to close their eyes as much as possible upon the failings and infirmities of the authors of their being, and always to speak of them honourably among themselves, and in the presence of others. “The hearts of all men go along with Noah in laying punishment upon Ham for his unnatural and profane derision, and love the memory of those sons that would not see themselves, nor suffer others to be the witnesses of, the miscarriage of their father.” In the duty of “honouring” parents, is also included their support when in necessity. This appears from our Lord’s application of this commandment of the law in his reproof of the Pharisees, who, if they had made a vow of their property, thought it then lawful to withhold assistance from their parents. Matt. xv. 4–6.
+[Reverence]{.sc}, which consists in that honourable esteem of parents which children ought to cherish in their hearts, and from which springs on the one hand the desire to please, and on the other the fear to offend. The fear of a child is, however, opposed to the fear of a slave; the latter has respect chiefly to the *punishment* which may be inflicted; but the other, being mixed with love, and the desire to be loved, has respect to the *offence* which may be taken by a parent, his grief and his displeasure. Hence the fear of God, as a grace of the Spirit in the regenerate, is compared to the fear of children. This reverential regard due to parents has its external expression in all honour and civility, whether in words or actions. The behaviour is to []{.pb n="317"}be submissive, the speech respectful; reproof is to be borne by them with meekness, and the impatience of parents sustained in silence. Children are bound to close their eyes as much as possible upon the failings and infirmities of the authors of their being, and always to speak of them honourably among themselves, and in the presence of others. “The hearts of all men go along with Noah in laying punishment upon Ham for his unnatural and profane derision, and love the memory of those sons that would not see themselves, nor suffer others to be the witnesses of, the miscarriage of their father.” In the duty of “honouring” parents, is also included their support when in necessity. This appears from our Lord’s application of this commandment of the law in his reproof of the Pharisees, who, if they had made a vow of their property, thought it then lawful to withhold assistance from their parents. Matt. 15:4–6.
 
 To affection and reverence is to be added,
 
@@ -120,7 +120,7 @@ The persuading a daughter to elope from her parents’ house, where the motive i
 
 The first duty is [Love]{.sc}, which, although a natural instinct, is yet to be cultivated and nourished by Christians under a sense of duty, and by frequent meditation upon all those important and interesting relations in which religion has placed them and their offspring. The duty of sustentation and care, therefore, under the most trying circumstances, is imperative upon parents; for, though this is not directly enjoined, it is supposed necessarily to follow from that parental love which the Scriptures inculcate; and also, because the denial of either to infants would destroy them, and thus the unnatural parent would be involved in the crime of murder.
 
-To this follows [Instruction]{.sc}, care for the mind succeeding the nourishment and care of the body. This relates to the providing such an education for children as is suited to their condition, and by which they may be fitted to gain a reputable livelihood when they are of age to apply themselves to business. But it specially relates to their instruction in the doctrines of Holy Writ. This is clearly what the Apostle Paul means, ([Eph. vi. 4,]{.iref}) by directing parents to “bring them up in the nurture and admonition of the Lord.” A parent is considered in Scripture as a [Priest]{.sc} in his own family, which is a view of this relation not to be found in ethical writers, or deducible from any principles from which they would *infer* parental duties, independently of revelation; and from this it derives a most exalted character. The offices of sacrifice, intercession, and religious instruction, were all performed by the Patriarchs; and, as we have already seen, although under the law the *offering* of sacrifices was restrained to the appointed Priesthood, yet was it still the duty of the head of the family to bring his sacrifices for immolation in the prescribed manner; and so far was the institution of public teachers from being designed to supersede the father’s office, that the heads of the Jewish families are specially enjoined to teach the law to their children diligently and daily. ([Deut. vi. 7.]{.iref}) Under the same view does Christianity regard the heads of its families, as Priests in their houses, offering spiritual gifts and sacrifices, and as the religious instructers of their children. Hence it is, in the passage above quoted, that “fathers” are commanded “to bring up their children in the nurture and admonition of the Lord;” or, in other words, in the knowledge of []{.pb n="320"}the doctrines, duties, motives, and hopes of the Christian religion. This is a work, therefore, which belongs to the very office of a father as the Priest of his household, and cannot be neglected by him, but at his own, and his children’s peril. Nor is it to be occasionally and cursorily performed, but so that the object may be attained, namely, that they may “know the Scriptures from their childhood,”[^e320-1] and have stored their minds with their laws, and doctrines, and promises, as their guide in future life; a work which will require, at least, as much attention from the Christian as from the Jewish parent, who was commanded on this wise,—“Thou shalt teach them diligently to thy children, and thou shalt talk of them when thou sittest in thy house, and when thou walkest by the way, when thou liest down, and when thou risest up.”[^e320-2] The practice of the Jews in this respect, appears to have been adopted by the Christians of the primitive Churches, which were composed of both Jewish and Gentile converts in almost every place; and from them it is probable that the early customs of teaching children to commit portions of Scripture to memory, to repeat prayers night and morning, and to approach their parents for their blessing, might be derived. The last pleasing and impressive form, which contains a recognition of the domestic Priesthood, as inherited in the head of any family, has in this country grown of late into disuse, which is much to be regretted.
+To this follows [Instruction]{.sc}, care for the mind succeeding the nourishment and care of the body. This relates to the providing such an education for children as is suited to their condition, and by which they may be fitted to gain a reputable livelihood when they are of age to apply themselves to business. But it specially relates to their instruction in the doctrines of Holy Writ. This is clearly what the Apostle Paul means, ([Eph. 6:4,]{.iref}) by directing parents to “bring them up in the nurture and admonition of the Lord.” A parent is considered in Scripture as a [Priest]{.sc} in his own family, which is a view of this relation not to be found in ethical writers, or deducible from any principles from which they would *infer* parental duties, independently of revelation; and from this it derives a most exalted character. The offices of sacrifice, intercession, and religious instruction, were all performed by the Patriarchs; and, as we have already seen, although under the law the *offering* of sacrifices was restrained to the appointed Priesthood, yet was it still the duty of the head of the family to bring his sacrifices for immolation in the prescribed manner; and so far was the institution of public teachers from being designed to supersede the father’s office, that the heads of the Jewish families are specially enjoined to teach the law to their children diligently and daily. ([Deut. 6:7.]{.iref}) Under the same view does Christianity regard the heads of its families, as Priests in their houses, offering spiritual gifts and sacrifices, and as the religious instructers of their children. Hence it is, in the passage above quoted, that “fathers” are commanded “to bring up their children in the nurture and admonition of the Lord;” or, in other words, in the knowledge of []{.pb n="320"}the doctrines, duties, motives, and hopes of the Christian religion. This is a work, therefore, which belongs to the very office of a father as the Priest of his household, and cannot be neglected by him, but at his own, and his children’s peril. Nor is it to be occasionally and cursorily performed, but so that the object may be attained, namely, that they may “know the Scriptures from their childhood,”[^e320-1] and have stored their minds with their laws, and doctrines, and promises, as their guide in future life; a work which will require, at least, as much attention from the Christian as from the Jewish parent, who was commanded on this wise,—“Thou shalt teach them diligently to thy children, and thou shalt talk of them when thou sittest in thy house, and when thou walkest by the way, when thou liest down, and when thou risest up.”[^e320-2] The practice of the Jews in this respect, appears to have been adopted by the Christians of the primitive Churches, which were composed of both Jewish and Gentile converts in almost every place; and from them it is probable that the early customs of teaching children to commit portions of Scripture to memory, to repeat prayers night and morning, and to approach their parents for their blessing, might be derived. The last pleasing and impressive form, which contains a recognition of the domestic Priesthood, as inherited in the head of any family, has in this country grown of late into disuse, which is much to be regretted.
 
 It is also essential to the proper discharge of the parental duty of instructing children, that every means should be used to render what is taught influential upon the heart and conduct. It is, therefore, solemnly imperative upon parents to be “holy in all manner of conversation and godliness,”[^e320-3] and thus to enforce truth by example. It concerns them, as much as Ministers, to be anxious for the success of their labours; and recognising the same principle, that “God giveth the increase,”[^e320-4] to be abundant in prayers for the gift of the Holy Spirit to their children. Both as a means of grace, and in recognition of God’s covenant of mercy with them and their seed after them, it behoves them also to bring their children to baptism in their infancy; to explain to them the baptismal covenant when they are able to understand it; and to habituate them from early years to the observance of the Sabbath, and to regular attendance on the public worship of God.
 
@@ -134,7 +134,7 @@ This is a relation which will continue to the end of time. Equality of condition
 
 It is not, however, to be denied, that, through the bad principles and violent passions of man, the relations of servant and master have been a source of great evil and misery. The more, therefore, is that religion to be valued, which, since these relations must exist, restrains the evil that is incident to them, and []{.pb n="323"}shows how they may be made sources of mutual benevolence and happiness. Wherever the practical influence of religion has not been felt, servants have generally been more or less treated with contempt, contumely, harshness, and oppression. They, on the contrary, are, from their natural corruption, inclined to resent authority, to indulge selfishness, and to commit fraud, either by withholding the just quantum of labour, or by direct theft. From the conflict of these evils in servants and in masters, too often result suspicion, cunning, over-reaching, malignant passions, contemptuous and irritating speeches, the loss of principle in the servant, and of kind and equitable feeling on the part of the master.
 
-The direct manner in which the precepts of the New Testament tend to remedy these evils, cannot but be remarked. Government in masters, as well as in fathers, is an appointment of God, though differing in circumstances; and it is, therefore, to be honoured. “Let as many servants as are under the yoke, count their own masters worthy of all *honour;*”[^e323-1] a direction which enjoins both respectful thoughts, and humility and propriety of external demeanour towards them. *Obedience* to their commands in all things lawful is next enforced; which obedience is to be grounded on principle and conscience, on “singleness of heart, as unto Christ;” thus serving a master with the same sincerity, the same desire to do the appointed work well, as is required of us by Christ. This service is also to be *cheerful,* and not wrung out merely by a sense of duty: “Not with eye-service, as men-pleasers;” not having respect simply to the approbation of the master, but “as the servants of Christ” making profession of his religion, “doing the will of God” in this branch of duty, “from the *heart,*” with alacrity[^e323-19] and good feeling. The duties of servants stated in these brief precepts, might easily be shown to comprehend every particular which can be justly required of persons in this station; and the whole is enforced by a sanction which could have no place but in a revelation from God,—“knowing that whatsoever good thing any man doeth, the same shall he receive of the Lord, whether he be bond or free.” ([Eph. vi. 5.]{.iref})[^e323-9] In other words, even the common duties of servants, when faithfully, cheerfully, and piously performed, are by Christianity made rewardable actions: “Of the Lord ye shall receive a reward.”[^e323-3]
+The direct manner in which the precepts of the New Testament tend to remedy these evils, cannot but be remarked. Government in masters, as well as in fathers, is an appointment of God, though differing in circumstances; and it is, therefore, to be honoured. “Let as many servants as are under the yoke, count their own masters worthy of all *honour;*”[^e323-1] a direction which enjoins both respectful thoughts, and humility and propriety of external demeanour towards them. *Obedience* to their commands in all things lawful is next enforced; which obedience is to be grounded on principle and conscience, on “singleness of heart, as unto Christ;” thus serving a master with the same sincerity, the same desire to do the appointed work well, as is required of us by Christ. This service is also to be *cheerful,* and not wrung out merely by a sense of duty: “Not with eye-service, as men-pleasers;” not having respect simply to the approbation of the master, but “as the servants of Christ” making profession of his religion, “doing the will of God” in this branch of duty, “from the *heart,*” with alacrity[^e323-19] and good feeling. The duties of servants stated in these brief precepts, might easily be shown to comprehend every particular which can be justly required of persons in this station; and the whole is enforced by a sanction which could have no place but in a revelation from God,—“knowing that whatsoever good thing any man doeth, the same shall he receive of the Lord, whether he be bond or free.” ([Eph. 6:5.]{.iref})[^e323-9] In other words, even the common duties of servants, when faithfully, cheerfully, and piously performed, are by Christianity made rewardable actions: “Of the Lord ye shall receive a reward.”[^e323-3]
 
 The duties of servants and masters are, however, strictly reciprocal. Hence the Apostle continues his injunctions as to the []{.pb n="324"}right discharge of these relations, by saying, immediately after he had prescribed the conduct of servants, “And ye, masters, do *the same things* unto them;” that is, act towards them upon the same equitable, conscientious, and benevolent principles as you exact from them. He then grounds his rules, as to masters, upon the great and influential principle, “Knowing that your Master is in heaven;”[^e324-1] that you are under authority, and are accountable to him for your conduct to your servants. Thus masters are put under the eye of God, who not only maintains their authority, when properly exercised, by making their servants accountable for any contempt of it, and for every other failure of duty, but also holds the master himself responsible for its just and mild exercise. A solemn and religious aspect is thus at once given to a relation, which by many is considered as one merely of interest. When the Apostle enjoins it on masters to “forbear threatening,” he inculcates the treatment of servants with kindness of manner, with humanity and good nature; and, by consequence also, the cultivation of that benevolent feeling towards persons in this condition, which in all rightly influenced minds will flow from the consideration of their equality with themselves in the sight of God; their equal share in the benefits of redemption; their relation to us as brethren in Christ, if they are “partakers of like precious faith;”[^e324-2] and their title to the common inheritance of heaven, where all those temporary distinctions on which human vanity is so apt to fasten, shall be done away. There will also not be wanting in such minds a consideration of the service rendered; (for the benefit is mutual;) and a feeling of gratitude for service faithfully performed, although it is compensated by wages or hire.
 
@@ -206,69 +206,69 @@ No questions of this kind can come before a Christian man, however, without plac
 
 [End of the Third Part.]{.sc}
 
-[^e286-1]: Ed.: [Lev. xix. 18]{.iref}; [Matt. xxii. 39]{.iref}.
+[^e286-1]: Ed.: [Lev. 19:18]{.iref}; [Matt. 22:39]{.iref}.
 
-[^e287-1]: Ed.: [Matt. vi. 15]{.iref}.
+[^e287-1]: Ed.: [Matt. 6:15]{.iref}.
 
-[^e287-2]: Ed.: [Rom. xii. 19]{.iref}.
+[^e287-2]: Ed.: [Rom. 12:19]{.iref}.
 
-[^e287-3]: Ed.: [1 Cor. xiii. 5]{.iref}.
+[^e287-3]: Ed.: [1 Cor. 13:5]{.iref}.
 
-[^e287-4]: Ed.: [Matt. vii. 12]{.iref}.
+[^e287-4]: Ed.: [Matt. 7:12]{.iref}.
 
 [^e288-9]: Ed.: Printed “spritual.”
 
-[^e290-1]: Ed.: [Gal. vi. 10]{.iref}.
+[^e290-1]: Ed.: [Gal. 6:10]{.iref}.
 
-[^e290-2]: Ed.: [Heb. xiii. 16]{.iref}.
+[^e290-2]: Ed.: [Heb. 13:16]{.iref}.
 
-[^e290-3]: Ed.: [Matt. xxv. 14]{.iref}; compare [Luke xvi. 1–12]{.iref}.
+[^e290-3]: Ed.: [Matt. 25:14]{.iref}; compare [Luke 16:1–12]{.iref}.
 
-[^e290-4]: Ed.: Compare [Luke xii. 48]{.iref}.
+[^e290-4]: Ed.: Compare [Luke 12:48]{.iref}.
 
-[^e290-5]: Ed.: [2 Cor. viii. 12]{.iref}.
+[^e290-5]: Ed.: [2 Cor. 8:12]{.iref}.
 
-[^e290-6]: Ed.: [2 Cor. viii. 7]{.iref}.
+[^e290-6]: Ed.: [2 Cor. 8:7]{.iref}.
 
-[^e290-7]: Ed.: [2 Cor. ix. 7]{.iref}.
+[^e290-7]: Ed.: [2 Cor. 9:7]{.iref}.
 
-[^e290-8]: Ed.: [2 Cor. viii. 9]{.iref}.
+[^e290-8]: Ed.: [2 Cor. 8:9]{.iref}.
 
-[^e290-9]: Ed.: [1 Cor. xvi. 2]{.iref}.
+[^e290-9]: Ed.: [1 Cor. 16:2]{.iref}.
 
-[^e291-1]: Ed.: [2 Cor. ix. 8]{.iref}.
+[^e291-1]: Ed.: [2 Cor. 9:8]{.iref}.
 
-[^e291-2]: Ed.: [1 Thess. i. 3]{.iref}; [Heb. vi. 10]{.iref}.
+[^e291-2]: Ed.: [1 Thess. 1:3]{.iref}; [Heb. 6:10]{.iref}.
 
-[^e291-3]: Ed.: [Exod. xx. 13]{.iref}.
+[^e291-3]: Ed.: [Exod. 20:13]{.iref}.
 
-[^e291-4]: Ed.: [Gen. ix. 6]{.iref}.
+[^e291-4]: Ed.: [Gen. 9:6]{.iref}.
 
 [^e292-1]: Tr.: “Other things being equal.”
 
-[^e292-2]: Ed.: [Exod. xx. 15]{.iref}.
+[^e292-2]: Ed.: [Exod. 20:15]{.iref}.
 
-[^e292-3]: Ed.: [Exod. xx. 17]{.iref}.
+[^e292-3]: Ed.: [Exod. 20:17]{.iref}.
 
-[^e292-4]: Ed.: [Heb. xiii. 5]{.iref}.
+[^e292-4]: Ed.: [Heb. 13:5]{.iref}.
 
-[^e292-5]: Ed.: [1 Tim. i. 10]{.iref}.
+[^e292-5]: Ed.: [1 Tim. 1:10]{.iref}.
 
-[^e292-6]: Ed.: [Exod. xxi. 16]{.iref}.
+[^e292-6]: Ed.: [Exod. 21:16]{.iref}.
 
 [^p293-3]: *Commentaries on the Laws of Moses.*
 
 [^p294-4]: Ibid. Art. 130.
 
-[^e294-1]: Ed.: [1 Cor. vii. 21]{.iref}.
+[^e294-1]: Ed.: [1 Cor. 7:21]{.iref}.
 
 [^e295-1]: Tr.: “From the beginning.”
 
-[^e296-1]: Ed.: [Rom. iii. 23]{.iref}.
+[^e296-1]: Ed.: [Rom. 3:23]{.iref}.
 
-[^e296-2]: Ed.: [Matt. x. 23]{.iref}.
+[^e296-2]: Ed.: [Matt. 10:23]{.iref}.
 
-[^e296-3]: Ed.: [1 John iii. 16]{.iref}.
+[^e296-3]: Ed.: [1 John 3:16]{.iref}.
 
 [^e297-1]: Ed.: Compare Plato, *Phædo,* 62 b.
 
@@ -276,17 +276,17 @@ No questions of this kind can come before a Christian man, however, without plac
 
 [^p298-5]: *Elements of Logic.*
 
-[^p298-6]: Numbers xxxv. \[Ed.: Printed “Numbers i. 35,” by mistake; the law of the manslayer and the cities of refuge is in chapter xxxv.\]
+[^p298-6]: Numbers 35. \[Ed.: Printed “Numbers i. 35,” by mistake; the law of the manslayer and the cities of refuge is in chapter 35.\]
 
-[^e298-1]: Ed.: [Matt. xix. 18]{.iref}.
+[^e298-1]: Ed.: [Matt. 19:18]{.iref}.
 
-[^p299-7]: Gen. ix. 6.
+[^p299-7]: Gen. 9:6.
 
-[^e299-1]: Ed.: [Rom. xiii. 1]{.iref}.
+[^e299-1]: Ed.: [Rom. 13:1]{.iref}.
 
-[^e300-1]: Ed.: Compare [Psalm xlii. 8]{.iref}.
+[^e300-1]: Ed.: Compare [Psalm 42:8]{.iref}.
 
-[^e300-2]: Ed.: Compare [Dan. v. 23]{.iref}.
+[^e300-2]: Ed.: Compare [Dan. 5:23]{.iref}.
 
 [^e300-9]: Ed.: Printed “providental.”
 
@@ -296,33 +296,33 @@ No questions of this kind can come before a Christian man, however, without plac
 
 [^e301-9]: Ed.: Printed “anthority.”
 
-[^e302-1]: Ed.: [Phil. iv. 5]{.iref}.
+[^e302-1]: Ed.: [Phil. 4:5]{.iref}.
 
-[^e302-2]: Ed.: [1 Tim. vi. 9, 10]{.iref}.
+[^e302-2]: Ed.: [1 Tim. 6:9, 10]{.iref}.
 
-[^e302-3]: Ed.: Compare [1 Cor. xvi. 2]{.iref}.
+[^e302-3]: Ed.: Compare [1 Cor. 16:2]{.iref}.
 
-[^e302-9]: Ed.: [Eph. v. 16]{.iref}; [Col. iv. 5]{.iref}.
+[^e302-9]: Ed.: [Eph. 5:16]{.iref}; [Col. 4:5]{.iref}.
 
-[^e303-1]: Ed.: [1 Cor. vi. 10]{.iref}; [Eph. v. 5]{.iref}.
+[^e303-1]: Ed.: [1 Cor. 6:10]{.iref}; [Eph. 5:5]{.iref}.
 
-[^e303-2]: Ed.: [2 Cor. viii. 7]{.iref}; see page 290.
+[^e303-2]: Ed.: [2 Cor. 8:7]{.iref}; see page 290.
 
-[^e304-1]: Ed.: [Rom. xiii. 1]{.iref}.
+[^e304-1]: Ed.: [Rom. 13:1]{.iref}.
 
-[^e305-1]: Ed.: [Rom. xiii. 3]{.iref}; [1 Pet. ii. 14]{.iref}.
+[^e305-1]: Ed.: [Rom. 13:3]{.iref}; [1 Pet. 2:14]{.iref}.
 
-[^e307-1]: Ed.: Compare [Gen. i. 28]{.iref}.
+[^e307-1]: Ed.: Compare [Gen. 1:28]{.iref}.
 
-[^e308-1]: Ed.: [1 Cor. vii. 26]{.iref}.
+[^e308-1]: Ed.: [1 Cor. 7:26]{.iref}.
 
-[^e309-1]: Ed.: [Matt. xix. 5]{.iref}; [Gen. ii. 24]{.iref}.
+[^e309-1]: Ed.: [Matt. 19:5]{.iref}; [Gen. 2:24]{.iref}.
 
-[^e309-2]: Ed.: [Gen. iv. 19]{.iref}.
+[^e309-2]: Ed.: [Gen. 4:19]{.iref}.
 
-[^e309-9]: Ed.: [Mal. ii. 14, 15]{.iref}. Printed “goodly seed;” the Authorized Version and the New York edition have “godly,” which the argument requires.
+[^e309-9]: Ed.: [Mal. 2:14, 15]{.iref}. Printed “goodly seed;” the Authorized Version and the New York edition have “godly,” which the argument requires.
 
-[^e310-1]: Ed.: [Matt. xix. 3–9]{.iref}.
+[^e310-1]: Ed.: [Matt. 19:3–9]{.iref}.
 
 [^p312-1]: *Commentaries on the Laws of Moses.*
 
@@ -363,124 +363,124 @@ No questions of this kind can come before a Christian man, however, without plac
     | Such a pleasing of her husband as offendeth Christ. | A commanding of unlawful things. |
     | Such a subjection as is most unlike to the Church’s, viz., fained, forced, fickle, &c. | Such a disposition as is most unlike to Christ’s, and to that which a man beareth to himselfe, viz., compliment, impure, for by respects, inconstant, &c. |
 
-[^e313-1]: Ed.: [Exod. xx. 14]{.iref}; [Matt. v. 27, 28]{.iref}.
+[^e313-1]: Ed.: [Exod. 20:14]{.iref}; [Matt. 5:27, 28]{.iref}.
 
-[^e313-2]: Ed.: [Matt. xix. 5]{.iref}; [Eph. v. 31]{.iref}.
+[^e313-2]: Ed.: [Matt. 19:5]{.iref}; [Eph. 5:31]{.iref}.
 
-[^e313-3]: Ed.: [Eph. v. 28, 29]{.iref}.
+[^e313-3]: Ed.: [Eph. 5:28, 29]{.iref}.
 
-[^e315-1]: Ed.: [Exod. xx. 12]{.iref}.
+[^e315-1]: Ed.: [Exod. 20:12]{.iref}.
 
-[^e315-2]: Ed.: [Eph. vi. 2]{.iref}.
+[^e315-2]: Ed.: [Eph. 6:2]{.iref}.
 
 [^e316-9]: Ed.: Printed “[Eph. vi. 3, 4]{.iref};” the words quoted are verses 2 and 3.
 
-[^e316-2]: Ed.: [Luke ii. 51]{.iref}.
+[^e316-2]: Ed.: [Luke 2:51]{.iref}.
 
-[^e316-3]: Ed.: [John xix. 26, 27]{.iref}.
+[^e316-3]: Ed.: [John 19:26, 27]{.iref}.
 
-[^e317-1]: Ed.: [Col. iii. 20]{.iref}.
+[^e317-1]: Ed.: [Col. 3:20]{.iref}.
 
-[^e317-2]: Ed.: [Eph. vi. 1]{.iref}.
+[^e317-2]: Ed.: [Eph. 6:1]{.iref}.
 
-[^e317-3]: Ed.: [Matt. x. 37]{.iref}.
+[^e317-3]: Ed.: [Matt. 10:37]{.iref}.
 
 [^p318-4]: [Gouge]{.sc} *On Relative Duties.*
 
-[^e318-1]: Ed.: [Eph. v. 28, 29]{.iref}.
+[^e318-1]: Ed.: [Eph. 5:28, 29]{.iref}.
 
-[^e320-1]: Ed.: [2 Tim. iii. 15]{.iref}.
+[^e320-1]: Ed.: [2 Tim. 3:15]{.iref}.
 
-[^e320-2]: Ed.: [Deut. vi. 7]{.iref}.
+[^e320-2]: Ed.: [Deut. 6:7]{.iref}.
 
-[^e320-3]: Ed.: [1 Pet. i. 15]{.iref}; [2 Pet. iii. 11]{.iref}.
+[^e320-3]: Ed.: [1 Pet. 1:15]{.iref}; [2 Pet. 3:11]{.iref}.
 
-[^e320-4]: Ed.: [1 Cor. iii. 7]{.iref}.
+[^e320-4]: Ed.: [1 Cor. 3:7]{.iref}.
 
 [^p321-5]: By the old Roman law, the father had the power of life and death, as to his children.
 
-[^p321-6]: [Doddridge]{.sc} *On Colossians* iii. 21.
+[^p321-6]: [Doddridge]{.sc} *On Colossians* 3:21.
 
-[^e321-1]: Ed.: [Eph. vi. 4]{.iref}.
+[^e321-1]: Ed.: [Eph. 6:4]{.iref}.
 
-[^e321-2]: Ed.: [Col. iii. 21]{.iref}.
+[^e321-2]: Ed.: [Col. 3:21]{.iref}.
 
-[^e322-1]: Ed.: [1 Sam. iii. 13, 14]{.iref}.
+[^e322-1]: Ed.: [1 Sam. 3:13, 14]{.iref}.
 
-[^e322-2]: Ed.: [Rom. xii. 17]{.iref}.
+[^e322-2]: Ed.: [Rom. 12:17]{.iref}.
 
-[^e322-3]: Ed.: Compare [2 Cor. xii. 14]{.iref}.
+[^e322-3]: Ed.: Compare [2 Cor. 12:14]{.iref}.
 
-[^e323-1]: Ed.: [1 Tim. vi. 1]{.iref}.
+[^e323-1]: Ed.: [1 Tim. 6:1]{.iref}.
 
 [^e323-9]: Ed.: The passage begins at verse 5; the words just quoted are verse 8.
 
-[^e323-3]: Ed.: Compare [Col. iii. 24]{.iref}.
+[^e323-3]: Ed.: Compare [Col. 3:24]{.iref}.
 
 [^e323-19]: Ed.: Printed, or worn to look like, “alaerity.”
 
 [^p324-7]: [Fleetwood’s]{.sc} *Relative Duties.*
 
-[^e324-1]: Ed.: [Eph. vi. 9]{.iref}.
+[^e324-1]: Ed.: [Eph. 6:9]{.iref}.
 
-[^e324-2]: Ed.: [2 Pet. i. 1]{.iref}.
+[^e324-2]: Ed.: [2 Pet. 1:1]{.iref}.
 
-[^e324-3]: Ed.: [Col. iv. 1]{.iref}.
+[^e324-3]: Ed.: [Col. 4:1]{.iref}.
 
-[^e325-1]: Ed.: [Matt. vii. 12]{.iref}.
+[^e325-1]: Ed.: [Matt. 7:12]{.iref}.
 
-[^e325-2]: Ed.: [Gen. xvii. 23, 27]{.iref}.
+[^e325-2]: Ed.: [Gen. 17:23, 27]{.iref}.
 
-[^e326-1]: Ed.: [Luke xix. 13]{.iref}; compare [Matt. xxv. 14–30]{.iref}.
+[^e326-1]: Ed.: [Luke 19:13]{.iref}; compare [Matt. 25:14–30]{.iref}.
 
-[^e328-1]: Ed.: [Rom. xiii. 1]{.iref}.
+[^e328-1]: Ed.: [Rom. 13:1]{.iref}.
 
-[^e328-2]: Ed.: [Rom. xiii. 3]{.iref}; [1 Pet. ii. 14]{.iref}.
+[^e328-2]: Ed.: [Rom. 13:3]{.iref}; [1 Pet. 2:14]{.iref}.
 
-[^e328-3]: Ed.: [Rom. xiii. 2]{.iref}.
+[^e328-3]: Ed.: [Rom. 13:2]{.iref}.
 
-[^e329-1]: Ed.: [Rom. xiii. 1]{.iref}.
+[^e329-1]: Ed.: [Rom. 13:1]{.iref}.
 
-[^e330-1]: Ed.: [Eccles. v. 8]{.iref}.
+[^e330-1]: Ed.: [Eccles. 5:8]{.iref}.
 
-[^e330-2]: Ed.: [2 Sam. xxiii. 3, 4]{.iref}.
+[^e330-2]: Ed.: [2 Sam. 23:3, 4]{.iref}.
 
-[^e330-3]: Ed.: [Prov. xx. 28]{.iref}.
+[^e330-3]: Ed.: [Prov. 20:28]{.iref}.
 
-[^e330-4]: Ed.: [Prov. xxiv. 24]{.iref}.
+[^e330-4]: Ed.: [Prov. 24:24]{.iref}.
 
-[^e330-5]: Ed.: [Exod. xviii. 21, 22]{.iref}.
+[^e330-5]: Ed.: [Exod. 18:21, 22]{.iref}.
 
-[^e330-6]: Ed.: [Psalm ci. 5–7]{.iref}.
+[^e330-6]: Ed.: [Psalm 101:5–7]{.iref}.
 
-[^e330-9]: Ed.: [Lev. xix. 15]{.iref}.
+[^e330-9]: Ed.: [Lev. 19:15]{.iref}.
 
-[^e331-1]: Ed.: [Matt. xxii. 21]{.iref}.
+[^e331-1]: Ed.: [Matt. 22:21]{.iref}.
 
-[^e331-2]: Ed.: [Rom. xiii. 3, 4]{.iref}.
+[^e331-2]: Ed.: [Rom. 13:3, 4]{.iref}.
 
-[^e331-3]: Ed.: [1 Pet. ii. 13, 14]{.iref}.
+[^e331-3]: Ed.: [1 Pet. 2:13, 14]{.iref}.
 
-[^e331-4]: Ed.: [Rom. xiii. 1]{.iref}.
+[^e331-4]: Ed.: [Rom. 13:1]{.iref}.
 
-[^e331-5]: Ed.: [Rom. xiii. 5]{.iref}.
+[^e331-5]: Ed.: [Rom. 13:5]{.iref}.
 
-[^e331-9]: Ed.: [Rom. xiii. 6, 7]{.iref}.
+[^e331-9]: Ed.: [Rom. 13:6, 7]{.iref}.
 
-[^e331-7]: Ed.: [Acts xxiii. 5]{.iref}; [Exod. xxii. 28]{.iref}.
+[^e331-7]: Ed.: [Acts 23:5]{.iref}; [Exod. 22:28]{.iref}.
 
 [^e332-9]: Ed.: Printed “this is be done;” the New York edition supplies “to.”
 
-[^e332-2]: Ed.: [2 Pet. ii. 10]{.iref}; Jude 8.
+[^e332-2]: Ed.: [2 Pet. 2:10]{.iref}; Jude 8.
 
-[^e332-8]: Ed.: [1 Tim. ii. 1–3]{.iref}.
+[^e332-8]: Ed.: [1 Tim. 2:1–3]{.iref}.
 
-[^e333-1]: Ed.: [Psalm lxxv. 7]{.iref}.
+[^e333-1]: Ed.: [Psalm 75:7]{.iref}.
 
 [^e333-2]: NY: The New York editors dropped “which, however, seem most to favour monarchy. In point of fact, this form appears to have been the earliest, and succeeded immediately to,” and began a new sentence: “The patriarchal or family governments of the most ancient times, were founded upon nature.”
 
 [^e333-3]: NY: “the [government] was one of choice.”
 
-[^e334-1]: Ed.: [1 Pet. ii. 13]{.iref}.
+[^e334-1]: Ed.: [1 Pet. 2:13]{.iref}.
 
-[^e340-1]: Ed.: [Rom. xiii. 2]{.iref} (“shall receive to themselves damnation”).
+[^e340-1]: Ed.: [Rom. 13:2]{.iref} (“shall receive to themselves damnation”).

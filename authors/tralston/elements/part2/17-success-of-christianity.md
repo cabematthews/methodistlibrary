@@ -118,51 +118,51 @@ The simple proclamation of the facts and doctrines of the gospel, in the spirit 
 
 :::
 
-[^p677-1]: Ed.: [Ps. ii. 8]{.iref}.
+[^p677-1]: Ed.: [Ps. 2:8]{.iref}.
 
-[^p677-2]: Ed.: [Ps. lxxii. 8]{.iref}.
+[^p677-2]: Ed.: [Ps. 72:8]{.iref}.
 
-[^p677-3]: Ed.: [Isa. xi. 9]{.iref}.
+[^p677-3]: Ed.: [Isa. 11:9]{.iref}.
 
-[^p677-4]: Ed.: [Isa. xxxv. 1]{.iref}.
+[^p677-4]: Ed.: [Isa. 35:1]{.iref}.
 
-[^p677-5]: Ed.: [Isa. xl. 5]{.iref}.
+[^p677-5]: Ed.: [Isa. 40:5]{.iref}.
 
-[^p677-6]: Ed.: [Isa. xlix. 22, 23]{.iref}.
+[^p677-6]: Ed.: [Isa. 49:22, 23]{.iref}.
 
-[^p677-7]: Ed.: [Isa. lii. 10]{.iref}.
+[^p677-7]: Ed.: [Isa. 52:10]{.iref}.
 
-[^p677-8]: Ed.: [Isa. lx. 5]{.iref}.
+[^p677-8]: Ed.: [Isa. 60:5]{.iref}.
 
-[^p677-9]: Ed.: [Joel ii. 28]{.iref}.
+[^p677-9]: Ed.: [Joel 2:28]{.iref}.
 
-[^p677-10]: Ed.: [Luke xxiv. 47]{.iref}.
+[^p677-10]: Ed.: [Luke 24:47]{.iref}.
 
-[^p677-11]: Ed.: See [Matt. xxiv. 14]{.iref}.
+[^p677-11]: Ed.: See [Matt. 24:14]{.iref}.
 
-[^p683-1]: Ed.: [John xviii. 36]{.iref}.
+[^p683-1]: Ed.: [John 18:36]{.iref}.
 
-[^p684-1]: Ed.: [Luke xxiv. 49]{.iref}.
+[^p684-1]: Ed.: [Luke 24:49]{.iref}.
 
-[^p684-2]: Ed.: See [Acts xvii. 18]{.iref}.
+[^p684-2]: Ed.: See [Acts 17:18]{.iref}.
 
-[^p684-3]: Ed.: [Matt. xxviii. 20]{.iref}.
+[^p684-3]: Ed.: [Matt. 28:20]{.iref}.
 
-[^p684-4]: Ed.: [Heb. ii. 4]{.iref}.
+[^p684-4]: Ed.: [Heb. 2:4]{.iref}.
 
-[^p686-1]: Ed.: [Ps. xliv. 22]{.iref}; [Rom. viii. 36]{.iref}.
+[^p686-1]: Ed.: [Ps. 44:22]{.iref}; [Rom. 8:36]{.iref}.
 
-[^p686-2]: Ed.: [Acts xix. 20]{.iref}.
+[^p686-2]: Ed.: [Acts 19:20]{.iref}.
 
-[^p686-3]: Ed.: [Luke xiv. 27]{.iref}.
+[^p686-3]: Ed.: [Luke 14:27]{.iref}.
 
-[^p686-4]: Ed.: [Matt. xvi. 24]{.iref}.
+[^p686-4]: Ed.: [Matt. 16:24]{.iref}.
 
-[^p686-5]: Ed.: [1 John ii. 16]{.iref}.
+[^p686-5]: Ed.: [1 John 2:16]{.iref}.
 
-[^p689-1]: Ed.: [Matt. xxvi. 52]{.iref}.
+[^p689-1]: Ed.: [Matt. 26:52]{.iref}.
 
-[^p689-2]: Ed.: See [James iii. 17]{.iref}.
+[^p689-2]: Ed.: See [James 3:17]{.iref}.
 
 [^p684-5]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

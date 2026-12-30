@@ -42,22 +42,22 @@ She now thought of her former peculiar scruples in reference to the *use* of the
 
 But she now felt such a mighty increase of confidence in God, that she hesitated not to trust the entire management of his own cause in his own hands, and was willing, ay, even desirous, to become an instrument through which he might show forth his power to save unto the uttermost—to be accounted of no reputation—to be but as a “*voice*” to sound forth the praise of the “Almighty to save.”[^p44-2] She was willing that the instrument should be despised []{.pb n="45"}and rejected, so that the voice of God should alone be heard, and the Saviour honored and accepted.
 
-[^p40-1]: Ed.: Rom. iv. 20, 21.
+[^p40-1]: Ed.: Rom. 4:20, 21.
 
 [^p40-2]: Ed.: From Charles Wesley’s hymn “Father of Jesus Christ, my Lord.”
 
-[^p41-1]: Ed.: Matt. xi. 12.
+[^p41-1]: Ed.: Matt. 11:12.
 
-[^p42-1]: Ed.: Rev. xix. 6.
+[^p42-1]: Ed.: Rev. 19:6.
 
-[^p42-2]: Ed.: The printing of 1845 has no closing quotation mark. It is supplied here, where the phrase from Ps. v. 12 seems to end.
+[^p42-2]: Ed.: The printing of 1845 has no closing quotation mark. It is supplied here, where the phrase from Ps. 5:12 seems to end.
 
-[^p43-1]: Ed.: The printing of 1845 has only the closing quotation mark. The opening one is supplied; the words are from [Rom. xii. 12]{.iref}.
+[^p43-1]: Ed.: The printing of 1845 has only the closing quotation mark. The opening one is supplied; the words are from [Rom. 12:12]{.iref}.
 
 [^p43-2]: Ed.: From Charles Wesley’s hymn “My God, I know, I feel thee mine” (also printed beginning “Jesus, thine all-victorious love”).
 
-[^p43-3]: Ed.: See Isa. xxxv. 8–10.
+[^p43-3]: Ed.: See Isa. 35:8–10.
 
-[^p44-1]: Ed.: 2 Sam. vi. 6, 7. The Contents (p. 12) spells the name “Uzza.”
+[^p44-1]: Ed.: 2 Sam. 6:6, 7. The Contents (p. 12) spells the name “Uzza.”
 
-[^p44-2]: Ed.: See Isa. lxiii. 1.
+[^p44-2]: Ed.: See Isa. 63:1.

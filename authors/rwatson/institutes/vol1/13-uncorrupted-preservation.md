@@ -72,25 +72,25 @@ This, it is true, only proves that the books are *substantially* the same; but t
 
 [^p143-8]: Lard. Cred., vol. x, p. 187.
 
-[^p143-9]: Deut. xxxi. 9–13. Josh. viii. 34, 35. Neh. viii. 1–5.
+[^p143-9]: Deut. 31:9–13. Josh. 8:34, 35. Neh. 8:1–5.
 
-[^p143-1]: Deut. xxxi. 26.
+[^p143-1]: Deut. 31:26.
 
-[^p143-2]: Deut. xvii. 18, 19.
+[^p143-2]: Deut. 17:18, 19.
 
-[^p143-3]: Levit. x. 11.
+[^p143-3]: Levit. 10:11.
 
-[^p143-4]: Deut. xi. 18, 19. \[Ed.: The 1829 edition prints “xvii. 18, 19,” repeating the reference given for the King in note 2. The charge to parents to keep the words themselves and “teach them your children” is at [Deut. xi. 18, 19]{.iref} [(compare vi. 6, 7)]{.iref}.\]
+[^p143-4]: Deut. 11:18, 19. \[Ed.: The 1829 edition prints “xvii. 18, 19,” repeating the reference given for the King in note 2. The charge to parents to keep the words themselves and “teach them your children” is at [Deut. 11:18, 19]{.iref} [(compare 6:6, 7)]{.iref}.\]
 
-[^p143-5]: Deut. iv. 2; xii. 32.
+[^p143-5]: Deut. 4:2; 12:32.
 
-[^p144-6]: 2 Kings xvii. 26.
+[^p144-6]: 2 Kings 17:26.
 
-[^p144-7]: Neh. xiii. 28. Josephus, Ant. Jud. lib. xi. c. 8. Bishop Newton’s Works, vol. i. p. 23.
+[^p144-7]: Neh. 13:28. Josephus, Ant. Jud. lib. xi. c. 8. Bishop Newton’s Works, vol. i. p. 23.
 
 [^p144-8]: Dr. [Bentley]{.sc}’s *Remarks on Freethinking,* part i. remark 27. (Vol. v. p. 144, of Bp. [Randolph]{.sc}’s *Enchiridion Theologicum,* 8vo. Oxford, 1792.)
 
-[^p144-9]: Acts xiii. 14, 15, 27. Luke iv. 17–20.
+[^p144-9]: Acts 13:14, 15, 27. Luke 4:17–20.
 
 [^p145-1]: Philo, apud Euseb. de Præp. Evang. lib. viii. c. 2. Josephus contra Apion.
 

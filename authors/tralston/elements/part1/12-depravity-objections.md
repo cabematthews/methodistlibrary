@@ -16,7 +16,7 @@ This view of the subject is sustained by the following remarks from Arminius: �
 
 The scriptural view of the subject is, that Adam by sin forfeited the gift of the Holy Spirit for himself and his posterity, and this privation, as a necessary consequence, resulted in the loss of holiness, happiness, and every spiritual good, together with real involvement in all the evil implied in spiritual death. As death, with putrefaction and corruption, flows directly from the privation of natural life, so moral evil or depravity immediately and necessarily results from the absence of spiritual life. So we perceive there was no necessity for the direct infusion of moral evil by the Almighty. It was only requisite for the Holy Spirit to be withdrawn, and moral evil, like a mighty torrent when the flood-gate is lifted, deluged and overwhelmed the soul.
 
-The following, upon the subject of the “retraction of God’s Spirit from Adam,” is from Mr. Howe: “This we do not say gratuitously; for do but consider that plain text, [Gal. iii. 13]{.iref}: ‘Christ hath redeemed us from the curse of the law, being made a curse for us; for it is written, Cursed is every one that hangeth on a tree; that the blessing of Abraham might come on the Gentiles through Jesus Christ; that we might receive the promise of the Spirit through faith.’ If the remission of the curse carry with it the conferring of the grace of the Spirit, then the curse, while it did continue, could not but include and carry in it the privation of the Spirit. This was part of the curse upon apostate Adam—the loss of God’s Spirit. As soon as the law was broken, man was cursed, so as that thereby the Spirit should be withheld—should be kept off otherwise than as upon the Redeemer’s account, and according to his methods it should be restored. Hereupon it could not but ensue that the holy image of God must be erased and vanished.”
+The following, upon the subject of the “retraction of God’s Spirit from Adam,” is from Mr. Howe: “This we do not say gratuitously; for do but consider that plain text, [Gal. 3:13]{.iref}: ‘Christ hath redeemed us from the curse of the law, being made a curse for us; for it is written, Cursed is every one that hangeth on a tree; that the blessing of Abraham might come on the Gentiles through Jesus Christ; that we might receive the promise of the Spirit through faith.’ If the remission of the curse carry with it the conferring of the grace of the Spirit, then the curse, while it did continue, could not but include and carry in it the privation of the Spirit. This was part of the curse upon apostate Adam—the loss of God’s Spirit. As soon as the law was broken, man was cursed, so as that thereby the Spirit should be withheld—should be kept off otherwise than as upon the Redeemer’s account, and according to his methods it should be restored. Hereupon it could not but ensue that the holy image of God must be erased and vanished.”
 
 We conclude upon this point with the following quotation from Mr. Watson’s Institutes. Speaking of Adam, he says: “He did sin, and the Spirit retired; and the tide of sin once turned in, the mound of resistance being removed, it overflowed his whole nature. In this state of alienation from God, men are born with all these tendencies to evil, because the only controlling and sanctifying power—the presence of the Spirit—is wanting, and is now given to man, not as when first brought into being as a *creature,* but is secured to him by the mercy and grace of a new and different dispensation, under which the Spirit is administered in different degrees, times, and modes, according to the wisdom of God, never on the ground of our being creatures, []{.pb n="142"}but as redeemed from the curse of the law by him who became a curse for us.”
 
@@ -30,7 +30,7 @@ To this objection we reply, that however weighty it may have been considered by 
 
 3\. If we do not derive our souls by natural descent, neither can we thus derive the life of our bodies, for “the *body* without the *spirit* is *dead.*”[^p142-2]
 
-4\. We read in [Gen. v. 3]{.iref}, that fallen “Adam begat a son *in his own likeness, after his image.*” Adam was a fallen, *embodied spirit;* such also must have been his son, or he could not have been “in his own likeness.”
+4\. We read in [Gen. 5:3]{.iref}, that fallen “Adam begat a son *in his own likeness, after his image.*” Adam was a fallen, *embodied spirit;* such also must have been his son, or he could not have been “in his own likeness.”
 
 5\. Our Saviour said to Nicodemus: “That which is born of the *flesh is flesh.*”[^p142-3] We have in another place shown that by the term *flesh* here in the latter instance, we are to understand our fallen, sinful nature. If so, it must include the soul. Again, it is written, “Ye must be *born again.*”[^p142-4] Now, if the soul is not born with the body, how can its reno []{.pb n="143"}vation in conversion be called being “*born again?*” Surely the *body* is not “born again” in conversion.
 
@@ -70,14 +70,14 @@ In reply to this, we observe, that all the good claimed with justice as belongin
 
 :::
 
-[^p142-1]: Ed.: [Gen. ii. 2]{.iref}.
+[^p142-1]: Ed.: [Gen. 2:2]{.iref}.
 
-[^p142-2]: Ed.: [James ii. 26]{.iref}.
+[^p142-2]: Ed.: [James 2:26]{.iref}.
 
-[^p142-3]: Ed.: [John iii. 6]{.iref}.
+[^p142-3]: Ed.: [John 3:6]{.iref}.
 
-[^p142-4]: Ed.: [John iii. 7]{.iref}.
+[^p142-4]: Ed.: [John 3:7]{.iref}.
 
-[^p144-1]: Ed.: [Eph. ii. 1]{.iref}.
+[^p144-1]: Ed.: [Eph. 2:1]{.iref}.
 
-[^p144-2]: Ed.: [John i. 9]{.iref}.
+[^p144-2]: Ed.: [John 1:9]{.iref}.

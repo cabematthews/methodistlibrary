@@ -6,7 +6,7 @@ title: "Sermon 23. Upon Our Lord's Sermon on the Mount, Discourse III"
 
 ## Sermon 23. Upon Our Lord's Sermon on the Mount: Discourse III
 
-[[Matt.]{.sc} v. 8, 9, 10, 11, 12.]{.epi}[^p134-1]
+[[Matt.]{.sc} 5:8, 9, 10, 11, 12.]{.epi}[^p134-1]
 
 *Blessed are the pure in heart; for they shall see God.*[^p134-2]
 
@@ -26,11 +26,11 @@ title: "Sermon 23. Upon Our Lord's Sermon on the Mount, Discourse III"
 
 A remarkable instance of this, our Lord has given us, in the following words: *Ye have heard, that it was said by them of old time, Thou shalt not commit adultery.*[^p136-1] And in explaining this, those blind leaders of the blind,[^p136-2] only insist on mens abstaining from the outward act. *But I say unto you, whosoever looketh on a woman to lust after her, hath committed adultery with her already in his heart,*[^p136-3] for God requireth truth in the inward parts.[^p136-4] He searcheth the heart and trieth the reins.[^p136-5] And *if* thou *incline unto iniquity with* thy *heart, the* Lord *will not hear* thee.[^p136-6]
 
-[]{#s23-1-4}4. And God admits no excuse for retaining any thing, which is an occasion of impurity. Therefore *if thy right eye offend thee, pluck it out and cast it from thee: for it is profitable for thee that one of thy members should perish, and not that thy whole body should be cast into hell,* [ver. 29.]{.iref to="Matt. v. 29"}[^p136-7] If persons as dear to thee as thy right eye, be an occasion of thy thus offending God, a means of exciting unholy desire in thy soul; delay not; forcibly separate from them. *And if thy right hand offend thee, cut it off, and cast it from thee: for it is profitable for thee that one of thy members should perish, and not that thy whole body should be cast into hell,* [ver. 30.]{.iref to="Matt. v. 30"} If any who seem as necessary to thee as thy right hand, be an occasion of sin, of impure desire; []{.pb n="137"}even though it were never to go beyond the heart, never to break out in word or action: constrain thyself to an entire and final parting: cut them off at a stroke; give them up to God. Any loss, whether of pleasure or substance or friends, is preferable to the loss of thy soul.
+[]{#s23-1-4}4. And God admits no excuse for retaining any thing, which is an occasion of impurity. Therefore *if thy right eye offend thee, pluck it out and cast it from thee: for it is profitable for thee that one of thy members should perish, and not that thy whole body should be cast into hell,* [ver. 29.]{.iref to="Matt. 5:29"}[^p136-7] If persons as dear to thee as thy right eye, be an occasion of thy thus offending God, a means of exciting unholy desire in thy soul; delay not; forcibly separate from them. *And if thy right hand offend thee, cut it off, and cast it from thee: for it is profitable for thee that one of thy members should perish, and not that thy whole body should be cast into hell,* [ver. 30.]{.iref to="Matt. 5:30"} If any who seem as necessary to thee as thy right hand, be an occasion of sin, of impure desire; []{.pb n="137"}even though it were never to go beyond the heart, never to break out in word or action: constrain thyself to an entire and final parting: cut them off at a stroke; give them up to God. Any loss, whether of pleasure or substance or friends, is preferable to the loss of thy soul.
 
 Two steps only it may not be improper to take, before such an absolute and final separation, First, Try whether the unclean spirit may not be driven out by fasting and prayer, and by carefully abstaining from every action and word and look, which thou hast found to be an occasion of evil. Secondly, If thou art not by this means delivered, ask council of him that watcheth over thy soul, or at least of some who have experience in the ways of God, touching the time and manner of that separation. But confer not with flesh and blood,[^p137-1] lest thou *be given up to a strong delusion to believe a lie.*[^p137-2]
 
-[]{#s23-1-5}5. Nor may marriage itself, holy and honourable as it is, be used, as a pretence for giving a loose to our desires. Indeed, *It hath been said, Whosoever will put away his wife, let him give her a writing of divorcement.*[^p137-3] And then all was well, tho' he alledged no cause, but that he did not like her; or liked another better. *But I say unto you, that whosoever shall put away his wife, saving for the cause of fornication*[^p137-4] (that is, adultery; the word [πορνεία]{lang=grc}[^p137-5] signifying unchastity in general, either in the married or unmarried state) *causeth her to commit adultery;*[^p137-6] if she marry again; *and []{.pb n="138"}whosoever shall marry her that is put away, committeth adultery,* [ver. 31, 32.]{.iref to="Matt. v. 31, 32"}
+[]{#s23-1-5}5. Nor may marriage itself, holy and honourable as it is, be used, as a pretence for giving a loose to our desires. Indeed, *It hath been said, Whosoever will put away his wife, let him give her a writing of divorcement.*[^p137-3] And then all was well, tho' he alledged no cause, but that he did not like her; or liked another better. *But I say unto you, that whosoever shall put away his wife, saving for the cause of fornication*[^p137-4] (that is, adultery; the word [πορνεία]{lang=grc}[^p137-5] signifying unchastity in general, either in the married or unmarried state) *causeth her to commit adultery;*[^p137-6] if she marry again; *and []{.pb n="138"}whosoever shall marry her that is put away, committeth adultery,* [ver. 31, 32.]{.iref to="Matt. 5:31, 32"}
 
 All Polygamy is clearly forbidden in these words, wherein our Lord expressly declares, That for any woman who has a husband alive, to marry again is adultery. By parity of reason, it is adultery for any man to marry again, so long as he has a wife alive. Yea, altho' they were divorced: unless that divorce had been for the cause of adultery. In that only case, there is no scripture, which forbids to marry again.[^p138-1]
 
@@ -118,391 +118,391 @@ Neither desire to avoid it, to escape it wholly; for if you do, you are none of 
 
 [^p134-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 134-161. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p134-2]: Ed.: Matt. v. 8.
+[^p134-2]: Ed.: Matt. 5:8.
 
-[^p134-3]: Ed.: Matt. v. 9.
+[^p134-3]: Ed.: Matt. 5:9.
 
-[^p134-4]: Ed.: Matt. v. 10.
+[^p134-4]: Ed.: Matt. 5:10.
 
-[^p134-5]: Ed.: Matt. v. 11.
+[^p134-5]: Ed.: Matt. 5:11.
 
-[^p134-6]: Ed.: Matt. v. 12.
+[^p134-6]: Ed.: Matt. 5:12.
 
-[^p134-7]: Ed.: Rom. xiii. 10.
+[^p134-7]: Ed.: Rom. 13:10.
 
-[^p134-8]: Ed.: 1 Tim. i. 5.
+[^p134-8]: Ed.: 1 Tim. 1:5.
 
-[^p135-1]: Ed.: 1 John iv. 19.
+[^p135-1]: Ed.: 1 John 4:19.
 
-[^p135-2]: Ed.: Matt. v. 8.
+[^p135-2]: Ed.: Matt. 5:8.
 
-[^p135-3]: Ed.: Matt. v. 8.
+[^p135-3]: Ed.: Matt. 5:8.
 
-[^p135-4]: Ed.: 1 John iii. 3.
+[^p135-4]: Ed.: 1 John 3:3.
 
-[^p135-5]: Ed.: 2 Cor. vii. 1.
+[^p135-5]: Ed.: 2 Cor. 7:1.
 
-[^p135-6]: Ed.: 2 Cor. vii. 1.
+[^p135-6]: Ed.: 2 Cor. 7:1.
 
-[^p135-7]: Ed.: Mark xii. 30.
+[^p135-7]: Ed.: Mark 12:30.
 
 [^p136-1]: Ver. 27.
 
-[^p136-2]: Ed.: Matt. xv. 14.
+[^p136-2]: Ed.: Matt. 15:14.
 
 [^p136-3]: Ver. 28.
 
-[^p136-4]: Ed.: Ps. li. 6, *Prayer Book* version.
+[^p136-4]: Ed.: Ps. 51:6, *Prayer Book* version.
 
-[^p136-5]: Ed.: Compare Ps. vii. 10, *Prayer Book* version; Jer. xvii. 10.
+[^p136-5]: Ed.: Compare Ps. 7:10, *Prayer Book* version; Jer. 17:10.
 
-[^p136-6]: Ed.: Ps. lxvi. 16, *Prayer Book* version.
+[^p136-6]: Ed.: Ps. 66:16, *Prayer Book* version.
 
 [^p136-7]: Ed.: The 1771 printing has "they members" for "thy members," a slip.
 
-[^p137-1]: Ed.: Gal. i. 16.
+[^p137-1]: Ed.: Gal. 1:16.
 
-[^p137-2]: Ed.: 2 Thess. ii. 11.
+[^p137-2]: Ed.: 2 Thess. 2:11.
 
-[^p137-3]: Ed.: Matt. v. 31.
+[^p137-3]: Ed.: Matt. 5:31.
 
-[^p137-4]: Ed.: Matt. v. 32.
+[^p137-4]: Ed.: Matt. 5:32.
 
 [^p137-5]: Tr.: "fornication," or unchastity of any kind.
 
-[^p137-6]: Ed.: Matt. v. 32.
+[^p137-6]: Ed.: Matt. 5:32.
 
 [^p138-1]: Ed.: 1797 reads "which forbids the innocent person to marry again."
 
-[^p138-2]: Ed.: Matt. v. 8.
+[^p138-2]: Ed.: Matt. 5:8.
 
-[^p138-3]: Ed.: John xiv. 22.
+[^p138-3]: Ed.: John 14:22.
 
-[^p138-4]: Ed.: 1 John i. 3.
+[^p138-4]: Ed.: 1 John 1:3.
 
-[^p138-5]: Ed.: Compare Ps. lxvii. 1; Num. vi. 25.
+[^p138-5]: Ed.: Compare Ps. 67:1; Num. 6:25.
 
-[^p138-6]: Ed.: Exod. xxxiii. 18.
+[^p138-6]: Ed.: Exod. 33:18.
 
-[^p138-7]: Ed.: 1 John v. 15.
+[^p138-7]: Ed.: 1 John 5:15.
 
 [^p138-8]: Ed.: 1797 reads "and in the depth."
 
-[^p138-9]: Ed.: Eph. i. 23.
+[^p138-9]: Ed.: Eph. 1:23.
 
-[^p139-1]: Ed.: Job xxxi. 26.
+[^p139-1]: Ed.: Job 31:26.
 
-[^p139-2]: Ed.: Ps. xix. 5, *Prayer Book* version.
+[^p139-2]: Ed.: Ps. 19:5, *Prayer Book* version.
 
-[^p139-3]: Ed.: Ps. civ. 3, *Prayer Book* version.
+[^p139-3]: Ed.: Ps. 104:3, *Prayer Book* version.
 
-[^p139-4]: Ed.: Ps. lxv. 11, *Prayer Book* version; cxlvii. 8.
+[^p139-4]: Ed.: Ps. 65:11, *Prayer Book* version; [147:8]{.iref to="Ps. 147:8"}.
 
-[^p139-5]: Ed.: Ps. cxlvii. 8, *Prayer Book* version; civ. 14.
+[^p139-5]: Ed.: Ps. 147:8, *Prayer Book* version; [104:14]{.iref to="Ps. 104:14"}.
 
-[^p139-6]: Ed.: Heb. i. 3.
+[^p139-6]: Ed.: Heb. 1:3.
 
-[^p139-7]: Ed.: Ps. viii. 1, *Prayer Book* version.
+[^p139-7]: Ed.: Ps. 8:1, *Prayer Book* version.
 
-[^p139-8]: Ed.: Compare Wisd. xi. 20.
+[^p139-8]: Ed.: Compare Wisd. 11:20.
 
-[^p139-9]: Ed.: Matt. x. 30.
+[^p139-9]: Ed.: Matt. 10:30.
 
-[^p139-10]: Ed.: Job i. 10.
+[^p139-10]: Ed.: Job 1:10.
 
-[^p139-11]: Ed.: Ps. xxix. 2, *Prayer Book* version.
+[^p139-11]: Ed.: Ps. 29:2, *Prayer Book* version.
 
-[^p139-12]: Ed.: Matt. vi. 6.
+[^p139-12]: Ed.: Matt. 6:6.
 
-[^p140-1]: Ed.: 1 Cor. xi. 26.
+[^p140-1]: Ed.: 1 Cor. 11:26.
 
-[^p140-2]: Ed.: Compare Matt. xxvi. 64.
+[^p140-2]: Ed.: Compare Matt. 26:64.
 
-[^p140-3]: Ed.: Exod. xxxiii. 11.
+[^p140-3]: Ed.: Exod. 33:11.
 
-[^p140-4]: Ed.: 1 John iii. 2.
+[^p140-4]: Ed.: 1 John 3:2.
 
-[^p140-5]: Ed.: Matt. v. 33.
+[^p140-5]: Ed.: Matt. 5:33.
 
 [^p140-6]: Ver. 33.
 
-[^p140-7]: Ed.: Matt. v. 33.
+[^p140-7]: Ed.: Matt. 5:33.
 
 [^p140-8]: Ed.: 1797 reads "as well as all false swearing."
 
-[^p140-9]: Ed.: Matt. v. 34.
+[^p140-9]: Ed.: Matt. 5:34.
 
 [^p140-10]: Ver. 34.
 
-[^p141-1]: Ed.: Compare Isa. xl. 22.
+[^p141-1]: Ed.: Compare Isa. 40:22.
 
 [^p141-2]: Ver. 35.
 
-[^p141-3]: Ed.: Matt. v. 35.
+[^p141-3]: Ed.: Matt. 5:35.
 
-[^p141-4]: Ed.: Ps. xlviii. 2, *Prayer Book* version.
+[^p141-4]: Ed.: Ps. 48:2, *Prayer Book* version.
 
 [^p141-5]: Ver. 36.
 
-[^p141-6]: Ed.: Matt. v. 37.
+[^p141-6]: Ed.: Matt. 5:37.
 
 [^p141-7]: Ver. 37.
 
 [^p141-8]: Tr.: "is of the evil one," as Wesley goes on to translate.
 
-[^p141-9]: Ed.: Jer. iv. 2.
+[^p141-9]: Ed.: Jer. 4:2.
 
-[^p141-10]: Ed.: Matt. v. 37.
+[^p141-10]: Ed.: Matt. 5:37.
 
-[^p142-1]: Ed.: Matt. xxvi. 63.
+[^p142-1]: Ed.: Matt. 26:63.
 
-[^p142-2]: Matt. xxvi. 63, 64.
+[^p142-2]: Matt. 26:63, 64.
 
-[^p142-3]: Heb. vi. 17.
+[^p142-3]: Heb. 6:17.
 
-[^p142-4]: Ed.: Compare 1 Cor. vii. 40.
+[^p142-4]: Ed.: Compare 1 Cor. 7:40.
 
-[^p142-5]: Rom. i. 9.
+[^p142-5]: Rom. 1:9.
 
-[^p142-6]: 2 Cor. i. 23.
+[^p142-6]: 2 Cor. 1:23.
 
-[^p142-7]: Ed.: Phil. i. 8.
+[^p142-7]: Ed.: Phil. 1:8.
 
-[^p142-8]: Phil. i. 8.
+[^p142-8]: Phil. 1:8.
 
-[^p142-9]: Ed.: Heb. vi. 16.
+[^p142-9]: Ed.: Heb. 6:16.
 
-[^p143-1]: Heb. vi. 16.
+[^p143-1]: Heb. 6:16.
 
-[^p143-2]: Ed.: Isa. xl. 12.
+[^p143-2]: Ed.: Isa. 40:12.
 
-[^p143-3]: Ed.: Matt. v. 9.
+[^p143-3]: Ed.: Matt. 5:9.
 
 [^p143-4]: Tr.: "the peace-makers."
 
 [^p143-5]: Tr.: "peace."
 
-[^p144-1]: Ed.: 1 Cor. ii. 9.
+[^p144-1]: Ed.: 1 Cor. 2:9.
 
-[^p144-2]: Ed.: Eph. iv. 4.
+[^p144-2]: Ed.: Eph. 4:4.
 
-[^p145-1]: Ed.: Eph. iv. 1-5.
+[^p145-1]: Ed.: Eph. 4:1-5.
 
-[^p145-2]: Ed.: Gal. vi. 10.
+[^p145-2]: Ed.: Gal. 6:10.
 
-[^p145-3]: Ed.: 2 Pet. i. 1.
+[^p145-3]: Ed.: 2 Pet. 1:1.
 
-[^p145-4]: Ed.: Eph. v. 16; the second phrase is Wesley's own rendering of the same words.
+[^p145-4]: Ed.: Eph. 5:16; the second phrase is Wesley's own rendering of the same words.
 
-[^p145-5]: Ed.: Matt. xxv. 21.
+[^p145-5]: Ed.: Matt. 25:21.
 
-[^p145-6]: Ed.: Isa. lviii. 7; Ezek. xviii. 7.
+[^p145-6]: Ed.: Isa. 58:7; Ezek. 18:7.
 
-[^p146-1]: Ed.: Matt. xxv. 40.
+[^p146-1]: Ed.: Matt. 25:40.
 
-[^p146-2]: Ed.: Ps. lxii. 11.
+[^p146-2]: Ed.: Ps. 62:11.
 
-[^p146-3]: Ed.: Compare Ps. lxii. 9.
+[^p146-3]: Ed.: Compare Ps. 62:9.
 
-[^p146-4]: Ed.: 1 Cor. xii. 6.
+[^p146-4]: Ed.: 1 Cor. 12:6.
 
-[^p146-5]: Ed.: Ps. lxxiv. 13, *Prayer Book* version.
+[^p146-5]: Ed.: Ps. 74:13, *Prayer Book* version.
 
-[^p146-6]: Ed.: Compare Matt. xx. 3-7.
+[^p146-6]: Ed.: Compare Matt. 20:3-7.
 
-[^p146-7]: Ed.: Compare 1 Cor. iii. 6.
+[^p146-7]: Ed.: Compare 1 Cor. 3:6.
 
-[^p146-8]: Ed.: Matt. vii. 13.
+[^p146-8]: Ed.: Matt. 7:13.
 
-[^p146-9]: Ed.: Luke i. 79.
+[^p146-9]: Ed.: Luke 1:79.
 
-[^p146-10]: Ed.: Compare Hos. iv. 6.
+[^p146-10]: Ed.: Compare Hos. 4:6.
 
-[^p146-11]: Ed.: 1 Thess. v. 14.
+[^p146-11]: Ed.: 1 Thess. 5:14.
 
-[^p147-1]: Ed.: Heb. xii. 12.
+[^p147-1]: Ed.: Heb. 12:12.
 
-[^p147-2]: Ed.: Heb. xii. 12, 13.
+[^p147-2]: Ed.: Heb. 12:12, 13.
 
-[^p147-3]: Ed.: Luke xiii. 24.
+[^p147-3]: Ed.: Luke 13:24.
 
-[^p147-4]: Ed.: Heb. xii. 1.
+[^p147-4]: Ed.: Heb. 12:1.
 
 [^p147-5]: Ed.: Jude 20.
 
-[^p147-6]: Ed.: 2 Tim. i. 12.
+[^p147-6]: Ed.: 2 Tim. 1:12.
 
-[^p147-7]: Ed.: 2 Tim. i. 6.
+[^p147-7]: Ed.: 2 Tim. 1:6.
 
-[^p147-8]: Ed.: 2 Pet. i. 11.
+[^p147-8]: Ed.: 2 Pet. 1:11.
 
-[^p147-9]: Ed.: 2 Pet. iii. 18; i. 11.
+[^p147-9]: Ed.: 2 Pet. 3:18; 1:11.
 
-[^p147-10]: Ed.: 1 Thess. i. 3.
+[^p147-10]: Ed.: 1 Thess. 1:3.
 
-[^p147-11]: Ed.: Rom. viii. 15.
+[^p147-11]: Ed.: Rom. 8:15.
 
-[^p147-12]: Ed.: Rom. viii. 17.
+[^p147-12]: Ed.: Rom. 8:17.
 
-[^p147-13]: Ed.: Rom. viii. 17.
+[^p147-13]: Ed.: Rom. 8:17.
 
-[^p148-1]: Ed.: Matt. v. 10.
+[^p148-1]: Ed.: Matt. 5:10.
 
-[^p148-2]: Gal. iv. 29.
+[^p148-2]: Gal. 4:29.
 
-[^p148-3]: Ed.: Gal. iv. 29.
+[^p148-3]: Ed.: Gal. 4:29.
 
-[^p148-4]: Ed.: 2 Tim. iii. 12.
+[^p148-4]: Ed.: 2 Tim. 3:12.
 
-[^p148-5]: Ed.: 2 Tim. iii. 12.
+[^p148-5]: Ed.: 2 Tim. 3:12.
 
-[^p148-6]: 1 John iii. 13.
+[^p148-6]: 1 John 3:13.
 
 [^p148-7]: Ed.: Verses 13 and 14.
 
-[^p148-8]: Ed.: John xv. 18, 19, 20.
+[^p148-8]: Ed.: John 15:18, 19, 20.
 
-[^p148-9]: Ed.: John xv. 20.
+[^p148-9]: Ed.: John 15:20.
 
-[^p148-10]: John xv. 18, &c.
+[^p148-10]: John 15:18, &c.
 
 [^p148-11]: Ed.: 1797 reads "born of the Spirit."
 
-[^p148-12]: Ed.: 2 Tim. iii. 12.
+[^p148-12]: Ed.: 2 Tim. 3:12.
 
-[^p149-1]: Ed.: Matt. xi. 29.
+[^p149-1]: Ed.: Matt. 11:29.
 
-[^p149-2]: Ed.: Gal. vi. 10.
+[^p149-2]: Ed.: Gal. 6:10.
 
-[^p149-3]: Ed.: Gal. iv. 29.
+[^p149-3]: Ed.: Gal. 4:29.
 
-[^p149-4]: Ed.: 2 Tim. iii. 12.
+[^p149-4]: Ed.: 2 Tim. 3:12.
 
-[^p149-5]: Ed.: Matt. v. 6.
+[^p149-5]: Ed.: Matt. 5:6.
 
-[^p149-6]: Ed.: Luke vi. 35.
+[^p149-6]: Ed.: Luke 6:35.
 
-[^p150-1]: Ed.: 1 John i. 10.
+[^p150-1]: Ed.: 1 John 1:10.
 
-[^p150-2]: Ed.: Acts iii. 21.
+[^p150-2]: Ed.: Acts 3:21.
 
-[^p151-1]: Ed.: 2 Tim. iii. 12.
+[^p151-1]: Ed.: 2 Tim. 3:12.
 
-[^p151-2]: Ed.: 1 John iii. 14.
+[^p151-2]: Ed.: 1 John 3:14.
 
-[^p151-3]: Ed.: John xv. 21.
+[^p151-3]: Ed.: John 15:21.
 
-[^p151-4]: Ed.: 1 Cor. ii. 12.
+[^p151-4]: Ed.: 1 Cor. 2:12.
 
-[^p151-5]: Ed.: Compare Isa. xi. 6.
+[^p151-5]: Ed.: Compare Isa. 11:6.
 
 [^p152-1]: Ed.: 1797 reads "sees what will be."
 
-[^p152-2]: Ed.: Ps. xvii. 13, *Prayer Book* version.
+[^p152-2]: Ed.: Ps. 17:13, *Prayer Book* version.
 
-[^p152-3]: Ed.: Heb. xii. 4.
+[^p152-3]: Ed.: Heb. 12:4.
 
-[^p152-4]: Ed.: 2 Thess. ii. 7.
+[^p152-4]: Ed.: 2 Thess. 2:7.
 
 [^p153-1]: Ed.: Edward VI., who reigned from 1547 to 1553. The persecution was under Mary, his successor.
 
-[^p153-2]: Ed.: Isa. v. 7.
+[^p153-2]: Ed.: Isa. 5:7.
 
-[^p153-3]: Ed.: James v. 4.
+[^p153-3]: Ed.: James 5:4.
 
-[^p153-4]: Ed.: Rom. i. 18.
+[^p153-4]: Ed.: Rom. 1:18.
 
-[^p153-5]: Ed.: Compare Judg. ii. 14.
+[^p153-5]: Ed.: Compare Judg. 2:14.
 
 [^p153-6]: Ed.: So printed in 1771.
 
-[^p153-7]: Ed.: Compare Deut. xiii. 6.
+[^p153-7]: Ed.: Compare Deut. 13:6.
 
-[^p154-1]: Luke xii. 51.
+[^p154-1]: Luke 12:51.
 
-[^p154-2]: Ed.: Matt. v. 11.
+[^p154-2]: Ed.: Matt. 5:11.
 
-[^p154-3]: Ed.: Heb. xii. 8.
+[^p154-3]: Ed.: Heb. 12:8.
 
-[^p154-4]: Ed.: 2 Cor. vi. 8.
+[^p154-4]: Ed.: 2 Cor. 6:8.
 
-[^p154-5]: Ed.: 1 Cor. iv. 13.
+[^p154-5]: Ed.: 1 Cor. 4:13.
 
-[^p154-6]: Ed.: Rom. xi. 25.
+[^p154-6]: Ed.: Rom. 11:25.
 
-[^p155-1]: Ed.: Prov. xvi. 7.
+[^p155-1]: Ed.: Prov. 16:7.
 
-[^p155-2]: Ed.: Compare Gal. v. 11.
+[^p155-2]: Ed.: Compare Gal. 5:11.
 
-[^p155-3]: Ed.: Gal. i. 10.
+[^p155-3]: Ed.: Gal. 1:10.
 
-[^p155-4]: Ed.: Compare Wisd. ii. 15.
+[^p155-4]: Ed.: Compare Wisd. 2:15.
 
-[^p155-5]: Ed.: John xv. 19.
+[^p155-5]: Ed.: John 15:19.
 
-[^p155-6]: Ed.: John xv. 19.
+[^p155-6]: Ed.: John 15:19.
 
 [^p156-1]: Ed.: So printed in 1771; 1797 reads "expressly saith."
 
-[^p156-2]: Ed.: Matt. x. 23.
+[^p156-2]: Ed.: Matt. 10:23.
 
-[^p156-3]: Ed.: John xv. 20.
+[^p156-3]: Ed.: John 15:20.
 
-[^p156-4]: Ed.: John xv. 20.
+[^p156-4]: Ed.: John 15:20.
 
-[^p156-5]: Ed.: Matt. x. 16.
+[^p156-5]: Ed.: Matt. 10:16.
 
-[^p156-6]: Ed.: Rom. viii. 9.
+[^p156-6]: Ed.: Rom. 8:9.
 
-[^p156-7]: Ed.: 2 Tim. ii. 12.
+[^p156-7]: Ed.: 2 Tim. 2:12.
 
-[^p156-8]: Ed.: Matt. v. 12.
+[^p156-8]: Ed.: Matt. 5:12.
 
-[^p156-9]: Ed.: Matt. v. 11.
+[^p156-9]: Ed.: Matt. 5:11.
 
-[^p157-1]: Ed.: Matt. v. 12.
+[^p157-1]: Ed.: Matt. 5:12.
 
-[^p157-2]: Ed.: Matt. v. 12.
+[^p157-2]: Ed.: Matt. 5:12.
 
-[^p157-3]: Ed.: Heb. x. 29.
+[^p157-3]: Ed.: Heb. 10:29.
 
-[^p157-4]: Ed.: 2 Cor. iv. 17.
+[^p157-4]: Ed.: 2 Cor. 4:17.
 
 [^p157-5]: Ver. 38, &c.
 
-[^p157-6]: Ed.: Matt. v. 39.
+[^p157-6]: Ed.: Matt. 5:39.
 
-[^p157-7]: Ed.: Matt. v. 39, 40, 41.
+[^p157-7]: Ed.: Matt. 5:39, 40, 41.
 
-[^p158-1]: Ed.: Matt. v. 42.
+[^p158-1]: Ed.: Matt. 5:42.
 
-[^p158-2]: Ed.: Rom. xiii. 8.
+[^p158-2]: Ed.: Rom. 13:8.
 
-[^p158-3]: Ed.: Compare 1 Tim. v. 8.
+[^p158-3]: Ed.: Compare 1 Tim. 5:8.
 
-[^p158-4]: Ed.: 2 Pet. i. 3.
+[^p158-4]: Ed.: 2 Pet. 1:3.
 
-[^p158-5]: Ed.: Gal. vi. 10.
+[^p158-5]: Ed.: Gal. 6:10.
 
 [^p158-6]: Ed.: 1797 reads "engraven."
 
 [^p158-7]: Ver. 43, &c.
 
-[^p158-8]: Ed.: Lev. xix. 18.
+[^p158-8]: Ed.: Lev. 19:18.
 
-[^p159-1]: Ed.: Compare Ps. lxiv. 3.
+[^p159-1]: Ed.: Compare Ps. 64:3.
 
-[^p159-2]: Ed.: Matt. v. 44.
+[^p159-2]: Ed.: Matt. 5:44.
 
-[^p159-3]: Ed.: Rom. xii. 21.
+[^p159-3]: Ed.: Rom. 12:21.
 
-[^p159-4]: Ed.: Matt. v. 44.
+[^p159-4]: Ed.: Matt. 5:44.
 
-[^p159-5]: Luke xvii. 3.
+[^p159-5]: Luke 17:3.
 
 [^p159-6]: Ed.: The words are from verse 4.
 
-[^p159-7]: Matt. xviii. 21.
+[^p159-7]: Matt. 18:21.
 
 [^p159-8]: Ed.: The words are in verse 22.
 
@@ -512,9 +512,9 @@ Neither desire to avoid it, to escape it wholly; for if you do, you are none of 
 
 [^p160-3]: Ed.: The words are from verse 46.
 
-[^p160-4]: Ed.: Eph. ii. 12.
+[^p160-4]: Ed.: Eph. 2:12.
 
-[^p160-5]: Ed.: Matt. v. 47.
+[^p160-5]: Ed.: Matt. 5:47.
 
 [^p160-6]: Ver. 48.
 
@@ -526,22 +526,22 @@ Neither desire to avoid it, to escape it wholly; for if you do, you are none of 
 
 [^p160-10]: Ed.: So numbered in 1771 and in 1797, though a part numbered III. has gone before.
 
-[^p160-11]: Ed.: Acts xiii. 41.
+[^p160-11]: Ed.: Acts 13:41.
 
-[^p161-1]: Ed.: Compare Acts xxii. 4, 8.
+[^p161-1]: Ed.: Compare Acts 22:4, 8.
 
-[^p161-2]: Ed.: Compare Acts v. 39.
+[^p161-2]: Ed.: Compare Acts 5:39.
 
-[^p161-3]: Ed.: Acts ix. 6.
+[^p161-3]: Ed.: Acts 9:6.
 
-[^p161-4]: Ed.: James i. 23, 24.
+[^p161-4]: Ed.: James 1:23, 24.
 
-[^p161-5]: Ed.: James i. 25.
+[^p161-5]: Ed.: James 1:25.
 
-[^p161-6]: Ed.: 1 Cor. ix. 25.
+[^p161-6]: Ed.: 1 Cor. 9:25.
 
-[^p161-7]: Ed.: Compare Exod. xxxi. 18; 2 Cor. iii. 3.
+[^p161-7]: Ed.: Compare Exod. 31:18; 2 Cor. 3:3.
 
-[^p161-8]: Ed.: 1 Pet. i. 15.
+[^p161-8]: Ed.: 1 Pet. 1:15.
 
-[^p161-9]: Ed.: Matt. v. 48.
+[^p161-9]: Ed.: Matt. 5:48.

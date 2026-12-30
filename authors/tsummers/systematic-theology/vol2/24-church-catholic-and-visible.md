@@ -43,7 +43,7 @@ These Reformed Confessions make the catholic Church invisible. This, indeed, is 
 
 > A society of the elect of all ages and countries, both Jews and Gentiles—this is the catholic or universal Church. Those who are members of it worship God in Christ and enjoy fellowship with him through the Spirit. This Church is invisible, known only to God, who alone knows who are his, and comprehends both the departed in the Lord and the elect upon earth.
 
-The relation which this sustains to the Calvinistic doctrine of absolute, unconditional election is obvious. Dr. John Owen says that David alluded to the members of this Church of the elect in [Ps. cxxxix. 16]{.iref}: “In thy book all my members were written, which in continuance were fashioned, when as yet there was none of them.” To what length will not a fanatical attachment to an erroneous dogma carry one?
+The relation which this sustains to the Calvinistic doctrine of absolute, unconditional election is obvious. Dr. John Owen says that David alluded to the members of this Church of the elect in [Ps. 139:16]{.iref}: “In thy book all my members were written, which in continuance were fashioned, when as yet there was none of them.” To what length will not a fanatical attachment to an erroneous dogma carry one?
 
 []{.pb n="223"}
 
@@ -65,11 +65,11 @@ A recent writer in the “Contemporary Review” says: “A universal religion, 
 
 []{.pb n="224"}In the “Form of Presbyterian Church Government,” adopted by the Westminster Assembly of Divines, it is stated:
 
-> There is one general Church visible held forth in the New Testament. ([1 Cor. xii.]{.iref})
+> There is one general Church visible held forth in the New Testament. ([1 Cor. 12]{.iref})
 
-> The ministry, oracles, and ordinances of the New Testament were given by Jesus Christ to the general Church visible, for the gathering and perfecting of it in this life until his second coming. ([1 Cor. xii.; Eph. iv.]{.iref})
+> The ministry, oracles, and ordinances of the New Testament were given by Jesus Christ to the general Church visible, for the gathering and perfecting of it in this life until his second coming. ([1 Cor. 12; Eph. 4]{.iref})
 
-> Particular visible Churches, members of the general Church, are also held forth in the New Testament. Particular Churches, in the primitive times, were made up of visible saints—viz., of such as being of age, professed faith in Christ, and obedience unto Christ, according to the rules of faith and hope taught by Christ and his apostles, and of their children. ([Acts ii. 38–41]{.iref}, and verse last compared with v. 14; [1 Cor. i. 3]{.iref}, compared with [2 Cor. ix. 13; Acts ii. 39; 1 Cor. vii. 14; Rom. ix. 16]{.iref} and so forward; [Mark x. 14]{.iref}, compared with [Matt. xix. 13, 14; Luke xviii. 15, 16.]{.iref})
+> Particular visible Churches, members of the general Church, are also held forth in the New Testament. Particular Churches, in the primitive times, were made up of visible saints—viz., of such as being of age, professed faith in Christ, and obedience unto Christ, according to the rules of faith and hope taught by Christ and his apostles, and of their children. ([Acts 2:38–41]{.iref}, and verse last compared with v. 14; [1 Cor. 1:3]{.iref}, compared with [2 Cor. 9:13; Acts 2:39; 1 Cor. 7:14; Rom. 9:16]{.iref} and so forward; [Mark 10:14]{.iref}, compared with [Matt. 19:13, 14; Luke 18:15, 16.]{.iref})
 
 This is compatible with the true doctrine of a catholic, visible Church.
 

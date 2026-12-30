@@ -80,38 +80,38 @@ Let the proud and insolent cohorts of infidelity come on in bold array, and hurl
 
 :::
 
-[^p624-1]: Ed.: See [2 Pet. i. 21]{.iref}.
+[^p624-1]: Ed.: See [2 Pet. 1:21]{.iref}.
 
-[^p626-1]: Ed.: See [Ex. viii. 18]{.iref}.
+[^p626-1]: Ed.: See [Ex. 8:18]{.iref}.
 
-[^p627-1]: Ed.: [Matt. xxiv. 24]{.iref}; [Mark xiii. 22]{.iref}.
+[^p627-1]: Ed.: [Matt. 24:24]{.iref}; [Mark 13:22]{.iref}.
 
-[^p627-2]: Ed.: [Matt. xxiv. 24]{.iref}.
+[^p627-2]: Ed.: [Matt. 24:24]{.iref}.
 
-[^p627-3]: Ed.: See [2 Thess. ii. 9]{.iref}.
+[^p627-3]: Ed.: See [2 Thess. 2:9]{.iref}.
 
-[^p628-1]: Ed.: See [1 Kings xviii. 21-24]{.iref}.
+[^p628-1]: Ed.: See [1 Kings 18:21-24]{.iref}.
 
-[^p628-2]: Ed.: [1 Kings xviii. 24]{.iref}.
+[^p628-2]: Ed.: [1 Kings 18:24]{.iref}.
 
-[^p628-3]: Ed.: [1 Kings xviii. 26]{.iref}.
+[^p628-3]: Ed.: [1 Kings 18:26]{.iref}.
 
-[^p628-4]: Ed.: [1 Kings xviii. 36-39]{.iref}.
+[^p628-4]: Ed.: [1 Kings 18:36-39]{.iref}.
 
-[^p629-1]: Ed.: [John xv. 24]{.iref}.
+[^p629-1]: Ed.: [John 15:24]{.iref}.
 
-[^p629-2]: Ed.: [John x. 37, 38]{.iref}.
+[^p629-2]: Ed.: [John 10:37, 38]{.iref}.
 
-[^p629-3]: Ed.: [John v. 36]{.iref}.
+[^p629-3]: Ed.: [John 5:36]{.iref}.
 
-[^p629-4]: Ed.: [Matt. xi. 3]{.iref}; [Luke vii. 19]{.iref}; [Luke vii. 20]{.iref}.
+[^p629-4]: Ed.: [Matt. 11:3]{.iref}; [Luke 7:19]{.iref}; [Luke 7:20]{.iref}.
 
-[^p629-5]: Ed.: See [Matt. xi. 5]{.iref}.
+[^p629-5]: Ed.: See [Matt. 11:5]{.iref}.
 
-[^p629-6]: Ed.: See [Matt. vii. 29]{.iref}.
+[^p629-6]: Ed.: See [Matt. 7:29]{.iref}.
 
-[^p630-1]: Ed.: [John xiv. 11]{.iref}.
+[^p630-1]: Ed.: [John 14:11]{.iref}.
 
-[^p630-2]: Ed.: [John x. 25]{.iref}.
+[^p630-2]: Ed.: [John 10:25]{.iref}.
 
 [^p626-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.

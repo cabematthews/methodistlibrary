@@ -44,11 +44,11 @@ We think it must be clear that the objection to a possible salvation for all men
 
 As, therefore, the objection itself rests upon the assumed position that the heathen are necessarily precluded from the possibility of salvation, it is an obvious begging of the question. The very position upon which it depends for all its force, is what is denied, and ought first to be proved. But what entirely destroys the objection is, that this position never has been, and never can be, proved. In relation to the heathen, we may freely admit, 1. That their privileges are far inferior to those conferred upon nations favored with the light of the gospel. 2. That this national distinction is fairly attributable to divine sovereignty, which, for wise and inscrutable reasons, may dispense peculiar blessings, in an unequal degree, to different nations and communities, and even to different individuals.
 
-But the great question is, Does it follow, from this inequality in the distribution of privilege, that the least favored are entirely destitute of a sufficiency of grace to render their salvation possible? This none can with safety affirm. In reference even to the heathen, the Scriptures declare that God “left not himself without witness, in that he did good, and gave” them “rain from heaven, and fruitful seasons, filling” their “hearts with food and gladness.” [Acts xiv. 17]{.iref}.
+But the great question is, Does it follow, from this inequality in the distribution of privilege, that the least favored are entirely destitute of a sufficiency of grace to render their salvation possible? This none can with safety affirm. In reference even to the heathen, the Scriptures declare that God “left not himself without witness, in that he did good, and gave” them “rain from heaven, and fruitful seasons, filling” their “hearts with food and gladness.” [Acts 14:17]{.iref}.
 
-And again, in the first chapter to the Romans, St. Paul informs us, in reference to the heathen, that “that which may be known of God is manifest in them; for God hath showed it unto them. For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse.”[^p314-1] And in [Romans ii.]{.iref} we read: “For there is no respect of persons with God. . . . For when the Gentiles, which have not the law, do by nature the things contained in the law, these, having not the law, are a law unto themselves;[^p314-2] which show the work of the law written in their hearts, their []{.pb n="315"}conscience also bearing witness, and their thoughts the meanwhile accusing, or else excusing one another.”[^p315-1]
+And again, in the first chapter to the Romans, St. Paul informs us, in reference to the heathen, that “that which may be known of God is manifest in them; for God hath showed it unto them. For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse.”[^p314-1] And in [Romans 2]{.iref} we read: “For there is no respect of persons with God. . . . For when the Gentiles, which have not the law, do by nature the things contained in the law, these, having not the law, are a law unto themselves;[^p314-2] which show the work of the law written in their hearts, their []{.pb n="315"}conscience also bearing witness, and their thoughts the meanwhile accusing, or else excusing one another.”[^p315-1]
 
-In the first chapter of St. John, Christ is said to be “the true Light, which lighteth *every man that cometh into the world.*”[^p315-2] And St. Peter declares, [Acts x. 34, 35]{.iref}, “Of a truth I perceive that God is no respecter of persons; but in *every nation* he that feareth him, and worketh righteousness, is accepted with him.” Thus we clearly see that, according to the Scriptures, the heathen themselves are not left destitute of a possibility of salvation.
+In the first chapter of St. John, Christ is said to be “the true Light, which lighteth *every man that cometh into the world.*”[^p315-2] And St. Peter declares, [Acts 10:34, 35]{.iref}, “Of a truth I perceive that God is no respecter of persons; but in *every nation* he that feareth him, and worketh righteousness, is accepted with him.” Thus we clearly see that, according to the Scriptures, the heathen themselves are not left destitute of a possibility of salvation.
 
 But the Calvinist may rejoin that, notwithstanding the Scriptures show forth a possible salvation for the heathen, this does not reconcile the facts in their case with the principles of Arminianism; for still it must be admitted that they are far less favored, in point of privilege, than Christian nations. To this we reply, that it follows, at least, from the possibility of salvation to the heathen, that the objection under consideration falls to the ground; for it rests for its support on the assumed position “that it does not appear agreeable to fact that there is an administration of the means of grace sufficient to bring all men to faith and repentance.” The point upon which the objection stands or falls, is not the *equality or inequality* in the means of grace, but the sufficiency or insufficiency of those means *to result in salvation.* That such a sufficiency of the means of grace extends to the heathen, we have seen from the Scriptures. Hence the assumed fact by which the Calvinist would involve the Arminian system in difficulty, is shown to be contrary to Scripture.
 
@@ -198,22 +198,22 @@ We have now noticed some of the leading difficulties with which the systems of C
 
 :::
 
-[^p314-1]: Ed.: [Rom. i. 19, 20]{.iref}.
+[^p314-1]: Ed.: [Rom. 1:19, 20]{.iref}.
 
-[^p315-1]: Ed.: See [Rom. ii. 14, 15]{.iref}.
+[^p315-1]: Ed.: See [Rom. 2:14, 15]{.iref}.
 
-[^p315-2]: Ed.: [John i. 9]{.iref}.
+[^p315-2]: Ed.: [John 1:9]{.iref}.
 
-[^p318-1]: Ed.: [Acts xx. 21]{.iref}.
+[^p318-1]: Ed.: [Acts 20:21]{.iref}.
 
 [^p323-1]: Tr.: “at first sight.”
 
-[^p324-1]: Ed.: See [Ps. cxlv. 9]{.iref}.
+[^p324-1]: Ed.: See [Ps. 145:9]{.iref}.
 
-[^p325-1]: Ed.: [Isa. lv. 1]{.iref}.
+[^p325-1]: Ed.: [Isa. 55:1]{.iref}.
 
-[^p325-2]: Ed.: [Isa. lv. 7]{.iref}.
+[^p325-2]: Ed.: [Isa. 55:7]{.iref}.
 
-[^p325-3]: Ed.: [Ezek. xxxiii. 11]{.iref}.
+[^p325-3]: Ed.: [Ezek. 33:11]{.iref}.
 
 [^p314-2]: Ed.: No semicolon can be seen here in the printed page. It is supplied.

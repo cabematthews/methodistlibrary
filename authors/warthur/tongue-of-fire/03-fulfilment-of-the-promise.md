@@ -36,7 +36,7 @@ In strict keeping with this spiritual stamp of Christianity, was the symbol whic
 
 Blessed be the hour when that [Tongue of Fire]{.sc} descended from the Giver of speech into a cold world! Had it never come, my mother might have led me, when a child, to see slaughter for worship, and I should have taught my little ones that stones were gods. “Blessed be the Lord God, the God of Israel, who only doeth wondrous things! And blessed be His glorious name for ever: and let the whole earth be filled with His glory! Amen and Amen!”[^p41-2]
 
-[^p32-1]: Ed.: See [Exod. xii. 30]{.iref}.
+[^p32-1]: Ed.: See [Exod. 12:30]{.iref}.
 
 [^p32-2]: Ed.: 1859 reads “its privileges opened by the vision of glory, when the sprinkled elders.”
 
@@ -44,27 +44,27 @@ Blessed be the hour when that [Tongue of Fire]{.sc} descended from the Giver of 
 
 [^p32-4]: Ed.: 1859 reads “its.”
 
-[^p32-5]: Exod. xxiv. 10.
+[^p32-5]: Exod. 24:10.
 
 [^p33-1]: Ed.: For “He had” 1885 reads “had He.”
 
-[^p33-2]: Ed.: [Acts i. 5]{.iref}.
+[^p33-2]: Ed.: [Acts 1:5]{.iref}.
 
 [^p33-3]: Ed.: For “have long ago” 1885 reads “long ago have.”
 
 [^p33-4]: Among the many writers on the *temporal relation* between the Pentecost and the Passover, no one is fuller or clearer than Kuinoel.
 
-[^p34-1]: Ed.: See [Matt. xxiv. 48]{.iref}.
+[^p34-1]: Ed.: See [Matt. 24:48]{.iref}.
 
-[^p34-2]: Ed.: [Acts ii. 1]{.iref}.
+[^p34-2]: Ed.: [Acts 2:1]{.iref}.
 
 [^p34-3]: Ed.: 1885 begins a new section here: “II. The Sound from Heaven and the Celestial Fire.”
 
-[^p35-1]: Ed.: [Acts ii. 2]{.iref}.
+[^p35-1]: Ed.: [Acts 2:2]{.iref}.
 
-[^p36-1]: Ed.: See [Acts ii. 3]{.iref}.
+[^p36-1]: Ed.: See [Acts 2:3]{.iref}.
 
-[^p36-2]: Ed.: [Acts ii. 33]{.iref}.
+[^p36-2]: Ed.: [Acts 2:33]{.iref}.
 
 [^p36-3]: See Baumgarten.
 
@@ -74,11 +74,11 @@ Blessed be the hour when that [Tongue of Fire]{.sc} descended from the Giver of 
 
 [^p37-2]: Ed.: 1859 reads “on.”
 
-[^p37-3]: Ed.: [1 Cor. x. 2]{.iref}.
+[^p37-3]: Ed.: [1 Cor. 10:2]{.iref}.
 
-[^p38-1]: Ed.: See [Joel ii. 28]{.iref}; [Acts ii. 17]{.iref}.
+[^p38-1]: Ed.: See [Joel 2:28]{.iref}; [Acts 2:17]{.iref}.
 
-[^p38-2]: Ed.: See [Ezek. xxxvi. 25]{.iref}.
+[^p38-2]: Ed.: See [Ezek. 36:25]{.iref}.
 
 [^p38-3]: It is always [βαπτω]{lang=grc}, never [βαπτιζω]{lang=grc}.
 
@@ -88,9 +88,9 @@ Blessed be the hour when that [Tongue of Fire]{.sc} descended from the Giver of 
 
 [^p39-1]: Ed.: 1885 reads “of.”
 
-[^p39-2]: Ed.: See [Heb. ix. 23]{.iref}.
+[^p39-2]: Ed.: See [Heb. 9:23]{.iref}.
 
-[^p39-3]: Ed.: [Jer. iii. 16]{.iref}.
+[^p39-3]: Ed.: [Jer. 3:16]{.iref}.
 
 [^p39-4]: Ed.: 1885 reads “shall.”
 
@@ -102,4 +102,4 @@ Blessed be the hour when that [Tongue of Fire]{.sc} descended from the Giver of 
 
 [^p41-1]: Ed.: 1859 reads “words.”
 
-[^p41-2]: Ed.: [Psalm lxxii. 18, 19]{.iref}.
+[^p41-2]: Ed.: [Psalm 72:18, 19]{.iref}.

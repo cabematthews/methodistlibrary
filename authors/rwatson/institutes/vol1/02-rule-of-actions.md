@@ -54,4 +54,4 @@ The whole of this argument is designed to prove, that had we been left, for the 
 
 [^p10-5]: “Some men seem to think the only character of the Author of Nature to be that of Simple Absolute Benevolence.—There may possibly be in the creation, beings to whom he manifests Himself under this most amiable of all characters, for it is the most amiable, supposing it not, as perhaps it is not, incompatible with Justice; but he manifests Himself to *us* as a Righteous Governor. He may consistently with this be simply and absolutely benevolent; but he is, for he has given us a proof in the constitution and conduct of the world that he is, a Governor over servants, as he rewards and punishes us for our actions.”—[Butler]{.sc}’s *Analogy.*
 
-[^e10-1]: Ed.: [Job xxxvii. 22]{.iref}.
+[^e10-1]: Ed.: [Job 37:22]{.iref}.

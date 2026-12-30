@@ -8,3 +8,4 @@
 6. The author's own footnotes have no prefix here.
 7. These changes of layout have no footnote: headings in capitals are given in ordinary letters, the small capitals of the first word of a section are not marked, and running heads, signatures and "The End" are left out.
 8. Names that the author gives only as initials and dashes are left as printed.
+9. The chapters in references to Scripture, which are Roman in the printed book, are given here in Arabic numerals, for ease of reading: "2 Cor. 10:12" stands for "2 Cor. x, 12". This is done throughout, without a footnote at each place. The abbreviations for the books of the Bible are those of the printing.

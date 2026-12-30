@@ -62,20 +62,20 @@ April 6. I have been reading a book entitled, “The Importance of Small Things.
 
 [^p159-1]: Ed.: See Charles Wesley’s hymn “Jesus hath died that I might live,” which has “Thy presence makes my paradise, And where thou art is heaven.”
 
-[^p161-1]: Ed.: See Job xxvii. 5.
+[^p161-1]: Ed.: See Job 27:5.
 
-[^p169-1]: Ed.: Ps. lxxxi. 10.
+[^p169-1]: Ed.: Ps. 81:10.
 
 [^p169-2]: Ed.: The closing quotation mark is not in the printing of 1845. It is supplied where the words said to her soul seem to end.
 
-[^p170-1]: Ed.: Heb. iv. 16.
+[^p170-1]: Ed.: Heb. 4:16.
 
 [^p171-1]: Ed.: See the hymn “O Jesus, let thy dying cry,” no. 339 in the *Collection of Hymns* of the Methodist Episcopal Church (1847).
 
-[^p171-2]: Ed.: Matt. xviii. 3.
+[^p171-2]: Ed.: Matt. 18:3.
 
-[^p172-1]: Ed.: Luke xvi. 8.
+[^p172-1]: Ed.: Luke 16:8.
 
-[^p174-1]: Ed.: 1 Pet. iii. 8.
+[^p174-1]: Ed.: 1 Pet. 3:8.
 
-[^p174-2]: Ed.: Phil. iv. 8.
+[^p174-2]: Ed.: Phil. 4:8.

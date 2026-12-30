@@ -62,6 +62,8 @@ title: "Chapter title"
 # Chapter title
 ```
 
+Scripture references are given in Arabic numerals ("Rom. 8:3"). After adding a text, run `python3 site/arabic.py`, which changes any Roman ones; pull requests are checked for them.
+
 Ids, folder names and file names become part of links that readers cite, so they should not change once published.
 
 ## Website

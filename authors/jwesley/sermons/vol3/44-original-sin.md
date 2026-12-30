@@ -6,7 +6,7 @@ title: "Sermon 44. Original Sin"
 
 ## Sermon 44. Original Sin
 
-[[Gen.]{.sc} vi. 5.]{.epi}[^p271-1]
+[[Gen.]{.sc} 6:5.]{.epi}[^p271-1]
 
 *And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.*[^p271-2]
 
@@ -82,65 +82,65 @@ A considerable difference indeed, it must be allowed, there is between man and m
 
 [^p271-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 271-289. The sermon was printed as a separate pamphlet in 1759 and included in *Sermons on Several Occasions*, vol. IV (1760). It has been compared with the pamphlets of 1759 and 1765 and with two different printings of the 1760 volume, one printed by John Grabham alone and one by J. Grabham and W. Pine. The notes call these "1760 (Grabham)" and "1760 (Grabham and Pine)." Differences of wording are given in the notes. The text of 1771 usually follows the second.
 
-[^p271-2]: Ed.: Gen. vi. 5.
+[^p271-2]: Ed.: Gen. 6:5.
 
-[^p271-3]: Ed.: Compare Rom. iii. 2.
+[^p271-3]: Ed.: Compare Rom. 3:2.
 
-[^p272-1]: Ed.: Ps. viii. 5.
+[^p272-1]: Ed.: Ps. 8:5.
 
-[^p272-2]: Ed.: Ps. viii. 5, translated directly from the Hebrew.
+[^p272-2]: Ed.: Ps. 8:5, translated directly from the Hebrew.
 
-[^p272-3]: Ed.: Compare Rom. v. 19.
+[^p272-3]: Ed.: Compare Rom. 5:19.
 
-[^p273-1]: Ed.: Compare Gen. v. 3.
+[^p273-1]: Ed.: Compare Gen. 5:3.
 
-[^p273-2]: Ed.: Job xiv. 4.
+[^p273-2]: Ed.: Job 14:4.
 
-[^p273-3]: Ed.: Compare Eph. ii. 1, 3, 12.
+[^p273-3]: Ed.: Compare Eph. 2:1, 3, 12.
 
-[^p273-4]: Ed.: Compare Ps. li. 5, *Prayer Book* version.
+[^p273-4]: Ed.: Compare Ps. 51:5, *Prayer Book* version.
 
-[^p273-5]: Ed.: Compare Rom. iii. 22, 23.
+[^p273-5]: Ed.: Compare Rom. 3:22, 23.
 
-[^p273-6]: Ed.: Compare Ps. xiv. 2-4, *Prayer Book* version; Rom. iii. 10-12.
+[^p273-6]: Ed.: Compare Ps. 14:2-4, *Prayer Book* version; Rom. 3:10-12.
 
-[^p273-7]: Ed.: Gen. vi. 5.
+[^p273-7]: Ed.: Gen. 6:5.
 
-[^p274-1]: Ed.: Gen. vi. 5.
+[^p274-1]: Ed.: Gen. 6:5.
 
-[^p274-2]: Ed.: Compare Gen. v.
+[^p274-2]: Ed.: Compare Gen. 5.
 
-[^p274-3]: Ed.: Compare Gen. vi. 8.
+[^p274-3]: Ed.: Compare Gen. 6:8.
 
-[^p274-4]: Ed.: Compare Gen. vi. 5.
+[^p274-4]: Ed.: Compare Gen. 6:5.
 
-[^p275-1]: Ed.: Compare Gen. i. 31. 1771 prints "to to be."
+[^p275-1]: Ed.: Compare Gen. 1:31. 1771 prints "to to be."
 
-[^p275-2]: Ed.: Compare Gen. vi. 3.
+[^p275-2]: Ed.: Compare Gen. 6:3.
 
-[^p275-3]: Ed.: Compare Gen. vi. 3; 1 Pet. iii. 20.
+[^p275-3]: Ed.: Compare Gen. 6:3; 1 Pet. 3:20.
 
-[^p275-4]: Ed.: Compare Rom. vii. 18.
+[^p275-4]: Ed.: Compare Rom. 7:18.
 
-[^p276-1]: Ed.: Gen. vi. 5.
+[^p276-1]: Ed.: Gen. 6:5.
 
-[^p276-2]: Ed.: Compare Jer. xvii. 10; John ii. 25.
+[^p276-2]: Ed.: Compare Jer. 17:10; John 2:25.
 
 [^p276-3]: Ed.: 1760 (Grabham) reads "the flood on."
 
-[^p276-4]: Ed.: Compare Ps. xiv. 4, *Prayer Book* version; Rom. iii. 12.
+[^p276-4]: Ed.: Compare Ps. 14:4, *Prayer Book* version; Rom. 3:12.
 
-[^p276-6]: Ed.: Rom. iii. 10. Compare Ps. xiv. 3.
+[^p276-6]: Ed.: Rom. 3:10. Compare Ps. 14:3.
 
-[^p277-1]: Ed.: Isa. i. 5, 6.
+[^p277-1]: Ed.: Isa. 1:5, 6.
 
-[^p277-2]: Ed.: Compare Gen. vi. 5.
+[^p277-2]: Ed.: Compare Gen. 6:5.
 
-[^p277-3]: Ed.: Compare Ps. xxxix. 6, *Prayer Book* version.
+[^p277-3]: Ed.: Compare Ps. 39:6, *Prayer Book* version.
 
-[^p278-1]: Ed.: Eph. ii. 12. Wesley's translation follows.
+[^p278-1]: Ed.: Eph. 2:12. Wesley's translation follows.
 
-[^p278-2]: Ed.: Compare Rom. i. 20.
+[^p278-2]: Ed.: Compare Rom. 1:20.
 
 [^p278-3]: Ed.: The pamphlets of 1759 and 1765 and both printings of 1760 read "From the things that are seen."
 
@@ -150,59 +150,59 @@ A considerable difference indeed, it must be allowed, there is between man and m
 
 [^p278-8]: Ed.: 1759, 1760 (Grabham) and 1765 read "but yet we knew him not." 1771 follows 1760 (Grabham and Pine).
 
-[^p278-6]: Ed.: Compare Matt. xi. 27; Luke x. 22.
+[^p278-6]: Ed.: Compare Matt. 11:27; Luke 10:22.
 
 [^p278-7]: Ed.: Psammetichus of Egypt, in Herodotus, ii. 2. In that account, however, the children do at length speak a word, which was taken for Phrygian. The source is given from memory.
 
 [^p279-1]: Ed.: 1759, 1760 (Grabham) and 1765 read "they would know no more of God"; 1760 (Grabham and Pine), "they would have no more of God."
 
-[^p279-2]: Ed.: Compare Job xi. 12.
+[^p279-2]: Ed.: Compare Job 11:12.
 
 [^p279-3]: Ed.: 1759, 1760 (Grabham) and 1765 read "imagine that they do."
 
 [^p279-4]: Ed.: 1759, 1765 and both printings of 1760 read "no more than he does a stone."
 
-[^p279-5]: Ed.: Compare Ps. x. 5; cxxxix. 5, *Prayer Book* version.
+[^p279-5]: Ed.: Compare Ps. 10:5; 139:5, *Prayer Book* version.
 
 [^p280-1]: Ed.: A reference to Lucretius, who uses *religio* in this sense throughout his poem (as at i. 62-101). The source is given from memory.
 
-[^p280-2]: Ed.: Compare Ps. x. 4.
+[^p280-2]: Ed.: Compare Ps. 10:4.
 
-[^p280-3]: Ed.: Compare Rom. iii. 18.
+[^p280-3]: Ed.: Compare Rom. 3:18.
 
 [^p280-4]: Ed.: 1759, 1765 and both printings of 1760 read "upon earth."
 
-[^p280-5]: Ed.: Compare Ezek. xiv. 3.
+[^p280-5]: Ed.: Compare Ezek. 14:3.
 
-[^p281-1]: Ed.: Compare Isa. xiv. 13.
+[^p281-1]: Ed.: Compare Isa. 14:13.
 
-[^p281-2]: Ed.: Compare 1 John ii. 16.
+[^p281-2]: Ed.: Compare 1 John 2:16.
 
 [^p282-1]: Ed.: 1771 prints "stand with a level," as does 1760 (Grabham and Pine); corrected from 1759, 1760 (Grabham) and 1765.
 
-[^p282-2]: Ed.: Compare Ps. xlix. 12, 20.
+[^p282-2]: Ed.: Compare Ps. 49:12, 20.
 
 [^p282-3]: Ed.: The source of these lines has not been found.
 
-[^p282-4]: Ed.: Compare John viii. 7.
+[^p282-4]: Ed.: Compare John 8:7.
 
-[^p283-1]: Ed.: Compare Matt. v. 28. 1759, 1760 (Grabham) and 1765 read "looketh upon a woman."
+[^p283-1]: Ed.: Compare Matt. 5:28. 1759, 1760 (Grabham) and 1765 read "looketh upon a woman."
 
-[^p283-2]: Ed.: Compare 1 John ii. 16.
+[^p283-2]: Ed.: Compare 1 John 2:16.
 
 [^p284-1]: Ed.: Matthew Prior, "To the Honourable Charles Montague, Esq." The source is given from memory and has not been checked.
 
-[^p284-2]: Ed.: Compare 1 John ii. 16.
+[^p284-2]: Ed.: Compare 1 John 2:16.
 
-[^p284-3]: Ed.: Compare John v. 41, 44.
+[^p284-3]: Ed.: Compare John 5:41, 44.
 
 [^p284-4]: Ed.: Wesley translates the words himself. They seem to be adapted from Cicero, *De Officiis*, i. 28 (99). The source is given from memory. 1771 has no opening quotation mark before "Not"; one is supplied.
 
-[^p284-5]: Ed.: Compare 2 Cor. vi. 8.
+[^p284-5]: Ed.: Compare 2 Cor. 6:8.
 
-[^p284-6]: Ed.: Compare Acts xxii. 22.
+[^p284-6]: Ed.: Compare Acts 22:22.
 
-[^p285-1]: Ed.: John v. 44. 1759, 1760 (Grabham) and 1765 read "seek not that honour."
+[^p285-1]: Ed.: John 5:44. 1759, 1760 (Grabham) and 1765 read "seek not that honour."
 
 [^p285-2]: Ed.: 1759, 1760 (Grabham) and 1765 read "as well as the Heathens!"
 
@@ -212,21 +212,21 @@ A considerable difference indeed, it must be allowed, there is between man and m
 
 [^p285-5]: Ed.: 1759, 1765 and both printings of 1760 read "knew his total corruption."
 
-[^p285-6]: Ed.: Compare Rom. i. 29.
+[^p285-6]: Ed.: Compare Rom. 1:29.
 
 [^p286-1]: Ed.: 1759, 1760 (Grabham) and 1765 read "born into the world."
 
-[^p286-2]: Ed.: Compare Ps. li. 5, *Prayer Book* version.
+[^p286-2]: Ed.: Compare Ps. 51:5, *Prayer Book* version.
 
-[^p286-3]: Ed.: Compare Rom. viii. 7.
+[^p286-3]: Ed.: Compare Rom. 8:7.
 
-[^p286-4]: Ed.: Compare Rom. vii. 18.
+[^p286-4]: Ed.: Compare Rom. 7:18.
 
-[^p286-5]: Ed.: Gen. vi. 5.
+[^p286-5]: Ed.: Gen. 6:5.
 
-[^p287-1]: Ed.: Compare Judg. xii. 6.
+[^p287-1]: Ed.: Compare Judg. 12:6.
 
-[^p287-2]: Ed.: Gen. vi. 5.
+[^p287-2]: Ed.: Gen. 6:5.
 
 [^p287-3]: Tr.: "healing of the soul."
 
@@ -234,50 +234,50 @@ A considerable difference indeed, it must be allowed, there is between man and m
 
 [^p287-5]: Ed.: 1759, 1765 and both printings of 1760 read "heals our Atheism."
 
-[^p287-6]: Ed.: Compare John xvii. 3.
+[^p287-6]: Ed.: Compare John 17:3.
 
-[^p287-7]: Ed.: Compare Heb. xi. 1.
+[^p287-7]: Ed.: Compare Heb. 11:1.
 
-[^p287-8]: Ed.: Compare Gal. ii. 20.
+[^p287-8]: Ed.: Compare Gal. 2:20.
 
-[^p287-9]: Ed.: Compare Gal. v. 6.
+[^p287-9]: Ed.: Compare Gal. 5:6.
 
 [^p287-10]: Ed.: 1759, 1765 and both printings of 1760 read "deadness to the world."
 
 [^p288-1]: Ed.: 1759, 1765 and both printings of 1760 read "work in the heart."
 
-[^p288-2]: Ed.: Compare Eph. iv. 23.
+[^p288-2]: Ed.: Compare Eph. 4:23.
 
-[^p288-3]: Ed.: James i. 21.
+[^p288-3]: Ed.: James 1:21.
 
 [^p288-4]: Ed.: Thomas Hobbes, *Leviathan* (1651), treats of reason in Part I., ch. v. The words quoted have not been found there.
 
-[^p288-5]: Ed.: Compare Matt. xxiii. 25; Luke xi. 39.
+[^p288-5]: Ed.: Compare Matt. 23:25; Luke 11:39.
 
-[^p288-6]: Ed.: Compare Luke x. 42.
+[^p288-6]: Ed.: Compare Luke 10:42.
 
-[^p288-7]: Ed.: Compare Eph. iv. 20.
+[^p288-7]: Ed.: Compare Eph. 4:20.
 
-[^p288-8]: Ed.: Compare Eph. iv. 24.
+[^p288-8]: Ed.: Compare Eph. 4:24.
 
-[^p289-1]: Ed.: Compare Col. iii. 10.
+[^p289-1]: Ed.: Compare Col. 3:10.
 
 [^p289-2]: Ed.: 1759, 1760 (Grabham) and 1765 read "though they."
 
-[^p289-3]: Ed.: 2 Thess. ii. 10.
+[^p289-3]: Ed.: 2 Thess. 2:10.
 
 [^p289-4]: Ed.: Compare Jude 3.
 
 [^p289-5]: Ed.: 1759, 1760 (Grabham) and 1765 read "your hearts."
 
-[^p289-6]: Ed.: John iii. 7.
+[^p289-6]: Ed.: John 3:7.
 
-[^p289-7]: Ed.: Compare 1 Cor. xv. 22.
+[^p289-7]: Ed.: Compare 1 Cor. 15:22.
 
-[^p289-8]: Ed.: Compare Eph. ii. 5; Col. ii. 13. 1759, 1760 (Grabham) and 1765 read "that were dead."
+[^p289-8]: Ed.: Compare Eph. 2:5; Col. 2:13. 1759, 1760 (Grabham) and 1765 read "that were dead."
 
-[^p289-9]: Ed.: Compare Gal. ii. 20.
+[^p289-9]: Ed.: Compare Gal. 2:20.
 
-[^p289-10]: Ed.: Compare Rom. i. 17.
+[^p289-10]: Ed.: Compare Rom. 1:17.
 
-[^p289-11]: Ed.: Compare Phil. ii. 5.
+[^p289-11]: Ed.: Compare Phil. 2:5.

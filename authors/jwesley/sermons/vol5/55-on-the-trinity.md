@@ -14,7 +14,7 @@ Some days since I was desired to preach on this text. I did so yesterday morning
 
 ***
 
-[1 [John]{.sc} v. 7.]{.epi}
+[1 [John]{.sc} 5:7.]{.epi}
 
 *There are Three that bare record in Heaven, the Father, the Word, and the Holy Ghost: and these Three are One.*
 
@@ -92,7 +92,7 @@ Therefore I do not see how it is possible for any to have vital religion, who de
 
 [^p31-1]: Ed.: 1775 and 1776 have "Mr. Swift."
 
-[^p31-2]: Ed.: Job xxxviii. 2.
+[^p31-2]: Ed.: Job 38:2.
 
 [^p32-1]: Ed.: Johann Albrecht Bengel (1687–1752), whose *Gnomon* of the New Testament was a chief source of Wesley's own *Explanatory Notes.*
 
@@ -102,7 +102,7 @@ Therefore I do not see how it is possible for any to have vital religion, who de
 
 [^p33-3]: Ed.: No paragraph is numbered 7 in 1788. Later editions begin it here.
 
-[^p33-4]: Ed.: Ps. xix. 5, in the *Book of Common Prayer.*
+[^p33-4]: Ed.: Ps. 19:5, in the *Book of Common Prayer.*
 
 [^p33-5]: Ed.: 1775 and 1776 have "a."
 
@@ -110,7 +110,7 @@ Therefore I do not see how it is possible for any to have vital religion, who de
 
 [^p34-1]: Ed.: Compare Milton, *Paradise Lost* vii. 89-90.
 
-[^p34-2]: Ed.: Job xxvi. 7.
+[^p34-2]: Ed.: Job 26:7.
 
 [^p35-1]: Ed.: 1775 has "drop."
 
@@ -122,30 +122,30 @@ Therefore I do not see how it is possible for any to have vital religion, who de
 
 [^p37-1]: Ed.: 1788 misprints "their."
 
-[^p37-2]: Ed.: Gen. i. 3.
+[^p37-2]: Ed.: Gen. 1:3.
 
-[^p37-3]: Ed.: John i. 14.
+[^p37-3]: Ed.: John 1:14.
 
 [^p37-4]: Ed.: 1788 misprints "hear."
 
-[^p37-5]: Ed.: Compare 1 Cor. ii. 9.
+[^p37-5]: Ed.: Compare 1 Cor. 2:9.
 
-[^p37-6]: Ed.: 1 Cor. ii. 10.
+[^p37-6]: Ed.: 1 Cor. 2:10.
 
-[^p38-1]: Ed.: Compare Ps. x. 5.
+[^p38-1]: Ed.: Compare Ps. 10:5.
 
-[^p38-2]: Ed.: John v. 23.
+[^p38-2]: Ed.: John 5:23.
 
-[^p38-3]: Ed.: Heb. i. 6.
+[^p38-3]: Ed.: Heb. 1:6.
 
-[^p38-4]: Ed.: Matt. iv. 10.
+[^p38-4]: Ed.: Matt. 4:10.
 
-[^p38-5]: Ed.: Compare 1 Cor. iii. 1; 1 John ii. 13.
+[^p38-5]: Ed.: Compare 1 Cor. 3:1; 1 John 2:13.
 
-[^p38-6]: Ed.: 1 John v. 10.
+[^p38-6]: Ed.: 1 John 5:10.
 
-[^p38-7]: Ed.: Compare Rom. viii. 16.
+[^p38-7]: Ed.: Compare Rom. 8:16.
 
-[^p39-1]: Ed.: Compare John v. 23.
+[^p39-1]: Ed.: Compare John 5:23.
 
-[^p39-2]: Ed.: Compare 1 Tim. ii. 4.
+[^p39-2]: Ed.: Compare 1 Tim. 2:4.

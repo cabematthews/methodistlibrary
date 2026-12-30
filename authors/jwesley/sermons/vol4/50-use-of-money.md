@@ -6,7 +6,7 @@ title: "Sermon 50. The Use of Money"
 
 ## Sermon 50. The Use of Money
 
-[[Luke]{.sc} xvi. 9.]{.epi}[^p40-1]
+[[Luke]{.sc} 16:9.]{.epi}[^p40-1]
 
 *I say unto you, make unto yourselves friends of the mammon of unrighteousness, that when ye fail, they may receive you into the everlasting habitations.*
 
@@ -79,17 +79,17 @@ But is not all this mere, empty rant? Is there any solid reason therein? By no m
 
 [^p40-1]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 40-60. The sermon was first printed in *Sermons on Several Occasions*, vol. IV (1760), and the text has been compared with two different printings of that volume, one by John Grabham alone and one by J. Grabham and W. Pine. Differences of wording are given in the notes.
 
-[^p40-2]: Ed.: Compare Luke xv. 2.
+[^p40-2]: Ed.: Compare Luke 15:2.
 
-[^p40-3]: Ed.: Luke xvi. 8.
+[^p40-3]: Ed.: Luke 16:8.
 
-[^p41-1]: Ed.: Luke xvi. 8.
+[^p41-1]: Ed.: Luke 16:8.
 
-[^p41-2]: Ed.: 2 Cor. iv. 6.
+[^p41-2]: Ed.: 2 Cor. 4:6.
 
 [^p42-1]: Ed.: 1771 omits "is"; supplied from 1760 (both printings).
 
-[^p42-2]: Ed.: Compare John xv. 19. 1771 misprints "out of the word."
+[^p42-2]: Ed.: Compare John 15:19. 1771 misprints "out of the word."
 
 [^p42-3]: Tr.: "Iron, and gold more hurtful than iron." Ovid, *Metamorphoses*, i. 141. The source is given from memory. "Ferroq;" is the old short form of "Ferroque."
 
@@ -97,128 +97,128 @@ But is not all this mere, empty rant? Is there any solid reason therein? By no m
 
 [^p43-1]: Tr.: "Into the nearest sea, the material of our greatest evil!" Horace, *Odes*, III. xxiv. 47-49, with the line between left out. The source is given from memory.
 
-[^p43-2]: Ed.: 1 Tim. vi. 10.
+[^p43-2]: Ed.: 1 Tim. 6:10.
 
-[^p43-3]: Ed.: Acts iv. 31.
+[^p43-3]: Ed.: Acts 4:31.
 
-[^p43-4]: Ed.: Compare Acts iv. 32, 35.
+[^p43-4]: Ed.: Compare Acts 4:32, 35.
 
-[^p43-5]: Ed.: Compare Matt. viii. 20.
+[^p43-5]: Ed.: Compare Matt. 8:20.
 
-[^p44-1]: Ed.: Compare Ps. lxviii. 5.
+[^p44-1]: Ed.: Compare Ps. 68:5.
 
-[^p44-2]: Ed.: Compare Job xxix. 15.
+[^p44-2]: Ed.: Compare Job 29:15.
 
-[^p44-3]: Ed.: Compare Ps. ix. 13, in the Prayer-book version.
+[^p44-3]: Ed.: Compare Ps. 9:13, in the Prayer-book version.
 
 [^p45-1]: Ed.: 1771 prints "streams," as does 1760 (Grabham and Pine); corrected from 1760 (Grabham).
 
-[^p45-2]: Ed.: Compare 2 Tim. i. 7.
+[^p45-2]: Ed.: Compare 2 Tim. 1:7.
 
-[^p47-1]: Ed.: Compare Matt. xxii. 39.
+[^p47-1]: Ed.: Compare Matt. 22:39.
 
 [^p47-2]: Ed.: 1760 (both printings) reads "see with grief to be abundantly overballanced."
 
-[^p47-3]: Ed.: Compare Rom. iii. 8.
+[^p47-3]: Ed.: Compare Rom. 3:8.
 
-[^p47-4]: Ed.: Compare Matt. xxiii. 33.
+[^p47-4]: Ed.: Compare Matt. 23:33.
 
-[^p48-1]: Ed.: Compare Ezek. ix. 5. 1760 (both printings) reads "neither do their eye."
+[^p48-1]: Ed.: Compare Ezek. 9:5. 1760 (both printings) reads "neither do their eye."
 
-[^p48-2]: Ed.: Compare Ps. lxxxvi. 13, in the Prayer-book version.
+[^p48-2]: Ed.: Compare Ps. 86:13, in the Prayer-book version.
 
-[^p48-3]: Ed.: Compare Luke xvi. 19.
+[^p48-3]: Ed.: Compare Luke 16:19.
 
-[^p48-4]: Ed.: Compare Acts i. 19. 1760 (both printings) reads "the fields of blood."
+[^p48-4]: Ed.: Compare Acts 1:19. 1760 (both printings) reads "the fields of blood."
 
-[^p48-5]: Ed.: Compare Ps. ix. 6.
+[^p48-5]: Ed.: Compare Ps. 9:6.
 
-[^p49-1]: Ed.: Compare Matt. xxii. 39.
+[^p49-1]: Ed.: Compare Matt. 22:39.
 
-[^p49-2]: Ed.: Compare Matt. vii. 12.
+[^p49-2]: Ed.: Compare Matt. 7:12.
 
-[^p50-1]: Ed.: Compare Ezek. iii. 18.
+[^p50-1]: Ed.: Compare Ezek. 3:18.
 
-[^p50-2]: Ed.: Compare Eccles. ix. 10.
+[^p50-2]: Ed.: Compare Eccles. 9:10.
 
-[^p52-1]: Ed.: Compare Matt. viii. 22.
+[^p52-1]: Ed.: Compare Matt. 8:22.
 
-[^p52-2]: Ed.: Compare John xxi. 22.
+[^p52-2]: Ed.: Compare John 21:22.
 
-[^p52-3]: Ed.: Ps. xlix. 18, in the Prayer-book version.
+[^p52-3]: Ed.: Ps. 49:18, in the Prayer-book version.
 
-[^p53-1]: Ed.: Compare Luke xvi. 19.
+[^p53-1]: Ed.: Compare Luke 16:19.
 
-[^p53-2]: Ed.: Compare John v. 44.
+[^p53-2]: Ed.: Compare John 5:44.
 
-[^p53-3]: Ed.: Compare Col. ii. 22.
+[^p53-3]: Ed.: Compare Col. 2:22.
 
 [^p53-4]: Ed.: 1771 misprints "surperfluities."
 
-[^p53-5]: Ed.: Compare 1 Tim. vi. 9.
+[^p53-5]: Ed.: Compare 1 Tim. 6:9.
 
-[^p54-1]: Ed.: Compare 1 Tim. vi. 10.
+[^p54-1]: Ed.: Compare 1 Tim. 6:10.
 
-[^p54-2]: Ed.: Compare Lev. xviii. 21.
+[^p54-2]: Ed.: Compare Lev. 18:21.
 
-[^p54-3]: Ed.: Compare Prov. xxvi. 18.
+[^p54-3]: Ed.: Compare Prov. 26:18.
 
-[^p54-4]: Ed.: Compare Isa. xxxiii. 14.
+[^p54-4]: Ed.: Compare Isa. 33:14.
 
-[^p54-5]: Ed.: Compare Ps. liii. 5. 1771 misprints "were no fear is."
+[^p54-5]: Ed.: Compare Ps. 53:5. 1771 misprints "were no fear is."
 
-[^p54-6]: Ed.: Compare Luke xvi. 23.
+[^p54-6]: Ed.: Compare Luke 16:23.
 
-[^p54-7]: Ed.: Compare Mark ix. 43, 44.
+[^p54-7]: Ed.: Compare Mark 9:43, 44.
 
-[^p55-1]: Ed.: Compare John vi. 60.
+[^p55-1]: Ed.: Compare John 6:60.
 
-[^p56-1]: Ed.: Compare Gen. xiv. 19.
+[^p56-1]: Ed.: Compare Gen. 14:19.
 
-[^p56-2]: Ed.: Compare 1 Cor. vi. 19, 20.
+[^p56-2]: Ed.: Compare 1 Cor. 6:19, 20.
 
-[^p56-3]: Ed.: Compare Rom. xii. 1; 1 Pet. ii. 5.
+[^p56-3]: Ed.: Compare Rom. 12:1; 1 Pet. 2:5.
 
-[^p56-4]: Ed.: Compare 2 Cor. iv. 17.
+[^p56-4]: Ed.: Compare 2 Cor. 4:17.
 
-[^p56-5]: Ed.: Compare Luke xii. 42.
+[^p56-5]: Ed.: Compare Luke 12:42.
 
-[^p57-1]: Ed.: Compare Matt. xxii. 21.
+[^p57-1]: Ed.: Compare Matt. 22:21.
 
-[^p57-2]: Ed.: Compare Luke xiv. 14.
+[^p57-2]: Ed.: Compare Luke 14:14.
 
-[^p58-1]: Ed.: Compare Rom. viii. 27.
+[^p58-1]: Ed.: Compare Rom. 8:27.
 
-[^p58-2]: Ed.: Compare Matt. vi. 22.
+[^p58-2]: Ed.: Compare Matt. 6:22.
 
-[^p58-3]: Ed.: Compare Heb. vi. 10.
+[^p58-3]: Ed.: Compare Heb. 6:10.
 
-[^p58-4]: Ed.: Compare Ps. lxii. 12.
+[^p58-4]: Ed.: Compare Ps. 62:12.
 
-[^p58-5]: Ed.: Compare Rom. ix. 1.
+[^p58-5]: Ed.: Compare Rom. 9:1.
 
 [^p59-1]: Ed.: 1771 prints "for your yourself."
 
 [^p59-2]: Ed.: 1771 misprints "houshould."
 
-[^p59-3]: Ed.: Compare Eph. v. 2.
+[^p59-3]: Ed.: Compare Eph. 5:2.
 
-[^p59-4]: Ed.: Compare 1 Thess. iii. 13.
+[^p59-4]: Ed.: Compare 1 Thess. 3:13.
 
-[^p59-5]: Ed.: Compare Gal. i. 16.
+[^p59-5]: Ed.: Compare Gal. 1:16.
 
-[^p59-6]: Ed.: Compare John xviii. 36.
+[^p59-6]: Ed.: Compare John 18:36.
 
-[^p60-1]: Ed.: Compare 1 Cor. xi. 1.
+[^p60-1]: Ed.: Compare 1 Cor. 11:1.
 
-[^p60-2]: Ed.: Compare Matt. xvii. 5.
+[^p60-2]: Ed.: Compare Matt. 17:5.
 
-[^p60-3]: Ed.: Compare Heb. iii. 13, 15.
+[^p60-3]: Ed.: Compare Heb. 3:13, 15.
 
-[^p60-4]: Ed.: Compare Eccles. ix. 10.
+[^p60-4]: Ed.: Compare Eccles. 9:10.
 
-[^p60-5]: Ed.: Luke i. 17.
+[^p60-5]: Ed.: Luke 1:17.
 
-[^p60-6]: Ed.: Compare Gen. xxii. 12.
+[^p60-6]: Ed.: Compare Gen. 22:12.
 
-[^p60-7]: Ed.: Compare 1 Tim. vi. 19.
+[^p60-7]: Ed.: Compare 1 Tim. 6:19.

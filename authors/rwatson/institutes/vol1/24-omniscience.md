@@ -8,7 +8,7 @@ title: "Part Second, Chapter IV. Attributes of God: Omniscience"
 
 [The]{.sc} omniscience of God is constantly connected in Scripture with his omnipresence, and forms a part of almost every description of that attribute; for as God is a Spirit and therefore intelligent, if he is everywhere, if nothing can exclude him, not even the most solid bodies, nor the minds of intelligent beings, then are all things “naked and opened to the eyes of Him with whom we have to do.”[^e413-1] “Where he acts he is, and where he is, he perceives.” “He understands and considers things absolutely, and as they are in their own natures, powers, properties, differences, together with all the circumstances belonging to them.”[^p413-9] “Known unto him are all his works from the beginning of the world,” rather [απ’ αιωνος,]{lang=grc} “from all eternity,”[^e413-2]—known, before they were made, in their *possible,* and known, now they are made, in their *actual,* existence. “Lord, thou hast searched me and known me; thou knowest my down-sitting and mine up-rising, thou understandest my thought afar off. Thou compassest my path and my lying down, and art acquainted with all my ways. For there is not a word in my tongue, but lo, O Lord, thou knowest it altogether.—The darkness hideth not from thee; but the night shineth as []{.pb n="414"}the day—The ways of man are before the eyes of the Lord, and he pondereth all his goings; he searcheth their hearts, and understandeth every imagination of their thoughts.”[^e414-1] Nor is this perfect knowledge to be confined to men, or angels; it reaches into the state of the dead, and penetrates the regions of the damned. “Hell, *hades,* is naked before him; and destruction (*the seats of destruction*) hath no covering.”[^e414-2] No limits at all are to be set to this perfection: “Great is the Lord, *his understanding is* [infinite]{.sc}.”[^e414-3]
 
-In Psalm xciv, the knowledge of God is argued from the communication of it to men: “Understand, ye brutish among the people; and, ye fools, when will ye be wise? He that planted the ear, shall he not *hear?* He that formed the eye, shall he not *see?* He that chastiseth the Heathen, shall not he correct? He that teacheth man knowledge, shall not he *know?*”[^e414-4] This argument is as easy as it is conclusive, obliging all who acknowledge a First Cause, to admit his perfect intelligence, or to take refuge in Atheism itself. It fetches not the proof from a distance, but refers us to our bosoms for the constant demonstration that the Lord is a God of knowledge, and that by him actions are weighed.[^e414-5]
+In Psalm 94, the knowledge of God is argued from the communication of it to men: “Understand, ye brutish among the people; and, ye fools, when will ye be wise? He that planted the ear, shall he not *hear?* He that formed the eye, shall he not *see?* He that chastiseth the Heathen, shall not he correct? He that teacheth man knowledge, shall not he *know?*”[^e414-4] This argument is as easy as it is conclusive, obliging all who acknowledge a First Cause, to admit his perfect intelligence, or to take refuge in Atheism itself. It fetches not the proof from a distance, but refers us to our bosoms for the constant demonstration that the Lord is a God of knowledge, and that by him actions are weighed.[^e414-5]
 
 “We find in ourselves such qualities as thought and intelligence, power and freedom, &c., for which we have the evidence of consciousness as much as for our own existence. Indeed, it is only by our consciousness of these, that our existence is known to ourselves. We know likewise that these are perfections, and that to have them is better than to be without them. We find also that they have not been in us from eternity. They must, therefore, have had a beginning, and consequently some cause, for the very same reason that a being beginning to exist in time requires a cause. Now, this cause, as it must be superior to its effect, must have those perfections in a superior degree; and if it be the First Cause, it must have them in an infinite or unlimited degree, since bounds or limitations, without a limiter, would be an effect without a cause.
 
@@ -124,25 +124,25 @@ It may therefore be certainly concluded, that the Omniscience of God comprehends
 
 [^p413-9]: Bishop [Wilkins]{.sc}’s *Principles.*
 
-[^e413-1]: Ed.: [Heb. iv. 13]{.iref}.
+[^e413-1]: Ed.: [Heb. 4:13]{.iref}.
 
-[^e413-2]: Ed.: [Acts xv. 18]{.iref}.
+[^e413-2]: Ed.: [Acts 15:18]{.iref}.
 
-[^e414-1]: Ed.: [Ps. cxxxix. 1–4, 12]{.iref}; [Prov. v. 21]{.iref}; [1 Chron. xxviii. 9]{.iref}.
+[^e414-1]: Ed.: [Ps. 139:1–4, 12]{.iref}; [Prov. 5:21]{.iref}; [1 Chron. 28:9]{.iref}.
 
-[^e414-2]: Ed.: [Job xxvi. 6]{.iref}.
+[^e414-2]: Ed.: [Job 26:6]{.iref}.
 
-[^e414-3]: Ed.: [Ps. cxlvii. 5]{.iref}.
+[^e414-3]: Ed.: [Ps. 147:5]{.iref}.
 
-[^e414-4]: Ed.: [Ps. xciv. 8–10]{.iref}.
+[^e414-4]: Ed.: [Ps. 94:8–10]{.iref}.
 
-[^e414-5]: Ed.: [1 Sam. ii. 3]{.iref}.
+[^e414-5]: Ed.: [1 Sam. 2:3]{.iref}.
 
 [^p415-1]: [Tillotson]{.sc}’s *Sermons.*
 
-[^e415-1]: Ed.: [Isa. lv. 9]{.iref}.
+[^e415-1]: Ed.: [Isa. 55:9]{.iref}.
 
-[^e415-2]: Ed.: [Ps. cxlvii. 5]{.iref}.
+[^e415-2]: Ed.: [Ps. 147:5]{.iref}.
 
 [^p416-2]: *Nihil Deo clausum, interest animis nostris, et mediis cogitationibus intervenit,*—SENECE *Epistolæ;.*
 
@@ -150,13 +150,13 @@ It may therefore be certainly concluded, that the Omniscience of God comprehends
 
 [^p416-3]: [*Quis enim non timeat Deum, omnia pervidentem, et cogitantem,* &c.]{lang=la}—[Cicero]{.sc} *De Naturâ Deorum.* \[Tr.: “For who would not fear a God who foresees and considers all things?”\]
 
-[^e416-1]: Ed.: [Ps. xxxiv. 15]{.iref}; [1 Pet. iii. 12]{.iref}.
+[^e416-1]: Ed.: [Ps. 34:15]{.iref}; [1 Pet. 3:12]{.iref}.
 
-[^e416-2]: Ed.: See [Ps. cxxi. 4]{.iref}.
+[^e416-2]: Ed.: See [Ps. 121:4]{.iref}.
 
-[^e416-3]: Ed.: See [Acts xvii. 27]{.iref}.
+[^e416-3]: Ed.: See [Acts 17:27]{.iref}.
 
-[^e416-4]: Ed.: See [2 Chron. xvi. 9]{.iref}.
+[^e416-4]: Ed.: See [2 Chron. 16:9]{.iref}.
 
 [^p417-4]: Several parallels have been at different times drawn, even by Christian divines, between the character of Socrates and Christ, doubtless with the intention of exalting the latter, but yet so as to veil the true character of the former. How great is the disgust one feels at that want of all moral delicacy from which only such comparisons could emanate, when the true character of Socrates comes to be unveiled! On a Sermon preached at Cambridge by Dr. Butler, which contains one of these parallels, *The Christian Observer* has the following just remarks:—
 
@@ -168,11 +168,11 @@ It may therefore be certainly concluded, that the Omniscience of God comprehends
 
 [^p419-6]: So little effect has this theory in removing any difficulty, that persons of the most opposite theological sentiments have claimed it in their favour:—Socinus and his followers,—all the Supralapsarian Calvinists,—and a few Arminians.
 
-[^e421-1]: Ed.: [2 Thess. ii. 3]{.iref}.
+[^e421-1]: Ed.: [2 Thess. 2:3]{.iref}.
 
 [^p422-7]: *Certainty* is, properly speaking, no quality of an action at all, unless it be taken in the sense of a *fixed* and *necessitated* action; in this controversy it means the *certainty* which the mind that foresees has, that an action will be done; and the certainty is therefore in the mind, and not in the action.
 
-[^e424-1]: Ed.: See [Ps. cxxxix. 2, 6]{.iref}.
+[^e424-1]: Ed.: See [Ps. 139:2, 6]{.iref}.
 
 [^p427-8]: *Inquiry into Necessity,* &c.
 
@@ -180,9 +180,9 @@ It may therefore be certainly concluded, that the Omniscience of God comprehends
 
 [^e432-1]: Ed.: “the word God” in the 1829 printing. The New York printing has “the word of God,” which the sense requires.
 
-[^e432-2]: Ed.: [John iv. 24]{.iref}.
+[^e432-2]: Ed.: [John 4:24]{.iref}.
 
-[^e433-1]: Ed.: [John iv. 24]{.iref}.
+[^e433-1]: Ed.: [John 4:24]{.iref}.
 
 [^e433-2]: Ed.: “againt” in the 1829 printing, a slip for “against.”
 
@@ -192,13 +192,13 @@ It may therefore be certainly concluded, that the Omniscience of God comprehends
 
     “Agreeably to this incautious and indistinct manner of treating a subject curious and difficult, he hath unwarily dropped some such shocking expressions as these, *The best representations we can make of God are infinitely short of truth.* Which God forbid, in the sense his adversaries take it; for then all our reasonings concerning Him would be groundless and false. But the saying is evidently true in a favourable and qualified sense and meaning; namely, that they are infinitely short of the real, true, internal nature of God as he is in himself. Again, *that they are emblems indeed and parabolical figures of the Divine attributes, which they are designed to signify;* as if they were signs or figures of our own, altogether precarious and arbitrary, and without any real and true foundation of analogy between them in the nature of either God or man: And accordingly he unhappily describes the knowledge we have of God and his attributes, by the notion we form of a strange country by a *map,* which is only *paper* and *ink, strokes* and *lines.*” Bishop [Brown]{.sc}’s *Procedure of Human Understanding.*
 
-[^e436-1]: Ed.: [Isa. xl. 12]{.iref}.
+[^e436-1]: Ed.: [Isa. 40:12]{.iref}.
 
 [^p437-2]: [Wesley]{.sc}.
 
-[^p437-3]: Melancthon says: “*The Lord was very angry with Aaron to have destroyed him; and I* \[*Moses*\] *prayed for Aaron also at the same time.* ([Deut. ix. 20.]{.iref}) Let us not elude the exceedingly lamentable expressions which the Holy Ghost employs when He says, *God was very angry;* and let us not feign to ourselves a *God of stone* or a *Stoical Deity.* For though God is angry in a different manner from men, yet let us conclude that God was really angry with Aaron, and that Aaron was not then in [a state of] grace, but obnoxious to everlasting punishment. Dreadful was the fall of Aaron, who had through fear yielded to the madness of the people when they instituted the Egyptian worship. Being warned by this example, let us not confirm ourselves in security, but acknowledge that it is possible for elect and renewed persons horribly to fall,” &c.—*Loci Præcipui Theologi,* 1543.
+[^p437-3]: Melancthon says: “*The Lord was very angry with Aaron to have destroyed him; and I* \[*Moses*\] *prayed for Aaron also at the same time.* ([Deut. 9:20.]{.iref}) Let us not elude the exceedingly lamentable expressions which the Holy Ghost employs when He says, *God was very angry;* and let us not feign to ourselves a *God of stone* or a *Stoical Deity.* For though God is angry in a different manner from men, yet let us conclude that God was really angry with Aaron, and that Aaron was not then in [a state of] grace, but obnoxious to everlasting punishment. Dreadful was the fall of Aaron, who had through fear yielded to the madness of the people when they instituted the Egyptian worship. Being warned by this example, let us not confirm ourselves in security, but acknowledge that it is possible for elect and renewed persons horribly to fall,” &c.—*Loci Præcipui Theologi,* 1543.
 
-[^e437-1]: Ed.: [Eph. iv. 26]{.iref}.
+[^e437-1]: Ed.: [Eph. 4:26]{.iref}.
 
 [^p438-4]: “It would destroy the confidence of prayer, and the ardour of devotion, if we could regard the Deity as subsisting by himself, and as having no sympathies, but mere abstract relations to the whole family in heaven and earth; and I look upon it as one of the most rational and philosophical confutations of your system, that it is fitted neither for the theory nor the practice of our religion; and that if we could adopt it, we must henceforth exchange the language of Scripture for the anthems of Epicurus:
 
@@ -211,18 +211,18 @@ It may therefore be certainly concluded, that the Omniscience of God comprehends
 
     “It is in direct opposition to all such vain and sceptical speculations, that Christianity always represents and speaks of the Deity as participating, so far as infinity and perfection may participate, in those feelings and affections which belong to our rational natures.”—[Grinfield]{.sc}’s *Vindiciæ Analogicæ.*
 
-[^e439-1]: Ed.: [James i. 17]{.iref}.
+[^e439-1]: Ed.: [James 1:17]{.iref}.
 
-[^e439-2]: Ed.: [John iv. 24]{.iref}.
+[^e439-2]: Ed.: [John 4:24]{.iref}.
 
-[^e439-3]: Ed.: [Ps. xciv. 10]{.iref}.
+[^e439-3]: Ed.: [Ps. 94:10]{.iref}.
 
 [^p440-5]: “How can we confess God to be just, if we understand it not? But how can we understand him so, but by the measures of justice? and how shall we know *that,* if there be two justices, one that we know, and one that we know not, one contrary to another? If they be contrary, they are not justice; for *justice* can be no more opposed to *justice,* than *truth* to *truth:* If they be not contrary, then that which we understand to be just in us, is just in God; and that which is just once, is just for ever in the same case and circumstances: And, indeed, how is it that we are in all things of excellency and virtue to be like God, and to be meek like Christ, to *be humble as he is humble,* and to *be pure like God,* to be just after his example, to *be merciful as our heavenly Father is merciful?* If there is but one mercy, and one justice, and one meekness, then the *measure* of these, and the *reason,* is eternally the same. If there be two, either they are not essential to God, or else not imitable by us: And then how can we *glorify* God, and *speak honour of his name,* and *exalt his justice,* and *magnify his truth,* and *sincerity,* and *simplicity,* if *truth* and *simplicity,* and *justice* and *mercy* in him, is not that thing which we understand, and which we are to imitate?” &c.—Bishop [Taylor]{.sc}’s *Ductor Dubitantium.*
 
-[^e440-1]: Ed.: [Gen. xviii. 25]{.iref}.
+[^e440-1]: Ed.: [Gen. 18:25]{.iref}.
 
-[^e440-2]: Ed.: [Ps. xi. 7]{.iref}.
+[^e440-2]: Ed.: [Ps. 11:7]{.iref}.
 
-[^e440-3]: Ed.: [Isa. v. 3]{.iref}.
+[^e440-3]: Ed.: [Isa. 5:3]{.iref}.
 
-[^e440-4]: Ed.: [Ezek. xviii. 25]{.iref}.
+[^e440-4]: Ed.: [Ezek. 18:25]{.iref}.

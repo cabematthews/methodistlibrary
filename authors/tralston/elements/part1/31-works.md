@@ -82,18 +82,18 @@ The proofs on this point already presented we think are very conclusive, but as 
 
 :::
 
-[^p392-1]: Ed.: [Gal. iii. 10]{.iref}.
+[^p392-1]: Ed.: [Gal. 3:10]{.iref}.
 
-[^p392-2]: Ed.: See [Rom. ii. 15]{.iref}.
+[^p392-2]: Ed.: See [Rom. 2:15]{.iref}.
 
-[^p392-3]: Ed.: [Rom. iii. 20]{.iref}.
+[^p392-3]: Ed.: [Rom. 3:20]{.iref}.
 
 [^p394-1]: Tr.: “without which not;” an indispensable condition.
 
-[^p395-1]: Ed.: [2 Cor. v. 21]{.iref}.
+[^p395-1]: Ed.: [2 Cor. 5:21]{.iref}.
 
-[^p395-2]: Ed.: See [Acts xiii. 39]{.iref}.
+[^p395-2]: Ed.: See [Acts 13:39]{.iref}.
 
-[^p395-3]: Ed.: [Rom. xiv. 23]{.iref}.
+[^p395-3]: Ed.: [Rom. 14:23]{.iref}.
 
 [^p392-4]: Ed.: The closing quotation mark is not printed.

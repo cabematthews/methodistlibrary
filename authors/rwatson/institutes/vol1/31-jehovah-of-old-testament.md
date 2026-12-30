@@ -22,7 +22,7 @@ To this the objections which have been made, admit of a most satisfactory answer
 
 The first is, that this personage is also called “the Angel of the Lord.” This is true; but if that Angel of the Lord is the same person as he is who is called Jehovah, the same as he who gave the Law in *his own name,* then it is clear that the term “Angel” does not indicate a created being, and is a designation not of *nature,* but of *office;* which will be just now accounted for, and is not at all inconsistent with his true and proper Divinity.
 
-The collation of a few passages, or of the different parts of the same passages, of Scripture, will show that Jehovah, and “the Angel of the Lord,” when used in this eminent sense, are the same person. Jacob says of Bethel, where he had exclaimed, “Surely *Jehovah* is in this place:” “The *Angel* of God appeared to me in a dream, saying, I am the God of Bethel.”[^e546-1] Upon his death-bed he gives the names of *God* and *Angel* to this same person: “The *God* which fed me all my life long unto this day, the *Angel* which redeemed me from all evil, bless the lads.”[^e546-2] So in Hosea xii. 2, 5, it is said, “By his strength he had power with *God,* yea, he had power over the *Angel* and prevailed.” “He[^e546-6] found him in Bethel, and there he spake with us, even the *Lord God of Hosts;* the Lord is his memorial.” Here the same person has the names, *God, Angel,* and *Lord God of Hosts.* “The *Angel of the Lord* called to Abraham a second time from heaven, and said, By *myself* have I sworn, saith the Lord, (Jehovah,) that, since thou hast done this thing, in blessing I will bless thee.”[^e546-3] The *Angel of the Lord* appeared to Moses in a flame of fire; but this same Angel of the Lord “called to him out of the bush, and said, I am the God of thy fathers, the God of Abraham, the God of Isaac, and the God of Jacob; and Moses hid his face, for he was afraid to look upon God.”[^e546-4] To omit many other passages, St. Stephen, in alluding to this part of the history of Moses, in his speech before the council, says, “There appeared to Moses in the wilderness of Mount Sinai, *an Angel of the Lord* in a flame of fire,” showing that that phraseology was in use among the Jews in his day, and that this Angel and Jehovah were regarded as the same being; for he adds, “Moses was in the church in the wilderness with the *Angel* which spoke unto him in Mount Sinai.”[^e546-5] There is one part of the history []{.pb n="547"}of the Jews in the wilderness, which so fully shows, that they distinguished this Angel of Jehovah from all created angels, as to deserve particular attention. In Exodus xxiii. 20, God makes this promise to Moses and the Israelites: “Behold I send an Angel before thee to keep thee in the way, and to bring thee into the place which I have prepared. Beware of him, and obey his voice; provoke him not; for he will not pardon your transgressions, for my name is in him.” Of this Angel let it be observed, that he is here represented as the guide and protector of the Israelites; to Him they were to owe their conquests and their settlement in the promised land, which are in other places often attributed to *the immediate* agency of God—that they are cautioned to “beware of him,” to reverence and stand in dread of him—that the pardoning of transgressions belongs to him—finally, “that the *name* of God was in him.” This *name* must be understood of God’s own peculiar name, [Jehovah]{.sc}, [I am]{.sc}, which he assumed as his distinctive appellation at his first appearing to Moses; and as the names of God are indicative of his nature, he who had a right to bear the peculiar name of God, must also have his essence. This view is put beyond all doubt by the fact, that Moses and the Jews so understood the promise; for afterwards when their sins had provoked God to threaten not to go up with them *himself,* but to commit them to “an angel who should drive out the Canaanite,” &c.[^e547-1], the people mourned over this as a great calamity, and Moses betook himself to special intercession, and rested not until he obtained the repeal of the threat, and the renewed promise, “My *presence* shall go with thee, and I will give thee rest.”[^e547-2] Nothing, therefore, can be more clear than that Moses and the Israelites considered the promise of the Angel, in whom was “the name of God,” as a promise that God *himself* would go with them. With this uncreated Angel, this *presence* of the Lord, they were satisfied, but not with “an angel” indefinitely, with an angel, not so by *office* only, as was the appearing Angel of the Old Testament, but who was by *nature* of that order of beings usually so called, and therefore a created being. At the news of God’s determination not to go up with them, Moses hastens to the tabernacle to make his intercessions, and refuses an inferior conductor. “If thy presence go not with me, carry us not up hence.”[^e547-3][^p547-9]
+The collation of a few passages, or of the different parts of the same passages, of Scripture, will show that Jehovah, and “the Angel of the Lord,” when used in this eminent sense, are the same person. Jacob says of Bethel, where he had exclaimed, “Surely *Jehovah* is in this place:” “The *Angel* of God appeared to me in a dream, saying, I am the God of Bethel.”[^e546-1] Upon his death-bed he gives the names of *God* and *Angel* to this same person: “The *God* which fed me all my life long unto this day, the *Angel* which redeemed me from all evil, bless the lads.”[^e546-2] So in Hosea 12:2, 5, it is said, “By his strength he had power with *God,* yea, he had power over the *Angel* and prevailed.” “He[^e546-6] found him in Bethel, and there he spake with us, even the *Lord God of Hosts;* the Lord is his memorial.” Here the same person has the names, *God, Angel,* and *Lord God of Hosts.* “The *Angel of the Lord* called to Abraham a second time from heaven, and said, By *myself* have I sworn, saith the Lord, (Jehovah,) that, since thou hast done this thing, in blessing I will bless thee.”[^e546-3] The *Angel of the Lord* appeared to Moses in a flame of fire; but this same Angel of the Lord “called to him out of the bush, and said, I am the God of thy fathers, the God of Abraham, the God of Isaac, and the God of Jacob; and Moses hid his face, for he was afraid to look upon God.”[^e546-4] To omit many other passages, St. Stephen, in alluding to this part of the history of Moses, in his speech before the council, says, “There appeared to Moses in the wilderness of Mount Sinai, *an Angel of the Lord* in a flame of fire,” showing that that phraseology was in use among the Jews in his day, and that this Angel and Jehovah were regarded as the same being; for he adds, “Moses was in the church in the wilderness with the *Angel* which spoke unto him in Mount Sinai.”[^e546-5] There is one part of the history []{.pb n="547"}of the Jews in the wilderness, which so fully shows, that they distinguished this Angel of Jehovah from all created angels, as to deserve particular attention. In Exodus 23:20, God makes this promise to Moses and the Israelites: “Behold I send an Angel before thee to keep thee in the way, and to bring thee into the place which I have prepared. Beware of him, and obey his voice; provoke him not; for he will not pardon your transgressions, for my name is in him.” Of this Angel let it be observed, that he is here represented as the guide and protector of the Israelites; to Him they were to owe their conquests and their settlement in the promised land, which are in other places often attributed to *the immediate* agency of God—that they are cautioned to “beware of him,” to reverence and stand in dread of him—that the pardoning of transgressions belongs to him—finally, “that the *name* of God was in him.” This *name* must be understood of God’s own peculiar name, [Jehovah]{.sc}, [I am]{.sc}, which he assumed as his distinctive appellation at his first appearing to Moses; and as the names of God are indicative of his nature, he who had a right to bear the peculiar name of God, must also have his essence. This view is put beyond all doubt by the fact, that Moses and the Jews so understood the promise; for afterwards when their sins had provoked God to threaten not to go up with them *himself,* but to commit them to “an angel who should drive out the Canaanite,” &c.[^e547-1], the people mourned over this as a great calamity, and Moses betook himself to special intercession, and rested not until he obtained the repeal of the threat, and the renewed promise, “My *presence* shall go with thee, and I will give thee rest.”[^e547-2] Nothing, therefore, can be more clear than that Moses and the Israelites considered the promise of the Angel, in whom was “the name of God,” as a promise that God *himself* would go with them. With this uncreated Angel, this *presence* of the Lord, they were satisfied, but not with “an angel” indefinitely, with an angel, not so by *office* only, as was the appearing Angel of the Old Testament, but who was by *nature* of that order of beings usually so called, and therefore a created being. At the news of God’s determination not to go up with them, Moses hastens to the tabernacle to make his intercessions, and refuses an inferior conductor. “If thy presence go not with me, carry us not up hence.”[^e547-3][^p547-9]
 
 []{.pb n="548"}That the Angel of Jehovah is constantly represented as Jehovah himself, and therefore as a Divine person, is so manifest, that the means resorted to, to evade the force of the argument which so immediately flashes from it, acknowledge the fact. Those who deny the Divinity of our Lord, however, endeavour to elude the consequence according to their respective creeds. The Arians, who think the appearing angel to have been Christ, but who yet deny him to be Jehovah himself, assume that this glorious but created being personated the Deity, and as his ambassador and representative spoke by his authority, and took his name. Thus, a modern Arian observes: “The angel takes the name of Jehovah because it is a common maxim, [*loquitur legatus sermone mittentis eum,*]{lang=la}[^e548-1] as an ambassador in the name of his King, or the *fecialis* when he denounced war in the name of the Roman people; and what is done by the angel is said to be done by God, according to another maxim, [*qui facit per alium, facit per se.*]{lang=la}”[^e548-2][^p548-1] The answer to this is, that though ambassadors speak in the name of their masters, they do not apply the names and titles of their masters to themselves,[^p548-2]—that the unquestionably created angels, mentioned in Scripture as appearing to men, declare that they were sent by God, and never personate him,—that the Prophets uniformly declare their commission to be from God,—that God himself declares, “Jehovah is my name, and my glory *will I not give to another,*”[^e548-3]—and yet that the appearing Angel calls himself, as we have seen, by this incommunicable name in almost innumerable instances,—and that though the object of the Mosaic dispensation was to preserve men from idolatry, yet this angel claims and receives the *exclusive* worship both of the Patriarchs to whom he occasionally appeared, and of the Jews []{.pb n="549"}among whom he visibly resided for ages. It is therefore a proposition too monstrous to be for a moment sustained, that a created being of any kind should thus allure men into idolatry, by acting the Deity, assuming his name and attributing to himself God’s peculiar and incommunicable perfections and honour.[^p549-3] The Arian hypothesis on this subject is well answered by even a Socinian writer: “The whole transaction on Mount Sinai shows, that Jehovah was present, and acted, and not another for him. It is the God that had delivered them out of Egypt[^e549-1], with whom they were to enter into covenant as their God, and who thereupon accepted them as his people, who was the author of their religion and laws, and who himself delivered to them those ten commands, the most sacred part. There is nothing to lead us to imagine that the person, who was their God, did not speak in his own name; not the least intimation that here was another representing him.”[^p549-4] The author of “the Essay on Spirit” attempts to meet this by alleging, that “the Hebrews were far from being explicit and accurate in their style, and that it was customary for Prophets and angels to speak in the name and character of God.” The reply of Dr. Randolph is able and decisive; and, as this is a point of great importance, its introduction will not appear unnecessary:—
 
@@ -60,7 +60,7 @@ But it is not only in these passages that the name [Jehovah]{.sc}, the appellati
 
 []{.pb n="560"}There are, however, a few passages that, in a still more distinct manner than any which have been introduced, except that from the prophecy of Jeremiah, identify Jesus Christ with the Angel of Jehovah in the Patriarchal and Levitical dispensations; and a brief consideration of them will leave this important point completely established.
 
-Let it then be recollected, that He who dwelt in the Jewish tabernacle, between the Cherubim, was the *Angel Jehovah.* In Psalm lxviii., which was written on the removal of the Ark to Mount Zion, he is expressly addressed. “This is the hill which God desireth to dwell in:” And again: “They have seen thy goings, O God my King, in thy sanctuary.”[^e560-1] But the Apostle Paul, in Ephesians iv. 8, applies this psalm to Christ, and considers this very *ascent* of the Angel Jehovah to Mount Zion as a prophetic type of the ascent of Jesus to the celestial Zion. “*Wherefore* he saith, When he ascended on high, he led captivity captive,” &c. The conclusion, therefore, is, that the Angel Jehovah who is addressed in the psalm, and Christ, are the same person. This is marked with equal strength in [verse 29]{.iref to="Ps. lxviii. 29"}. The psalm, let it be observed, is determined by apostolical authority to be a prophecy of Christ, as indeed its terms intimate; and, with reference to the future conquests of Messiah, the Prophet exclaims, “Because of *thy temple* at Jerusalem shall kings bring presents unto thee.” The future Christ is spoken of as one having then a temple at Jerusalem.
+Let it then be recollected, that He who dwelt in the Jewish tabernacle, between the Cherubim, was the *Angel Jehovah.* In Psalm 68, which was written on the removal of the Ark to Mount Zion, he is expressly addressed. “This is the hill which God desireth to dwell in:” And again: “They have seen thy goings, O God my King, in thy sanctuary.”[^e560-1] But the Apostle Paul, in Ephesians 4:8, applies this psalm to Christ, and considers this very *ascent* of the Angel Jehovah to Mount Zion as a prophetic type of the ascent of Jesus to the celestial Zion. “*Wherefore* he saith, When he ascended on high, he led captivity captive,” &c. The conclusion, therefore, is, that the Angel Jehovah who is addressed in the psalm, and Christ, are the same person. This is marked with equal strength in [verse 29]{.iref to="Ps. 68:29"}. The psalm, let it be observed, is determined by apostolical authority to be a prophecy of Christ, as indeed its terms intimate; and, with reference to the future conquests of Messiah, the Prophet exclaims, “Because of *thy temple* at Jerusalem shall kings bring presents unto thee.” The future Christ is spoken of as one having then a temple at Jerusalem.
 
 It was the glory of the Angel Jehovah, the resident God of the Temple, which Isaiah saw in the vision recorded in the sixth chapter of his prophecy before adduced; but the Evangelist John expressly declares,[^e560-2] that, on that occasion, the Prophet saw the glory of Christ, and spake of him. Christ therefore was the Lord of Hosts whose glory filled the temple.
 
@@ -70,7 +70,7 @@ St. Peter calls the Spirit of Jehovah, by which the Prophets “prophesied of th
 
 This is rendered the more striking, when the passage to which the Apostle refers is given at length: “Ye shall not tempt the *Lord your God,* as ye tempted him in Massah.”[^e561-2] Now what could lead the Apostle to substitute *Christ,* in the place of “the Lord your God?”—“Neither let us tempt Christ, as some of them *also* []{.pb n="562"}tempted” *Christ,* for that is the accusative which must be supplied. Nothing certainly but that the idea was familiar to him,—that Christ, and the Angel Jehovah, who conducted and governed the Israelites, were the same person.
 
-Heb. xii. 25, 26: “See that ye refuse not Him that speaketh; for if they escaped not who refused him that spake on earth, much more shall not we escape, if we turn away from him that speaketh from heaven: Whose voice then shook the earth, but now he hath promised,” &c.
+Heb. 12:25, 26: “See that ye refuse not Him that speaketh; for if they escaped not who refused him that spake on earth, much more shall not we escape, if we turn away from him that speaketh from heaven: Whose voice then shook the earth, but now he hath promised,” &c.
 
 This passage also is decisive as a proof that the Angel of Jehovah, and our Lord, are the same person. “*Him* that speaketh from heaven,” the context determines to be Christ; “*him* that spake *on earth*” is probably Moses. The “voice” that then “shook the earth,” was the voice of him that gave the law, at the sound of which the mountain trembled and shook. Him who gave the law we have already proved, from the authority of Scripture, to have been the Angel of Jehovah; and the Apostle declares that the same person now speaks to us “from heaven,” in the Gospel, and is therefore the Lord Christ. Dr. Macknight says that it was not *the Son’s* voice which shook the earth, because it was not the Son who gave the law. In this he is clearly contradicted by St. Stephen, and the whole Jewish History. The proto-martyr, in his defence, expressly says, that it was “the Angel”[^e562-1] who spake with Moses in the Mount; and here the Apostle Paul declares, that it was the voice of *Christ* which then shook the earth. Nothing can more certainly prove than this collation of Scriptures, that the Son gave the law; and that “the Angel” who spake to Moses, and Christ, are the same person.
 
@@ -100,7 +100,7 @@ Other authorities may be seen in [Waterland]{.sc}’s *Defence of Queries,* that
 
 Two objections to this doctrine, taken from the Scriptures, are answered without difficulty. “God, who, at sundry times, and in divers manners, spake in time past unto the fathers by the Prophets, hath in these last days spoken unto us by his Son.”[^e565-1] To those only who deny the manifestation and agency of the Father in every case in the Old Testament, this passage presents a difficulty. God the Father is certainly meant by the Apostle, and he is said to have spoken by the Prophets. But this is no difficulty to those who, though they contend that the ordinary appearances of the Deity were those of the Son, yet allow the occasional manifestation of the Father. He is the fountain of inspiration. The Son is sent by the Father, but the Spirit is sent by the Father and by the Son. This is the order in the New Testament, and also, as many passages show, in the Old. The Spirit sent by the Father qualified the Prophets to speak unto “our fathers.” The Apostle, however, says nothing more than that there was an agency of the Father in sending the Prophets, which does not exclude that of the Son also; for the opposition lies in the *outward visible* and *standing* means of conveying the knowledge of the will of God to men, which under the law was by mere men, though Prophets; under the gospel, by the incarnate Son. Communication by Prophets, under the law, did not exclude other communications by the Son in his Divine character; and communication by the Son, under the gospel, does not exclude other communications by Apostles, Evangelists, and Christian *Prophets.* The text is not therefore an exclusive proposition either way. It is not clear, indeed, that any direct *opposition* at all is intended in the text, but a simple declaration of the *equal* authority of both dispensations, and the peculiar glory of the latter, whose *human* minister and revealer was the Son of God in our nature.
 
-The second objection rests upon a passage in the same Epistle: “If the word spoken by angels was steadfast, and every transgression and disobedience received a just recompence of reward, how shall we escape if we neglect so great salvation, which at the first began to be spoken by *the Lord?*”[^e565-2] To understand this passage, it is to be noted, that the Apostle refers to the *judicial* law of Moses, which had its prescribed penalty for every “transgression and disobedience.” Now this law was not, like the Decalogue, spoken by God himself, but by angels. For after the voice of God had spoken the ten commandments, the []{.pb n="566"}people entreated that God would not speak to them any more. Accordingly, Moses says, Deut. v. 22, “These words,” the Decalogue, “the Lord spake unto all your assembly in the mount, out of the midst of the fire, with a great voice; and he added no more: And he wrote them in two tables of stone, and delivered them unto me.” The rest, “both the judicial and the ceremonial law, was delivered, and the covenant was made, by the mediation of Moses: And therefore the Apostle says, ‘The law was ordained by angels in the hand of a mediator:’ ([Gal. iii. 19.]{.iref}) Hence it is called the law of Moses. And the character given of it in the Pentateuch is this,—these are the statutes, and judgments, and laws, which the Lord made between him and the children of Israel in Mount Sinai, by the hand of Moses.”[^e566-1][^p566-4]
+The second objection rests upon a passage in the same Epistle: “If the word spoken by angels was steadfast, and every transgression and disobedience received a just recompence of reward, how shall we escape if we neglect so great salvation, which at the first began to be spoken by *the Lord?*”[^e565-2] To understand this passage, it is to be noted, that the Apostle refers to the *judicial* law of Moses, which had its prescribed penalty for every “transgression and disobedience.” Now this law was not, like the Decalogue, spoken by God himself, but by angels. For after the voice of God had spoken the ten commandments, the []{.pb n="566"}people entreated that God would not speak to them any more. Accordingly, Moses says, Deut. 5:22, “These words,” the Decalogue, “the Lord spake unto all your assembly in the mount, out of the midst of the fire, with a great voice; and he added no more: And he wrote them in two tables of stone, and delivered them unto me.” The rest, “both the judicial and the ceremonial law, was delivered, and the covenant was made, by the mediation of Moses: And therefore the Apostle says, ‘The law was ordained by angels in the hand of a mediator:’ ([Gal. 3:19.]{.iref}) Hence it is called the law of Moses. And the character given of it in the Pentateuch is this,—these are the statutes, and judgments, and laws, which the Lord made between him and the children of Israel in Mount Sinai, by the hand of Moses.”[^e566-1][^p566-4]
 
 Nor does the Apostle’s argument respect the *Author* of the law, (for no one can suppose that angels were its authors,) nor the *Giver* of the law, (for angels have no such authority,) but the *medium* through which it was communicated, or “spoken.” In the case of the Decalogue, that medium was the Lord, the Angel Jehovah himself in majesty; but in the body of judicial and ceremonial laws, to which he clearly refers, angels and Moses. The *visible medium* by which the gospel was communicated, was the Son of God made flesh. That word was “spoken by the Lord,” not only in his personal, but in his mediatorial character; and, by that wonderful condescension, its importance, and the danger of neglecting it, were marked in the most eminent and impressive manner.
 
@@ -108,45 +108,45 @@ It has now therefore been established that the Angel Jehovah, and Jesus Christ o
 
 That the titles with which our Lord is invested are unequivocal declarations of absolute Divinity, will be the subject of the next Chapter.
 
-[^e544-1]: Ed.: [Exod. xx. 3]{.iref}.
+[^e544-1]: Ed.: [Exod. 20:3]{.iref}.
 
-[^e544-2]: Ed.: See [Gen. xvi. 13]{.iref}.
+[^e544-2]: Ed.: See [Gen. 16:13]{.iref}.
 
 [^e544-3]: Ed.: A comma follows “temple” in the 1829 printing, though the paragraph ends there.
 
-[^e545-1]: Ed.: [Gen. xviii. 1, 2]{.iref}.
+[^e545-1]: Ed.: [Gen. 18:1, 2]{.iref}.
 
-[^e545-2]: Ed.: [Gen. xviii. 17, 22, 25, 33]{.iref}.
+[^e545-2]: Ed.: [Gen. 18:17, 22, 25, 33]{.iref}.
 
-[^e545-3]: Ed.: See [Gen. xxvi. 24; xxviii. 13]{.iref}.
+[^e545-3]: Ed.: See [Gen. 26:24; 28:13]{.iref}.
 
-[^e545-4]: Ed.: [Gen. xxxii. 30; xxviii. 16]{.iref}.
+[^e545-4]: Ed.: [Gen. 32:30; 28:16]{.iref}.
 
-[^e545-5]: Ed.: [Exod. iii. 14]{.iref}.
+[^e545-5]: Ed.: [Exod. 3:14]{.iref}.
 
-[^e545-6]: Ed.: [Exod. xx. 2, 3]{.iref}; [Deut. iv. 33]{.iref}.
+[^e545-6]: Ed.: [Exod. 20:2, 3]{.iref}; [Deut. 4:33]{.iref}.
 
-[^e545-7]: Ed.: “grace are glory,” and sought” in the 1829 printing. The New York printing has “grace and glory,” are sought,” which the sense requires. See [Ps. lxxxiv. 11]{.iref}.
+[^e545-7]: Ed.: “grace are glory,” and sought” in the 1829 printing. The New York printing has “grace and glory,” are sought,” which the sense requires. See [Ps. 84:11]{.iref}.
 
-[^e546-1]: Ed.: See [Gen. xxviii. 16; xxxi. 11, 13]{.iref}.
+[^e546-1]: Ed.: See [Gen. 28:16; 31:11, 13]{.iref}.
 
-[^e546-2]: Ed.: [Gen. xlviii. 15, 16]{.iref}.
+[^e546-2]: Ed.: [Gen. 48:15, 16]{.iref}.
 
-[^e546-3]: Ed.: [Gen. xxii. 15–17]{.iref}.
+[^e546-3]: Ed.: [Gen. 22:15–17]{.iref}.
 
-[^e546-4]: Ed.: [Exod. iii. 2, 4, 6]{.iref}.
+[^e546-4]: Ed.: [Exod. 3:2, 4, 6]{.iref}.
 
-[^e546-5]: Ed.: [Acts vii. 30, 38]{.iref}.
+[^e546-5]: Ed.: [Acts 7:30, 38]{.iref}.
 
-[^e546-6]: Ed.: [Hos. xii. 3–5]{.iref}. The 1829 printing has “We found him;” the Authorized Version, “he found him.”
+[^e546-6]: Ed.: [Hos. 12:3–5]{.iref}. The 1829 printing has “We found him;” the Authorized Version, “he found him.”
 
-[^p547-9]: From this remarkable passage it appears to me very clear, that the Messenger or Angel of God, whom he here promises to be the Leader of his people, is not a creature, much less Moses or Joshua, but an uncreated Angel. For, 1. The clause, *He will not pardon your sins,* is not applicable to any created being, whether angel or man: 2. The next words, *My name is in him,* cannot be explained to signify, “He *shall* act in my name,” that is, under my command or by authority received from me; for in that case another word, *he will act,* or *he will speak,* or the like, would have been added: 3. The same conclusion is established by a comparison of this passage with [chap. xxxii, 34]{.iref to="Exod. xxxii. 34; xxxiii. 2"}, and xxxiii, 2, where God expresses his indignation against the Israelites for their idolatry, by declaring that not himself, but an angel, should be henceforth their guide: But this, the people and Moses most earnestly deprecate, as a calamity and a judgment, whereas the present instance is a promise of favour and mercy, and is so acknowledged in Isaiah lxii. 8. \[Ed.: So the 1829 printing; the words meant are probably [Isa. lxiii. 8, 9]{.iref}: “so he was their Saviour … and the angel of his presence saved them.”\] “That angel, therefore, is perfectly different from him who is spoken of in this passage before us, who is the same that appeared to Moses, [Chap. iii. 2]{.iref to="Exod. iii. 2"}, and there likewise both speaks and acts as God himself.”—[Dathii]{.sc} *Pentateuchus.*
+[^p547-9]: From this remarkable passage it appears to me very clear, that the Messenger or Angel of God, whom he here promises to be the Leader of his people, is not a creature, much less Moses or Joshua, but an uncreated Angel. For, 1. The clause, *He will not pardon your sins,* is not applicable to any created being, whether angel or man: 2. The next words, *My name is in him,* cannot be explained to signify, “He *shall* act in my name,” that is, under my command or by authority received from me; for in that case another word, *he will act,* or *he will speak,* or the like, would have been added: 3. The same conclusion is established by a comparison of this passage with [chap. 32:34]{.iref to="Exod. 32:34; 33:2"}, and xxxiii, 2, where God expresses his indignation against the Israelites for their idolatry, by declaring that not himself, but an angel, should be henceforth their guide: But this, the people and Moses most earnestly deprecate, as a calamity and a judgment, whereas the present instance is a promise of favour and mercy, and is so acknowledged in Isaiah 62:8. \[Ed.: So the 1829 printing; the words meant are probably [Isa. 63:8, 9]{.iref}: “so he was their Saviour … and the angel of his presence saved them.”\] “That angel, therefore, is perfectly different from him who is spoken of in this passage before us, who is the same that appeared to Moses, [Chap. 3:2]{.iref to="Exod. 3:2"}, and there likewise both speaks and acts as God himself.”—[Dathii]{.sc} *Pentateuchus.*
 
-[^e547-1]: Ed.: [Exod. xxiii. 20, 21; xxxiii. 2]{.iref}.
+[^e547-1]: Ed.: [Exod. 23:20, 21; 33:2]{.iref}.
 
-[^e547-2]: Ed.: [Exod. xxxiii. 2, 14]{.iref}.
+[^e547-2]: Ed.: [Exod. 33:2, 14]{.iref}.
 
-[^e547-3]: Ed.: [Exod. xxxiii. 15]{.iref}.
+[^e547-3]: Ed.: [Exod. 33:15]{.iref}.
 
 [^p548-1]: [Taylor]{.sc}, Ben Mordecai.
 
@@ -156,7 +156,7 @@ That the titles with which our Lord is invested are unequivocal declarations of 
 
 [^e548-2]: Tr.: “he who acts through another, acts himself.”
 
-[^e548-3]: Ed.: See [Isa. xlii. 8]{.iref}.
+[^e548-3]: Ed.: See [Isa. 42:8]{.iref}.
 
 [^p549-3]: —[*histrioniam exercuisse, in quâ Dei nomen assumat, et omnia, quæ Dei sunt, sibi attribuat.*]{lang=la}—Bishop [Bull]{.sc}. \[Tr.: “to have acted a part, in which he takes the name of God, and ascribes to himself all things which are God’s.”\]
 
@@ -166,84 +166,84 @@ That the titles with which our Lord is invested are unequivocal declarations of 
 
 [^p550-5]: [Randolph]{.sc}’s *Vindication of the Doctrine of the Trinity.*
 
-[^e550-1]: Ed.: See [Exod. xxxiv. 14]{.iref}.
+[^e550-1]: Ed.: See [Exod. 34:14]{.iref}.
 
 [^p551-6]: [Belsham]{.sc}.
 
-[^e551-1]: Ed.: See [Gen. xvii. 1; xxiv. 40]{.iref}.
+[^e551-1]: Ed.: See [Gen. 17:1; 24:40]{.iref}.
 
-[^e551-2]: Ed.: See [Gen. xlviii. 15]{.iref}.
+[^e551-2]: Ed.: See [Gen. 48:15]{.iref}.
 
-[^e551-3]: Ed.: See [Gen. xxii. 16]{.iref}.
+[^e551-3]: Ed.: See [Gen. 22:16]{.iref}.
 
-[^e551-4]: Ed.: [John i. 18; v. 37; vi. 46]{.iref}.
+[^e551-4]: Ed.: [John 1:18; 5:37; 6:46]{.iref}.
 
 [^p552-7]: [*Imperscrutabilem Dei essentiam et majestatem.*]{lang=la}—[Vatable]{.sc}. \[Tr.: “the unsearchable essence and majesty of God.”\]
 
-[^e552-1]: Ed.: [Exod. xxiii. 20]{.iref}.
+[^e552-1]: Ed.: [Exod. 23:20]{.iref}.
 
-[^e552-2]: Ed.: [Matt. iii. 17]{.iref}.
+[^e552-2]: Ed.: [Matt. 3:17]{.iref}.
 
-[^e552-3]: Ed.: See [Exod. xxxiii. 20, 23]{.iref}.
+[^e552-3]: Ed.: See [Exod. 33:20, 23]{.iref}.
 
 [^p554-8]: The same word is often applied to magistrates, and even fathers, but J. H. Michaelis says, that when it occurs, as in this place, with the prefix, it is appropriated only to God.
 
-[^e554-1]: Ed.: [Jer. xxxi. 31, 32]{.iref}.
+[^e554-1]: Ed.: [Jer. 31:31, 32]{.iref}.
 
-[^e554-2]: Ed.: See [Heb. viii. 6–13]{.iref}.
+[^e554-2]: Ed.: See [Heb. 8:6–13]{.iref}.
 
-[^e554-3]: Ed.: [Mal. iii. 1]{.iref}.
+[^e554-3]: Ed.: [Mal. 3:1]{.iref}.
 
 [^p555-9]: [Horsley]{.sc}’s *Sermons.*
 
-[^e555-1]: Ed.: [Mark i. 1, 2]{.iref}.
+[^e555-1]: Ed.: [Mark 1:1, 2]{.iref}.
 
-[^e555-2]: Ed.: See [Matt. xxi. 13]{.iref}; [Luke xix. 46]{.iref}.
+[^e555-2]: Ed.: See [Matt. 21:13]{.iref}; [Luke 19:46]{.iref}.
 
-[^e556-1]: Ed.: [Zech. ix. 9]{.iref}.
+[^e556-1]: Ed.: [Zech. 9:9]{.iref}.
 
-[^e557-1]: Ed.: [Matt. xxi. 9–11]{.iref}.
+[^e557-1]: Ed.: [Matt. 21:9–11]{.iref}.
 
-[^e557-2]: Ed.: See [Exod. xii. 42]{.iref}.
+[^e557-2]: Ed.: See [Exod. 12:42]{.iref}.
 
 [^p558-1]: [Horsley]{.sc}.
 
-[^e558-1]: Ed.: See [Luke xix. 40]{.iref}.
+[^e558-1]: Ed.: See [Luke 19:40]{.iref}.
 
-[^e558-2]: Ed.: See [Matt. xxi. 13]{.iref}.
+[^e558-2]: Ed.: See [Matt. 21:13]{.iref}.
 
-[^e558-3]: Ed.: [Isa. xl. 3–5]{.iref}.
+[^e558-3]: Ed.: [Isa. 40:3–5]{.iref}.
 
 [^p559-2]: [Wogan]{.sc}.
 
-[^e559-1]: Ed.: [Matt. i. 22, 23]{.iref}; [Isa. vii. 14]{.iref}.
+[^e559-1]: Ed.: [Matt. 1:22, 23]{.iref}; [Isa. 7:14]{.iref}.
 
-[^e559-2]: Ed.: [Luke i. 31–33]{.iref}.
+[^e559-2]: Ed.: [Luke 1:31–33]{.iref}.
 
-[^e559-3]: Ed.: [Isa. ix. 6, 7]{.iref}.
+[^e559-3]: Ed.: [Isa. 9:6, 7]{.iref}.
 
-[^e560-1]: Ed.: [Ps. lxviii. 16, 24]{.iref}.
+[^e560-1]: Ed.: [Ps. 68:16, 24]{.iref}.
 
-[^e560-2]: Ed.: [John xii. 41]{.iref}.
+[^e560-2]: Ed.: [John 12:41]{.iref}.
 
-[^e560-3]: Ed.: See [1 Pet. i. 10, 11]{.iref}.
+[^e560-3]: Ed.: See [1 Pet. 1:10, 11]{.iref}.
 
-[^e560-4]: Ed.: [1 Pet. iii. 18–20]{.iref}.
+[^e560-4]: Ed.: [1 Pet. 3:18–20]{.iref}.
 
 [^p561-3]: [Holden]{.sc}’s *Testimonies.*—See this text, so fatal to the Socinian scheme, triumphantly established against the *liberty* of their criticisms, in Dr. [Magee]{.sc}’s *Postscript to Appendix,* p. 211, &c.
 
-[^e561-1]: Ed.: [Heb. xi. 26]{.iref}.
+[^e561-1]: Ed.: [Heb. 11:26]{.iref}.
 
-[^e561-2]: Ed.: [Deut. vi. 16]{.iref}.
+[^e561-2]: Ed.: [Deut. 6:16]{.iref}.
 
-[^e562-1]: Ed.: [Acts vii. 38]{.iref}.
+[^e562-1]: Ed.: [Acts 7:38]{.iref}.
 
-[^e564-1]: Ed.: [Isa. ix. 6]{.iref}, in the Septuagint.
+[^e564-1]: Ed.: [Isa. 9:6]{.iref}, in the Septuagint.
 
-[^e565-1]: Ed.: [Heb. i. 1, 2]{.iref}.
+[^e565-1]: Ed.: [Heb. 1:1, 2]{.iref}.
 
-[^e565-2]: Ed.: [Heb. ii. 2, 3]{.iref}.
+[^e565-2]: Ed.: [Heb. 2:2, 3]{.iref}.
 
 [^p566-4]: [Randolph]{.sc} *Præl. Theolog.*
 
-[^e566-1]: Ed.: [Lev. xxvi. 46]{.iref}.
+[^e566-1]: Ed.: [Lev. 26:46]{.iref}.

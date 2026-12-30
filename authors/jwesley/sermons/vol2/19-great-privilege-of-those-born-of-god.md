@@ -6,7 +6,7 @@ title: "Sermon 19. The Great Privilege of Those That Are Born of God"
 
 ## Sermon 19. The Great Privilege of Those That Are Born of God
 
-[1 [John]{.sc} iii. 9.]{.epi}[^p40-1]
+[1 [John]{.sc} 3:9.]{.epi}[^p40-1]
 
 *Whosoever is born of God, doth not commit sin.*[^p40-2]
 
@@ -96,157 +96,157 @@ Thus it is unquestionably true, that he who is born of God, keeping himself, dot
 
 [^p40-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 40-57. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p40-2]: Ed.: 1 John iii. 9.
+[^p40-2]: Ed.: 1 John 3:9.
 
-[^p41-1]: Ed.: 1 John iii. 9.
+[^p41-1]: Ed.: 1 John 3:9.
 
-[^p41-2]: Ed.: 1 John iii. 9.
+[^p41-2]: Ed.: 1 John 3:9.
 
-[^p44-1]: Ed.: Acts xvii. 28.
+[^p44-1]: Ed.: Acts 17:28.
 
-[^p44-2]: Ed.: Ps. lviii. 5, *Prayer Book* version.
+[^p44-2]: Ed.: Ps. 58:5, *Prayer Book* version.
 
-[^p44-3]: Ed.: 1 Cor. ii. 14.
+[^p44-3]: Ed.: 1 Cor. 2:14.
 
-[^p44-4]: Ed.: 1 Cor. ii. 14.
+[^p44-4]: Ed.: 1 Cor. 2:14.
 
-[^p45-1]: Ed.: Ps. cxxxix. 2, *Prayer Book* version.
+[^p45-1]: Ed.: Ps. 139:2, *Prayer Book* version.
 
-[^p45-2]: Ed.: Compare Ps. cxxxix. 2.
+[^p45-2]: Ed.: Compare Ps. 139:2.
 
-[^p45-3]: Ed.: Ps. cxxxix. 5.
+[^p45-3]: Ed.: Ps. 139:5.
 
-[^p45-4]: Ed.: Heb. v. 14.
+[^p45-4]: Ed.: Heb. 5:14.
 
-[^p45-5]: Ed.: Eph. i. 18.
+[^p45-5]: Ed.: Eph. 1:18.
 
-[^p45-6]: Ed.: Heb. xi. 27.
+[^p45-6]: Ed.: Heb. 11:27.
 
-[^p45-7]: Ed.: Eph. i. 19.
+[^p45-7]: Ed.: Eph. 1:19.
 
-[^p46-1]: Ed.: 2 Pet. i. 4.
+[^p46-1]: Ed.: 2 Pet. 1:4.
 
-[^p46-2]: Ed.: 2 Cor. iv. 6.
+[^p46-2]: Ed.: 2 Cor. 4:6.
 
-[^p46-3]: Ed.: Compare Ps. lxxxix. 15; 1 John ii. 8.
+[^p46-3]: Ed.: Compare Ps. 89:15; 1 John 2:8.
 
-[^p46-4]: Ed.: Heb. iii. 1.
+[^p46-4]: Ed.: Heb. 3:1.
 
-[^p46-5]: Ed.: Compare John x. 4.
+[^p46-5]: Ed.: Compare John 10:4.
 
-[^p46-6]: Ed.: Compare 1 Cor. ii. 9.
+[^p46-6]: Ed.: Compare 1 Cor. 2:9.
 
-[^p46-7]: Ed.: 1 John iv. 16.
+[^p46-7]: Ed.: 1 John 4:16.
 
-[^p46-8]: Ed.: 1 John iii. 9.
+[^p46-8]: Ed.: 1 John 3:9.
 
-[^p47-1]: Ed.: 1 John iii. 9.
+[^p47-1]: Ed.: 1 John 3:9.
 
-[^p47-2]: Ed.: 1 John iii. 4.
+[^p47-2]: Ed.: 1 John 3:4.
 
-[^p48-1]: Ed.: 2 Tim. i. 12; Rom. iv. 20.
+[^p48-1]: Ed.: 2 Tim. 1:12; Rom. 4:20.
 
-[^p48-2]: Psal. xxiii. 1, &c.
+[^p48-2]: Psal. 23:1, &c.
 
-[^p48-3]: Ed.: Ps. xviii. 1.
+[^p48-3]: Ed.: Ps. 18:1.
 
-[^p48-4]: Psal. xviii. 1.
+[^p48-4]: Psal. 18:1.
 
-[^p48-5]: Psal. xxxiv. 1.
+[^p48-5]: Psal. 34:1.
 
-[^p49-1]: Psal. cxviii. 28.
+[^p49-1]: Psal. 118:28.
 
-[^p49-2]: Ed.: 2 Tim. i. 10.
+[^p49-2]: Ed.: 2 Tim. 1:10.
 
-[^p49-3]: Acts iv. 36, 37.
+[^p49-3]: Acts 4:36, 37.
 
-[^p49-4]: Ed.: Acts xi. 29.
+[^p49-4]: Ed.: Acts 11:29.
 
-[^p49-5]: Ch. xi. 29.
+[^p49-5]: [Ch. 11:29.]{.iref to="Acts 11:29"}
 
-[^p49-6]: Ch. xiii. 1, 2, 4.
+[^p49-6]: [Ch. 13:1, 2, 4.]{.iref to="Acts 13:1, 2, 4"}
 
 [^p49-7]: Ed.: The words quoted are from verses 1 and 2.
 
-[^p49-8]: Ed.: Acts xv. 38.
+[^p49-8]: Ed.: Acts 15:38.
 
-[^p49-9]: Ch. xv. 35, 38, 39.
+[^p49-9]: [Ch. 15:35, 38, 39.]{.iref to="Acts 15:35, 38, 39"}
 
-[^p50-1]: Ed.: Gal. ii. 11.
+[^p50-1]: Ed.: Gal. 2:11.
 
-[^p50-2]: Ed.: Gal. ii. 12.
+[^p50-2]: Ed.: Gal. 2:12.
 
-[^p50-3]: Acts xi. 28.
+[^p50-3]: Acts 11:28.
 
-[^p50-4]: Ed.: So printed in 1771; the words are in Acts x. 28.
+[^p50-4]: Ed.: So printed in 1771; the words are in Acts 10:28.
 
-[^p50-5]: Ed.: Gal. ii. 12, 13.
+[^p50-5]: Ed.: Gal. 2:12, 13.
 
-[^p50-6]: Ed.: Gal. ii. 13, 14.
+[^p50-6]: Ed.: Gal. 2:13, 14.
 
-[^p50-7]: Ed.: Gal. ii. 14.
+[^p50-7]: Ed.: Gal. 2:14.
 
-[^p50-8]: Gal. ii. 11, &c.
+[^p50-8]: Gal. 2:11, &c.
 
-[^p50-9]: Ed.: 1 John iii. 9.
+[^p50-9]: Ed.: 1 John 3:9.
 
-[^p51-1]: Ed.: 1 John v. 18.
+[^p51-1]: Ed.: 1 John 5:18.
 
-[^p51-2]: Ed.: Compare 2 Cor. xii. 9.
+[^p51-2]: Ed.: Compare 2 Cor. 12:9.
 
-[^p51-3]: Ed.: 2 Tim. i. 6.
+[^p51-3]: Ed.: 2 Tim. 1:6.
 
-[^p51-4]: Ed.: 1 Pet. iv. 7.
+[^p51-4]: Ed.: 1 Pet. 4:7.
 
-[^p51-5]: Ed.: Phil. iii. 14.
+[^p51-5]: Ed.: Phil. 3:14.
 
-[^p51-6]: Ed.: Compare Judg. xvi. 7.
+[^p51-6]: Ed.: Compare Judg. 16:7.
 
-[^p51-7]: Ed.: Ps. lxxiii. 25.
+[^p51-7]: Ed.: Ps. 73:25.
 
-[^p51-8]: Ed.: Ps. lxxiii. 25, *Prayer Book* version.
+[^p51-8]: Ed.: Ps. 73:25, *Prayer Book* version.
 
-[^p51-9]: 2 Sam. xi. 2.
+[^p51-9]: 2 Sam. 11:2.
 
-[^p52-1]: Ed.: Gen. iv. 7.
+[^p52-1]: Ed.: Gen. 4:7.
 
-[^p52-2]: Ed.: Isa. xlv. 22.
+[^p52-2]: Ed.: Isa. 45:22.
 
-[^p52-3]: Ed.: Jer. viii. 6.
+[^p52-3]: Ed.: Jer. 8:6.
 
-[^p53-1]: Ed.: Isa. xxx. 21.
+[^p53-1]: Ed.: Isa. 30:21.
 
 [^p53-2]: Ed.: 1797 reads "gone from him."
 
-[^p53-3]: Ed.: Compare Acts xi. 24, which says this of Barnabas.
+[^p53-3]: Ed.: Compare Acts 11:24, which says this of Barnabas.
 
-[^p53-4]: Ed.: Acts xxiv. 16.
+[^p53-4]: Ed.: Acts 24:16.
 
-[^p53-5]: Ed.: 2 Cor. i. 12.
+[^p53-5]: Ed.: 2 Cor. 1:12.
 
-[^p53-6]: Ed.: Gal. ii. 12.
+[^p53-6]: Ed.: Gal. 2:12.
 
-[^p53-7]: Ed.: Acts x. 15.
+[^p53-7]: Ed.: Acts 10:15.
 
-[^p53-8]: Ed.: Compare Gal. ii. 12.
+[^p53-8]: Ed.: Compare Gal. 2:12.
 
-[^p54-1]: Ed.: Compare John xii. 43.
+[^p54-1]: Ed.: Compare John 12:43.
 
-[^p54-2]: Ed.: Eph. iv. 27.
+[^p54-2]: Ed.: Eph. 4:27.
 
-[^p54-3]: Ed.: 1 Thess. v. 19.
+[^p54-3]: Ed.: 1 Thess. 5:19.
 
-[^p54-4]: Ed.: Gal. ii. 14.
+[^p54-4]: Ed.: Gal. 2:14.
 
-[^p54-5]: Ed.: Gal. v. 1.
+[^p54-5]: Ed.: Gal. 5:1.
 
-[^p54-6]: Ed.: Compare Eph. iv. 19.
+[^p54-6]: Ed.: Compare Eph. 4:19.
 
-[^p55-1]: Ed.: Gal. v. 6.
+[^p55-1]: Ed.: Gal. 5:6.
 
-[^p55-2]: Ed.: 1 Pet. iv. 7.
+[^p55-2]: Ed.: 1 Pet. 4:7.
 
-[^p55-3]: Ed.: Compare Heb. xii. 1.
+[^p55-3]: Ed.: Compare Heb. 12:1.
 
 [^p55-4]: Tr.: "drawn out," the word Wesley goes on to translate; it is the plural of the word in the text cited.
 
@@ -254,28 +254,28 @@ Thus it is unquestionably true, that he who is born of God, keeping himself, dot
 
 [^p55-6]: Ed.: 1797 reads "pleasures."
 
-[^p55-7]: James i. 14.
+[^p55-7]: James 1:14.
 
-[^p56-1]: Ed.: Rom. xii. 1; 1 Pet. ii. 5.
+[^p56-1]: Ed.: Rom. 12:1; 1 Pet. 2:5.
 
-[^p56-2]: Ed.: Compare Ps. xxi. 3.
+[^p56-2]: Ed.: Compare Ps. 21:3.
 
-[^p56-3]: Ed.: 1 John iv. 19.
+[^p56-3]: Ed.: 1 John 4:19.
 
 [^p56-4]: Ed.: 1797 reads "pours in."
 
-[^p56-5]: Ed.: Gen. vi. 3.
+[^p56-5]: Ed.: Gen. 6:3.
 
-[^p56-6]: Ed.: Heb. xiii. 16.
+[^p56-6]: Ed.: Heb. 13:16.
 
-[^p56-7]: Ed.: Rom. xi. 20.
+[^p56-7]: Ed.: Rom. 11:20.
 
-[^p57-1]: Ed.: 1 Cor. x. 12.
+[^p57-1]: Ed.: 1 Cor. 10:12.
 
-[^p57-2]: Ed.: 1 John v. 4.
+[^p57-2]: Ed.: 1 John 5:4.
 
-[^p57-3]: Ed.: 1 Tim. i. 19.
+[^p57-3]: Ed.: 1 Tim. 1:19.
 
-[^p57-4]: Ed.: 1 Thess. v. 17.
+[^p57-4]: Ed.: 1 Thess. 5:17.
 
-[^p57-5]: Ed.: 1797 reads "thy." Compare Ps. lxii. 8.
+[^p57-5]: Ed.: 1797 reads "thy." Compare Ps. 62:8.

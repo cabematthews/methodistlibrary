@@ -30,7 +30,7 @@ If, then, the will of God is the perfect rule of morals; and if supreme and perf
 
 A third leading duty is,
 
-[Trust in God.]{.sc} All creatures are dependent upon God for being and for well-being. Inanimate and irrational beings hold their existence and the benefits which may accompany it, independently of any conditions to be performed on their part. Rational creatures are placed under another rule, and their felicity rests only upon their obedience. Whether, as to those intelligences who have never sinned, specific exercises of trust are required as a duty comprehended in their general obedience, we know not. But as to men, the whole Scripture shows, that faith or trust is a duty of the first class, and that they “stand only []{.pb n="237"}by faith.”[^e237-9] Whether the reason of this may be the importance to themselves of being continually impressed with their dependence upon God, so that they may fly to him at all times, and escape the disappointments of self-confidence, and creature-reliances; or that as all good actually comes from God, he ought to be recognised as its source, so that all creatures may glorify him; or whether other and more secret reasons may also be included; the fact, that this duty is solemnly enjoined as an essential part of true religion, cannot be doubted. Nor can the connexion of this habit of devoutly confiding in God with our peace of mind be overlooked. We have so many proofs of the weakness both of our intellectual and physical powers, and see ourselves so liable to the influence of combinations of circumstances which we cannot control, and of accidents which we cannot resist, that, unless we had assurances of being guided, upheld, and defended by a Supreme Power, we might become, and that not unreasonably, a prey to constant apprehensions, and the sport of the most saddening anticipations of the imagination. Our sole remedy from these would, in fact, only be found in insensibility and thoughtlessness; for to a reflecting and awakened mind, nothing except faith in God can shut out uneasy fears. In all ages therefore this has been the resource of devout men. “God is our refuge and strength, a very present help in trouble; therefore will we not fear,” &c. ([Psalm xlvi. 1.]{.iref}) “Our fathers trusted in thee, and thou didst deliver them; they cried unto thee and were delivered; they trusted in thee, and were not confounded.”[^e237-2] And from our Lord’s sermon on the mount it is clear, that one end of his teaching was to deliver men from the piercing anxieties which the perplexities of this life are apt to produce, by encouraging them to confide in the care and bounty of their “Heavenly Father.”[^e237-3]
+[Trust in God.]{.sc} All creatures are dependent upon God for being and for well-being. Inanimate and irrational beings hold their existence and the benefits which may accompany it, independently of any conditions to be performed on their part. Rational creatures are placed under another rule, and their felicity rests only upon their obedience. Whether, as to those intelligences who have never sinned, specific exercises of trust are required as a duty comprehended in their general obedience, we know not. But as to men, the whole Scripture shows, that faith or trust is a duty of the first class, and that they “stand only []{.pb n="237"}by faith.”[^e237-9] Whether the reason of this may be the importance to themselves of being continually impressed with their dependence upon God, so that they may fly to him at all times, and escape the disappointments of self-confidence, and creature-reliances; or that as all good actually comes from God, he ought to be recognised as its source, so that all creatures may glorify him; or whether other and more secret reasons may also be included; the fact, that this duty is solemnly enjoined as an essential part of true religion, cannot be doubted. Nor can the connexion of this habit of devoutly confiding in God with our peace of mind be overlooked. We have so many proofs of the weakness both of our intellectual and physical powers, and see ourselves so liable to the influence of combinations of circumstances which we cannot control, and of accidents which we cannot resist, that, unless we had assurances of being guided, upheld, and defended by a Supreme Power, we might become, and that not unreasonably, a prey to constant apprehensions, and the sport of the most saddening anticipations of the imagination. Our sole remedy from these would, in fact, only be found in insensibility and thoughtlessness; for to a reflecting and awakened mind, nothing except faith in God can shut out uneasy fears. In all ages therefore this has been the resource of devout men. “God is our refuge and strength, a very present help in trouble; therefore will we not fear,” &c. ([Psalm 46:1.]{.iref}) “Our fathers trusted in thee, and thou didst deliver them; they cried unto thee and were delivered; they trusted in thee, and were not confounded.”[^e237-2] And from our Lord’s sermon on the mount it is clear, that one end of his teaching was to deliver men from the piercing anxieties which the perplexities of this life are apt to produce, by encouraging them to confide in the care and bounty of their “Heavenly Father.”[^e237-3]
 
 Our trust in God is enjoined in as many respects as he has been pleased to give us assurances of help, and promises of favour, in his own word. Beyond that, trust would be presumption, as not having authority; and to the full extent in which his gracious purposes towards us are manifested, it becomes a duty. And here too the same connexion of this duty with the leading doctrines of our redemption, which we have remarked under the last particular, also displays itself. If morals be taught independent of religion, either affiance in God must be excluded from the list of duties towards God, or otherwise it will be inculcated without effect. A man who is conscious of unremitted []{.pb n="238"}sins, and who must therefore regard the administration of the Ruler of the world as to him punitive and vengeful, can find no ground on which to rest his trust. All that he can do is, to hope that his relations to this Being may in future become more favourable; but, for the present, his fears must prevent the exercise of his faith. What course then lies before him, but in the first instance to seek the restoration of the favour of his offended God, in that method which he has prescribed, namely, by repentance towards God, and faith in our Lord Jesus Christ? Till a scriptural assurance is obtained of that change in his relations to God which is effected by the free and gracious act of forgiveness, all the reasons of general trust in the care, benediction, and guidance of God are vain as to him, because they are not applicable to his case. But when friendship is restored between the parties, faith, however unlimited, has the highest reason. It is then “a sure confidence in the mercy of God through Christ,” as that mercy manifests itself in all the promises which God has been pleased to make to his children, and in all those condescending relations with which he has been pleased to invest himself, that under such manifestations he might win and secure our reliance. It is then the confidence not merely of creatures in a beneficent Creator, or of subjects in a gracious Sovereign, but of children in a Parent. It respects the supply of every want, temporal and eternal; the wise and gracious ordering of our concerns; the warding off, or the mitigation, of calamities and afflictions; our preservation from all that can *upon the whole* be injurious to us; our guidance through life; our hope in death; and our future felicity in another world. This trust is a *duty* because it is a subject of command; and also because, after such demonstrations of kindness, distrust would imply a dishonourable denial of the love and faithfulness of God, and often also a criminal dependence upon the creature. It is a habit essential to piety. On that condition we “obtain promises,”[^e238-1] by making them the subjects of prayer; by its influence anxieties destructive to that calm contemplative habit of which true religion is both the offspring and the nurse, are expelled from the heart; a spiritual character is thus given to man, who walks as seeing “Him who is invisible;”[^e238-2] and a noble and cheerful courage is infused into the soul, which elevates it above all cowardly shrinking from difficulty, suffering, pain and death, and affords a practical exemplification of the exhortation of one who had tried the value of this grace in a great variety of exigencies: []{.pb n="239"}“Wait upon the Lord, be of good courage, and he shall strengthen thine heart; wait, I say, upon the Lord.”[^e239-1]
 
@@ -50,7 +50,7 @@ Upon these internal principles that moral habit and state, which is often expres
 
 [Prayer]{.sc}, which is a solemn addressing of our minds to God, as the Fountain of being and happiness, the Ruler of the world, and the Father of the family of man. It includes in it the acknowledgment of the Divine perfections and sovereignty; thankfulness for the mercies we have received; penitential confession of our sins; and an earnest entreaty of blessings, both for ourselves and others. When vocal it is an external act, but supposes the correspondence of the will and affections; yet it may be purely mental, all the acts of which it is composed being often conceived in the mind, when not clothed in words.
 
-That the practice of prayer is enjoined upon us in Scripture, is sufficiently proved by a few quotations: “Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened.” ([Matt. vii. 7.]{.iref}) “Watch ye therefore and pray always.” ([Luke xxi. 36.]{.iref}) “Be careful for nothing; but, in every thing by prayer and supplication with thanksgiving, let your requests be made known unto God.” ([Phil. iv. 6.]{.iref}) “Pray without ceasing.” ([1 Thess. v. 17.]{.iref}) That prayer necessarily includes earnestness, and that perseverance which is inspired by strong desire, is evident from the Jews being so severely reproved for “drawing near to God with their lips, whilst their *hearts* were far from him:”[^e241-1]—from the general rule of our Lord laid down in his conversation with the woman of Sychar: “God is a Spirit; and they that worship him, must worship him in *spirit* and in *truth*:” ([John iv. 24.]{.iref})—and, from Rom. xii. 12: “Continuing instant in prayer.” Here the term, [προσκαρτερουντες]{lang=grc}, is very energetic, and denotes, as Chrysostom observes, “fervent, persevering, and earnest prayer.” Our Lord also delivered a parable to teach us that we ought “to pray and not faint;”[^e241-2] and we have examples of the success of reiterating our petitions, when for some time they appear disregarded. One of these is afforded in the case of the woman of Canaan, a first and a second time repulsed by our Lord;[^e241-3] and another occurs in 2 Cor. xii. 8, 9: “For this I besought the Lord *thrice* that it might depart from me; and he said unto me, My grace is sufficient for thee,” &c. This passage also affords an instance of praying []{.pb n="242"}distinctly for particular blessings,—a practice which accords also with the direction in Phil. iv. 6., to make our “requests known unto God;” which includes not only our desires for good generally, but also those particular requests which are suggested by special circumstances. Directions to pray for national and public blessings occur in Psalm cxxii. 6: “Pray for the peace of Jerusalem, they shall prosper that love thee:” in Zech. x. 1: “Ask ye of the Lord rain in the time of the latter rain; so the Lord shall make bright clouds,” (or lightnings,) “and give them showers of rain, to every one grass in the field:” in 1 Tim. ii. 1–3:[^e242-9] “I exhort therefore that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men; for kings, and for all that are in authority, that we may lead a quiet and peaceable life in all godliness and honesty; for this is good and acceptable in the sight of God our Saviour,” &c. More particular intercession for others is also authorized and enjoined: “Peter was therefore kept in prison; but prayer was made without ceasing of the church unto God for him.” ([Acts xii. 5.]{.iref}) “Now I beseech you, brethren, for the Lord Jesus Christ’s sake, and for the love of the Spirit, that ye strive together with me in your prayers to God for me; that I may be delivered from them that do not believe in Judea,” &c. ([Rom. xv. 30.]{.iref}) “Confess your faults one to another, and pray one for another, that ye may be healed.” ([James v. 16.]{.iref})
+That the practice of prayer is enjoined upon us in Scripture, is sufficiently proved by a few quotations: “Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened.” ([Matt. 7:7.]{.iref}) “Watch ye therefore and pray always.” ([Luke 21:36.]{.iref}) “Be careful for nothing; but, in every thing by prayer and supplication with thanksgiving, let your requests be made known unto God.” ([Phil. 4:6.]{.iref}) “Pray without ceasing.” ([1 Thess. 5:17.]{.iref}) That prayer necessarily includes earnestness, and that perseverance which is inspired by strong desire, is evident from the Jews being so severely reproved for “drawing near to God with their lips, whilst their *hearts* were far from him:”[^e241-1]—from the general rule of our Lord laid down in his conversation with the woman of Sychar: “God is a Spirit; and they that worship him, must worship him in *spirit* and in *truth*:” ([John 4:24.]{.iref})—and, from Rom. 12:12: “Continuing instant in prayer.” Here the term, [προσκαρτερουντες]{lang=grc}, is very energetic, and denotes, as Chrysostom observes, “fervent, persevering, and earnest prayer.” Our Lord also delivered a parable to teach us that we ought “to pray and not faint;”[^e241-2] and we have examples of the success of reiterating our petitions, when for some time they appear disregarded. One of these is afforded in the case of the woman of Canaan, a first and a second time repulsed by our Lord;[^e241-3] and another occurs in 2 Cor. 12:8, 9: “For this I besought the Lord *thrice* that it might depart from me; and he said unto me, My grace is sufficient for thee,” &c. This passage also affords an instance of praying []{.pb n="242"}distinctly for particular blessings,—a practice which accords also with the direction in Phil. 4:6., to make our “requests known unto God;” which includes not only our desires for good generally, but also those particular requests which are suggested by special circumstances. Directions to pray for national and public blessings occur in Psalm 122:6: “Pray for the peace of Jerusalem, they shall prosper that love thee:” in Zech. 10:1: “Ask ye of the Lord rain in the time of the latter rain; so the Lord shall make bright clouds,” (or lightnings,) “and give them showers of rain, to every one grass in the field:” in 1 Tim. 2:1–3:[^e242-9] “I exhort therefore that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men; for kings, and for all that are in authority, that we may lead a quiet and peaceable life in all godliness and honesty; for this is good and acceptable in the sight of God our Saviour,” &c. More particular intercession for others is also authorized and enjoined: “Peter was therefore kept in prison; but prayer was made without ceasing of the church unto God for him.” ([Acts 12:5.]{.iref}) “Now I beseech you, brethren, for the Lord Jesus Christ’s sake, and for the love of the Spirit, that ye strive together with me in your prayers to God for me; that I may be delivered from them that do not believe in Judea,” &c. ([Rom. 15:30.]{.iref}) “Confess your faults one to another, and pray one for another, that ye may be healed.” ([James 5:16.]{.iref})
 
 It follows, therefore, from these scriptural passages, that prayer is a duty; that it is made a condition of our receiving good at the hand of God; that every case of personal pressure, or need, may be made the subject of prayer; that we are to intercede for all immediately connected with us, for the church, for our country, and for all mankind; that both temporal and spiritual blessings may be the subject of our supplications; and that these great and solemn exercises are to be accompanied with grateful thanksgivings to God as the author of all blessings already bestowed, and the benevolent object of our hope as to future interpositions and supplies. Prayer, in its particular Christian view, is briefly and well-defined in the Westminster Catechism: “Prayer is the offering of our desires to God for things agreeable[^e242-19] to his will, in the name of Christ, with confession of our sins, and a thankful acknowledgment of his mercies.”
 
@@ -96,7 +96,7 @@ The absence of an express precept for family worship has, it is true, been urged
 
 The same excellent writer has not, in his subsequent argument, given to the last remark in the above quotation all the force which it demands; for, that social worship existed before worship more properly called public, that is, worship in indiscriminate assemblies, is the point which, when followed out, most fully establishes the obligation. A great part of the worship of the patriarchal times, at least, was domestic. The worship of God was observed in the families of Abraham, Jacob, and Job; nay, the highest species of worship, the offering of sacrifices, which it could not have been without Divine appointment. It arose, therefore, out of the original constitution of a family, that the father and natural head was invested with a sacred and a religious character, and that with reference to his family; and if this has never been revoked by subsequent prohibition, but, on the contrary, if its continuance has been subsequently recognised, then the family priesthood continues in force, and stands on the same ground as several other religious obligations, which have passed from one dispensation of revealed religion to another, without express re-enactment.
 
-[]{.pb n="254"}Let us then inquire, whether any such revocation of this office, as originally vested in the father of a family, took place after the appointment of a particular order of Priests under the Mosaic economy. It is true that *national* sacrifices were offered by the Aaronical Priests, and perhaps some of those consuetudinary sacrifices which, in the patriarchal ages, were offered by the heads of families, and had reference specially to the general dispensation of religion under which every family was equally placed; yet the passover was a solemn religious act, the domestic nature of which is plainly marked, and it was to be an ordinance for ever, and therefore was not taken out of the hands of the heads of families by the institution of the Aaronical Priesthood, although the ceremony comprehended several direct acts of worship. The solemn instruction of the family is also in the Law of Moses enjoined upon the father, “Thou shalt teach them diligently to thy children;”[^e254-1] and he was also directed to teach them the import of the different festivals, and other commemorative institutions. Thus the original relation of the father to his family, which existed in the patriarchal age, is seen still in existence, though changed in some of its circumstances by the law. He is still the religious teacher; still he offers prayers for them to God; and still “blesses,”—an act which imports both prayer, praise, and *official* benediction. So the family of Jesse had a yearly sacrifice. ([1 Sam. xx. 6.]{.iref}) So David, although not a Priest, returned to “bless his household;”[^e254-2] and our Lord filled the office of the master of a family, as appears from his eating the passover with his disciples, and presiding as such over the whole rite: And although the passage, “Pour out thy fury upon the Heathen, and upon the *families* which call not upon thy name,” ([Jer. x. 25,]{.iref}) does not perhaps decidedly refer to acts of domestic worship, yet it is probable that the phraseology was influenced by that practice among the pious Jews themselves;—neither did the Heathen nationally, nor in their families, acknowledge God. Nor is it a trifling confirmation of the ancient practice of a formal and visible domestic religion, that in Paganism, which corrupted the forms of the true religion, and especially those of the patriarchal dispensation, we see the signs of a family as well as a public idolatry, as exhibited in their private “chambers of imagery,”[^e254-3] their household deities; and the religious ceremonies which it was incumbent upon the head of every house to perform.
+[]{.pb n="254"}Let us then inquire, whether any such revocation of this office, as originally vested in the father of a family, took place after the appointment of a particular order of Priests under the Mosaic economy. It is true that *national* sacrifices were offered by the Aaronical Priests, and perhaps some of those consuetudinary sacrifices which, in the patriarchal ages, were offered by the heads of families, and had reference specially to the general dispensation of religion under which every family was equally placed; yet the passover was a solemn religious act, the domestic nature of which is plainly marked, and it was to be an ordinance for ever, and therefore was not taken out of the hands of the heads of families by the institution of the Aaronical Priesthood, although the ceremony comprehended several direct acts of worship. The solemn instruction of the family is also in the Law of Moses enjoined upon the father, “Thou shalt teach them diligently to thy children;”[^e254-1] and he was also directed to teach them the import of the different festivals, and other commemorative institutions. Thus the original relation of the father to his family, which existed in the patriarchal age, is seen still in existence, though changed in some of its circumstances by the law. He is still the religious teacher; still he offers prayers for them to God; and still “blesses,”—an act which imports both prayer, praise, and *official* benediction. So the family of Jesse had a yearly sacrifice. ([1 Sam. 20:6.]{.iref}) So David, although not a Priest, returned to “bless his household;”[^e254-2] and our Lord filled the office of the master of a family, as appears from his eating the passover with his disciples, and presiding as such over the whole rite: And although the passage, “Pour out thy fury upon the Heathen, and upon the *families* which call not upon thy name,” ([Jer. 10:25,]{.iref}) does not perhaps decidedly refer to acts of domestic worship, yet it is probable that the phraseology was influenced by that practice among the pious Jews themselves;—neither did the Heathen nationally, nor in their families, acknowledge God. Nor is it a trifling confirmation of the ancient practice of a formal and visible domestic religion, that in Paganism, which corrupted the forms of the true religion, and especially those of the patriarchal dispensation, we see the signs of a family as well as a public idolatry, as exhibited in their private “chambers of imagery,”[^e254-3] their household deities; and the religious ceremonies which it was incumbent upon the head of every house to perform.
 
 The sacred character and office of the father and master of a household passed from Judaism into Christianity; for here, also, []{.pb n="255"}we find nothing which revokes and repeals it. A duty so well understood both among Jews and even Heathens, as that the head of the house ought to influence its religious character, needed no special injunction. The father or master who believed was baptized, and all his “house;”[^e255-1] the first religious societies were chiefly domestic; and the antiquity of domestic religious services among Christians leaves it unquestionable, that, when the number of Christians increased so as to require a separate assembly in some common room or church, the domestic worship was not superseded. But for the division of verses in the fourth chapter of the Epistle to the Colossians, it would scarcely have been suspected that the first and the second verses contained two distinct and unconnected precepts,—“Masters, give unto your servants that which is just and equal, knowing that ye also have a Master in heaven; continue in prayer, and watch in the same with thanksgiving;”[^e255-2] a collocation of persons and duties which seems to intimate that the sense of the Apostle was, that the “servant,” the slave, should partake of the benefit of those continual prayers and daily thanksgivings which it is enjoined upon the master to offer.
 
@@ -138,139 +138,139 @@ The whole, we think, comes to this,—that there are advantages in each mode of 
 
 [Praise and thanksgiving]{.sc} are implied in prayer, and included indeed in our definition of that duty, as given above. But beside those ascriptions of praise and expressions of gratitude, which are to be mingled with the precatory part of our devotions, solemn psalms and hymns of praise, to be sung with the voice, and accompanied with the melody of the heart, are of Apostolic injunction, and form an important and exhilarating part of the worship of God, whether public or social. It is thus that God is publicly acknowledged as the great source of all good, and the end to which all good ought again to tend in love and obedience; and the practice of stirring up our hearts to a thankful remembrance of His goodness, is equally important in its moral influence upon our feelings now, and as it tends to prepare us for our eternal enjoyment hereafter. “Prayer,” says a Divine of the English Church, “awakens in us a sorrowful sense of wants and imperfections, and confession induces a sad remembrance of our guilt and miscarriages; but thanksgiving has nothing in it but a warm sense of the mightiest love, and the most endearing goodness, as it is the overflow of a heart full of love, the free sally and emission of[^e264-9] soul, that is captivated and endeared by kindness. To laud []{.pb n="265"}and magnify the Lord is the end for which we were born, and the heaven for which we were designed; and when we are arrived to such a vigorous sense of Divine love as the blessed inhabitants of heaven have attained, we shall need no other pleasure or enjoyment to make us for ever happy, but only to sing eternal praises to God and the Lamb; the vigorous relish of whose unspeakable goodness to us will so inflame our love, and animate our gratitude, that to eternal ages we shall never be able to refrain from breaking out into new songs of praise, and then every new song will create a new pleasure, and every new pleasure create a new song.”[^p265-7]
 
-[^e233-1]: Ed.: [1 Cor. vi. 19, 20]{.iref}.
+[^e233-1]: Ed.: [1 Cor. 6:19, 20]{.iref}.
 
-[^e233-2]: Ed.: [Acts xxvii. 23]{.iref}.
+[^e233-2]: Ed.: [Acts 27:23]{.iref}.
 
-[^e234-1]: Ed.: [Eph. ii. 4]{.iref}.
+[^e234-1]: Ed.: [Eph. 2:4]{.iref}.
 
-[^e234-2]: Ed.: [Eph. ii. 7]{.iref}.
+[^e234-2]: Ed.: [Eph. 2:7]{.iref}.
 
-[^e235-1]: Ed.: [Psalm lxxiii. 25]{.iref}.
+[^e235-1]: Ed.: [Psalm 73:25]{.iref}.
 
-[^e235-2]: Ed.: [Rom. xiii. 10]{.iref}.
+[^e235-2]: Ed.: [Rom. 13:10]{.iref}.
 
-[^e235-3]: Ed.: [Rom. viii. 7]{.iref}.
+[^e235-3]: Ed.: [Rom. 8:7]{.iref}.
 
-[^e237-9]: Ed.: Compare [Rom. xi. 20]{.iref}; [2 Cor. i. 24]{.iref}.
+[^e237-9]: Ed.: Compare [Rom. 11:20]{.iref}; [2 Cor. 1:24]{.iref}.
 
-[^e237-2]: Ed.: [Psalm xxii. 4, 5]{.iref}.
+[^e237-2]: Ed.: [Psalm 22:4, 5]{.iref}.
 
-[^e237-3]: Ed.: [Matt. vi. 25–32]{.iref}.
+[^e237-3]: Ed.: [Matt. 6:25–32]{.iref}.
 
-[^e238-1]: Ed.: Compare [Heb. xi. 33]{.iref}.
+[^e238-1]: Ed.: Compare [Heb. 11:33]{.iref}.
 
-[^e238-2]: Ed.: [Heb. xi. 27]{.iref}.
+[^e238-2]: Ed.: [Heb. 11:27]{.iref}.
 
-[^e239-1]: Ed.: [Psalm xxvii. 14]{.iref}.
+[^e239-1]: Ed.: [Psalm 27:14]{.iref}.
 
-[^e239-2]: Ed.: [1 John iv. 18]{.iref}.
+[^e239-2]: Ed.: [1 John 4:18]{.iref}.
 
-[^e239-3]: Ed.: [Rom. viii. 15]{.iref}.
+[^e239-3]: Ed.: [Rom. 8:15]{.iref}.
 
-[^e240-1]: Ed.: [Rom. xi. 20]{.iref}.
+[^e240-1]: Ed.: [Rom. 11:20]{.iref}.
 
-[^e240-2]: Ed.: [Heb. iv. 1]{.iref}.
+[^e240-2]: Ed.: [Heb. 4:1]{.iref}.
 
-[^e240-3]: Ed.: [Prov. xxiii. 17]{.iref}.
+[^e240-3]: Ed.: [Prov. 23:17]{.iref}.
 
-[^e240-4]: Ed.: [1 Pet. i. 17]{.iref}.
+[^e240-4]: Ed.: [1 Pet. 1:17]{.iref}.
 
-[^e240-5]: Ed.: [1 John iv. 18]{.iref}.
+[^e240-5]: Ed.: [1 John 4:18]{.iref}.
 
-[^e240-6]: Ed.: [1 Thess. v. 22]{.iref}.
+[^e240-6]: Ed.: [1 Thess. 5:22]{.iref}.
 
-[^e240-7]: Ed.: [2 Tim. iii. 17]{.iref}.
+[^e240-7]: Ed.: [2 Tim. 3:17]{.iref}.
 
-[^e241-1]: Ed.: [Isai. xxix. 13]{.iref}; [Matt. xv. 8]{.iref}.
+[^e241-1]: Ed.: [Isai. 29:13]{.iref}; [Matt. 15:8]{.iref}.
 
-[^e241-2]: Ed.: [Luke xviii. 1]{.iref}.
+[^e241-2]: Ed.: [Luke 18:1]{.iref}.
 
-[^e241-3]: Ed.: [Matt. xv. 22–28]{.iref}.
+[^e241-3]: Ed.: [Matt. 15:22–28]{.iref}.
 
 [^e242-9]: Ed.: Printed “[1 Tim. ii. 13]{.iref};” the words quoted are verses 1–3.
 
 [^e242-19]: Ed.: Printed, or worn to look like, “agrecable.”
 
-[^e243-1]: Ed.: Compare [Acts v. 31]{.iref}.
+[^e243-1]: Ed.: Compare [Acts 5:31]{.iref}.
 
 [^e243-2]: NY: “a scriptural repentance.”
 
-[^e244-1]: Ed.: [Acts ix. 11]{.iref}.
+[^e244-1]: Ed.: [Acts 9:11]{.iref}.
 
-[^e245-1]: Ed.: [Jer. ii. 13]{.iref}.
+[^e245-1]: Ed.: [Jer. 2:13]{.iref}.
 
 [^p246-9]: Part II, chap. 28.
 
 [^p247-1]: *Moral Philosophy.*
 
-[^e249-9]: Ed.: [James v. 16]{.iref}.
+[^e249-9]: Ed.: [James 5:16]{.iref}.
 
-[^e249-2]: Ed.: [1 John ii. 1]{.iref}.
+[^e249-2]: Ed.: [1 John 2:1]{.iref}.
 
 [^p250-2]: [Εις το ταμεειον.]{lang=grc} \[Tr.: “Into the closet.” Ed.: The Testament has [ταμιειον]{lang=grc} or [ταμειον.]{lang=grc}\] Kuinoel observes, that the word “answers to the Hebrew [עליה]{lang=he} an upper room set apart for retirement and prayer, among the Orientals.”
 
-[^e250-1]: Ed.: [1 Thess. v. 17, 18]{.iref}.
+[^e250-1]: Ed.: [1 Thess. 5:17, 18]{.iref}.
 
-[^e250-2]: Ed.: [Col. iii. 2]{.iref}.
+[^e250-2]: Ed.: [Col. 3:2]{.iref}.
 
-[^e250-3]: Ed.: [Matt. vi. 6]{.iref}.
+[^e250-3]: Ed.: [Matt. 6:6]{.iref}.
 
-[^e250-4]: Ed.: [Matt. xiv. 23]{.iref}; [Mark i. 35]{.iref}; [Luke v. 16; vi. 12]{.iref}.
+[^e250-4]: Ed.: [Matt. 14:23]{.iref}; [Mark 1:35]{.iref}; [Luke 5:16; 6:12]{.iref}.
 
-[^e250-5]: Ed.: [Psalm lxii. 8]{.iref}.
+[^e250-5]: Ed.: [Psalm 62:8]{.iref}.
 
 [^p251-3]: [Anderson]{.sc} *On the Domestic Constitution.*
 
-[^e252-9]: Ed.: [Phil. iv. 8]{.iref}.
+[^e252-9]: Ed.: [Phil. 4:8]{.iref}.
 
-[^e254-1]: Ed.: [Deut. vi. 7]{.iref}.
+[^e254-1]: Ed.: [Deut. 6:7]{.iref}.
 
-[^e254-2]: Ed.: [2 Sam. vi. 20]{.iref}.
+[^e254-2]: Ed.: [2 Sam. 6:20]{.iref}.
 
-[^e254-3]: Ed.: [Ezek. viii. 12]{.iref}.
+[^e254-3]: Ed.: [Ezek. 8:12]{.iref}.
 
-[^e255-1]: Ed.: [Acts xvi. 15, 31–34]{.iref}; [1 Cor. i. 16]{.iref}.
+[^e255-1]: Ed.: [Acts 16:15, 31–34]{.iref}; [1 Cor. 1:16]{.iref}.
 
-[^e255-2]: Ed.: [Col. iv. 1, 2]{.iref}.
+[^e255-2]: Ed.: [Col. 4:1, 2]{.iref}.
 
-[^e255-3]: Ed.: [Prov. iii. 6]{.iref}.
+[^e255-3]: Ed.: [Prov. 3:6]{.iref}.
 
-[^e255-4]: Ed.: [Matt. xviii. 20]{.iref}.
+[^e255-4]: Ed.: [Matt. 18:20]{.iref}.
 
-[^e255-5]: Ed.: Compare [Rom. xvi. 5]{.iref}; [Col. iv. 15]{.iref}; Philem. 2.
+[^e255-5]: Ed.: Compare [Rom. 16:5]{.iref}; [Col. 4:15]{.iref}; Philem. 2.
 
-[^p256-4]: Some writers contend that synagogues were as old as the ceremonial law. That they were *ancient* is proved from Acts xv. 21,—“Moses *of old time* hath in every city them that preach him, being read in the synagogues every Sabbath day.”
+[^p256-4]: Some writers contend that synagogues were as old as the ceremonial law. That they were *ancient* is proved from Acts 15:21,—“Moses *of old time* hath in every city them that preach him, being read in the synagogues every Sabbath day.”
 
-[^e256-1]: Ed.: [Eph. v. 19]{.iref}; [Col. iii. 16]{.iref}.
+[^e256-1]: Ed.: [Eph. 5:19]{.iref}; [Col. 3:16]{.iref}.
 
-[^e256-2]: Ed.: [Heb. x. 25]{.iref}.
+[^e256-2]: Ed.: [Heb. 10:25]{.iref}.
 
-[^e256-3]: Ed.: [1 Cor. xi. 18]{.iref}; see also xiv. 26–40.
+[^e256-3]: Ed.: [1 Cor. 11:18]{.iref}; see also 14:26–40.
 
 [^e256-4]: Ed.: The First Epistle of Clement, ch. xl.
 
 [^e257-9]: Ed.: The stop is wanting in the original.
 
-[^e257-2]: Ed.: [Psalm xvi. 11]{.iref}.
+[^e257-2]: Ed.: [Psalm 16:11]{.iref}.
 
-[^e257-3]: Ed.: [2 Tim. iii. 16]{.iref}.
+[^e257-3]: Ed.: [2 Tim. 3:16]{.iref}.
 
-[^e258-1]: Ed.: [John iv. 24]{.iref}.
+[^e258-1]: Ed.: [John 4:24]{.iref}.
 
 [^p260-5]: [Prideaux]{.sc}’s *Connexion.* Fol. Edit. vol. i, p. 304.
 
-[^e260-1]: Ed.: [Matt. vi. 9]{.iref}.
+[^e260-1]: Ed.: [Matt. 6:9]{.iref}.
 
-[^e260-2]: Ed.: [Luke xi. 2]{.iref}.
+[^e260-2]: Ed.: [Luke 11:2]{.iref}.
 
-[^e261-1]: Ed.: [Luke xi. 1]{.iref}.
+[^e261-1]: Ed.: [Luke 11:1]{.iref}.
 
-[^e261-2]: Ed.: [John vii. 46]{.iref}.
+[^e261-2]: Ed.: [John 7:46]{.iref}.
 
 [^p262-6]: This expression occurs in Justin Martyr Second Apology, \[Ed.: So printed, without “’s.” The longer Apology, here called the Second as in the old editions, is now called the First; see ch. lxvii.\] where he particularly describes the mode of primitive worship.
 
-[^e264-1]: Ed.: [1 Cor. xvi. 14]{.iref}.
+[^e264-1]: Ed.: [1 Cor. 16:14]{.iref}.
 
 [^e264-9]: Ed.: The original has a stray comma after “of.”
 

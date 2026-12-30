@@ -6,7 +6,7 @@ title: "Sermon 28. Upon Our Lord's Sermon on the Mount, Discourse VIII"
 
 ## Sermon 28. Upon Our Lord's Sermon on the Mount: Discourse VIII
 
-[[Matt.]{.sc} vi. 19, 20, 21, 22, 23.]{.epi}[^p278-1]
+[[Matt.]{.sc} 6:19, 20, 21, 22, 23.]{.epi}[^p278-1]
 
 *Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal:*[^p278-2]
 
@@ -152,341 +152,341 @@ This is the part of a *faithful and wise steward.*[^p304-6] Not, to sell either 
 
 [^p278-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 278-307. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p278-2]: Ed.: Matt. vi. 19.
+[^p278-2]: Ed.: Matt. 6:19.
 
-[^p278-3]: Ed.: Matt. vi. 20.
+[^p278-3]: Ed.: Matt. 6:20.
 
-[^p278-4]: Ed.: Luke xii. 34.
+[^p278-4]: Ed.: Luke 12:34.
 
-[^p278-5]: Ed.: Matt. vi. 22.
+[^p278-5]: Ed.: Matt. 6:22.
 
-[^p278-6]: Ed.: Matt. vi. 23.
+[^p278-6]: Ed.: Matt. 6:23.
 
 [^p279-1]: Ed.: The words in quotation marks here and at the end of the paragraph appear to come from William Law, *A Serious Call to a Devout and Holy Life* (1729), chap. 4. That is from the editor's memory; they have not been checked against a copy.
 
-[^p280-1]: Ed.: Matt. vi. 22, 23.
+[^p280-1]: Ed.: Matt. 6:22, 23.
 
-[^p280-2]: Ed.: John xvii. 3.
+[^p280-2]: Ed.: John 17:3.
 
-[^p280-3]: Ed.: Compare 1 John iv. 19.
+[^p280-3]: Ed.: Compare 1 John 4:19.
 
-[^p280-4]: Ed.: Mark xii. 30.
+[^p280-4]: Ed.: Mark 12:30.
 
-[^p280-5]: Ed.: Matt. vi. 23.
+[^p280-5]: Ed.: Matt. 6:23.
 
-[^p280-6]: Ed.: Matt. vi. 22, 23.
+[^p280-6]: Ed.: Matt. 6:22, 23.
 
-[^p280-7]: Ed.: Ps. xxxvi. 9.
+[^p280-7]: Ed.: Ps. 36:9.
 
-[^p280-8]: Ed.: 2 Cor. iv. 6.
+[^p280-8]: Ed.: 2 Cor. 4:6.
 
-[^p281-1]: Ed.: Eph. i. 18.
+[^p281-1]: Ed.: Eph. 1:18.
 
-[^p281-2]: Ed.: 2 Cor. iv. 6.
+[^p281-2]: Ed.: 2 Cor. 4:6.
 
-[^p281-3]: Ed.: 1 Cor. ii. 10.
+[^p281-3]: Ed.: 1 Cor. 2:10.
 
-[^p281-4]: Ed.: Compare Job xxxii. 8.
+[^p281-4]: Ed.: Compare Job 32:8.
 
-[^p281-5]: Ed.: Ps. li. 6, *Prayer Book* version.
+[^p281-5]: Ed.: Ps. 51:6, *Prayer Book* version.
 
-[^p281-6]: Ed.: 1 John ii. 27.
+[^p281-6]: Ed.: 1 John 2:27.
 
-[^p281-7]: Ed.: Compare Rom. i. 21.
+[^p281-7]: Ed.: Compare Rom. 1:21.
 
-[^p281-8]: Ed.: Compare Eph. iv. 14.
+[^p281-8]: Ed.: Compare Eph. 4:14.
 
-[^p281-9]: Ed.: 1797 reads "sometimes," as does the Authorized Version of Eph. v. 8.
+[^p281-9]: Ed.: 1797 reads "sometimes," as does the Authorized Version of Eph. 5:8.
 
-[^p281-10]: Ed.: Compare Ps. cxxxix. 12.
+[^p281-10]: Ed.: Compare Ps. 139:12.
 
-[^p281-11]: Ed.: Compare Prov. iv. 18; xv. 19.
+[^p281-11]: Ed.: Compare Prov. 4:18; 15:19.
 
-[^p281-12]: Ed.: Compare Ps. v. 8, *Prayer Book* version.
+[^p281-12]: Ed.: Compare Ps. 5:8, *Prayer Book* version.
 
-[^p281-13]: Ed.: Compare Phil. ii. 5.
+[^p281-13]: Ed.: Compare Phil. 2:5.
 
-[^p282-1]: Ed.: 2 Cor. iv. 16; Col. iii. 10.
+[^p282-1]: Ed.: 2 Cor. 4:16; Col. 3:10.
 
-[^p282-2]: Ed.: 2 Cor. iii. 18.
+[^p282-2]: Ed.: 2 Cor. 3:18.
 
-[^p282-3]: Ed.: 2 Cor. iii. 18.
+[^p282-3]: Ed.: 2 Cor. 3:18.
 
-[^p282-4]: Ed.: Eph. ii. 8.
+[^p282-4]: Ed.: Eph. 2:8.
 
-[^p282-5]: Ed.: Compare 2 Cor. iv. 4, 6.
+[^p282-5]: Ed.: Compare 2 Cor. 4:4, 6.
 
-[^p282-6]: Ed.: 2 Cor. v. 19.
+[^p282-6]: Ed.: 2 Cor. 5:19.
 
-[^p282-7]: Ed.: Compare Phil. i. 11.
+[^p282-7]: Ed.: Compare Phil. 1:11.
 
-[^p282-8]: Ed.: Eccles. xi. 7.
+[^p282-8]: Ed.: Eccles. 11:7.
 
-[^p282-9]: Ed.: Mal. iv. 2.
+[^p282-9]: Ed.: Mal. 4:2.
 
-[^p282-10]: Ed.: Phil. ii. 1.
+[^p282-10]: Ed.: Phil. 2:1.
 
-[^p282-11]: Ed.: Phil. iv. 7.
+[^p282-11]: Ed.: Phil. 4:7.
 
-[^p282-12]: Ed.: Rom. v. 2.
+[^p282-12]: Ed.: Rom. 5:2.
 
-[^p282-13]: Ed.: 1 John i. 7.
+[^p282-13]: Ed.: 1 John 1:7.
 
-[^p283-1]: Ed.: 1 Thess. v. 16-18.
+[^p283-1]: Ed.: 1 Thess. 5:16-18.
 
-[^p283-2]: Ed.: Matt. vi. 23.
+[^p283-2]: Ed.: Matt. 6:23.
 
-[^p283-3]: Ed.: Tit. i. 15.
+[^p283-3]: Ed.: Tit. 1:15.
 
-[^p283-4]: Ed.: Matt. vi. 23.
+[^p283-4]: Ed.: Matt. 6:23.
 
-[^p283-5]: Ed.: Compare 2 Cor. iii. 14, 15.
+[^p283-5]: Ed.: Compare 2 Cor. 3:14, 15.
 
-[^p283-6]: Ed.: 2 Cor. iv. 4.
+[^p283-6]: Ed.: 2 Cor. 4:4.
 
-[^p283-7]: Ed.: 2 Cor. iv. 4.
+[^p283-7]: Ed.: 2 Cor. 4:4.
 
-[^p284-1]: Ed.: Compare Ps. lxxxii. 5.
+[^p284-1]: Ed.: Compare Ps. 82:5.
 
-[^p284-2]: Ed.: Col. iv. 6.
+[^p284-2]: Ed.: Col. 4:6.
 
-[^p284-3]: Ed.: Eph. iv. 29.
+[^p284-3]: Ed.: Eph. 4:29.
 
-[^p284-4]: Ed.: Compare Eph. iv. 30.
+[^p284-4]: Ed.: Compare Eph. 4:30.
 
-[^p284-5]: Ed.: Ps. xiv. 7, *Prayer Book* version; Rom. iii. 16, 17.
+[^p284-5]: Ed.: Ps. 14:7, *Prayer Book* version; Rom. 3:16, 17.
 
-[^p284-6]: Ed.: Compare Isa. lvii. 21.
+[^p284-6]: Ed.: Compare Isa. 57:21.
 
-[^p284-7]: Ed.: Eccles. xi. 8.
+[^p284-7]: Ed.: Eccles. 11:8.
 
-[^p284-8]: Ed.: Eccles. i. 14.
+[^p284-8]: Ed.: Eccles. 1:14.
 
-[^p284-9]: Ed.: Ps. xxxix. 7, *Prayer Book* version.
+[^p284-9]: Ed.: Ps. 39:7, *Prayer Book* version.
 
-[^p284-10]: Ed.: Exod. x. 21.
+[^p284-10]: Ed.: Exod. 10:21.
 
-[^p284-11]: Ed.: Compare Matt. xxvi. 45.
+[^p284-11]: Ed.: Compare Matt. 26:45.
 
-[^p284-12]: Ed.: Matt. vi. 23.
+[^p284-12]: Ed.: Matt. 6:23.
 
-[^p285-1]: Ed.: Compare Rev. ix. 2.
+[^p285-1]: Ed.: Compare Rev. 9:2.
 
-[^p285-2]: Ed.: Compare Isa. ix. 2.
+[^p285-2]: Ed.: Compare Isa. 9:2.
 
-[^p285-3]: Ed.: Matt. vi. 19.
+[^p285-3]: Ed.: Matt. 6:19.
 
-[^p285-4]: Ed.: Compare Matt. vi. 25; Gen. xxviii. 20.
+[^p285-4]: Ed.: Compare Matt. 6:25; Gen. 28:20.
 
-[^p286-1]: Ed.: Matt. vi. 19.
+[^p286-1]: Ed.: Matt. 6:19.
 
 [^p286-2]: Ed.: 1797 reads "his neighbour."
 
-[^p287-1]: Ed.: Compare Jer. xxxii. 35.
+[^p287-1]: Ed.: Compare Jer. 32:35.
 
-[^p287-2]: Ed.: Compare Ps. lxviii. 33.
+[^p287-2]: Ed.: Compare Ps. 68:33.
 
-[^p287-3]: Ed.: 2 Tim. ii. 26.
+[^p287-3]: Ed.: 2 Tim. 2:26.
 
-[^p287-4]: Ed.: Compare Acts ix. 18.
+[^p287-4]: Ed.: Compare Acts 9:18.
 
-[^p288-1]: Ed.: Rom. xii. 17.
+[^p288-1]: Ed.: Rom. 12:17.
 
-[^p288-2]: Ed.: Rom. xiii. 7.
+[^p288-2]: Ed.: Rom. 13:7.
 
-[^p288-3]: Ed.: Rom. xiii. 8.
+[^p288-3]: Ed.: Rom. 13:8.
 
-[^p288-4]: Ed.: Matt. v. 17.
+[^p288-4]: Ed.: Matt. 5:17.
 
-[^p288-5]: Ed.: 2 Thess. iii. 12.
+[^p288-5]: Ed.: 2 Thess. 3:12.
 
-[^p288-6]: Ed.: 2 Cor. xi. 9.
+[^p288-6]: Ed.: 2 Cor. 11:9.
 
-[^p288-7]: Ed.: Ps. xxxix. 15, *Prayer Book* version.
+[^p288-7]: Ed.: Ps. 39:15, *Prayer Book* version.
 
-[^p289-1]: Ed.: Compare 1 Tim. v. 4, 5.
+[^p289-1]: Ed.: Compare 1 Tim. 5:4, 5.
 
-[^p289-2]: Ed.: 1 Tim. v. 8.
+[^p289-2]: Ed.: 1 Tim. 5:8.
 
-[^p289-3]: Ed.: 1 Tim. v. 8.
+[^p289-3]: Ed.: 1 Tim. 5:8.
 
-[^p289-4]: Ed.: 1 Tim. vi. 8.
+[^p289-4]: Ed.: 1 Tim. 6:8.
 
-[^p290-1]: Ed.: 2 Pet. ii. 1.
+[^p290-1]: Ed.: 2 Pet. 2:1.
 
-[^p290-2]: Ed.: 1 Tim. v. 8.
+[^p290-2]: Ed.: 1 Tim. 5:8.
 
-[^p290-3]: Ed.: 1 Tim. v. 8.
+[^p290-3]: Ed.: 1 Tim. 5:8.
 
-[^p290-4]: Ed.: Compare Ps. xlix. 1, *Prayer Book* version; 1 John ii. 15.
+[^p290-4]: Ed.: Compare Ps. 49:1, *Prayer Book* version; 1 John 2:15.
 
-[^p290-5]: Ed.: Luke xvi. 15.
+[^p290-5]: Ed.: Luke 16:15.
 
-[^p290-6]: Ed.: Luke xvi. 15.
+[^p290-6]: Ed.: Luke 16:15.
 
-[^p290-7]: Ed.: Compare Ps. cxix. 25.
+[^p290-7]: Ed.: Compare Ps. 119:25.
 
-[^p290-8]: Ed.: Hab. ii. 6.
+[^p290-8]: Ed.: Hab. 2:6.
 
-[^p290-9]: Ed.: Luke x. 42.
+[^p290-9]: Ed.: Luke 10:42.
 
-[^p290-10]: Ed.: Isa. lv. 2.
+[^p290-10]: Ed.: Isa. 55:2.
 
 [^p290-11]: Ed.: *Book of Common Prayer,* "The Order for the Burial of the Dead."
 
-[^p290-12]: Ed.: Compare Rev. iii. 1.
+[^p290-12]: Ed.: Compare Rev. 3:1.
 
-[^p290-13]: Ed.: Luke xii. 34.
+[^p290-13]: Ed.: Luke 12:34.
 
-[^p290-14]: Ed.: Compare Ps. xliv. 25, *Prayer Book* version.
+[^p290-14]: Ed.: Compare Ps. 44:25, *Prayer Book* version.
 
-[^p291-1]: Ed.: Col. iii. 2.
+[^p291-1]: Ed.: Col. 3:2.
 
-[^p291-2]: Ed.: Col. ii. 22.
+[^p291-2]: Ed.: Col. 2:22.
 
-[^p291-3]: Ed.: Luke xviii. 24.
+[^p291-3]: Ed.: Luke 18:24.
 
-[^p291-4]: Ed.: Mark x. 23, 24.
+[^p291-4]: Ed.: Mark 10:23, 24.
 
-[^p291-5]: Ed.: Matt. xix. 24.
+[^p291-5]: Ed.: Matt. 19:24.
 
-[^p291-6]: Ed.: Mark x. 25.
+[^p291-6]: Ed.: Mark 10:25.
 
-[^p291-7]: Ed.: Compare Prov. iii. 7.
+[^p291-7]: Ed.: Compare Prov. 3:7.
 
-[^p291-8]: Ed.: 1 John ii. 16.
+[^p291-8]: Ed.: 1 John 2:16.
 
-[^p291-9]: Ed.: Matt. xxiii. 33.
+[^p291-9]: Ed.: Matt. 23:33.
 
-[^p291-10]: Ed.: Matt. xix. 26.
+[^p291-10]: Ed.: Matt. 19:26.
 
-[^p291-11]: Ed.: 1 Tim. vi. 9.
+[^p291-11]: Ed.: 1 Tim. 6:9.
 
 [^p291-12]: Tr.: "they that desire to be rich," as Wesley goes on to translate. The first word is misprinted ἁι in 1771.
 
-[^p291-13]: Ed.: 1 Tim. vi. 9.
+[^p291-13]: Ed.: 1 Tim. 6:9.
 
 [^p291-14]: Tr.: "senseless desires," as Wesley goes on to explain.
 
-[^p292-1]: Ed.: 1 Tim. vi. 9.
+[^p292-1]: Ed.: 1 Tim. 6:9.
 
-[^p292-2]: Ed.: 1 Tim. vi. 10.
+[^p292-2]: Ed.: 1 Tim. 6:10.
 
-[^p292-3]: Ed.: 1 Tim. vi. 10.
+[^p292-3]: Ed.: 1 Tim. 6:10.
 
-[^p292-4]: Tr.: "they that desire to be rich"; 1 Tim. vi. 9.
+[^p292-4]: Tr.: "they that desire to be rich"; 1 Tim. 6:9.
 
-[^p292-5]: Ed.: 1 Tim. vi. 9.
+[^p292-5]: Ed.: 1 Tim. 6:9.
 
-[^p292-6]: Ed.: Compare Matt. xvi. 26.
+[^p292-6]: Ed.: Compare Matt. 16:26.
 
-[^p292-7]: Ed.: Compare Matt. xxvi. 15.
+[^p292-7]: Ed.: Compare Matt. 26:15.
 
-[^p292-8]: Ed.: Compare Isa. xxviii. 15, 18.
+[^p292-8]: Ed.: Compare Isa. 28:15, 18.
 
-[^p292-9]: Ed.: Compare Col. i. 12.
+[^p292-9]: Ed.: Compare Col. 1:12.
 
-[^p292-10]: Ed.: Matt. iii. 7.
+[^p292-10]: Ed.: Matt. 3:7.
 
-[^p293-1]: Ed.: Compare Luke xvi. 21.
+[^p293-1]: Ed.: Compare Luke 16:21.
 
-[^p293-2]: Ed.: Phil. iii. 19.
+[^p293-2]: Ed.: Phil. 3:19.
 
-[^p293-3]: Ed.: Compare 1 John v. 4.
+[^p293-3]: Ed.: Compare 1 John 5:4.
 
-[^p293-4]: Ed.: Matt. x. 28.
+[^p293-4]: Ed.: Matt. 10:28.
 
-[^p293-5]: Ed.: Isa. lviii. 1.
+[^p293-5]: Ed.: Isa. 58:1.
 
-[^p293-6]: Ed.: Compare Isa. lii. 2.
+[^p293-6]: Ed.: Compare Isa. 52:2.
 
-[^p293-7]: Ed.: Acts xvi. 30.
+[^p293-7]: Ed.: Acts 16:30.
 
-[^p293-8]: Ed.: Luke xviii. 22.
+[^p293-8]: Ed.: Luke 18:22.
 
-[^p293-9]: Ed.: 1 Tim. vi. 17; Rom. xi. 20.
+[^p293-9]: Ed.: 1 Tim. 6:17; Rom. 11:20.
 
-[^p293-10]: Ed.: 1 Sam. xvi. 7.
+[^p293-10]: Ed.: 1 Sam. 16:7.
 
-[^p294-1]: Ed.: Compare Phil. iii. 8.
+[^p294-1]: Ed.: Compare Phil. 3:8.
 
-[^p294-2]: Ed.: Job xxx. 1.
+[^p294-2]: Ed.: Job 30:1.
 
-[^p294-3]: Ed.: Luke xvi. 20.
+[^p294-3]: Ed.: Luke 16:20.
 
-[^p294-4]: Ed.: 1 Tim. vi. 17.
+[^p294-4]: Ed.: 1 Tim. 6:17.
 
-[^p294-5]: Ed.: Compare Prov. xxiii. 5.
+[^p294-5]: Ed.: Compare Prov. 23:5.
 
-[^p295-1]: Ed.: Ezek. xxiv. 16; Prov. v. 18; Deut. xiii. 6.
+[^p295-1]: Ed.: Ezek. 24:16; Prov. 5:18; Deut. 13:6.
 
-[^p295-2]: Ed.: Job xxxiii. 19.
+[^p295-2]: Ed.: Job 33:19.
 
 [^p295-3]: Tr.: "as pictures please a man with sore eyes, or poultices the gouty, or harps ears that ache with gathered wax." Horace, *Epistles* I. ii. 52, 53.
 
-[^p295-4]: Ed.: Gen. iii. 19.
+[^p295-4]: Ed.: Gen. 3:19.
 
-[^p295-5]: Ed.: Eccles. xii. 7.
+[^p295-5]: Ed.: Eccles. 12:7.
 
-[^p296-1]: Ed.: Ecclus xli. 1.
+[^p296-1]: Ed.: Ecclus 41:1.
 
-[^p296-2]: Ed.: Luke xii. 20.
+[^p296-2]: Ed.: Luke 12:20.
 
-[^p296-3]: Ed.: Compare Ps. lxxxix. 48.
+[^p296-3]: Ed.: Compare Ps. 89:48.
 
-[^p296-4]: Ed.: Compare Luke xvi. 25, 26.
+[^p296-4]: Ed.: Compare Luke 16:25, 26.
 
-[^p296-5]: Ed.: Job i. 21.
+[^p296-5]: Ed.: Job 1:21.
 
 [^p296-6]: Tr.: "Earth must be left, and home, and pleasing wife; and of all these trees that you plant, none, save the hateful cypress, will follow its short-lived master." Horace, *Odes* II. xiv. 21-24. Horace has "colis" (you tend) for "seris," and "invisas cupressos."
 
-[^p296-7]: Ed.: Ps. lxii. 9, *Prayer Book* version.
+[^p296-7]: Ed.: Ps. 62:9, *Prayer Book* version.
 
 [^p297-1]: Ed.: Matthew Prior, *Solomon on the Vanity of the World,* Book II. The source is given from the editor's memory and has not been checked.
 
-[^p297-2]: Ed.: 1 Cor. xv. 19.
+[^p297-2]: Ed.: 1 Cor. 15:19.
 
 [^p297-3]: Ed.: Matthew Prior, "The Ladle." The source is given from the editor's memory and has not been checked.
 
-[^p298-1]: Ed.: 1 Tim. vi. 17.
+[^p298-1]: Ed.: 1 Tim. 6:17.
 
-[^p298-2]: Ed.: Ps. xci. 1.
+[^p298-2]: Ed.: Ps. 91:1.
 
-[^p298-3]: Ed.: Ps. xci. 4.
+[^p298-3]: Ed.: Ps. 91:4.
 
-[^p298-4]: Ed.: Compare Ps. xlvi. 1.
+[^p298-4]: Ed.: Compare Ps. 46:1.
 
-[^p298-5]: Ed.: Ps. xviii. 47, *Prayer Book* version.
+[^p298-5]: Ed.: Ps. 18:47, *Prayer Book* version.
 
-[^p298-6]: Ed.: Compare Ps. lx. 11.
+[^p298-6]: Ed.: Compare Ps. 60:11.
 
-[^p298-7]: Ed.: Ps. xli. 3.
+[^p298-7]: Ed.: Ps. 41:3.
 
-[^p298-8]: Ed.: Compare 2 Cor. v. 1.
+[^p298-8]: Ed.: Compare 2 Cor. 5:1.
 
-[^p298-9]: Ed.: 1 Cor. xv. 55.
+[^p298-9]: Ed.: 1 Cor. 15:55.
 
-[^p298-10]: Ed.: 1 Cor. xv. 55, 57.
+[^p298-10]: Ed.: 1 Cor. 15:55, 57.
 
-[^p299-1]: Tr.: "who gives all things richly for enjoyment"; 1 Tim. vi. 17.
+[^p299-1]: Tr.: "who gives all things richly for enjoyment"; 1 Tim. 6:17.
 
-[^p299-2]: Ed.: Compare Ps. xvi. 11.
+[^p299-2]: Ed.: Compare Ps. 16:11.
 
-[^p299-3]: Ed.: 1 John i. 3.
+[^p299-3]: Ed.: 1 John 1:3.
 
-[^p299-4]: Ed.: Compare Ps. lxii. 10.
+[^p299-4]: Ed.: Compare Ps. 62:10.
 
-[^p299-5]: Ed.: Exod. xx. 14.
+[^p299-5]: Ed.: Exod. 20:14.
 
-[^p299-6]: Ed.: 2 Pet. ii. 1.
+[^p299-6]: Ed.: 2 Pet. 2:1.
 
-[^p299-7]: Ed.: Matt. vi. 19.
+[^p299-7]: Ed.: Matt. 6:19.
 
-[^p299-8]: Ed.: Compare Isa. v. 8.
+[^p299-8]: Ed.: Compare Isa. 5:8.
 
-[^p299-9]: Ed.: Luke vi. 46.
+[^p299-9]: Ed.: Luke 6:46.
 
-[^p300-1]: Ed.: Luke vi. 46.
+[^p300-1]: Ed.: Luke 6:46.
 
 [^p300-2]: Ed.: 1771 misprints "then thay."
 
@@ -496,84 +496,84 @@ This is the part of a *faithful and wise steward.*[^p304-6] Not, to sell either 
 
 [^p302-1]: Ed.: 1797 reads "up the hands and eyes."
 
-[^p303-1]: Ed.: Compare Luke xvi. 1.
+[^p303-1]: Ed.: Compare Luke 16:1.
 
-[^p303-2]: Ed.: Compare Gen. iv. 10.
+[^p303-2]: Ed.: Compare Gen. 4:10.
 
-[^p303-3]: Ed.: 1 Pet. iv. 5.
+[^p303-3]: Ed.: 1 Pet. 4:5.
 
-[^p303-4]: Ed.: Matt. vi. 20.
+[^p303-4]: Ed.: Matt. 6:20.
 
-[^p303-5]: Ed.: Compare 2 Tim. i. 12.
+[^p303-5]: Ed.: Compare 2 Tim. 1:12.
 
-[^p304-1]: Ed.: Prov. xix. 17.
+[^p304-1]: Ed.: Prov. 19:17.
 
-[^p304-2]: Ed.: Prov. xix. 17, *Prayer Book* version (in the offertory sentences).
+[^p304-2]: Ed.: Prov. 19:17, *Prayer Book* version (in the offertory sentences).
 
 [^p304-3]: Ed.: Philem. 18, 19.
 
 [^p304-4]: Ed.: The editor has not found the source of these words.
 
-[^p304-5]: Ed.: Matt. xxv. 40.
+[^p304-5]: Ed.: Matt. 25:40.
 
-[^p304-6]: Ed.: Luke xii. 42.
+[^p304-6]: Ed.: Luke 12:42.
 
-[^p304-7]: Ed.: 2 Pet. i. 3.
+[^p304-7]: Ed.: 2 Pet. 1:3.
 
-[^p304-8]: Ed.: Luke xvi. 9.
+[^p304-8]: Ed.: Luke 16:9.
 
-[^p304-9]: Ed.: Compare Luke xvi. 22.
+[^p304-9]: Ed.: Compare Luke 16:22.
 
-[^p304-10]: Ed.: Compare Job xxxi. 20.
+[^p304-10]: Ed.: Compare Job 31:20.
 
-[^p304-11]: Ed.: 2 Cor. v. 1.
+[^p304-11]: Ed.: 2 Cor. 5:1.
 
-[^p304-12]: Ed.: 1 Tim. vi. 17.
+[^p304-12]: Ed.: 1 Tim. 6:17.
 
-[^p305-1]: Tr.: "to do good," as Wesley goes on to translate; 1 Tim. vi. 18.
+[^p305-1]: Tr.: "to do good," as Wesley goes on to translate; 1 Tim. 6:18.
 
-[^p305-2]: Ed.: Luke vi. 36.
+[^p305-2]: Ed.: Luke 6:36.
 
-[^p305-3]: Ed.: Tobit iv. 8, *Prayer Book* version (in the offertory sentences).
+[^p305-3]: Ed.: Tobit 4:8, *Prayer Book* version (in the offertory sentences).
 
-[^p305-4]: Ed.: 1 Tim. vi. 18.
+[^p305-4]: Ed.: 1 Tim. 6:18.
 
-[^p305-5]: Ed.: Tobit iv. 9, in the same place.
+[^p305-5]: Ed.: Tobit 4:9, in the same place.
 
-[^p305-6]: Ed.: Matt. x. 8.
+[^p305-6]: Ed.: Matt. 10:8.
 
-[^p305-7]: Ed.: Compare Ps. cxii. 9.
+[^p305-7]: Ed.: Compare Ps. 112:9.
 
-[^p305-8]: Ed.: Isa. lviii. 7.
+[^p305-8]: Ed.: Isa. 58:7.
 
-[^p305-9]: Ed.: Compare Isa. i. 17.
+[^p305-9]: Ed.: Compare Isa. 1:17.
 
-[^p305-10]: Ed.: Job xxix. 13.
+[^p305-10]: Ed.: Job 29:13.
 
-[^p305-11]: Tr.: "to be ready to share"; 1 Tim. vi. 18.
+[^p305-11]: Tr.: "to be ready to share"; 1 Tim. 6:18.
 
-[^p305-12]: Tr.: "in the fellowship," as Wesley goes on to translate; Acts ii. 42.
+[^p305-12]: Tr.: "in the fellowship," as Wesley goes on to translate; Acts 2:42.
 
-[^p305-13]: Ed.: Acts iv. 32.
+[^p305-13]: Ed.: Acts 4:32.
 
-[^p306-1]: Ed.: 1 Tim. vi. 19.
+[^p306-1]: Ed.: 1 Tim. 6:19.
 
-[^p306-2]: Ed.: 1 Cor. iii. 11.
+[^p306-2]: Ed.: 1 Cor. 3:11.
 
-[^p306-3]: Ed.: Compare Gal. i. 8.
+[^p306-3]: Ed.: Compare Gal. 1:8.
 
-[^p306-4]: Ed.: 1 Cor. iii. 8.
+[^p306-4]: Ed.: 1 Cor. 3:8.
 
-[^p306-5]: Ed.: John vi. 27.
+[^p306-5]: Ed.: John 6:27.
 
-[^p306-6]: Ed.: Eccles. ix. 10.
+[^p306-6]: Ed.: Eccles. 9:10.
 
 [^p306-7]: Ed.: Adapted from Samuel Wesley the younger (John Wesley's brother), on the death of William Morgan. The source is given from the editor's memory and has not been checked.
 
-[^p306-8]: Ed.: Rom. ii. 7.
+[^p306-8]: Ed.: Rom. 2:7.
 
-[^p306-9]: Ed.: Rom. ii. 7.
+[^p306-9]: Ed.: Rom. 2:7.
 
 [^p307-1]: Ed.: 1797 reads "an hungered."
 
-[^p307-2]: Ed.: Matt. xxv. 34-36.
+[^p307-2]: Ed.: Matt. 25:34-36.

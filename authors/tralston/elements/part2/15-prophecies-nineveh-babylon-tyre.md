@@ -10,7 +10,7 @@ Besides the prophecies concerning the Jewish nation, some of which we have brief
 
 We will, however, make a few remarks in reference to *Nineveh, Babylon,* and *Tyre.*
 
-*Nineveh* was the ancient capital of Assyria, and was at one time “an exceeding great city, three days’ journey” in circuit, and numbering more than six hundred thousand souls ([Jonah iii. 3]{.iref}). It was in a prosperous condition up to the period at which it comes under the notice of prophecy. Nahum is the prophet who utters the prediction concerning this city, and Diodorus Siculus is the principal historian who records the fulfillment.
+*Nineveh* was the ancient capital of Assyria, and was at one time “an exceeding great city, three days’ journey” in circuit, and numbering more than six hundred thousand souls ([Jonah 3:3]{.iref}). It was in a prosperous condition up to the period at which it comes under the notice of prophecy. Nahum is the prophet who utters the prediction concerning this city, and Diodorus Siculus is the principal historian who records the fulfillment.
 
 The prophet, while yet the hum of business and the noise of revelry and dissipation were heard in the streets and halls of this wicked and voluptuous metropolis, lifted up his voice and pronounced its coming doom. He declared that, suddenly and unexpectedly, the city should be overtaken with a complete and final overthrow. Amid the drunkenness and debauchery of the king, his courtiers, and his soldiers, they were to be defeated and despoiled of their wealth. With flood and flame, their proud capital was to be *totally* and *irretrievably* ruined.[^p655-2] The prophet’s words are: “The Lord will make an utter end of the place. Affliction shall not rise up the second time; she is empty, void, and waste: the Lord will make Nineveh a desolation, and dry like a wilderness. How is she become a desolation—a place for beasts to lie down in!”[^p655-1]
 
@@ -20,9 +20,9 @@ In a little over one century from the announcement of the approaching []{.pb n="
 
 To transcribe all the prophetic scriptures relating to Babylon, would require more space than our plan will allow for the whole subject. All we propose is, a glance at the nature of the Christian evidence derived from this source. The most numerous and important predictions under this head are furnished us by the Prophets Isaiah and Jeremiah. The words of the former, so far as the taking of Babylon by Cyrus and the releasing of the Jews from captivity are concerned, have already been noticed.
 
-We now call attention to the predictions concerning the complete destruction of Babylon, and the utter desolation by which the place it once occupied with so much pride and pomp was to be cursed. In the words of Jeremiah, it was foretold, at a time when Babylon was in all its pride and greatness, that Babylon should “be desolate forever.... Every purpose of the Lord shall be performed against Babylon, to make the land of Babylon a desolation without an inhabitant.... []{.pb n="657"}Babylon shall become heaps, a dwelling-place for dragons, an astonishment and a hissing, without an inhabitant.... Her cities are a desolation, a dry land, and a wilderness, a land wherein no man dwelleth, neither doth any son of man pass thereby.... The wild beasts of the desert with the wild beasts of the islands shall dwell there, and the owls shall dwell therein; and it shall be no more inhabited forever; neither shall it be dwelt in from generation to generation. As God overthrew Sodom and Gomorrah, and the neighbor cities thereof, saith the Lord, so shall no man abide there, neither shall any son of man dwell therein.”[^p657-1] Jer. l., li.
+We now call attention to the predictions concerning the complete destruction of Babylon, and the utter desolation by which the place it once occupied with so much pride and pomp was to be cursed. In the words of Jeremiah, it was foretold, at a time when Babylon was in all its pride and greatness, that Babylon should “be desolate forever.... Every purpose of the Lord shall be performed against Babylon, to make the land of Babylon a desolation without an inhabitant.... []{.pb n="657"}Babylon shall become heaps, a dwelling-place for dragons, an astonishment and a hissing, without an inhabitant.... Her cities are a desolation, a dry land, and a wilderness, a land wherein no man dwelleth, neither doth any son of man pass thereby.... The wild beasts of the desert with the wild beasts of the islands shall dwell there, and the owls shall dwell therein; and it shall be no more inhabited forever; neither shall it be dwelt in from generation to generation. As God overthrew Sodom and Gomorrah, and the neighbor cities thereof, saith the Lord, so shall no man abide there, neither shall any son of man dwell therein.”[^p657-1] Jer. 50, 51.
 
-The Prophet Isaiah speaks as follows: “Babylon, the glory of kingdoms, the beauty of the Chaldees’ excellency, shall be as when God overthrew Sodom and Gomorrah. It shall never be inhabited, neither shall it be dwelt in from generation to generation; neither shall the Arabian pitch tent there; neither shall the shepherds make their fold there. But wild beasts of the desert shall lie there; and their houses shall be full of doleful creatures; and owls shall dwell there, and satyrs shall dance there. And the wild beasts of the islands shall cry in their desolate houses, and dragons in their pleasant palaces.” [Isa. xiii.]{.iref}
+The Prophet Isaiah speaks as follows: “Babylon, the glory of kingdoms, the beauty of the Chaldees’ excellency, shall be as when God overthrew Sodom and Gomorrah. It shall never be inhabited, neither shall it be dwelt in from generation to generation; neither shall the Arabian pitch tent there; neither shall the shepherds make their fold there. But wild beasts of the desert shall lie there; and their houses shall be full of doleful creatures; and owls shall dwell there, and satyrs shall dance there. And the wild beasts of the islands shall cry in their desolate houses, and dragons in their pleasant palaces.” [Isa. 13.]{.iref}
 
 The fact is unquestionable that these predictions were uttered, and recorded in the sacred writings of the Jews, while Babylon was yet in its greatest strength and prosperity. According to the chronology of Horne, Isaiah commenced his prophetic career more than *eight hundred years* before Christ; Jeremiah more than *six hundred years* before Christ; and Jerusalem was taken by Nebuchadnezzar and the Jews carried captive *six hundred and six years* before Christ—while Jeremiah was exercising the prophetic office. But the Jews had been *seventy years* in their captivity before they were delivered by Cyrus; hence it is evident that Isaiah must have delivered his predictions concerning the downfall of Babylon at least two centuries before these calamities commenced; and Jeremiah must have delivered his predictions on the subject about a century before the conquest of Babylon by Cyrus, for he died, as is supposed, in Egypt, in a year or two after the commencement of the captivity, having exercised his prophetic office more than forty years.
 
@@ -44,17 +44,17 @@ Secondly. It was foretold that, after an interval of *seventy years,* the city s
 
 After the destruction of Tyre by Nebuchadnezzar, it was rebuilt on an island a short distance from the site of the old city. It was predicted that this second city should be *consumed by fire.* This overthrow of the *second* or *insular* Tyre was the work of Alexander the Great. It required him a seven months’ siege and immense labor to take the city. Using the rubbish and the dilapidated materials of the old city, he built a causeway from the main land to the island, so that his forces could pass over and bring their engines of war to play upon the walls of the city. Alexander exercised great cruelty toward such as fell into his hands in the taking of Tyre. Eight thousand he put to the sword, two thousand he crucified, and thirty thousand he sold for slaves.
 
-The taking of the city by Nebuchadnezzar is foretold by Ezekiel. [Ezek. xxvi. 7-12]{.iref}.
+The taking of the city by Nebuchadnezzar is foretold by Ezekiel. [Ezek. 26:7-12]{.iref}.
 
-The *seventy years* of desolation that were to intervene before the restoration of the city were foretold by Isaiah and Jeremiah. [Isa. xxiii. 15-18]{.iref}; [Jer. xxv. 11, 12]{.iref}.
+The *seventy years* of desolation that were to intervene before the restoration of the city were foretold by Isaiah and Jeremiah. [Isa. 23:15-18]{.iref}; [Jer. 25:11, 12]{.iref}.
 
-The taking of the insular city by Alexander was predicted by []{.pb n="661"}Isaiah, Ezekiel, and Zechariah. [Isa. xxiii. 6]{.iref}; [Ezek. xxvii. 32]{.iref}; [Zech. ix. 3, 4]{.iref}.
+The taking of the insular city by Alexander was predicted by []{.pb n="661"}Isaiah, Ezekiel, and Zechariah. [Isa. 23:6]{.iref}; [Ezek. 27:32]{.iref}; [Zech. 9:3, 4]{.iref}.
 
 That all these prophecies were fulfilled with great exactitude, is testified by the histories of Josephus, Diodorus Siculus, and Quintus Curtius.
 
 But the point which we wish more particularly to note is, the prediction that Tyre should be finally destroyed, and so utterly blotted out as to become “like the top of a rock,”[^p661-1] and “should be built no more.”
 
-Ezekiel says: “And they shall destroy the walls of Tyrus, and break down her towers: I will also scrape her dust from her, and make her like the top of a rock. It shall be a place for the spreading of nets in the midst of the sea.” [Ezek. xxvi. 4, 5]{.iref}. Again, in the fourteenth verse, he repeats: “And I will make thee like the top of a rock: thou shalt be a place to spread nets upon; thou shalt be built no more.” Again: “I will make thee a terror, and thou shalt be no more.” [Verse 21]{.iref to="Ezek. xxvi. 21"}.
+Ezekiel says: “And they shall destroy the walls of Tyrus, and break down her towers: I will also scrape her dust from her, and make her like the top of a rock. It shall be a place for the spreading of nets in the midst of the sea.” [Ezek. 26:4, 5]{.iref}. Again, in the fourteenth verse, he repeats: “And I will make thee like the top of a rock: thou shalt be a place to spread nets upon; thou shalt be built no more.” Again: “I will make thee a terror, and thou shalt be no more.” [Verse 21]{.iref to="Ezek. 26:21"}.
 
 In reference to these prophecies, there is a seeming discrepancy—Tyre is to “be no more,” and yet it is still to be “like the top of a rock—a place to spread nets upon.” But how exactly is this explained by the event of the fulfillment! for the old part of the city has never been rebuilt—“thou shalt be built no more;” but where the insular city stood there are a few miserable inhabitants who subsist mainly by fishing, and “spread their nets” to dry “upon the rock.”
 
@@ -100,19 +100,19 @@ Another thing to be considered in regard to these predictions concerning particu
 
 :::
 
-[^p655-1]: Ed.: See [Nah. i. 8, 9; ii. 10]{.iref}; and [Zeph. ii. 13, 15]{.iref}.
+[^p655-1]: Ed.: See [Nah. 1:8, 9; 2:10]{.iref}; and [Zeph. 2:13, 15]{.iref}.
 
-[^p657-1]: Ed.: See [Jer. li. 26, 29]{.iref}, and l. 39, 40.
+[^p657-1]: Ed.: See [Jer. 51:26, 29]{.iref}, and 50:39, 40.
 
-[^p657-2]: Ed.: [Dan. iv. 30]{.iref}.
+[^p657-2]: Ed.: [Dan. 4:30]{.iref}.
 
-[^p658-1]: Ed.: [Isa. xxi. 9]{.iref}; [Rev. xiv. 8]{.iref}.
+[^p658-1]: Ed.: [Isa. 21:9]{.iref}; [Rev. 14:8]{.iref}.
 
-[^p660-1]: Ed.: [Ezek. xxvi. 14]{.iref}.
+[^p660-1]: Ed.: [Ezek. 26:14]{.iref}.
 
-[^p661-1]: Ed.: [Ezek. xxvi. 4]{.iref}; [Ezek. xxvi. 14]{.iref}.
+[^p661-1]: Ed.: [Ezek. 26:4]{.iref}; [Ezek. 26:14]{.iref}.
 
-[^p663-1]: Ed.: [2 Pet. i. 21]{.iref}.
+[^p663-1]: Ed.: [2 Pet. 1:21]{.iref}.
 
 [^p655-2]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

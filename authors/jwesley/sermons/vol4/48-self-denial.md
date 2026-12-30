@@ -6,7 +6,7 @@ title: "Sermon 48. Self-Denial"
 
 ## Sermon 48. Self-Denial
 
-[[Luke]{.sc} ix. 23.]{.epi}[^p3-1]
+[[Luke]{.sc} 9:23.]{.epi}[^p3-1]
 
 *And he said to them all, If any man will come after me, let him deny himself, and take up his cross daily, and follow me.*
 
@@ -74,29 +74,29 @@ It is true, this may be partly owing in some cases, to the want of the means of 
 
 [^p3-1]: Ed.: The text is that of Wesley's *Works*, vol. IV (Bristol, 1771), pp. 3-21. The sermon was first printed in *Sermons on Several Occasions*, vol. IV (1760), and the text has been compared with two different printings of that volume, one by John Grabham alone and one by J. Grabham and W. Pine. Differences of wording are given in the notes.
 
-[^p4-1]: Ed.: Compare Luke ix. 23.
+[^p4-1]: Ed.: Compare Luke 9:23.
 
-[^p4-2]: Ed.: Compare Col. ii. 18.
+[^p4-2]: Ed.: Compare Col. 2:18.
 
-[^p5-1]: Ed.: Ps. cxix. 96.
+[^p5-1]: Ed.: Ps. 119:96.
 
-[^p7-1]: Ed.: Compare 2 Tim. iii. 5.
+[^p7-1]: Ed.: Compare 2 Tim. 3:5.
 
-[^p7-2]: Ed.: Heb. vi. 5.
+[^p7-2]: Ed.: Heb. 6:5.
 
-[^p8-1]: Ed.: Compare Rom. x. 3.
+[^p8-1]: Ed.: Compare Rom. 10:3.
 
-[^p8-2]: Ed.: Compare 2 Cor. xi. 3.
+[^p8-2]: Ed.: Compare 2 Cor. 11:3.
 
-[^p8-3]: Ed.: Compare 2 Cor. iii. 3.
+[^p8-3]: Ed.: Compare 2 Cor. 3:3.
 
 [^p9-1]: Ed.: 1760 (both printings) reads "every intelligent nature."
 
-[^p9-2]: Ed.: Ps. c. 3.
+[^p9-2]: Ed.: Ps. 100:3.
 
-[^p9-3]: Ed.: Ps. li. 5, in the Prayer-book version.
+[^p9-3]: Ed.: Ps. 51:5, in the Prayer-book version.
 
-[^p10-1]: Ed.: Compare Ecclus. ii. 12.
+[^p10-1]: Ed.: Compare Ecclus. 2:12.
 
 [^p10-2]: Ed.: 1771 prints "his one," as does 1760 (Grabham and Pine); corrected from 1760 (Grabham).
 
@@ -104,136 +104,136 @@ It is true, this may be partly owing in some cases, to the want of the means of 
 
 [^p10-4]: Ed.: 1760 (both printings) reads "But by following it in any thing," which the sentence needs. 1771 is left as printed.
 
-[^p11-1]: Ed.: Compare Heb. xii. 1.
+[^p11-1]: Ed.: Compare Heb. 12:1.
 
-[^p11-2]: Ed.: Compare Heb. xii. 11.
+[^p11-2]: Ed.: Compare Heb. 12:11.
 
-[^p11-3]: Ed.: 2 Pet. ii. 21.
+[^p11-3]: Ed.: 2 Pet. 2:21.
 
-[^p11-4]: Ed.: Compare Matt. v. 29, 30.
+[^p11-4]: Ed.: Compare Matt. 5:29, 30.
 
-[^p12-1]: Ed.: Heb. iv. 12.
+[^p12-1]: Ed.: Heb. 4:12.
 
-[^p12-2]: Ed.: Compare Mal. iii. 2, 3.
+[^p12-2]: Ed.: Compare Mal. 3:2, 3.
 
-[^p12-3]: Ed.: Compare Matt. xix. 21.
+[^p12-3]: Ed.: Compare Matt. 19:21.
 
-[^p12-4]: Ed.: Matt. xix. 22.
+[^p12-4]: Ed.: Matt. 19:22.
 
-[^p12-5]: Ed.: Compare Luke xiv. 27.
+[^p12-5]: Ed.: Compare Luke 14:27.
 
-[^p13-1]: Ed.: Compare 1 Cor. x. 13. Wesley gives the last words in his own translation, after the Greek.
+[^p13-1]: Ed.: Compare 1 Cor. 10:13. Wesley gives the last words in his own translation, after the Greek.
 
-[^p13-2]: Ed.: Compare Jer. xviii. 6.
+[^p13-2]: Ed.: Compare Jer. 18:6.
 
-[^p13-3]: Ed.: Compare Heb. xii. 10.
+[^p13-3]: Ed.: Compare Heb. 12:10.
 
-[^p14-1]: Ed.: Compare Matt. v. 29, 30.
+[^p14-1]: Ed.: Compare Matt. 5:29, 30.
 
 [^p14-2]: Ed.: 1771 misprints "discipling."
 
 [^p14-3]: Ed.: 1771 misprints "acts."
 
-[^p15-1]: Ed.: Compare James i. 21.
+[^p15-1]: Ed.: Compare James 1:21.
 
-[^p15-2]: Ed.: Eph. ii. 1.
+[^p15-2]: Ed.: Eph. 2:1.
 
 [^p15-3]: Ed.: 1760 (both printings) reads "to the Lord."
 
-[^p15-4]: Ed.: Compare Rom. i. 21.
+[^p15-4]: Ed.: Compare Rom. 1:21.
 
-[^p15-5]: Ed.: Compare Rom. xiii. 11.
+[^p15-5]: Ed.: Compare Rom. 13:11.
 
-[^p15-6]: Ed.: Compare Ps. xiii. 3.
+[^p15-6]: Ed.: Compare Ps. 13:3.
 
-[^p16-1]: Ed.: Compare Matt. v. 4.
+[^p16-1]: Ed.: Compare Matt. 5:4.
 
-[^p16-2]: Ed.: Compare Matt. iii. 8.
+[^p16-2]: Ed.: Compare Matt. 3:8.
 
-[^p16-3]: Ed.: Compare Isa. i. 16, 17.
+[^p16-3]: Ed.: Compare Isa. 1:16, 17.
 
-[^p16-4]: Ed.: Compare Heb. xii. 1.
+[^p16-4]: Ed.: Compare Heb. 12:1.
 
 [^p16-5]: Ed.: 1760 (both printings) reads "circumstance."
 
-[^p16-6]: Ed.: Heb. vi. 5.
+[^p16-6]: Ed.: Heb. 6:5.
 
-[^p16-7]: Ed.: 2 Cor. iv. 6.
+[^p16-7]: Ed.: 2 Cor. 4:6.
 
-[^p16-8]: Ed.: Compare Phil. iv. 7; Col. iii. 15.
+[^p16-8]: Ed.: Compare Phil. 4:7; Col. 3:15.
 
-[^p16-9]: Ed.: Compare Rom. v. 5.
+[^p16-9]: Ed.: Compare Rom. 5:5.
 
-[^p16-10]: Ed.: Compare Judges xvi. 7.
+[^p16-10]: Ed.: Compare Judges 16:7.
 
-[^p16-11]: Ed.: Compare 2 Cor. iv. 18.
+[^p16-11]: Ed.: Compare 2 Cor. 4:18.
 
-[^p16-12]: Ed.: Compare Heb. xi. 27.
+[^p16-12]: Ed.: Compare Heb. 11:27.
 
-[^p16-13]: Ed.: Compare Matt. xxiv. 12.
+[^p16-13]: Ed.: Compare Matt. 24:12.
 
-[^p16-14]: Ed.: Compare Eph. iv. 27, 30.
+[^p16-14]: Ed.: Compare Eph. 4:27, 30.
 
-[^p16-15]: Ed.: Compare Ps. lxxxv. 8.
+[^p16-15]: Ed.: Compare Ps. 85:8.
 
-[^p17-1]: Ed.: Compare 2 Tim. i. 6.
+[^p17-1]: Ed.: Compare 2 Tim. 1:6.
 
-[^p17-2]: Ed.: Compare Eph. vi. 18.
+[^p17-2]: Ed.: Compare Eph. 6:18.
 
-[^p17-3]: Ed.: Compare 1 Tim. i. 19.
+[^p17-3]: Ed.: Compare 1 Tim. 1:19.
 
-[^p17-4]: Ed.: Compare Rom. viii. 15, 16. 1771 misprints "he his a child."
+[^p17-4]: Ed.: Compare Rom. 8:15, 16. 1771 misprints "he his a child."
 
-[^p17-5]: Ed.: Compare Heb. vi. 1.
+[^p17-5]: Ed.: Compare Heb. 6:1.
 
 [^p17-6]: Ed.: 1760 (both printings) reads "as once," that is, as he once was.
 
-[^p17-7]: Ed.: Compare Matt. v. 6.
+[^p17-7]: Ed.: Compare Matt. 5:6.
 
-[^p17-8]: Ed.: Compare Ps. xlii. 1.
+[^p17-8]: Ed.: Compare Ps. 42:1.
 
-[^p17-9]: Ed.: Compare Heb. xii. 3.
+[^p17-9]: Ed.: Compare Heb. 12:3.
 
-[^p17-10]: Ed.: Compare James ii. 22.
+[^p17-10]: Ed.: Compare James 2:22.
 
-[^p17-11]: Ed.: Compare Rom. xii. 12.
+[^p17-11]: Ed.: Compare Rom. 12:12.
 
-[^p17-12]: Ed.: Compare Tobit iv. 8.
+[^p17-12]: Ed.: Compare Tobit 4:8.
 
-[^p17-13]: Ed.: 1 Pet. iv. 11.
+[^p17-13]: Ed.: 1 Pet. 4:11.
 
-[^p18-1]: Ed.: Compare Ps. xxxix. 3, in the Prayer-book version.
+[^p18-1]: Ed.: Compare Ps. 39:3, in the Prayer-book version.
 
-[^p19-1]: Ed.: Compare Heb. x. 39.
+[^p19-1]: Ed.: Compare Heb. 10:39.
 
-[^p19-2]: Ed.: Compare Phil. iii. 14.
+[^p19-2]: Ed.: Compare Phil. 3:14.
 
-[^p19-3]: Ed.: Compare Matt. xxii. 29.
+[^p19-3]: Ed.: Compare Matt. 22:29.
 
-[^p19-4]: Ed.: Eph. v. 6.
+[^p19-4]: Ed.: Eph. 5:6.
 
-[^p19-5]: Ed.: Compare Dan. v. 27.
+[^p19-5]: Ed.: Compare Dan. 5:27.
 
-[^p19-6]: Ed.: Compare John v. 35.
+[^p19-6]: Ed.: Compare John 5:35.
 
 [^p20-1]: Ed.: Count Zinzendorf said something very like this to Wesley, "Abnegationem omnem respuimus, conculcamus" ("We reject all self-denial, we trample upon it"), in the conversation that Wesley gives in his *Journal* under 3 September 1741. The *Journal* is quoted from memory. Wesley translates the words here himself.
 
 [^p20-2]: Ed.: The man is not named. The words just quoted make it likely that Zinzendorf is meant; the editor has not found this saying of his.
 
-[^p20-3]: Ed.: Compare Acts xx. 26.
+[^p20-3]: Ed.: Compare Acts 20:26.
 
-[^p20-4]: Ed.: Compare Isa. xxviii. 10.
+[^p20-4]: Ed.: Compare Isa. 28:10.
 
-[^p20-5]: Ed.: Compare Acts xxiv. 16.
+[^p20-5]: Ed.: Compare Acts 24:16.
 
-[^p20-6]: Ed.: Compare 1 Tim. iv. 16.
+[^p20-6]: Ed.: Compare 1 Tim. 4:16.
 
 [^p20-7]: Ed.: 1771 misprints "Take are."
 
 [^p21-1]: Ed.: 1760 (both printings) reads "which will occur."
 
-[^p21-2]: Ed.: Compare Luke ix. 62.
+[^p21-2]: Ed.: Compare Luke 9:62.
 
 [^p21-3]: Ed.: 1760 (both printings) reads "and perseveringly enduring therein."
 
-[^p21-4]: Ed.: Compare Eccles. xii. 7.
+[^p21-4]: Ed.: Compare Eccles. 12:7.

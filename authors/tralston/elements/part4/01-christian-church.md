@@ -42,4 +42,4 @@ In the ensuing chapters, the following leading positions will be found, with mor
 
 12\. The rulers of the Church, in administering its government, are bound to observe the laws laid down in Scripture; nor have they a right to adopt any regulation inconsistent therewith.
 
-[^p858-1]: Ed.: See [Matt. xxviii. 20]{.iref}.
+[^p858-1]: Ed.: See [Matt. 28:20]{.iref}.

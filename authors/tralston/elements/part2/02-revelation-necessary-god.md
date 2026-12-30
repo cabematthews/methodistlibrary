@@ -88,10 +88,10 @@ And what has been the character of the *temple service* among pagans generally? 
 
 :::
 
-[^p552-1]: Ed.: See [Rom. i. 21]{.iref}.
+[^p552-1]: Ed.: See [Rom. 1:21]{.iref}.
 
-[^p552-2]: Ed.: See [Rom. i. 25]{.iref}.
+[^p552-2]: Ed.: See [Rom. 1:25]{.iref}.
 
-[^p552-3]: Ed.: [1 Cor. viii. 5]{.iref}.
+[^p552-3]: Ed.: [1 Cor. 8:5]{.iref}.
 
 [^p550-1]: Tr.: “at first sight.”

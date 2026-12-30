@@ -58,145 +58,145 @@ Peter was always warm and earnest. A thought []{.pb n="30"}of his had hardly tim
 
 The final proof given by Peter, that he was waiting indeed, making all preparation[^p31-2] for the event, was in calling upon his brethren to fill up the number of the Apostles. One had fallen. His place was vacant; and another was to take his “bishopric.” Peter concluded that they were to fill up this vacancy, and called upon the company to select two men. No one objected, that it remained to be seen whether they should be endued with power, or not. All acted as feeling the certainty that the Holy Spirit was about to come, and the apostolic commission[^p31-3][^p31-4][^p31-5] to be fulfilled to the ends of the earth.
 
-[^p13-1]: Ed.: [Acts i. 5]{.iref}.
+[^p13-1]: Ed.: [Acts 1:5]{.iref}.
 
-[^p13-2]: Ed.: [Luke xxiv. 52]{.iref}.
+[^p13-2]: Ed.: [Luke 24:52]{.iref}.
 
-[^p13-3]: Luke xxiv. 53.
+[^p13-3]: Luke 24:53.
 
-[^p13-4]: Ed.: [Acts i. 13]{.iref}.
+[^p13-4]: Ed.: [Acts 1:13]{.iref}.
 
 [^p13-5]: Ed.: 1885 reads “pass away from.”
 
 [^p14-1]: Ed.: 1885 omits “they.”
 
-[^p14-2]: Ed.: [Acts i. 14]{.iref}.
+[^p14-2]: Ed.: [Acts 1:14]{.iref}.
 
 [^p14-3]: Ed.: For “would they” 1885 reads “they would.”
 
 [^p14-4]: Ed.: 1859 reads “infinite.”
 
-[^p14-5]: Ed.: [1 Tim. iii. 16]{.iref}.
+[^p14-5]: Ed.: [1 Tim. 3:16]{.iref}.
 
-[^p14-6]: Ed.: [Mark xvi. 19]{.iref}.
+[^p14-6]: Ed.: [Mark 16:19]{.iref}.
 
 [^p14-7]: Ed.: 1885 reads “an ordinary observer.”
 
-[^p15-1]: Ed.: See [2 Cor. iv. 17]{.iref}.
+[^p15-1]: Ed.: See [2 Cor. 4:17]{.iref}.
 
-[^p15-2]: Ed.: [Isa. lii. 14]{.iref}.
+[^p15-2]: Ed.: [Isa. 52:14]{.iref}.
 
-[^p15-3]: Ed.: [Heb. i. 3]{.iref}.
+[^p15-3]: Ed.: [Heb. 1:3]{.iref}.
 
-[^p15-4]: Ed.: [John xiv. 28]{.iref}.
+[^p15-4]: Ed.: [John 14:28]{.iref}.
 
 [^p15-5]: Ed.: 1885 reads “of the atonement.”
 
 [^p16-1]: Ed.: 1885 reads “what was the.”
 
-[^p16-2]: Ed.: See [Rev. iii. 21]{.iref}.
+[^p16-2]: Ed.: See [Rev. 3:21]{.iref}.
 
 [^p16-3]: Ed.: 1885 reads “thine.”
 
-[^p16-4]: Ed.: [John i. 2]{.iref}.
+[^p16-4]: Ed.: [John 1:2]{.iref}.
 
-[^p16-5]: Ed.: See [Luke i. 46, 47]{.iref}.
+[^p16-5]: Ed.: See [Luke 1:46, 47]{.iref}.
 
-[^p16-6]: Ed.: See [Exod. xxviii. 29]{.iref}; [Heb. vi. 19, 20]{.iref}; [Heb. vii. 25]{.iref}.
+[^p16-6]: Ed.: See [Exod. 28:29]{.iref}; [Heb. 6:19, 20]{.iref}; [Heb. 7:25]{.iref}.
 
-[^p17-1]: John xvi. 23, 24.
+[^p17-1]: John 16:23, 24.
 
-[^p17-2]: Ed.: [Phil. ii. 9]{.iref}.
+[^p17-2]: Ed.: [Phil. 2:9]{.iref}.
 
 [^p17-3]: Ed.: 1859 reads “on high.”
 
-[^p17-4]: Ed.: [Phil. ii. 10]{.iref}.
+[^p17-4]: Ed.: [Phil. 2:10]{.iref}.
 
-[^p17-5]: Ed.: [Rev. v. 12]{.iref}.
+[^p17-5]: Ed.: [Rev. 5:12]{.iref}.
 
-[^p17-6]: Ed.: [John viii. 56]{.iref}.
+[^p17-6]: Ed.: [John 8:56]{.iref}.
 
 [^p17-7]: Ed.: For “tongue would speak” 1859 reads “voice would sing.”
 
-[^p17-8]: Ed.: [Psalm xlv. 1]{.iref}.
+[^p17-8]: Ed.: [Psalm 45:1]{.iref}.
 
-[^p19-1]: Col. i. 19, 20.
+[^p19-1]: Col. 1:19, 20.
 
-[^p20-1]: Ed.: See [Rom. iii. 25]{.iref}.
+[^p20-1]: Ed.: See [Rom. 3:25]{.iref}.
 
-[^p20-2]: Ed.: [John xi. 22]{.iref}.
+[^p20-2]: Ed.: [John 11:22]{.iref}.
 
 [^p20-3]: Ed.: For “be her confidence” 1859 reads “it be.”
 
-[^p21-1]: Ed.: [John xv. 7]{.iref}.
+[^p21-1]: Ed.: [John 15:7]{.iref}.
 
-[^p21-2]: Ed.: [Matt. xxi. 22]{.iref}.
+[^p21-2]: Ed.: [Matt. 21:22]{.iref}.
 
 [^p21-3]: Ed.: 1859 reads “dead.”
 
 [^p22-1]: Ed.: 1885 begins a new section here: “II. Ten Days of Waiting.”
 
-[^p22-2]: Ed.: [Luke ix. 31]{.iref}.
+[^p22-2]: Ed.: [Luke 9:31]{.iref}.
 
-[^p22-3]: Ed.: [John xvii. 1]{.iref}.
+[^p22-3]: Ed.: [John 17:1]{.iref}.
 
-[^p22-4]: Ed.: [1 John iii. 1]{.iref}.
+[^p22-4]: Ed.: [1 John 3:1]{.iref}.
 
-[^p23-1]: Ed.: [John iii. 16]{.iref}.
+[^p23-1]: Ed.: [John 3:16]{.iref}.
 
-[^p23-2]: Ed.: See [Mark iii. 17]{.iref}.
+[^p23-2]: Ed.: See [Mark 3:17]{.iref}.
 
 [^p23-3]: Ed.: 1859 omits this passage, from “Was it on that day” to “the child of charity.”
 
-[^p23-4]: Ed.: See [Rev. v. 6]{.iref}.
+[^p23-4]: Ed.: See [Rev. 5:6]{.iref}.
 
 [^p25-1]: Ed.: 1859 reads “terms.”
 
-[^p25-2]: Ed.: See [John xiv. 12]{.iref}.
+[^p25-2]: Ed.: See [John 14:12]{.iref}.
 
-[^p25-3]: Ed.: See [Acts ii. 1]{.iref}.
+[^p25-3]: Ed.: See [Acts 2:1]{.iref}.
 
-[^p25-4]: Ed.: [Acts i. 8]{.iref}.
+[^p25-4]: Ed.: [Acts 1:8]{.iref}.
 
-[^p25-5]: Ed.: See [Luke xxiv. 49]{.iref}.
+[^p25-5]: Ed.: See [Luke 24:49]{.iref}.
 
 [^p26-1]: Ed.: For “the words of Elisha stronger” 1859 reads “and those of Elisha.”
 
-[^p26-2]: Ed.: See [Dan. v. 1]{.iref}.
+[^p26-2]: Ed.: See [Dan. 5:1]{.iref}.
 
-[^p26-3]: Ed.: [Luke xxiv. 46, 47]{.iref}.
+[^p26-3]: Ed.: [Luke 24:46, 47]{.iref}.
 
-[^p27-1]: Ed.: [Matt. ix. 2]{.iref}.
+[^p27-1]: Ed.: [Matt. 9:2]{.iref}.
 
 [^p27-2]: Ed.: 1885 reads “who now lifted.”
 
 [^p27-3]: Ed.: For “day wears” 1885 reads “days wear.”
 
-[^p27-4]: Ed.: [John xxi. 3]{.iref}.
+[^p27-4]: Ed.: [John 21:3]{.iref}.
 
-[^p28-1]: Ed.: See [Matt. xxvi. 56]{.iref}.
+[^p28-1]: Ed.: See [Matt. 26:56]{.iref}.
 
 [^p28-2]: Ed.: For “a Teacher” 1885 reads “Teacher; had often.”
 
 [^p28-3]: Ed.: 1885 omits “and.”
 
-[^p28-4]: Ed.: [Matt. xvii. 17]{.iref}.
+[^p28-4]: Ed.: [Matt. 17:17]{.iref}.
 
-[^p28-5]: Ed.: [Luke ix. 55]{.iref}.
+[^p28-5]: Ed.: [Luke 9:55]{.iref}.
 
-[^p28-6]: Ed.: [John xxi. 15]{.iref}.
+[^p28-6]: Ed.: [John 21:15]{.iref}.
 
-[^p28-7]: Ed.: [John xiv. 9]{.iref}.
+[^p28-7]: Ed.: [John 14:9]{.iref}.
 
-[^p29-1]: Ed.: [John xx. 27]{.iref}.
+[^p29-1]: Ed.: [John 20:27]{.iref}.
 
-[^p29-2]: Ed.: See [Matt. ix. 12]{.iref}.
+[^p29-2]: Ed.: See [Matt. 9:12]{.iref}.
 
 [^p29-3]: Ed.: For “because they were feeble, and” 1859 reads “because He loved them; and they.”
 
 [^p29-4]: Ed.: 1885 reads “any.”
 
-[^p30-1]: Ed.: [Mark xvi. 15]{.iref}.
+[^p30-1]: Ed.: [Mark 16:15]{.iref}.
 
 [^p31-1]: Ed.: For “Is not His instruction” 1885 reads “Is not His instructions.”
 

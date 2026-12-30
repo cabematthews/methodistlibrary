@@ -62,7 +62,7 @@ Thus have we seen that there is but *one* God, and that in the unity of this God
 
 \(4) In the conclusion of the last chapter of 2 Corinthians, we have *this solemn form of benediction:* “The grace of the *Lord Jesus Christ,* and the love of *God,* and the communion of the *Holy Ghost,* be with you all.”[^p62-4] This benediction is virtually the offering up of a prayer to the three personages here specified; and from any thing that appears, they are all petitioned with equal solemnity and reverence. If they be not all divine, how could the apostle ever again admonish the Corinthians against idolatry? Surely he had presented them an example of direct homage and supreme worship to a creature!
 
-[]{.pb n="63"}Thus have we seen the doctrine of the Trinity, or three persons in one God, abundantly established from the Scriptures; first, as necessarily implied in the admitted or established facts, that there is but one God, that God the Father is God, that God the Son is God, and that God the Holy Spirit is God; secondly, we have seen it confirmed by frequent allusions, more or less explicit, in different parts of the Scriptures, to the several persons of the Godhead. We now close our argument with a single quotation from [1 John v. 7]{.iref}, which embodies in one verse the whole doctrine of the Trinity: “For there are *three* that bear record in heaven, the *Father,* the Word, and the *Holy Ghost,* and *these three are one.”*
+[]{.pb n="63"}Thus have we seen the doctrine of the Trinity, or three persons in one God, abundantly established from the Scriptures; first, as necessarily implied in the admitted or established facts, that there is but one God, that God the Father is God, that God the Son is God, and that God the Holy Spirit is God; secondly, we have seen it confirmed by frequent allusions, more or less explicit, in different parts of the Scriptures, to the several persons of the Godhead. We now close our argument with a single quotation from [1 John 5:7]{.iref}, which embodies in one verse the whole doctrine of the Trinity: “For there are *three* that bear record in heaven, the *Father,* the Word, and the *Holy Ghost,* and *these three are one.”*
 
 III\. In the last place, we notice the principal *objection* which has been urged against this doctrine. It is this: that “the doctrine of the Trinity is incomprehensible, and requires us to believe in mysteries.” To which we reply, that the question with us ought not to be whether we can comprehend the doctrine or not, but whether it is a doctrine declared in the Scriptures or not. If the latter can be established, then the circumstance of its being plain or mysterious to our understanding cannot affect our obligations to believe it in the least. It should be enough for us to know that God has spoken; and what he has declared we are bound to believe, or discard the whole Bible.
 
@@ -136,22 +136,22 @@ The Bible doctrine of the Trinity is one of those sublime and glorious mysteries
 
 :::
 
-[^p60-1]: Ed.: [Ex. xx. 3]{.iref}.
+[^p60-1]: Ed.: [Ex. 20:3]{.iref}.
 
-[^p61-1]: Ed.: See [Heb. i. 3]{.iref}.
+[^p61-1]: Ed.: See [Heb. 1:3]{.iref}.
 
-[^p62-1]: Ed.: [Gen. i. 26]{.iref}.
+[^p62-1]: Ed.: [Gen. 1:26]{.iref}.
 
-[^p62-2]: Ed.: [Gen. i. 2]{.iref}.
+[^p62-2]: Ed.: [Gen. 1:2]{.iref}.
 
-[^p62-3]: Ed.: [Gen. iii. 22]{.iref}.
+[^p62-3]: Ed.: [Gen. 3:22]{.iref}.
 
-[^p62-4]: Ed.: [2 Cor. xiii. 14]{.iref}.
+[^p62-4]: Ed.: [2 Cor. 13:14]{.iref}.
 
-[^p65-1]: Ed.: [John xi. 25]{.iref}.
+[^p65-1]: Ed.: [John 11:25]{.iref}.
 
-[^p65-2]: Ed.: [1 Cor. ii. 9]{.iref}.
+[^p65-2]: Ed.: [1 Cor. 2:9]{.iref}.
 
-[^p66-1]: Ed.: See [Mark ix. 24]{.iref}.
+[^p66-1]: Ed.: See [Mark 9:24]{.iref}.
 
 [^p61-2]: Ed.: No hyphen can be seen at the end of the line in the printed page.

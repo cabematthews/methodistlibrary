@@ -6,7 +6,7 @@ title: "Sermon 17. The Circumcision of the Heart"
 
 ## Sermon 17. The Circumcision of the Heart
 
-[[Rom.]{.sc} ii. 29.]{.epi}[^p3-1][^p3-2]
+[[Rom.]{.sc} 2:29.]{.epi}[^p3-1][^p3-2]
 
 *Circumcision is that of the heart, in the spirit and not in the letter.*[^p3-3]
 
@@ -72,226 +72,226 @@ No man, I say, has a title to the praise of God, till he feels his want of God: 
 
 [^p3-2]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 3-20. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p3-3]: Ed.: Rom. ii. 29.
+[^p3-3]: Ed.: Rom. 2:29.
 
-[^p3-4]: Ed.: Acts xvii. 18.
+[^p3-4]: Ed.: Acts 17:18.
 
 [^p3-5]: Ed.: The source of the quotation has not been found.
 
-[^p3-6]: Ed.: Acts xvii. 20.
+[^p3-6]: Ed.: Acts 17:20.
 
-[^p3-7]: Ed.: Acts xvii. 18.
+[^p3-7]: Ed.: Acts 17:18.
 
-[^p4-1]: Ed.: 1 Cor. ii. 14.
+[^p4-1]: Ed.: 1 Cor. 2:14.
 
-[^p4-2]: Ed.: 1 Cor. i. 24.
+[^p4-2]: Ed.: 1 Cor. 1:24.
 
-[^p4-3]: Ed.: Rom. ii. 29.
+[^p4-3]: Ed.: Rom. 2:29.
 
-[^p4-4]: Ed.: Rom. ii. 29.
+[^p4-4]: Ed.: Rom. 2:29.
 
-[^p4-5]: Ed.: Matt. xxv. 23.
+[^p4-5]: Ed.: Matt. 25:23.
 
-[^p4-6]: Ed.: Compare 1 Cor. i. 18; iii. 19.
+[^p4-6]: Ed.: Compare 1 Cor. 1:18; 3:19.
 
-[^p5-1]: Ed.: 1 Cor. iv. 5.
+[^p5-1]: Ed.: 1 Cor. 4:5.
 
 [^p5-2]: Ed.: 1797 reads "of the Heart."
 
 [^p5-3]: Ed.: 1797 reads "of the heart."
 
-[^p5-4]: Ed.: 2 Cor. vii. 1.
+[^p5-4]: Ed.: 2 Cor. 7:1.
 
-[^p5-5]: Ed.: Eph. iv. 23: "in the spirit of your mind."
+[^p5-5]: Ed.: Eph. 4:23: "in the spirit of your mind."
 
-[^p5-6]: Ed.: Matt. v. 48.
+[^p5-6]: Ed.: Matt. 5:48.
 
-[^p5-7]: Ed.: Rev. iii. 17.
+[^p5-7]: Ed.: Rev. 3:17.
 
 [^p6-1]: Ed.: 1797 reads "no sound part."
 
-[^p6-2]: Ed.: Compare Ps. lxxxii. 5.
+[^p6-2]: Ed.: Compare Ps. 82:5.
 
-[^p6-3]: Ed.: Phil. ii. 13.
+[^p6-3]: Ed.: Phil. 2:13.
 
-[^p6-4]: Ed.: Eph. iv. 24.
+[^p6-4]: Ed.: Eph. 4:24.
 
-[^p6-5]: Ed.: Compare John v. 41, 44.
+[^p6-5]: Ed.: Compare John 5:41, 44.
 
-[^p6-6]: Ed.: 1 Cor. iv. 3.
+[^p6-6]: Ed.: 1 Cor. 4:3.
 
-[^p6-7]: Ed.: Compare John viii. 44.
+[^p6-7]: Ed.: Compare John 8:44.
 
-[^p7-1]: Ed.: Compare Matt. iii. 9.
+[^p7-1]: Ed.: Compare Matt. 3:9.
 
-[^p7-2]: Ed.: Compare Acts iv. 12.
+[^p7-2]: Ed.: Compare Acts 4:12.
 
-[^p7-3]: Ed.: 2 Cor. x. 4.
+[^p7-3]: Ed.: 2 Cor. 10:4.
 
-[^p7-4]: Ed.: 1 Cor. iii. 19.
+[^p7-4]: Ed.: 1 Cor. 3:19.
 
-[^p8-1]: Ed.: 2 Cor. x. 4, 5.
+[^p8-1]: Ed.: 2 Cor. 10:4, 5.
 
-[^p8-2]: Ed.: Mark ix. 23.
+[^p8-2]: Ed.: Mark 9:23.
 
-[^p8-3]: Ed.: Mark ix. 23; Eph. i. 18.
+[^p8-3]: Ed.: Mark 9:23; Eph. 1:18.
 
-[^p8-4]: Ed.: 1 Cor. vi. 20.
+[^p8-4]: Ed.: 1 Cor. 6:20.
 
-[^p8-5]: Ed.: Eph. i. 19.
+[^p8-5]: Ed.: Eph. 1:19.
 
-[^p8-6]: Ed.: Eph. ii. 5; Rom. viii. 11; 1 John v. 4.
+[^p8-6]: Ed.: Eph. 2:5; Rom. 8:11; 1 John 5:4.
 
-[^p8-7]: Ed.: 1 Tim. i. 15; 1 Pet. ii. 24; 1 John ii. 2.
+[^p8-7]: Ed.: 1 Tim. 1:15; 1 Pet. 2:24; 1 John 2:2.
 
 [^p8-8]: N. B. The following part of this paragraph is now added to the sermon formerly preached.
 
-[^p8-9]: Ed.: Job xix. 25.
+[^p8-9]: Ed.: Job 19:25.
 
-[^p9-1]: Ed.: 1 John ii. 1.
+[^p9-1]: Ed.: 1 John 2:1.
 
-[^p9-2]: Ed.: Gal. ii. 20.
+[^p9-2]: Ed.: Gal. 2:20.
 
-[^p9-3]: Ed.: Col. i. 14.
+[^p9-3]: Ed.: Col. 1:14.
 
-[^p9-4]: Ed.: Heb. ix. 14.
+[^p9-4]: Ed.: Heb. 9:14.
 
-[^p9-5]: Ed.: Rom. vi. 12.
+[^p9-5]: Ed.: Rom. 6:12.
 
-[^p9-6]: Ed.: Rom. vi. 13.
+[^p9-6]: Ed.: Rom. 6:13.
 
-[^p9-7]: Ed.: Compare Heb. vi. 18.
+[^p9-7]: Ed.: Compare Heb. 6:18.
 
-[^p10-1]: Ed.: Compare 1 Pet. i. 4; v. 4.
+[^p10-1]: Ed.: Compare 1 Pet. 1:4; 5:4.
 
-[^p10-2]: Ed.: Rom. ii. 4.
+[^p10-2]: Ed.: Rom. 2:4.
 
-[^p10-3]: Ed.: 1 Cor. xv. 58.
+[^p10-3]: Ed.: 1 Cor. 15:58.
 
-[^p10-4]: Ed.: Eccles. ix. 10.
+[^p10-4]: Ed.: Eccles. 9:10.
 
-[^p10-5]: Ed.: Compare Ecclus. ii. 12.
+[^p10-5]: Ed.: Compare Ecclus. 2:12.
 
-[^p10-6]: Ed.: 1 Cor. ix. 26, 27.
+[^p10-6]: Ed.: 1 Cor. 9:26, 27.
 
-[^p10-7]: Ed.: Compare 2 Tim. ii. 3.
+[^p10-7]: Ed.: Compare 2 Tim. 2:3.
 
-[^p10-8]: Ed.: Rom. xiii. 12.
+[^p10-8]: Ed.: Rom. 13:12.
 
-[^p11-1]: Ed.: 1 John iii. 3.
+[^p11-1]: Ed.: 1 John 3:3.
 
-[^p11-2]: Ed.: 1 Cor. vi. 19.
+[^p11-2]: Ed.: 1 Cor. 6:19.
 
-[^p11-3]: Ed.: Compare Acts x. 14; Rev. xxi. 27.
+[^p11-3]: Ed.: Compare Acts 10:14; Rev. 21:27.
 
-[^p11-4]: Ed.: Ps. xciii. 5.
+[^p11-4]: Ed.: Ps. 93:5.
 
-[^p11-5]: Ed.: Rom. xiii. 10; 1 Tim. i. 5.
+[^p11-5]: Ed.: Rom. 13:10; 1 Tim. 1:5.
 
-[^p11-6]: Ed.: Phil. iv. 8.
+[^p11-6]: Ed.: Phil. 4:8.
 
-[^p12-1]: Ed.: Mark xii. 30.
+[^p12-1]: Ed.: Mark 12:30.
 
-[^p12-2]: Ed.: 1 John iv. 21.
+[^p12-2]: Ed.: 1 John 4:21.
 
-[^p12-3]: Ed.: Exod. xx. 3.
+[^p12-3]: Ed.: Exod. 20:3.
 
-[^p12-4]: Ed.: Mark xii. 29, 30; Exod. xx. 3; Deut. x. 20.
+[^p12-4]: Ed.: Mark 12:29, 30; Exod. 20:3; Deut. 10:20.
 
-[^p12-5]: Ed.: Isa. xxvi. 8.
+[^p12-5]: Ed.: Isa. 26:8.
 
-[^p12-6]: Ed.: 1 John i. 3.
+[^p12-6]: Ed.: 1 John 1:3.
 
-[^p13-1]: Ed.: 1 Cor. vi. 17.
+[^p13-1]: Ed.: 1 Cor. 6:17.
 
 [^p13-2]: Ed.: 1797 reads "you."
 
-[^p13-3]: Ed.: Luke x. 42.
+[^p13-3]: Ed.: Luke 10:42.
 
-[^p13-4]: Ed.: Matt. vi. 22.
+[^p13-4]: Ed.: Matt. 6:22.
 
-[^p13-5]: Ed.: Phil. iii. 14.
+[^p13-5]: Ed.: Phil. 3:14.
 
-[^p13-6]: Ed.: James iv. 8.
+[^p13-6]: Ed.: James 4:8.
 
-[^p14-1]: Ed.: 1 John ii. 16.
+[^p14-1]: Ed.: 1 John 2:16.
 
 [^p14-2]: Ed.: Article IX of the Church of England: "man is very far gone from original righteousness."
 
-[^p14-3]: Ed.: Rom. viii. 7.
+[^p14-3]: Ed.: Rom. 8:7.
 
-[^p14-4]: Ed.: John v. 44.
+[^p14-4]: Ed.: John 5:44.
 
-[^p15-1]: Ed.: Col. ii. 12.
+[^p15-1]: Ed.: Col. 2:12.
 
-[^p15-2]: Ed.: 2 Cor. v. 7.
+[^p15-2]: Ed.: 2 Cor. 5:7.
 
-[^p15-3]: Ed.: Heb. xi. 27; 2 Cor. iv. 18.
+[^p15-3]: Ed.: Heb. 11:27; 2 Cor. 4:18.
 
 [^p15-4]: Ed.: A phrase made familiar by Samuel Clarke's Boyle Lectures of 1705.
 
-[^p15-5]: Ed.: Matt. xxiii. 23.
+[^p15-5]: Ed.: Matt. 23:23.
 
-[^p16-1]: Ed.: Gal. i. 8.
+[^p16-1]: Ed.: Gal. 1:8.
 
-[^p16-2]: Ed.: Rom. viii. 9.
+[^p16-2]: Ed.: Rom. 8:9.
 
-[^p16-3]: Ed.: Rom. viii. 14.
+[^p16-3]: Ed.: Rom. 8:14.
 
-[^p16-4]: Ed.: 1 Cor. iii. 11.
+[^p16-4]: Ed.: 1 Cor. 3:11.
 
-[^p16-5]: Ed.: Rom. viii. 16.
+[^p16-5]: Ed.: Rom. 8:16.
 
 [^p16-6]: Ed.: 1797 reads "see."
 
 [^p16-7]: Ed.: 1797 reads "rejoice."
 
-[^p16-8]: Ed.: Rom. v. 2.
+[^p16-8]: Ed.: Rom. 5:2.
 
-[^p17-1]: Ed.: Heb. xi. 26.
+[^p17-1]: Ed.: Heb. 11:26.
 
-[^p17-2]: Ed.: Heb. xii. 2.
+[^p17-2]: Ed.: Heb. 12:2.
 
-[^p17-3]: Ed.: 2 Cor. iv. 17.
+[^p17-3]: Ed.: 2 Cor. 4:17.
 
-[^p17-4]: Ed.: Compare Eph. ii. 12.
+[^p17-4]: Ed.: Compare Eph. 2:12.
 
-[^p17-5]: Ed.: 1 Pet. i. 3.
+[^p17-5]: Ed.: 1 Pet. 1:3.
 
-[^p17-6]: Ed.: Compare Matt. xxv. 24.
+[^p17-6]: Ed.: Compare Matt. 25:24.
 
-[^p18-1]: Ed.: Luke xiii. 24.
+[^p18-1]: Ed.: Luke 13:24.
 
-[^p18-2]: Ed.: Compare Ps. li. 5.
+[^p18-2]: Ed.: Compare Ps. 51:5.
 
-[^p18-3]: Ed.: Ps. v. 9, *Prayer Book* version.
+[^p18-3]: Ed.: Ps. 5:9, *Prayer Book* version.
 
-[^p18-4]: Ed.: 1 John iii. 3.
+[^p18-4]: Ed.: 1 John 3:3.
 
-[^p18-5]: Ed.: 1 Pet. ii. 21.
+[^p18-5]: Ed.: 1 Pet. 2:21.
 
-[^p18-6]: Ed.: Luke ix. 23.
+[^p18-6]: Ed.: Luke 9:23.
 
-[^p18-7]: Ed.: 2 Cor. xii. 10.
+[^p18-7]: Ed.: 2 Cor. 12:10.
 
-[^p18-8]: Ed.: 2 Cor. xii. 12.
+[^p18-8]: Ed.: 2 Cor. 12:12.
 
 [^p18-9]: Ed.: 1797 reads "insecure."
 
-[^p18-10]: Ed.: 1 Cor. ix. 26.
+[^p18-10]: Ed.: 1 Cor. 9:26.
 
 [^p19-1]: Ed.: *Book of Common Prayer*, Collect for Quinquagesima Sunday.
 
-[^p19-2]: Ed.: 1 Cor. xiii. 1, 2, 3.
+[^p19-2]: Ed.: 1 Cor. 13:1, 2, 3.
 
-[^p19-3]: Ed.: Eccles. i. 7.
+[^p19-3]: Ed.: Eccles. 1:7.
 
-[^p19-4]: Ed.: Compare Rom. xii. 1.
+[^p19-4]: Ed.: Compare Rom. 12:1.
 
-[^p19-5]: Ed.: Exod. xx. 5.
+[^p19-5]: Ed.: Exod. 20:5.
 
 [^p20-1]: Ed.: The sources of these quotations, and of the one that follows, have not been found.
 
-[^p20-2]: Ed.: John vi. 38.
+[^p20-2]: Ed.: John 6:38.
 
-[^p20-3]: Ed.: 1 Cor. x. 31.
+[^p20-3]: Ed.: 1 Cor. 10:31.

@@ -6,11 +6,11 @@ title: "Chapter XLIII. Future Happiness of the Righteous"
 
 ## Chapter XLIII. Future Happiness of the Righteous
 
-Our most exalted conceptions of that felicity which awaits the people of God beyond the boundaries of time must be faint and inadequate. St. John says: “It doth not yet appear what we shall be; but we know that when he shall appear, we shall be like him; for we shall see him as he is.” [1 John iii. 2]{.iref}. St. Paul asserts: “Eye hath not seen, nor ear heard, neither have entered into the heart of man, the things which God hath prepared for them that love him.” [1 Cor. ii. 9]{.iref}. On this subject the pen of inspiration hath used language the most glowing and impressive; yet the most vivid descriptions, and the most sublime metaphors of Holy Writ, are but feeble adumbrations of the ecstatic glories of the heavenly state. These representations furnish us no very definite information as to the *nature* of the heavenly felicity; yet they contain some vivid descriptions of its *sources.* Hence the most we can do on the subject, unless we launch forth on the sea of conjecture, is to consider these *sources* so far as they are revealed in the Bible.
+Our most exalted conceptions of that felicity which awaits the people of God beyond the boundaries of time must be faint and inadequate. St. John says: “It doth not yet appear what we shall be; but we know that when he shall appear, we shall be like him; for we shall see him as he is.” [1 John 3:2]{.iref}. St. Paul asserts: “Eye hath not seen, nor ear heard, neither have entered into the heart of man, the things which God hath prepared for them that love him.” [1 Cor. 2:9]{.iref}. On this subject the pen of inspiration hath used language the most glowing and impressive; yet the most vivid descriptions, and the most sublime metaphors of Holy Writ, are but feeble adumbrations of the ecstatic glories of the heavenly state. These representations furnish us no very definite information as to the *nature* of the heavenly felicity; yet they contain some vivid descriptions of its *sources.* Hence the most we can do on the subject, unless we launch forth on the sea of conjecture, is to consider these *sources* so far as they are revealed in the Bible.
 
 I\. *Character of the* [final home]{.sc} *of the saints.*
 
-1\. It is a *local habitation,* or a *place.* Some have supposed that the Bible descriptions of heaven are not intended to teach that the future home of the redeemed will be any particular locality or *place,* but merely a *state* of blessedness, having no reference to special locality; but this hypothesis is manifestly inconsistent with our Saviour’s explicit teaching. He says: “In my Father’s house are *many mansions:* if it were not so, I would have told you. I go to prepare a *place* for you. And if I go and prepare a *place* for you, I will come again, and receive you unto myself; that *where* I am, *there* ye may be also.” [John xiv. 2, 3]{.iref}. The notion referred to is also contrary to the *prima facie* evidence and general tenor of Scripture. The Bible everywhere speaks of heaven, not only as a *state,* but also as a *place.* Angels are represented as *descending* from heaven to earth, and *ascending* again to heaven. The Son of man is said to have “come from heaven” to our world, and again to have “ascended into heaven, where he was before.”[^p532-1] Such expressions []{.pb n="533"}as these, with which the Bible is replete, can only be consistently interpreted upon the supposition that heaven is a *place.*
+1\. It is a *local habitation,* or a *place.* Some have supposed that the Bible descriptions of heaven are not intended to teach that the future home of the redeemed will be any particular locality or *place,* but merely a *state* of blessedness, having no reference to special locality; but this hypothesis is manifestly inconsistent with our Saviour’s explicit teaching. He says: “In my Father’s house are *many mansions:* if it were not so, I would have told you. I go to prepare a *place* for you. And if I go and prepare a *place* for you, I will come again, and receive you unto myself; that *where* I am, *there* ye may be also.” [John 14:2, 3]{.iref}. The notion referred to is also contrary to the *prima facie* evidence and general tenor of Scripture. The Bible everywhere speaks of heaven, not only as a *state,* but also as a *place.* Angels are represented as *descending* from heaven to earth, and *ascending* again to heaven. The Son of man is said to have “come from heaven” to our world, and again to have “ascended into heaven, where he was before.”[^p532-1] Such expressions []{.pb n="533"}as these, with which the Bible is replete, can only be consistently interpreted upon the supposition that heaven is a *place.*
 
 Again, that heaven is a *place,* as well as a *state,* is demonstrated by the fact that it is now the abode of the glorified humanity of our Saviour, and will ultimately contain the risen bodies of all the saints. It is impossible for us to form any conception of a *body,* however refined, without locating it in some portion of space. That which is composed of a body cannot be omnipresent, and that which is not omnipresent, must exist in a particular located place. Hence it follows—as the bodies of all the redeemed are to be assembled together, in company with the glorified body of our Lord, “that where he is, there they may be also”—that the heavenly mansion in which they are thus to be assembled must be a *located habitation.*
 
@@ -43,7 +43,7 @@ But the question is often asked: Are these descriptions *figurative,* or are the
 
 But in what part of God’s vast universe is the heavenly abode of the saints located? On this question, God has not seen proper to gratify the curiosity of man. The general Scripture presentation is, that heaven is far above us. But what meaning shall we attach to the term “above” in this connection? In reference to our own planet, *down* means toward the earth’s center, and *up* means in the opposite direction. Thus, to our antipodes, *up* and *down* are the very opposite of what they are to us. Hence, so far as such terms are controlled in their import by the earth’s attraction, they can impart no light as to the location of heaven.
 
-Another point fully expressed in Scripture is, that heaven is immensely distant from us. God says: “I dwell in the *high* and holy place.” [Isa. lvii. 15]{.iref}. “As the heaven is *high* above the earth.” [Ps. ciii. 11]{.iref}. “The heaven for *height* . . . is unsearchable.” [Prov. xxv. 3]{.iref}.[^p537-1] St. Paul speaks of Christ having “ascended up *far above all heavens*”[^p537-2]—that is, beyond the bounds of sun, moon, and stars—all the visible heavens. Hence the Scriptures teach, first, that heaven is *above us;* and, secondly, that it is *beyond the bounds of the visible heavens.*
+Another point fully expressed in Scripture is, that heaven is immensely distant from us. God says: “I dwell in the *high* and holy place.” [Isa. 57:15]{.iref}. “As the heaven is *high* above the earth.” [Ps. 103:11]{.iref}. “The heaven for *height* . . . is unsearchable.” [Prov. 25:3]{.iref}.[^p537-1] St. Paul speaks of Christ having “ascended up *far above all heavens*”[^p537-2]—that is, beyond the bounds of sun, moon, and stars—all the visible heavens. Hence the Scriptures teach, first, that heaven is *above us;* and, secondly, that it is *beyond the bounds of the visible heavens.*
 
 Astronomy teaches that our system, of which the sun is the center, is but one of an almost infinite number of systems scattered through the immensity of space; that each fixed star is a sun and center to a system perhaps as extended as ours; and that, far beyond the reach of the strongest telescope, suns and systems innumerable shine forth under the eye and control of the Eternal. Now, the “heaven of heavens”—the throne of God, and the eternal abode of holy angels, and of the redeemed saints—must be *above* all these visible heavens and systems of worlds. Far, far beyond the bounds of those orbs on which the astronomer of earth may gaze, in the grand center of light and perfection, []{.pb n="538"}in an atmosphere purer and more spiritual than ever surrounded globe or world, is, doubtless, the lofty pavilion of God. Here, in the far-off center of the universe, as the great, great central point, we may suppose is the throne of God. Here, amid surrounding worlds, and systems, and *nebula,* the great Creator of all sits upon his throne, “high and lifted up,” wheeling the spheres in their orbits, and swaying his scepter over innumerable worlds of intelligent beings. And here, in a manner to us incomprehensible, he is “over all, God blessed *forever.*”[^p538-1] And here is that glorious and eternal habitation where the Son shares with the Father “the glory which he had with him before the world was;” and *here,* also, is the blessed home of “the saints in light,” where they shall dwell with the Saviour, beholding his glory forevermore.
 
@@ -51,21 +51,21 @@ II\. The saints in heaven will have been *saved from all evil.*
 
 1\. From all *intellectual evil of ignorance.* We are not, however, to understand that they are to be absolutely perfect in knowledge. *This* belongs to God alone. But they shall not be conscious of any such defect in knowledge as would interrupt their happiness. And, doubtless, the pursuit of knowledge, unimpeded by the clogs of mortality, will constitute a part of the employment, and greatly contribute to the happiness, of the “spirits of just men made perfect.”[^p538-2] This, we think, is more than intimated by the apostle, when he says: “We know in part, and we prophesy in part, but when that which is perfect is come, then that which is in part shall be done away.”[^p538-3] From this language we gather the pleasing hope, that when the last accession of truth is made here on earth, we are not to die and leave it all behind, but it shall accompany us to the future world; and where the pursuit has been dropped here, for the want of time or ability to conduct it farther, it shall be resumed there with renewed and immortalized powers; where the body will not weary, nor the powers of the mind wax feeble, but where all our faculties shall bloom in the freshness of immortal youth, and ripen forever under the beams of heavenly illumination.
 
-2\. The *moral evil of sin* shall not enter heaven. Nothing unholy can enter there to disturb the peace of the saints. “There the wicked cease from troubling, and there the weary be at rest.” [Job iii. 17]{.iref}. Sin has caused all the evil in the world. The saints of the most high God, however pure and holy in heart and life themselves, in all ages, have been annoyed by the wickedness of those around them. Righteous Lot was “vexed with the filthy conversation of the wicked”[^p538-4] inhabitants of Sodom and Gomorrah. In this world of sin, the faithful have ever “had trial of cruel mockings and scourgings; yea, moreover, of bonds []{.pb n="539"}and imprisonment;”[^p539-1] they have been “stoned, sawn asunder, tempted, slain with the sword; they have wandered about in sheep-skins and goat-skins; being destitute, afflicted, tormented.”[^p539-2] But in heaven the tongue of slander, or of profanity, shall never be heard; the rumor of outrage, of wrong, of oppression, or of war, shall never pain the ear, the sword of persecution shall never drink the blood of the saints, nor shall they any more be “killed all the day long, or accounted as sheep for the slaughter.”[^p539-3]
+2\. The *moral evil of sin* shall not enter heaven. Nothing unholy can enter there to disturb the peace of the saints. “There the wicked cease from troubling, and there the weary be at rest.” [Job 3:17]{.iref}. Sin has caused all the evil in the world. The saints of the most high God, however pure and holy in heart and life themselves, in all ages, have been annoyed by the wickedness of those around them. Righteous Lot was “vexed with the filthy conversation of the wicked”[^p538-4] inhabitants of Sodom and Gomorrah. In this world of sin, the faithful have ever “had trial of cruel mockings and scourgings; yea, moreover, of bonds []{.pb n="539"}and imprisonment;”[^p539-1] they have been “stoned, sawn asunder, tempted, slain with the sword; they have wandered about in sheep-skins and goat-skins; being destitute, afflicted, tormented.”[^p539-2] But in heaven the tongue of slander, or of profanity, shall never be heard; the rumor of outrage, of wrong, of oppression, or of war, shall never pain the ear, the sword of persecution shall never drink the blood of the saints, nor shall they any more be “killed all the day long, or accounted as sheep for the slaughter.”[^p539-3]
 
-3\. In heaven, *the penal consequences of sin—weariness, toil, affliction, pain,* and *death—*will be unknown. In [Isa. xxxv. 10]{.iref}, we read: “And the ransomed of the Lord shall return and come to Zion with songs and everlasting joy upon their heads; they shall obtain joy and gladness, and sorrow and sighing shall flee away.” In reference to the redeemed, it is written: “These are they which came out of great tribulation, and have washed their robes and made them white in the blood of the Lamb. . . . They shall hunger no more, neither thirst any more; neither shall the sun light on them, nor any heat. For the Lamb which is in the midst of the throne shall feed them, and shall lead them unto living fountains of waters; and God shall wipe away all tears from their eyes.”[^p539-4] [Rev. xxi. 3, 4]{.iref}: “And I heard a great voice out of heaven, saying, Behold the tabernacle of God is with men, and he will dwell with them, and be their God. And God shall wipe away all tears from their eyes: and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain; for the former things are passed away.”
+3\. In heaven, *the penal consequences of sin—weariness, toil, affliction, pain,* and *death—*will be unknown. In [Isa. 35:10]{.iref}, we read: “And the ransomed of the Lord shall return and come to Zion with songs and everlasting joy upon their heads; they shall obtain joy and gladness, and sorrow and sighing shall flee away.” In reference to the redeemed, it is written: “These are they which came out of great tribulation, and have washed their robes and made them white in the blood of the Lamb. . . . They shall hunger no more, neither thirst any more; neither shall the sun light on them, nor any heat. For the Lamb which is in the midst of the throne shall feed them, and shall lead them unto living fountains of waters; and God shall wipe away all tears from their eyes.”[^p539-4] [Rev. 21:3, 4]{.iref}: “And I heard a great voice out of heaven, saying, Behold the tabernacle of God is with men, and he will dwell with them, and be their God. And God shall wipe away all tears from their eyes: and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain; for the former things are passed away.”
 
 III\. In the heavenly state, the associations of the saints will be a source of unspeakable happiness.
 
-1\. *Angels will be their familiar companions.* “But ye are come,”[^p539-5] saith the apostle, “unto Mount Sion, and unto the city of the living God, the heavenly Jerusalem, and to an *innumerable company of angels,* to the general assembly and Church of the first-born, which are written in heaven, and to God the Judge of all, and to the spirits of just men made perfect.” [Heb. xii. 22, 23]{.iref}.
+1\. *Angels will be their familiar companions.* “But ye are come,”[^p539-5] saith the apostle, “unto Mount Sion, and unto the city of the living God, the heavenly Jerusalem, and to an *innumerable company of angels,* to the general assembly and Church of the first-born, which are written in heaven, and to God the Judge of all, and to the spirits of just men made perfect.” [Heb. 12:22, 23]{.iref}.
 
 2\. They will share the *society of the pious of all ages and all countries.*
 
-There they “shall come from the east and west, and shall sit down with Abraham, and Isaac, and Jacob, in the kingdom of heaven.” [Matt. viii. 11]{.iref}. They shall hold converse with “prophets and righteous men” of olden time. They shall listen to the orations of Enoch and Elijah, of Abraham and Job, of Moses and Samuel, of David and Isaiah, of Daniel and Ezekiel, of Peter and James, of Paul and John. If a few moments on Mount Tabor, where Moses and Elijah talked with Jesus, so entranced the apostles, with what thrilling emotions must []{.pb n="540"}the souls of the redeemed be inspired, when on the eternal mount on high they shall listen to the sublime strains in which so many eloquent and immortal tongues shall comment on the stupendous wonders of redemption!
+There they “shall come from the east and west, and shall sit down with Abraham, and Isaac, and Jacob, in the kingdom of heaven.” [Matt. 8:11]{.iref}. They shall hold converse with “prophets and righteous men” of olden time. They shall listen to the orations of Enoch and Elijah, of Abraham and Job, of Moses and Samuel, of David and Isaiah, of Daniel and Ezekiel, of Peter and James, of Paul and John. If a few moments on Mount Tabor, where Moses and Elijah talked with Jesus, so entranced the apostles, with what thrilling emotions must []{.pb n="540"}the souls of the redeemed be inspired, when on the eternal mount on high they shall listen to the sublime strains in which so many eloquent and immortal tongues shall comment on the stupendous wonders of redemption!
 
 3\. But the saints in that glorified state shall mingle with *all their loved ones of earth who have died in the faith.*
 
-But will those who have been acquainted in this world recognize each other in heaven? The plain inference from Scripture is, that they will. “Then shall I know,” saith the apostle, “even as also I am known.” [1 Cor. xiii. 12]{.iref}. The supposition, that in heaven we will know less than we do in this world, is contrary to the tenor of Scripture. Even the rich man in hell recognized “Abraham afar off, and Lazarus in his bosom.”[^p540-1] Indeed, the inference from the Bible is, that in the heavenly state, by an intuitive perception, of which we can here form no idea, we shall even recognize those whom we have never seen in the flesh. Not only did the rich man referred to recognize Abraham and Lazarus, but the apostles, on the mount of transfiguration, recognized Moses and Elijah, whom they had never before seen. Surely, then, although “in heaven they neither marry nor are given in marriage”[^p540-2]—domestic relations not being there perpetuated—yet, “when that which is perfect is come,”[^p540-3] and “that which is in part shall be done away,” then our knowledge shall be wonderfully increased. And how must it swell the hearts of dearest kindred, and “true yoke-fellows” in the “kingdom and patience of Jesus,”[^p540-4] to hail each other happy in that bright world of bliss and glory!
+But will those who have been acquainted in this world recognize each other in heaven? The plain inference from Scripture is, that they will. “Then shall I know,” saith the apostle, “even as also I am known.” [1 Cor. 13:12]{.iref}. The supposition, that in heaven we will know less than we do in this world, is contrary to the tenor of Scripture. Even the rich man in hell recognized “Abraham afar off, and Lazarus in his bosom.”[^p540-1] Indeed, the inference from the Bible is, that in the heavenly state, by an intuitive perception, of which we can here form no idea, we shall even recognize those whom we have never seen in the flesh. Not only did the rich man referred to recognize Abraham and Lazarus, but the apostles, on the mount of transfiguration, recognized Moses and Elijah, whom they had never before seen. Surely, then, although “in heaven they neither marry nor are given in marriage”[^p540-2]—domestic relations not being there perpetuated—yet, “when that which is perfect is come,”[^p540-3] and “that which is in part shall be done away,” then our knowledge shall be wonderfully increased. And how must it swell the hearts of dearest kindred, and “true yoke-fellows” in the “kingdom and patience of Jesus,”[^p540-4] to hail each other happy in that bright world of bliss and glory!
 
 How must the heart of Jacob have exulted with joy when he once more met his beloved Joseph, for whom he had mourned as dead! After the long, fond embrace, was over, “Israel said unto Joseph, Now let me die, since I have seen thy face, because thou art yet alive.”[^p540-5] And what ineffable joy must have filled the heart of the father of the prodigal son, when he met him after his return, and, falling on his neck, kissed him! But what are these instances of emotion compared with the reunion of nearest and dearest relatives and friends in the vast assemblage around the throne!
 
@@ -112,85 +112,85 @@ We have only glanced at a few of the “exceeding great and precious promises”
 
 :::
 
-[^p532-1]: Ed.: See [John vi. 62]{.iref}.
+[^p532-1]: Ed.: See [John 6:62]{.iref}.
 
-[^p535-1]: Ed.: See [Rev. xxi. 11]{.iref} to xxii. 5.
+[^p535-1]: Ed.: See [Rev. 21:11]{.iref} to 22:5.
 
-[^p535-2]: Ed.: [Rev. xxi. 24]{.iref}.
+[^p535-2]: Ed.: [Rev. 21:24]{.iref}.
 
-[^p535-3]: Ed.: [Rev. xxi. 26]{.iref}.
+[^p535-3]: Ed.: [Rev. 21:26]{.iref}.
 
-[^p535-4]: Ed.: [Rev. xxi. 4]{.iref}.
+[^p535-4]: Ed.: [Rev. 21:4]{.iref}.
 
-[^p535-5]: Ed.: [Rev. xxi. 27]{.iref}.
+[^p535-5]: Ed.: [Rev. 21:27]{.iref}.
 
-[^p535-6]: Ed.: [Rev. xxii. 5]{.iref}.
+[^p535-6]: Ed.: [Rev. 22:5]{.iref}.
 
 [^p536-1]: Ed.: The closing quotation mark is not printed.
 
-[^p536-2]: Ed.: See [Heb. xi. 13]{.iref}.
+[^p536-2]: Ed.: See [Heb. 11:13]{.iref}.
 
-[^p536-3]: Ed.: See [Rev. xxi. 1]{.iref}.
+[^p536-3]: Ed.: See [Rev. 21:1]{.iref}.
 
-[^p537-1]: Ed.: Printed “Prov. xxv. iii.”
+[^p537-1]: Ed.: Printed “Prov. 25 iii.”
 
-[^p537-2]: Ed.: [Eph. iv. 10]{.iref}.
+[^p537-2]: Ed.: [Eph. 4:10]{.iref}.
 
-[^p538-1]: Ed.: [Rom. ix. 5]{.iref}.
+[^p538-1]: Ed.: [Rom. 9:5]{.iref}.
 
-[^p538-2]: Ed.: [Heb. xii. 23]{.iref}.
+[^p538-2]: Ed.: [Heb. 12:23]{.iref}.
 
-[^p538-3]: Ed.: [1 Cor. xiii. 9, 10]{.iref}.
+[^p538-3]: Ed.: [1 Cor. 13:9, 10]{.iref}.
 
-[^p538-4]: Ed.: [2 Pet. ii. 7]{.iref}.
+[^p538-4]: Ed.: [2 Pet. 2:7]{.iref}.
 
-[^p539-1]: Ed.: [Heb. xi. 36]{.iref}.
+[^p539-1]: Ed.: [Heb. 11:36]{.iref}.
 
-[^p539-2]: Ed.: See [Heb. xi. 37]{.iref}.
+[^p539-2]: Ed.: See [Heb. 11:37]{.iref}.
 
-[^p539-3]: Ed.: See [Rom. viii. 36]{.iref}.
+[^p539-3]: Ed.: See [Rom. 8:36]{.iref}.
 
-[^p539-4]: Ed.: See [Rev. vii. 14-17]{.iref}.
+[^p539-4]: Ed.: See [Rev. 7:14-17]{.iref}.
 
-[^p540-1]: Ed.: [Luke xvi. 23]{.iref}.
+[^p540-1]: Ed.: [Luke 16:23]{.iref}.
 
-[^p540-2]: Ed.: See [Matt. xxii. 30]{.iref}.
+[^p540-2]: Ed.: See [Matt. 22:30]{.iref}.
 
-[^p540-3]: Ed.: [1 Cor. xiii. 10]{.iref}.
+[^p540-3]: Ed.: [1 Cor. 13:10]{.iref}.
 
-[^p540-4]: Ed.: [Rev. i. 9]{.iref}.
+[^p540-4]: Ed.: [Rev. 1:9]{.iref}.
 
-[^p540-5]: Ed.: [Gen. xlvi. 30]{.iref}.
+[^p540-5]: Ed.: [Gen. 46:30]{.iref}.
 
-[^p540-6]: Ed.: [Isa. xxxiii. 17]{.iref}.
+[^p540-6]: Ed.: [Isa. 33:17]{.iref}.
 
-[^p540-7]: Ed.: [Rev. iv. 11]{.iref}.
+[^p540-7]: Ed.: [Rev. 4:11]{.iref}.
 
-[^p541-1]: Ed.: [Rev. iv. 8]{.iref}.
+[^p541-1]: Ed.: [Rev. 4:8]{.iref}.
 
-[^p541-2]: Ed.: [Rev. iv. 9]{.iref}.
+[^p541-2]: Ed.: [Rev. 4:9]{.iref}.
 
-[^p541-3]: Ed.: [Rev. v. 9, 10]{.iref}.
+[^p541-3]: Ed.: [Rev. 5:9, 10]{.iref}.
 
-[^p541-4]: Ed.: [Rev. v. 11-13]{.iref}.
+[^p541-4]: Ed.: [Rev. 5:11-13]{.iref}.
 
-[^p541-5]: Ed.: [Rev. vii. 4]{.iref}.
+[^p541-5]: Ed.: [Rev. 7:4]{.iref}.
 
-[^p541-6]: Ed.: [Rev. xiv. 1]{.iref}.
+[^p541-6]: Ed.: [Rev. 14:1]{.iref}.
 
-[^p541-7]: Ed.: [Rev. xiv. 2]{.iref}.
+[^p541-7]: Ed.: [Rev. 14:2]{.iref}.
 
-[^p541-8]: Ed.: [Rev. xiv. 3]{.iref}.
+[^p541-8]: Ed.: [Rev. 14:3]{.iref}.
 
-[^p541-9]: Ed.: [John xvii. 24]{.iref}.
+[^p541-9]: Ed.: [John 17:24]{.iref}.
 
-[^p541-10]: Ed.: See [Col. i. 16]{.iref}.
+[^p541-10]: Ed.: See [Col. 1:16]{.iref}.
 
-[^p542-1]: Ed.: [2 Pet. i. 4]{.iref}.
+[^p542-1]: Ed.: [2 Pet. 1:4]{.iref}.
 
-[^p542-2]: Ed.: See [2 Cor. v. 4]{.iref}.
+[^p542-2]: Ed.: See [2 Cor. 5:4]{.iref}.
 
-[^p543-1]: Ed.: See [Eph. iv. 6]{.iref}.
+[^p543-1]: Ed.: See [Eph. 4:6]{.iref}.
 
 [^p534-1]: Ed.: No full stop can be seen here in the printed page. It is supplied.
 

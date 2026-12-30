@@ -6,7 +6,7 @@ title: "Sermon 45. The New Birth"
 
 ## Sermon 45. The New Birth
 
-[[John]{.sc} iii. 7.]{.epi}[^p290-1]
+[[John]{.sc} 3:7.]{.epi}[^p290-1]
 
 *Ye must be born again.*[^p290-2]
 
@@ -60,160 +60,160 @@ But indeed the reason of the thing is so clear and evident, as not to need any o
 
 [^p290-1]: Ed.: The text is that of Wesley's *Works*, vol. III (Bristol, 1771), pp. 290-310. The sermon was first printed in *Sermons on Several Occasions*, vol. IV (1760), and the text has been compared with two different printings of that volume, one by John Grabham alone and one by J. Grabham and W. Pine. No differences of wording were found except those given in the notes.
 
-[^p290-2]: Ed.: John iii. 7.
+[^p290-2]: Ed.: John 3:7.
 
-[^p290-3]: Ed.: Compare Rom. iii. 24.
+[^p290-3]: Ed.: Compare Rom. 3:24.
 
-[^p291-1]: Ed.: Gen. i. 26.
+[^p291-1]: Ed.: Gen. 1:26.
 
-[^p291-2]: Ed.: Gen. i. 27.
+[^p291-2]: Ed.: Gen. 1:27.
 
-[^p291-3]: Gen. i. 26, 27.
+[^p291-3]: Gen. 1:26, 27.
 
-[^p292-1]: Ed.: Compare Gen. i. 26.
+[^p292-1]: Ed.: Compare Gen. 1:26.
 
-[^p292-2]: Ed.: Eph. iv. 24.
+[^p292-2]: Ed.: Eph. 4:24.
 
-[^p292-3]: Eph. iv. 24.
+[^p292-3]: Eph. 4:24.
 
-[^p292-4]: Ed.: 1 John iv. 8, 16.
+[^p292-4]: Ed.: 1 John 4:8, 16.
 
-[^p292-5]: Gen. i. 31. Ed.: 1771 prints "Gen. 31."
+[^p292-5]: Gen. 1:31. Ed.: 1771 prints "[Gen. 31.]{.iref to=""}"
 
-[^p292-6]: Ed.: Compare Ps. xlix. 12, 20, *Prayer Book* version.
+[^p292-6]: Ed.: Compare Ps. 49:12, 20, *Prayer Book* version.
 
-[^p293-1]: Ed.: Compare Gen. iii. 11, 17; ii. 17.
+[^p293-1]: Ed.: Compare Gen. 3:11, 17; 2:17.
 
-[^p293-2]: Ed.: Gen. ii. 17.
+[^p293-2]: Ed.: Gen. 2:17.
 
-[^p293-3]: Ed.: Compare John x. 35.
+[^p293-3]: Ed.: Compare John 10:35.
 
-[^p293-4]: Ed.: Compare Eph. iv. 18.
+[^p293-4]: Ed.: Compare Eph. 4:18.
 
-[^p293-5]: Ed.: Compare Jer. xxiii. 24.
+[^p293-5]: Ed.: Compare Jer. 23:24.
 
-[^p293-6]: Gen. iii. 8.
+[^p293-6]: Gen. 3:8.
 
-[^p294-1]: Ed.: Compare Ps. xlix. 12, 20.
+[^p294-1]: Ed.: Compare Ps. 49:12, 20.
 
-[^p294-2]: Ed.: Gen. ii. 17.
+[^p294-2]: Ed.: Gen. 2:17.
 
-[^p294-3]: Ed.: Compare Gen. v. 5.
+[^p294-3]: Ed.: Compare Gen. 5:5.
 
-[^p294-4]: Ed.: Compare 1 Cor. xv. 22.
+[^p294-4]: Ed.: Compare 1 Cor. 15:22.
 
-[^p294-5]: Ed.: Compare Eph. ii. 1, 5.
+[^p294-5]: Ed.: Compare Eph. 2:1, 5.
 
-[^p294-6]: Ed.: Compare Eph. iv. 24.
+[^p294-6]: Ed.: Compare Eph. 4:24.
 
-[^p295-1]: Ed.: Compare Ps. li. 5.
+[^p295-1]: Ed.: Compare Ps. 51:5.
 
-[^p295-2]: Ed.: John iii. 8.
+[^p295-2]: Ed.: John 3:8.
 
-[^p296-1]: Ed.: Compare John iii. 10.
+[^p296-1]: Ed.: Compare John 3:10.
 
-[^p297-1]: Ed.: John iii. 9.
+[^p297-1]: Ed.: John 3:9.
 
-[^p297-2]: Ed.: Compare John iii. 4.
+[^p297-2]: Ed.: Compare John 3:4.
 
-[^p298-1]: Ed.: Compare Eph. i. 18.
+[^p298-1]: Ed.: Compare Eph. 1:18.
 
-[^p298-2]: Ed.: Compare 2 Cor. iv. 6.
+[^p298-2]: Ed.: Compare 2 Cor. 4:6.
 
-[^p298-3]: Ed.: Compare Matt. ix. 2; John viii. 11.
+[^p298-3]: Ed.: Compare Matt. 9:2; John 8:11.
 
-[^p298-4]: Ed.: Compare Ps. xciv. 10.
+[^p298-4]: Ed.: Compare Ps. 94:10.
 
 [^p298-5]: Ed.: From the seventeenth of the *Articles of Religion* of the Church of England, "such as feel in themselves the working of the Spirit of Christ."
 
-[^p298-6]: Ed.: Compare Phil. iv. 7.
+[^p298-6]: Ed.: Compare Phil. 4:7.
 
-[^p299-1]: Ed.: 1 Pet. i. 8.
+[^p299-1]: Ed.: 1 Pet. 1:8.
 
-[^p299-2]: Ed.: Compare Rom. v. 5.
+[^p299-2]: Ed.: Compare Rom. 5:5.
 
-[^p299-3]: Ed.: Compare Heb. v. 14.
+[^p299-3]: Ed.: Compare Heb. 5:14.
 
-[^p299-4]: Ed.: Compare John xvii. 3.
+[^p299-4]: Ed.: Compare John 17:3.
 
-[^p299-5]: Ed.: Compare Rom. vi. 11.
+[^p299-5]: Ed.: Compare Rom. 6:11.
 
-[^p299-6]: Ed.: Compare Col. iii. 3.
+[^p299-6]: Ed.: Compare Col. 3:3.
 
-[^p299-7]: Ed.: Compare 1 John i. 3.
+[^p299-7]: Ed.: Compare 1 John 1:3.
 
-[^p299-8]: Ed.: Compare Eph. iv. 13.
+[^p299-8]: Ed.: Compare Eph. 4:13.
 
-[^p299-9]: Ed.: Compare Eph. ii. 10.
+[^p299-9]: Ed.: Compare Eph. 2:10.
 
-[^p300-1]: Ed.: Compare Eph. iv. 24; Col. iii. 10.
+[^p300-1]: Ed.: Compare Eph. 4:24; Col. 3:10.
 
-[^p300-2]: Ed.: James iii. 15.
+[^p300-2]: Ed.: James 3:15.
 
-[^p300-3]: Ed.: Compare Phil. ii. 5.
+[^p300-3]: Ed.: Compare Phil. 2:5.
 
-[^p300-4]: Ed.: Compare Phil. ii. 5.
+[^p300-4]: Ed.: Compare Phil. 2:5.
 
-[^p300-5]: Ed.: Compare Gen. xxii. 12, 16.
+[^p300-5]: Ed.: Compare Gen. 22:12, 16.
 
-[^p300-6]: Ed.: Compare Col. iii. 12.
+[^p300-6]: Ed.: Compare Col. 3:12.
 
-[^p301-1]: Ed.: Compare 1 Pet. i. 15.
+[^p301-1]: Ed.: Compare 1 Pet. 1:15.
 
-[^p301-2]: Ed.: Compare Rom. xii. 1; 1 Pet. ii. 5.
+[^p301-2]: Ed.: Compare Rom. 12:1; 1 Pet. 2:5.
 
-[^p301-3]: Ed.: So 1771 and both printings of 1760. Compare Eph. iv. 23, "renewed in the spirit of your mind."
+[^p301-3]: Ed.: So 1771 and both printings of 1760. Compare Eph. 4:23, "renewed in the spirit of your mind."
 
-[^p301-4]: Ed.: Compare Luke i. 35.
+[^p301-4]: Ed.: Compare Luke 1:35.
 
-[^p301-5]: Ed.: Compare Heb. xii. 14.
+[^p301-5]: Ed.: Compare Heb. 12:14.
 
-[^p301-6]: Ed.: Compare Jer. xvii. 9.
+[^p301-6]: Ed.: Compare Jer. 17:9.
 
-[^p301-7]: Ed.: Compare Matt. vii. 13.
+[^p301-7]: Ed.: Compare Matt. 7:13.
 
-[^p302-1]: Ed.: Compare Ps. lxxxvi. 13, *Prayer Book* version.
+[^p302-1]: Ed.: Compare Ps. 86:13, *Prayer Book* version.
 
-[^p302-2]: Ed.: Compare Rev. xix. 20.
+[^p302-2]: Ed.: Compare Rev. 19:20.
 
 [^p302-3]: Ed.: Juvenal, *Satires*, iv. 8. Wesley's translation follows. The source is given from memory.
 
-[^p302-4]: Ed.: Compare Prov. xiii. 12.
+[^p302-4]: Ed.: Compare Prov. 13:12.
 
-[^p302-5]: Ed.: Compare 1 Tim. vi. 10.
+[^p302-5]: Ed.: Compare 1 Tim. 6:10.
 
 [^p303-1]: Q. 163. 165. Ed.: These are the numbers of the questions in the Westminster *Larger Catechism*. In 1771 the note is marked at the words "large Catechism."
 
 [^p304-1]: Ed.: From the Catechism in the *Book of Common Prayer*.
 
-[^p304-2]: Ed.: Compare John iii. 5.
+[^p304-2]: Ed.: Compare John 3:5.
 
-[^p305-1]: Ed.: Compare Matt. xii. 33.
+[^p305-1]: Ed.: Compare Matt. 12:33.
 
-[^p305-2]: Ed.: Compare John viii. 41, 44.
+[^p305-2]: Ed.: Compare John 8:41, 44.
 
-[^p305-3]: Ed.: Compare John viii. 34; Rom. vi. 17.
+[^p305-3]: Ed.: Compare John 8:34; Rom. 6:17.
 
 [^p305-4]: Ed.: William Law, *The Grounds and Reasons of Christian Regeneration* (1739). The identification is from memory.
 
-[^p306-1]: Ed.: Compare Eph. iv. 15.
+[^p306-1]: Ed.: Compare Eph. 4:15.
 
-[^p306-2]: Ed.: Compare Eph. iv. 13.
+[^p306-2]: Ed.: Compare Eph. 4:13.
 
-[^p306-3]: Ed.: John iii. 7.
+[^p306-3]: Ed.: John 3:7.
 
-[^p307-1]: Ed.: Compare John iii. 3.
+[^p307-1]: Ed.: Compare John 3:3.
 
-[^p307-2]: Ed.: John iii. 7.
+[^p307-2]: Ed.: John 3:7.
 
-[^p308-1]: Ed.: Compare Mark xiii. 14.
+[^p308-1]: Ed.: Compare Mark 13:14.
 
-[^p308-2]: Ed.: Compare 1 Cor. vi. 19.
+[^p308-2]: Ed.: Compare 1 Cor. 6:19.
 
-[^p308-3]: Ed.: Compare Eph. ii. 22.
+[^p308-3]: Ed.: Compare Eph. 2:22.
 
 [^p308-4]: Ed.: From the baptismal service in the *Book of Common Prayer*.
 
-[^p310-1]: Ed.: 1 Pet. i. 23.
+[^p310-1]: Ed.: 1 Pet. 1:23.
 
-[^p310-2]: Ed.: Compare 2 Pet. iii. 18.
+[^p310-2]: Ed.: Compare 2 Pet. 3:18.

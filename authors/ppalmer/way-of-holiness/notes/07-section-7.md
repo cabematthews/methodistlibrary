@@ -50,7 +50,7 @@ The wisdom of this [Mighty Counselor,]{.sc} []{.pb n="114"}which she from this p
 
 It was but to know that those tests of divine relationship were still maintained in her own heart, in order to be assured that it was still her privilege, though in heaviness, through manifold temptations,[^p114-1] to rejoice in the confidence that there was the same sure word of prophecy, even the [word]{.sc} of Him “with whom there is no variableness, neither shadow of turning,” upon which to repose; resting here, well might she, with an unutterable degree of confidence, proclaim the foundation *firm as the pillars of eternity.*
 
-[^p107-1]: Ed.: John xii. 48.
+[^p107-1]: Ed.: John 12:48.
 
 [^p108-1]: The allusion was to the well-known words,—
 
@@ -60,10 +60,10 @@ It was but to know that those tests of divine relationship were still maintained
 
     The sentiment contained in which is not at all at variance with the views at this time received.
 
-[^p112-1]: Ed.: Heb. vi. 1.
+[^p112-1]: Ed.: Heb. 6:1.
 
-[^p112-2]: Ed.: Rom. viii. 14.
+[^p112-2]: Ed.: Rom. 8:14.
 
-[^p113-1]: Ed.: See John xii. 48.
+[^p113-1]: Ed.: See John 12:48.
 
-[^p114-1]: Ed.: 1 Pet. i. 6.
+[^p114-1]: Ed.: 1 Pet. 1:6.

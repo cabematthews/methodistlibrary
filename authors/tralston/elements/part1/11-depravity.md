@@ -80,23 +80,23 @@ That spiritual death, or *the loss of the divine image from the soul,* (which ar
 
 \(1) We first adduce proofs from *the Old Testament.*
 
-The first passage we shall here present refers to the condition of man anterior to the flood. [Gen. vi. 5]{.iref}: “And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.” Here we see the total depravity of the antediluvians expressed in language as forcible as could be framed for the purpose. “The heart of man is here,” as Hebdon has observed, “put for the soul.” This noble principle, formed originally for holy exercises, had become so deeply debased, that “every imagination of the thoughts”—that is, the entire intellectual and moral powers—had become totally corrupt; “only evil”—there was no moral good left—“continually:” this was not an occasional or even a frequent lapse into pollution, but it was the constant and uninterrupted state, not of a portion of the human family, but of “man,” the general mass of the race of Adam.
+The first passage we shall here present refers to the condition of man anterior to the flood. [Gen. 6:5]{.iref}: “And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.” Here we see the total depravity of the antediluvians expressed in language as forcible as could be framed for the purpose. “The heart of man is here,” as Hebdon has observed, “put for the soul.” This noble principle, formed originally for holy exercises, had become so deeply debased, that “every imagination of the thoughts”—that is, the entire intellectual and moral powers—had become totally corrupt; “only evil”—there was no moral good left—“continually:” this was not an occasional or even a frequent lapse into pollution, but it was the constant and uninterrupted state, not of a portion of the human family, but of “man,” the general mass of the race of Adam.
 
-Again, turn to [Genesis viii. 21]{.iref}, and read: “I will not again curse the ground any more, for man’s sake; for the imagination of man’s heart is evil from his youth: neither will I again smite any more every living thing.”[^p130-2] Here we may observe two things are forcibly expressed:
+Again, turn to [Genesis 8:21]{.iref}, and read: “I will not again curse the ground any more, for man’s sake; for the imagination of man’s heart is evil from his youth: neither will I again smite any more every living thing.”[^p130-2] Here we may observe two things are forcibly expressed:
 
 \(1) The total depravity of man in general. The term refers to the entire race; spoken at a time, too, when none but Noah and his family were living upon the earth.
 
 \(2) This total depravity is represented as characteristic of human []{.pb n="131"}nature, not in certain stages or periods of life, but during the entire history—“from his youth”—that is, his infancy, or earliest period of his accountability. Here is not the slightest intimation that this depravity is acquired by education, example, or otherwise; nay, the supposition is impossible. If the principle of evil were not innate, it could not be affirmed to exist “from his youth,” for some time, at least, would be necessary for its acquirement. Nor could this affirmation be made of man, or human nature, as such, especially as the good example and religious precepts of the righteous family then existing, if the character of man is only corrupted by example or education, might certainly be expected to exercise a salutary influence, at least, upon some of their posterity, so as to prevent their falling into this state of moral pollution.
 
-Next, we turn to [Job v. 7]{.iref}[^p131-1]: “Man is born unto trouble as the sparks fly upward.” Here the plain meaning is that a state of trouble is just as natural and certain to man as for “the sparks to fly upward.” Now, unless it can be shown that perfectly innocent beings are subjected to “trouble,” pain, and death, which the Scriptures declare to be the consequences only of sin, it will necessarily follow that man is born in sin and guilt. In [Job xv. 14]{.iref}, we read: “What is man that he should be *clean?* and he which is born of a woman, that he should be *righteous?*” The reading of the Septuagint here is, “Who shall be clean from filth? Not one, even though his life on earth be a single day.”
+Next, we turn to [Job 5:7]{.iref}[^p131-1]: “Man is born unto trouble as the sparks fly upward.” Here the plain meaning is that a state of trouble is just as natural and certain to man as for “the sparks to fly upward.” Now, unless it can be shown that perfectly innocent beings are subjected to “trouble,” pain, and death, which the Scriptures declare to be the consequences only of sin, it will necessarily follow that man is born in sin and guilt. In [Job 15:14]{.iref}, we read: “What is man that he should be *clean?* and he which is born of a woman, that he should be *righteous?*” The reading of the Septuagint here is, “Who shall be clean from filth? Not one, even though his life on earth be a single day.”
 
-Again, [Ps. li. 5]{.iref}: “Behold, I was shapen in iniquity; and in sin did my mother conceive me.” Here, upon the supposition that man is born in a state of moral rectitude, the plain declarations of Scripture are subject to no rational interpretation, but must be shamefully evaded or boldly denied.
+Again, [Ps. 51:5]{.iref}: “Behold, I was shapen in iniquity; and in sin did my mother conceive me.” Here, upon the supposition that man is born in a state of moral rectitude, the plain declarations of Scripture are subject to no rational interpretation, but must be shamefully evaded or boldly denied.
 
-[Ps. lviii. 3, 4]{.iref}: “The wicked are estranged from the womb; they go astray as soon as they are born, speaking lies.” Here, “estranged” and “speaking lies” certainly strongly express a state of depravity
+[Ps. 58:3, 4]{.iref}: “The wicked are estranged from the womb; they go astray as soon as they are born, speaking lies.” Here, “estranged” and “speaking lies” certainly strongly express a state of depravity
 
 Estranged”—alienated from the “divine image;” “speaking lies”—going forward in actual sin; “from the womb, as soon as they are born”—not an acquired, but a native depravity. What other sense can the words bear?
 
-[Jer. xvii. 9]{.iref}: “The heart is deceitful above all things, and desperately wicked; who can know it?” Here, total depravity is expressed in strong language. Observe, the prophet does not say, the hearts of the most abandoned characters; but “the heart of man”—the race in general, in their native state. He does not speak of it as partially, but totally, depraved—“desperately wicked.”
+[Jer. 17:9]{.iref}: “The heart is deceitful above all things, and desperately wicked; who can know it?” Here, total depravity is expressed in strong language. Observe, the prophet does not say, the hearts of the most abandoned characters; but “the heart of man”—the race in general, in their native state. He does not speak of it as partially, but totally, depraved—“desperately wicked.”
 
 []{.pb n="132"}3\. Quotations from the Old Testament might be multiplied, but we deem it useless, and shall now pass to *the New Testament.*
 
@@ -112,13 +112,13 @@ That the application and force of the apostle’s argument in this chapter may b
 
 Our next proof is founded upon those passages which base the necessity of the new birth upon the native depravity of man.
 
-Here the discourse of our Lord with Nicodemus is conclusive. [John iii. 3]{.iref}: “Except a man be born again, he cannot see the kingdom of God.” Fifth, sixth, and seventh verses: “Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God. That which is born of the flesh is flesh; and that which is born of the Spirit is spirit. Marvel not that I said unto thee, Ye must be born again.”
+Here the discourse of our Lord with Nicodemus is conclusive. [John 3:3]{.iref}: “Except a man be born again, he cannot see the kingdom of God.” Fifth, sixth, and seventh verses: “Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God. That which is born of the flesh is flesh; and that which is born of the Spirit is spirit. Marvel not that I said unto thee, Ye must be born again.”
 
 Here the necessity of the new birth is grounded upon the character with which we are born naturally. How, then, can this be, if we are born holy? Surely, if such were the case, so far from arguing therefrom the necessity of being born again, the rational inference would be, that as we had already been born in a state of holiness, there is no necessity for the new birth. That our Saviour, when he says, “That which is born of the flesh is flesh,”[^p133-1] by the term flesh, in the latter instance, refers to our native sinfulness and pollution, is clear from the fact that no other construction can be placed upon his words without making him speak nonsense. If we say that the word flesh is to be taken for the body literally, in both places, then the sentence only contains a simple truism, too puerile to be uttered by the lips of the blessed Jesus; and it would have been quite as instructive had he said, That which is true is true. Besides, how then could he have drawn, from the fact that he announced, any argument for the necessity of the new birth?
 
-[]{.pb n="134"}That the term flesh is frequently used in the Scriptures to denote the principle of corruption, or native depravity, in man, will appear from the following passages:—[Rom. vii. 18]{.iref}: “In my *flesh* dwelleth no good thing.” [Rom. viii. 13]{.iref}: “If ye live after the *flesh,* ye shall die.”[^p134-3] [Gal. v. 17]{.iref}: “For the *flesh* lusteth against the Spirit, and the Spirit against the *flesh.”*
+[]{.pb n="134"}That the term flesh is frequently used in the Scriptures to denote the principle of corruption, or native depravity, in man, will appear from the following passages:—[Rom. 7:18]{.iref}: “In my *flesh* dwelleth no good thing.” [Rom. 8:13]{.iref}: “If ye live after the *flesh,* ye shall die.”[^p134-3] [Gal. 5:17]{.iref}: “For the *flesh* lusteth against the Spirit, and the Spirit against the *flesh.”*
 
-In the eighth chapter of Romans, the apostle uses the term as expressive of a principle of unholiness opposed to the Spirit, and enlarges upon the subject so clearly as to furnish an admirable comment on our Lord’s words to Nicodemus. Fifth to the eighth verse: “For they that are after the *flesh* do mind the things of the *flesh;* but they that are after the Spirit, the things of the Spirit. For to be *carnally* minded is death; but to be spiritually minded is life and peace. Because the *carnal* mind is enmity against God; for it is not subject to the law of God, neither indeed can be. So then they that are in the *flesh* cannot please God.”[^p134-1] In [1 Cor. ii. 14]{.iref}, a parallel passage reads: “The natural man receiveth not the things of the Spirit of God; for they are foolishness unto him: neither can he know them, because they are spiritually discerned.”
+In the eighth chapter of Romans, the apostle uses the term as expressive of a principle of unholiness opposed to the Spirit, and enlarges upon the subject so clearly as to furnish an admirable comment on our Lord’s words to Nicodemus. Fifth to the eighth verse: “For they that are after the *flesh* do mind the things of the *flesh;* but they that are after the Spirit, the things of the Spirit. For to be *carnally* minded is death; but to be spiritually minded is life and peace. Because the *carnal* mind is enmity against God; for it is not subject to the law of God, neither indeed can be. So then they that are in the *flesh* cannot please God.”[^p134-1] In [1 Cor. 2:14]{.iref}, a parallel passage reads: “The natural man receiveth not the things of the Spirit of God; for they are foolishness unto him: neither can he know them, because they are spiritually discerned.”
 
 Now, let the quotations from the apostle be taken in connection with what our Saviour said to Nicodemus, and the argument is full and conclusive that every man who is literally born of the flesh inherits from his birth a carnal, unholy, or depraved nature, so directly opposed to the Spirit and every thing good, that in that nature, or while he walks after it, he cannot please God, and therefore he must be born again. How different this from the teachings of those who speak of the native purity of man, and represent a sinful disposition as the result of example or education!
 
@@ -210,35 +210,35 @@ Those who have endeavored to account for these *facts* on the principle of *educ
 
 :::
 
-[^p126-1]: Ed.: [John i. 9]{.iref}.
+[^p126-1]: Ed.: [John 1:9]{.iref}.
 
 [^p127-1]: Tr.: “the other way about.”
 
-[^p129-1]: Ed.: [Rom. vi. 23]{.iref}.
+[^p129-1]: Ed.: [Rom. 6:23]{.iref}.
 
-[^p129-2]: Ed.: [Rom. v. 12]{.iref}.
+[^p129-2]: Ed.: [Rom. 5:12]{.iref}.
 
-[^p130-1]: Ed.: [Gen. iii. 19]{.iref}.
+[^p130-1]: Ed.: [Gen. 3:19]{.iref}.
 
-[^p130-2]: Ed.: See [Gen. viii. 21]{.iref}.
+[^p130-2]: Ed.: See [Gen. 8:21]{.iref}.
 
-[^p132-1]: Ed.: [Rom. iii. 10-18]{.iref}.
+[^p132-1]: Ed.: [Rom. 3:10-18]{.iref}.
 
-[^p132-2]: Ed.: [Ps. xiv. 2]{.iref}.
+[^p132-2]: Ed.: [Ps. 14:2]{.iref}.
 
-[^p132-3]: Ed.: [Rom. iii. 19]{.iref}.
+[^p132-3]: Ed.: [Rom. 3:19]{.iref}.
 
-[^p132-4]: Ed.: [Rom. iii. 23]{.iref}.
+[^p132-4]: Ed.: [Rom. 3:23]{.iref}.
 
-[^p133-1]: Ed.: [John iii. 6]{.iref}.
+[^p133-1]: Ed.: [John 3:6]{.iref}.
 
-[^p134-1]: Ed.: [Rom. viii. 5-8]{.iref}.
+[^p134-1]: Ed.: [Rom. 8:5-8]{.iref}.
 
-[^p134-2]: Ed.: See [Mark vii. 21]{.iref}.
+[^p134-2]: Ed.: See [Mark 7:21]{.iref}.
 
-[^p136-1]: Ed.: [Rom. vii. 21]{.iref}.
+[^p136-1]: Ed.: [Rom. 7:21]{.iref}.
 
-[^p136-2]: Ed.: See [Prov. xvi. 32]{.iref}.
+[^p136-2]: Ed.: See [Prov. 16:32]{.iref}.
 
 [^p123-1]: Ed.: No colon can be seen here in the printed page. It is supplied.
 

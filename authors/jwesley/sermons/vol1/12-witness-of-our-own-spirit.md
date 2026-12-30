@@ -6,7 +6,7 @@ title: "Sermon 12. The Witness of Our Own Spirit"
 
 ## Sermon 12. The Witness of Our Own Spirit
 
-[2 [Cor.]{.sc} i. 12.]{.epi}[^p236-1]
+[2 [Cor.]{.sc} 1:12.]{.epi}[^p236-1]
 
 *This is our rejoicing, the testimony of our conscience, that in simplicity and godly sincerity, not with fleshly wisdom, but by the grace of God, we have had our conversation in the world.*[^p236-2]
 
@@ -22,13 +22,13 @@ title: "Sermon 12. The Witness of Our Own Spirit"
 
 And according to the meaning wherein it is generally used there, particularly in the epistles of St. *Paul,* we may understand by conscience, a faculty or power, implanted by God in every soul that comes into the world, of perceiving what is right or wrong in his own heart or life, in his tempers, thoughts, words and actions. 
 
-[]{#s12-0-6}[]{.pb n="239"}6. But what is the *rule* whereby men are to judge of right and wrong? Whereby their conscience is to be directed? The rule of Heathens, (as the apostle teaches elsewhere) is *the law written in their hearts. These,* saith he, *not having the* (outward) *law, are a law unto themselves: who shew the work of the law*[^p239-1] (that which the outward law prescribes) *written in their heart,* by the finger of God; *their conscience also bearing witness,*[^p239-2] whether they walk by this rule, or not; *and their thoughts the mean-while accusing, or even excusing,*[^p239-3] acquitting, defending them, ([ἢ καὶ ἀπολογουμένων]{lang=grc})[^p239-4] *Rom.* ii. 14, 15. But the Christian rule of right and wrong is the word of God, the writings of the Old and New Testament: all that the prophets[^p239-5] and *holy men of old*[^p239-6] wrote, *as they were moved by the Holy Ghost: all* that *scripture* which was *given by inspiration of God, and*[^p239-7] which *is* indeed *profitable for doctrine,* or teaching the whole will of God; *for reproof* of what is contrary thereto; *for correction* of error, *and for instruction* (or training us up) *in righteousness,* 2 Tim. iii. 16.
+[]{#s12-0-6}[]{.pb n="239"}6. But what is the *rule* whereby men are to judge of right and wrong? Whereby their conscience is to be directed? The rule of Heathens, (as the apostle teaches elsewhere) is *the law written in their hearts. These,* saith he, *not having the* (outward) *law, are a law unto themselves: who shew the work of the law*[^p239-1] (that which the outward law prescribes) *written in their heart,* by the finger of God; *their conscience also bearing witness,*[^p239-2] whether they walk by this rule, or not; *and their thoughts the mean-while accusing, or even excusing,*[^p239-3] acquitting, defending them, ([ἢ καὶ ἀπολογουμένων]{lang=grc})[^p239-4] *Rom.* 2:14, 15. But the Christian rule of right and wrong is the word of God, the writings of the Old and New Testament: all that the prophets[^p239-5] and *holy men of old*[^p239-6] wrote, *as they were moved by the Holy Ghost: all* that *scripture* which was *given by inspiration of God, and*[^p239-7] which *is* indeed *profitable for doctrine,* or teaching the whole will of God; *for reproof* of what is contrary thereto; *for correction* of error, *and for instruction* (or training us up) *in righteousness,* 2 Tim. 3:16.
 
 This is *a lantern unto* a Christian's *feet, and a light in all*[^p239-8] his *paths.* This alone he receives as his rule of right or wrong, of whatever is really good or evil. He esteems nothing good, but what is here enjoined, either directly or by plain consequence. He accounts nothing evil but what is here forbidden, either in terms, or by undeniable inference. Whatever the scripture []{.pb n="240"}neither forbids nor enjoins, (either directly, or by plain consequence) he believes to be of an indifferent nature, to be in itself neither good nor evil: this being the whole and sole outward rule, whereby his conscience is to be directed in all things.
 
-[]{#s12-0-7}7. And if it be directed thereby in fact, then hath he *the answer of a good conscience toward God.*[^p240-1] A *good conscience* is what is elsewhere termed by the apostle, a *conscience void of offence.*[^p240-2] So, what he at one time expresses thus, *I have lived in all good conscience before God until this day,* Acts xxiii. 1. he denotes at another, by that expression, *Herein do I exercise myself to have always a conscience void of offence toward God and toward man,*[^p240-3] ch. xxiv. 16. Now in order to this, there is absolutely required, first, a right understanding of the word of God, of his *holy and acceptable and perfect will*[^p240-4] concerning us, as it is revealed therein. For it is impossible we should walk by a rule, if we do not know what it means. There is, secondly, required (which how few have attained?) a true knowledge of ourselves: a knowledge both of our hearts and lives, of our inward tempers and outward conversation: seeing, if we know them not, it is not possible that we should compare them with our rule. There is required, thirdly, an agreement of our hearts and lives, of our tempers and conversation, of our thoughts and words and works with that rule, with the []{.pb n="241"}written word of God. For without this, if we have any conscience at all, it can be only an evil conscience. There is, fourthly, required, an inward perception, of this agreement with our rule. And this habitual perception, this inward consciousness itself, is properly a *good conscience;* or (in the other phrase of the apostle) *a conscience void of offence, toward God and toward man.*[^p241-1]
+[]{#s12-0-7}7. And if it be directed thereby in fact, then hath he *the answer of a good conscience toward God.*[^p240-1] A *good conscience* is what is elsewhere termed by the apostle, a *conscience void of offence.*[^p240-2] So, what he at one time expresses thus, *I have lived in all good conscience before God until this day,* Acts 23:1. he denotes at another, by that expression, *Herein do I exercise myself to have always a conscience void of offence toward God and toward man,*[^p240-3] [ch. 24:16]{.iref to="Acts 24:16"}. Now in order to this, there is absolutely required, first, a right understanding of the word of God, of his *holy and acceptable and perfect will*[^p240-4] concerning us, as it is revealed therein. For it is impossible we should walk by a rule, if we do not know what it means. There is, secondly, required (which how few have attained?) a true knowledge of ourselves: a knowledge both of our hearts and lives, of our inward tempers and outward conversation: seeing, if we know them not, it is not possible that we should compare them with our rule. There is required, thirdly, an agreement of our hearts and lives, of our tempers and conversation, of our thoughts and words and works with that rule, with the []{.pb n="241"}written word of God. For without this, if we have any conscience at all, it can be only an evil conscience. There is, fourthly, required, an inward perception, of this agreement with our rule. And this habitual perception, this inward consciousness itself, is properly a *good conscience;* or (in the other phrase of the apostle) *a conscience void of offence, toward God and toward man.*[^p241-1]
 
-[]{#s12-0-8}8. But whoever desires to have a conscience thus void of offence, let him see that he lay the right foundation. Let him remember, *other foundation* of this *can no man lay, than that which is laid, even Jesus Christ.*[^p241-2] And let him also be mindful, that no man buildeth on him but by a living faith; that no man is a partaker of Christ, until he can clearly testify, *The life which I now live, I live by faith in the Son of God;*[^p241-3] in him who is now *revealed* in my heart; who *loved me, and gave himself for me.*[^p241-4] Faith alone is that evidence, that conviction, that demonstration of things invisible, whereby the eyes of our understanding being opened,[^p241-5] and divine light poured in upon them, we *see the wondrous things of*[^p241-6] God's *law,* the excellency and purity of it; the height and depth and length and breadth thereof,[^p241-7] and of every commandment contained therein. It is by faith, that beholding *the light of the glory of God, in the face of Jesus Christ,*[^p241-8] we perceive, as in a glass, all that is in ourselves, yea, the inmost motions of our souls. And by this alone can []{.pb n="242"}that blessed love of God be *shed abroad in our hearts,*[^p242-1] which enables us so to love one another as Christ loved us. By this, is that gracious promise fulfilled, unto all the *Israel* of God,[^p242-2] *I will put my laws into their minds, and write*[^p242-3] (or engrave) *them in their hearts,* Heb. viii. 10. Hereby producing in their souls, an entire agreement with his holy and perfect law, and *bringing into captivity every thought to the obedience of Christ.*[^p242-4]
+[]{#s12-0-8}8. But whoever desires to have a conscience thus void of offence, let him see that he lay the right foundation. Let him remember, *other foundation* of this *can no man lay, than that which is laid, even Jesus Christ.*[^p241-2] And let him also be mindful, that no man buildeth on him but by a living faith; that no man is a partaker of Christ, until he can clearly testify, *The life which I now live, I live by faith in the Son of God;*[^p241-3] in him who is now *revealed* in my heart; who *loved me, and gave himself for me.*[^p241-4] Faith alone is that evidence, that conviction, that demonstration of things invisible, whereby the eyes of our understanding being opened,[^p241-5] and divine light poured in upon them, we *see the wondrous things of*[^p241-6] God's *law,* the excellency and purity of it; the height and depth and length and breadth thereof,[^p241-7] and of every commandment contained therein. It is by faith, that beholding *the light of the glory of God, in the face of Jesus Christ,*[^p241-8] we perceive, as in a glass, all that is in ourselves, yea, the inmost motions of our souls. And by this alone can []{.pb n="242"}that blessed love of God be *shed abroad in our hearts,*[^p242-1] which enables us so to love one another as Christ loved us. By this, is that gracious promise fulfilled, unto all the *Israel* of God,[^p242-2] *I will put my laws into their minds, and write*[^p242-3] (or engrave) *them in their hearts,* Heb. 8:10. Hereby producing in their souls, an entire agreement with his holy and perfect law, and *bringing into captivity every thought to the obedience of Christ.*[^p242-4]
 
 And as an evil tree cannot bring forth good fruit, so a good tree cannot bring forth evil fruit.[^p242-5] As the heart therefore of a believer, so likewise his life is throughly conformed to the rule of God's commandments. In a consciousness whereof, he can give glory to God, and say, with the apostle, *This is our rejoicing, the testimony of our conscience, that in simplicity and godly sincerity, not with fleshly wisdom, but by the grace of God, we have had our conversation in the world.*[^p242-6]
 
@@ -46,7 +46,7 @@ We are then simple of heart, when the eye of our mind is singly fixt on God: whe
 
 []{#s12-0-14}14. *Not with fleshly wisdom.*[^p245-5] As if he had said, We cannot thus converse in the world, by any natural strength or understanding, neither by any naturally-acquired knowledge or wisdom. We cannot gain this simplicity, or practise this sincerity, by the force either of good sense, good nature, or good breeding. It overshoots all our native courage and resolution, as well as all our precepts of philosophy. The power of custom is not able to train us up to this, nor the most exquisite rules of human education. Neither could I *Paul* ever attain hereto, notwith[]{.pb n="246"}standing all the advantages I enjoyed, so long as I was *in the flesh,*[^p246-1] in my natural state, and pursued it only by fleshly, natural *wisdom.*
 
-And yet surely, if any man could, *Paul* himself might have attained thereto by that wisdom. For we can hardly conceive any, who was more highly favoured with all the gifts both of nature and education. Besides his natural abilities, probably not inferior to those of any person then upon the earth, he had all the benefits of learning, studying at the university of *Tarsus,* afterwards brought up at the feet of *Gamaliel,*[^p246-2] the[^p246-6] person of the greatest account both for knowledge and integrity, that was then in the whole *Jewish* nation. And he had all the possible advantages of religious education, being a Pharisee, the son of a Pharisee,[^p246-3] trained up in the very straitest sect or profession, distinguished from all others by a more eminent strictness. And herein he had *profited above many* others, *who were his equals in years, being more abundantly zealous*[^p246-4] of whatever he thought would please God, and *as touching the righteousness of the law blameless.*[^p246-5] But it could not be, that he should hereby attain this simplicity and godly sincerity. It was all but lost labour; in a deep, piercing sense of which he was at length constrained to cry out, *The things which were gain to me, those I counted loss for Christ. Yea doubtless, and I count all things but loss, for the excellency of the knowledge of Christ Jesus my Lord.* Phil. iii. 7, 8. 
+And yet surely, if any man could, *Paul* himself might have attained thereto by that wisdom. For we can hardly conceive any, who was more highly favoured with all the gifts both of nature and education. Besides his natural abilities, probably not inferior to those of any person then upon the earth, he had all the benefits of learning, studying at the university of *Tarsus,* afterwards brought up at the feet of *Gamaliel,*[^p246-2] the[^p246-6] person of the greatest account both for knowledge and integrity, that was then in the whole *Jewish* nation. And he had all the possible advantages of religious education, being a Pharisee, the son of a Pharisee,[^p246-3] trained up in the very straitest sect or profession, distinguished from all others by a more eminent strictness. And herein he had *profited above many* others, *who were his equals in years, being more abundantly zealous*[^p246-4] of whatever he thought would please God, and *as touching the righteousness of the law blameless.*[^p246-5] But it could not be, that he should hereby attain this simplicity and godly sincerity. It was all but lost labour; in a deep, piercing sense of which he was at length constrained to cry out, *The things which were gain to me, those I counted loss for Christ. Yea doubtless, and I count all things but loss, for the excellency of the knowledge of Christ Jesus my Lord.* Phil. 3:7, 8. 
 
 []{#s12-0-15}[]{.pb n="247"}15. It could not be that ever he should attain to this, but by the *excellent knowledge of Jesus Christ,*[^p247-1] our Lord: or *by the grace of God;* another expression of nearly the same import. By *the grace of God* is sometimes to be understood, that free love, that unmerited mercy, by which I a sinner, thro' the merits of Christ, am now reconciled to God. But in this place it rather means, that power of God the Holy Ghost, which *worketh in us both to will and to do, of his good pleasure.*[^p247-2] As soon as ever the grace of God, in the former sense, his pardoning love is manifested to our soul, the grace of God, in the latter sense, the power of his Spirit, takes place therein. And now we can perform, thro' God, what to man was impossible.[^p247-3] Now we can order our conversation aright.[^p247-4] We can do all things in the light and power of that love, thro' Christ which strengtheneth us.[^p247-5] We now have *the testimony of our conscience,*[^p247-6] which we could never have by fleshly wisdom, *that in simplicity and godly sincerity we have our conversation in the world.*[^p247-7]
 
@@ -69,209 +69,209 @@ And yet surely, if any man could, *Paul* himself might have attained thereto by 
 
 [^p236-1]: Ed.: The text is that of Wesley's *Works*, vol. I (Bristol, 1771), pp. 236-252. It has been compared with *Sermons on Several Occasions*, vol. I, in the editions of 1746 (where the sermon was first printed as Sermon 11), 1754 and 1769. "1746 to 1769" in these notes means that all three agree. Every change of wording is noted; changes only of spelling, capitals, italics or punctuation are not.
 
-[^p236-2]: Ed.: 2 Cor. i. 12.
+[^p236-2]: Ed.: 2 Cor. 1:12.
 
-[^p236-3]: Ed.: John viii. 12.
+[^p236-3]: Ed.: John 8:12.
 
-[^p236-4]: Ed.: John viii. 12.
+[^p236-4]: Ed.: John 8:12.
 
-[^p236-5]: Ed.: Col. ii. 6.
+[^p236-5]: Ed.: Col. 2:6.
 
-[^p236-6]: Ed.: Phil. iv. 4.
+[^p236-6]: Ed.: Phil. 4:4.
 
-[^p236-7]: Ed.: Matt. vii. 26, 27.
+[^p236-7]: Ed.: Matt. 7:26, 27.
 
 [^p237-1]: Ed.: An old form of "written."
 
-[^p237-2]: Ed.: Job xxxviii. 2.
+[^p237-2]: Ed.: Job 38:2.
 
 [^p238-1]: Ed.: 1771 prints "or or disapprove" by mistake.
 
 [^p238-2]: Ed.: An old form of "chosen."
 
-[^p239-1]: Ed.: Rom. ii. 14.
+[^p239-1]: Ed.: Rom. 2:14.
 
-[^p239-2]: Ed.: Rom. ii. 15.
+[^p239-2]: Ed.: Rom. 2:15.
 
-[^p239-3]: Ed.: Rom. ii. 15.
+[^p239-3]: Ed.: Rom. 2:15.
 
 [^p239-4]: Tr.: "or else defending themselves."
 
 [^p239-5]: Ed.: 1746 to 1769 read "All which."
 
-[^p239-6]: Ed.: 2 Pet. i. 21.
+[^p239-6]: Ed.: 2 Pet. 1:21.
 
-[^p239-7]: Ed.: 2 Tim. iii. 16.
+[^p239-7]: Ed.: 2 Tim. 3:16.
 
-[^p239-8]: Ed.: Ps. cxix. 105 (Prayer Book version).
+[^p239-8]: Ed.: Ps. 119:105 (Prayer Book version).
 
-[^p240-1]: Ed.: 1 Pet. iii. 21.
+[^p240-1]: Ed.: 1 Pet. 3:21.
 
-[^p240-2]: Ed.: Acts xxiv. 16.
+[^p240-2]: Ed.: Acts 24:16.
 
-[^p240-3]: Ed.: Acts xxiv. 16.
+[^p240-3]: Ed.: Acts 24:16.
 
-[^p240-4]: Ed.: Rom. xii. 2.
+[^p240-4]: Ed.: Rom. 12:2.
 
-[^p241-1]: Ed.: Acts xxiv. 16.
+[^p241-1]: Ed.: Acts 24:16.
 
-[^p241-2]: Ed.: 1 Cor. iii. 11.
+[^p241-2]: Ed.: 1 Cor. 3:11.
 
-[^p241-3]: Ed.: Gal. ii. 20.
+[^p241-3]: Ed.: Gal. 2:20.
 
-[^p241-4]: Ed.: Gal. ii. 20.
+[^p241-4]: Ed.: Gal. 2:20.
 
-[^p241-5]: Ed.: Compare Eph. i. 18.
+[^p241-5]: Ed.: Compare Eph. 1:18.
 
-[^p241-6]: Ed.: Ps. cxix. 18.
+[^p241-6]: Ed.: Ps. 119:18.
 
-[^p241-7]: Ed.: Compare Eph. iii. 18.
+[^p241-7]: Ed.: Compare Eph. 3:18.
 
-[^p241-8]: Ed.: 2 Cor. iv. 6.
+[^p241-8]: Ed.: 2 Cor. 4:6.
 
-[^p242-1]: Ed.: Rom. v. 5.
+[^p242-1]: Ed.: Rom. 5:5.
 
-[^p242-2]: Ed.: Gal. vi. 16.
+[^p242-2]: Ed.: Gal. 6:16.
 
-[^p242-3]: Ed.: The words are nearer to Heb. x. 16, which repeats the same promise.
+[^p242-3]: Ed.: The words are nearer to Heb. 10:16, which repeats the same promise.
 
-[^p242-4]: Ed.: 2 Cor. x. 5.
+[^p242-4]: Ed.: 2 Cor. 10:5.
 
-[^p242-5]: Ed.: Matt. vii. 18.
+[^p242-5]: Ed.: Matt. 7:18.
 
-[^p242-6]: Ed.: 2 Cor. i. 12.
+[^p242-6]: Ed.: 2 Cor. 1:12.
 
-[^p242-7]: Ed.: 2 Cor. i. 12.
+[^p242-7]: Ed.: 2 Cor. 1:12.
 
 [^p242-8]: Tr.: "we have conducted ourselves."
 
-[^p243-1]: Ed.: 2 Cor. i. 12.
+[^p243-1]: Ed.: 2 Cor. 1:12.
 
-[^p243-2]: Ed.: 1 John v. 19.
+[^p243-2]: Ed.: 1 John 5:19.
 
 [^p243-3]: Tr.: "in the evil one."
 
-[^p243-4]: Ed.: 2 Cor. iv. 4.
+[^p243-4]: Ed.: 2 Cor. 4:4.
 
-[^p243-5]: Ed.: 1 Pet. v. 8.
+[^p243-5]: Ed.: 1 Pet. 5:8.
 
-[^p243-6]: Ed.: 2 Tim. ii. 26.
+[^p243-6]: Ed.: 2 Tim. 2:26.
 
-[^p243-7]: Ed.: Matt. vii. 13.
+[^p243-7]: Ed.: Matt. 7:13.
 
-[^p243-8]: Ed.: 2 Cor. i. 12.
+[^p243-8]: Ed.: 2 Cor. 1:12.
 
-[^p243-9]: Ed.: 2 Cor. i. 12.
+[^p243-9]: Ed.: 2 Cor. 1:12.
 
-[^p243-10]: Ed.: Matt. vi. 22.
+[^p243-10]: Ed.: Matt. 6:22.
 
-[^p244-1]: Ed.: Gen. xv. 1.
+[^p244-1]: Ed.: Gen. 15:1.
 
-[^p244-2]: Ed.: 2 Cor. i. 12.
+[^p244-2]: Ed.: 2 Cor. 1:12.
 
-[^p244-3]: Ed.: 1 Cor. x. 31.
+[^p244-3]: Ed.: 1 Cor. 10:31.
 
 [^p245-1]: Tr.: "sincerity of God." 1771 prints the first word with a different breathing.
 
-[^p245-2]: Ed.: Gal. iv. 9, 3.
+[^p245-2]: Ed.: Gal. 4:9, 3.
 
-[^p245-3]: Ed.: James i. 17.
+[^p245-3]: Ed.: James 1:17.
 
-[^p245-4]: Ed.: 2 Cor. i. 12.
+[^p245-4]: Ed.: 2 Cor. 1:12.
 
-[^p245-5]: Ed.: 2 Cor. i. 12.
+[^p245-5]: Ed.: 2 Cor. 1:12.
 
-[^p246-1]: Ed.: Rom. vii. 5.
+[^p246-1]: Ed.: Rom. 7:5.
 
-[^p246-2]: Ed.: Acts xxii. 3.
+[^p246-2]: Ed.: Acts 22:3.
 
-[^p246-3]: Ed.: Acts xxiii. 6; xxvi. 5.
+[^p246-3]: Ed.: Acts 23:6; 26:5.
 
-[^p246-4]: Ed.: Gal. i. 14.
+[^p246-4]: Ed.: Gal. 1:14.
 
-[^p246-5]: Ed.: Phil. iii. 6.
+[^p246-5]: Ed.: Phil. 3:6.
 
-[^p247-1]: Ed.: Phil. iii. 8.
+[^p247-1]: Ed.: Phil. 3:8.
 
-[^p247-2]: Ed.: Phil. ii. 13.
+[^p247-2]: Ed.: Phil. 2:13.
 
-[^p247-3]: Ed.: Matt. xix. 26.
+[^p247-3]: Ed.: Matt. 19:26.
 
-[^p247-4]: Ed.: Ps. l. 23.
+[^p247-4]: Ed.: Ps. 50:23.
 
-[^p247-5]: Ed.: Phil. iv. 13.
+[^p247-5]: Ed.: Phil. 4:13.
 
-[^p247-6]: Ed.: 2 Cor. i. 12.
+[^p247-6]: Ed.: 2 Cor. 1:12.
 
-[^p247-7]: Ed.: 2 Cor. i. 12.
+[^p247-7]: Ed.: 2 Cor. 1:12.
 
-[^p247-8]: Ed.: 1 Thess. v. 16.
+[^p247-8]: Ed.: 1 Thess. 5:16.
 
-[^p247-9]: Ed.: Luke i. 47.
+[^p247-9]: Ed.: Luke 1:47.
 
 [^p247-10]: Ed.: *Book of Common Prayer*, Catechism: "he hath called me to this state of salvation".
 
 [^p248-1]: Ed.: *Book of Common Prayer*, Catechism.
 
-[^p248-2]: Ed.: Phil. ii. 5.
+[^p248-2]: Ed.: Phil. 2:5.
 
-[^p248-3]: Ed.: Gal. ii. 20.
+[^p248-3]: Ed.: Gal. 2:20.
 
-[^p248-4]: Ed.: Gal. v. 24; Col. iii. 2.
+[^p248-4]: Ed.: Gal. 5:24; Col. 3:2.
 
-[^p248-5]: Ed.: Rom. ix. 1.
+[^p248-5]: Ed.: Rom. 9:1.
 
-[^p248-6]: Ed.: Eph. iv. 1.
+[^p248-6]: Ed.: Eph. 4:1.
 
-[^p248-7]: Ed.: 1 Thess. v. 22; Ecclus. xxi. 2.
+[^p248-7]: Ed.: 1 Thess. 5:22; Ecclus. 21:2.
 
-[^p249-1]: Ed.: John iii. 21.
+[^p249-1]: Ed.: John 3:21.
 
 [^p249-2]: Ed.: 1746 to 1769 read "a Christian," without "adult."
 
-[^p249-3]: Ed.: 1 Pet. i. 7.
+[^p249-3]: Ed.: 1 Pet. 1:7.
 
-[^p249-4]: Ed.: 1 Pet. i. 8.
+[^p249-4]: Ed.: 1 Pet. 1:8.
 
-[^p250-1]: Ed.: 1 Cor. iv. 13.
+[^p250-1]: Ed.: 1 Cor. 4:13.
 
-[^p250-2]: Ed.: Heb. xi. 36.
+[^p250-2]: Ed.: Heb. 11:36.
 
-[^p250-3]: Ed.: Acts xx. 24.
+[^p250-3]: Ed.: Acts 20:24.
 
-[^p250-4]: Ed.: Prov. vi. 10.
+[^p250-4]: Ed.: Prov. 6:10.
 
-[^p250-5]: Ed.: Compare Hab. ii. 1.
+[^p250-5]: Ed.: Compare Hab. 2:1.
 
-[^p250-6]: Ed.: Heb. xi. 27.
+[^p250-6]: Ed.: Heb. 11:27.
 
-[^p251-1]: Ed.: Rom. i. 21.
+[^p251-1]: Ed.: Rom. 1:21.
 
-[^p251-2]: Ed.: 1 Tim. iv. 2.
+[^p251-2]: Ed.: 1 Tim. 4:2.
 
 [^p251-3]: Ed.: From the hymn "I want a principle within," by Charles Wesley, *Hymns and Sacred Poems* (1749); the wording here has not been compared.
 
-[^p252-1]: Ed.: Eph. ii. 1.
+[^p252-1]: Ed.: Eph. 2:1.
 
-[^p252-2]: Ed.: Rom. vi. 11.
+[^p252-2]: Ed.: Rom. 6:11.
 
-[^p252-3]: Ed.: Titus iii. 7.
+[^p252-3]: Ed.: Titus 3:7.
 
-[^p252-4]: Ed.: 2 Cor. vi. 1.
+[^p252-4]: Ed.: 2 Cor. 6:1.
 
-[^p252-5]: Ed.: Rom. ix. 16.
+[^p252-5]: Ed.: Rom. 9:16.
 
-[^p252-6]: Ed.: Ps. cxix. 32.
+[^p252-6]: Ed.: Ps. 119:32.
 
-[^p252-7]: Ed.: Ps. xviii. 39.
+[^p252-7]: Ed.: Ps. 18:39.
 
-[^p252-8]: Ed.: 1 Tim. vi. 12.
+[^p252-8]: Ed.: 1 Tim. 6:12.
 
-[^p252-9]: Ed.: John v. 17.
+[^p252-9]: Ed.: John 5:17.
 
-[^p252-10]: Ed.: Compare Zech. iv. 6.
+[^p252-10]: Ed.: Compare Zech. 4:6.
 
-[^p252-11]: Ed.: Heb. xiii. 21.
+[^p252-11]: Ed.: Heb. 13:21.
 
 [^p252-12]: Ed.: This paragraph, marked with a pointing hand, was not found in the copies of 1746, 1754 and 1769. "The following discourse" is Sermon 13, "On Sin in Believers," which follows.
 

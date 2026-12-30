@@ -18,7 +18,7 @@ This attribute of [holiness]{.sc} exhibits itself in two great branches, []{.pb 
 
 *Legislative* justice determines man’s duty, and binds him to the performance of it; and also defines the rewards and punishments, which shall be due upon the creature’s obedience or disobedience. This branch of Divine justice has many illustrations in Scripture. The *principle* of it is that absolute right which God has to the entire and perpetual obedience of the creatures which he has made. This right is unquestionable; and in pursuance of it, all moral agents are placed under *law,* and are subject to rewards or punishments. None are excepted. Those who have not God’s revealed law, have a law “written on their hearts,” and are a “law unto themselves.”[^e491-2] The original law of obedience, given to man, was a law, not only to the first man, but to the whole human race; for if, as the Apostle has laid it down, “*the whole world,*” comprising both Jews and Gentiles, is “*guilty* before God,”[^e491-3] then the whole world is under a law of obedience. In this respect God is *just* in asserting his own right to be obeyed, and in claiming, from the creature he has made and preserved, the obedience which in strict righteousness he owes; but this claim is strictly limited, and never goes beyond justice into rigour. “He is not a hard master, reaping where he has not sown, and gathering where he has not strewed.”[^e491-4] His law is however unchangeable in its demand upon man for universal obedience, because man is considered in it as a creature capable of yielding that obedience: But when the human race became corrupt, means of pardon, consistent with righteous government, were introduced, by the atonement for sin made by the death of Jesus Christ, received by faith; and supernatural aid was put within their reach, by which the evil of their nature might be removed, and the disposition and the power to obey the law of God imparted. The case of heathen nations to whom the Gospel is not yet preached, may hereafter be considered. It involves some difficulties: But it is enough for us to know, that []{.pb n="492"}“the Judge of the whole earth will do *right*;”[^e492-1] and that this shall be made apparent to all creatures, when the facts of the whole case shall be disclosed, “in the day of the revelation of Jesus Christ.”[^e492-2]
 
-*Judicial* justice, more generally termed *distributive* justice, is that which respects rewards and punishments. God renders to men according to their works. This branch of justice is said to be *remunerative,* or *præmiative,* when he rewards the obedient; and *vindictive,* when he punishes the guilty. With respect to the first, it is indeed reward, properly speaking, not of debt, but of grace; for, antecedently, God cannot be a debtor to his creatures: But, since he binds himself by engagements in his law, (“This do and thou shalt live,”[^e492-3]) express or tacit, or attaches a particular promise of reward to some particular duty, it becomes a part of *justice* to perform the engagement. On this principle also, St. Paul says, “God is not *unrighteous* to forget your work, and labour of love;” ([Heb. vi. 10;]{.iref}) and St. John says, “If we confess our sins, He is faithful and *just* to forgive us our sins.” ([1 John i. 9.]{.iref}) “Even this has justice in it. It is, upon one account, the highest act of mercy imaginable, considering with what liberty and freedom the course and method were settled wherein sins come to be pardoned: But it is an act of justice also, inasmuch as it is the observation of a method to which he had bound himself, and from which afterwards, therefore, he cannot depart, cannot vary.”[^p492-3]
+*Judicial* justice, more generally termed *distributive* justice, is that which respects rewards and punishments. God renders to men according to their works. This branch of justice is said to be *remunerative,* or *præmiative,* when he rewards the obedient; and *vindictive,* when he punishes the guilty. With respect to the first, it is indeed reward, properly speaking, not of debt, but of grace; for, antecedently, God cannot be a debtor to his creatures: But, since he binds himself by engagements in his law, (“This do and thou shalt live,”[^e492-3]) express or tacit, or attaches a particular promise of reward to some particular duty, it becomes a part of *justice* to perform the engagement. On this principle also, St. Paul says, “God is not *unrighteous* to forget your work, and labour of love;” ([Heb. 6:10;]{.iref}) and St. John says, “If we confess our sins, He is faithful and *just* to forgive us our sins.” ([1 John 1:9.]{.iref}) “Even this has justice in it. It is, upon one account, the highest act of mercy imaginable, considering with what liberty and freedom the course and method were settled wherein sins come to be pardoned: But it is an act of justice also, inasmuch as it is the observation of a method to which he had bound himself, and from which afterwards, therefore, he cannot depart, cannot vary.”[^p492-3]
 
 *Vindictive* or *punitive* justice consists in the infliction of punishment. It renders the punishment of unpardoned sin *certain,* so that no criminal shall escape; and it guarantees the exact proportion of punishment to the nature and circumstances of the offence. Both these circumstances are marked in numerous passages of Scripture, the testimony of which on this subject may be summed up in the words of *Elihu:* “For the *work* of a man shall He *render* unto him, and cause every man to find *according* to his ways; yea, surely God will not do wickedly, neither will the Almighty pervert judgment.”[^e492-4]
 
@@ -56,15 +56,15 @@ God is *all-sufficient.* This is another of those declarations of Scripture whic
 
 God is *unsearchable.* All we see or hear of him is faint and shadowy manifestation. Beyond the highest glory, there is yet []{.pb n="500"}an unpierced and unapproached light, a track of intellectual and moral splendour untravelled by the thoughts of the contemplating and adoring spirits who are nearest to his throne. The manifestation of this nature of God, never fully to be revealed, because infinite, is represented as constituting the reward and the felicity of heaven. This is “to *see* God.” This is “to be for ever with the Lord.”[^e500-1] This is to behold his glory as in a glass, with unveiled face, and to be changed into his image, from glory to glory,[^e500-2] in boundless progression and infinite approximation. Yet, after all, it will be as true, after countless ages spent in heaven itself, as in the present state, that none by “searching can *find out* God,” that is, “to perfection.”[^e500-3] He will then be “a God that hideth himself;” and, widely as the illumination may extend, “clouds and darkness will still be round about him.”[^e500-4]—“*His glorious name is exalted above all blessing and praise.—Thine, O Lord, is the greatness, and the power, and the glory, and the victory, and the majesty; for all that is in the heaven and in the earth is thine; thine is the kingdom, O Lord, and thou art exalted as head over all.*—[Blessed]{.sc} *be the* [Lord God]{.sc} *of Israel, who only doeth wondrous things; and* [blessed]{.sc} *be his glorious* [name]{.sc} *for ever, and let the whole earth be filled with his* [glory]{.sc}. *Amen and Amen.*”[^e500-5]
 
-[^e489-1]: Ed.: [Rom. vii. 12]{.iref}.
+[^e489-1]: Ed.: [Rom. 7:12]{.iref}.
 
-[^e489-2]: Ed.: See [Rom. vi. 1]{.iref}.
+[^e489-2]: Ed.: See [Rom. 6:1]{.iref}.
 
-[^e489-3]: Ed.: [Eph. v. 25–27]{.iref}.
+[^e489-3]: Ed.: [Eph. 5:25–27]{.iref}.
 
-[^e489-4]: Ed.: [Tit. ii. 14]{.iref}.
+[^e489-4]: Ed.: [Tit. 2:14]{.iref}.
 
-[^e489-5]: Ed.: [Heb. vii. 26]{.iref}; [1 Pet. ii. 22]{.iref}.
+[^e489-5]: Ed.: [Heb. 7:26]{.iref}; [1 Pet. 2:22]{.iref}.
 
 [^p490-9]: [Abernethy]{.sc}’s *Sermons.*
 
@@ -72,80 +72,80 @@ God is *unsearchable.* All we see or hear of him is faint and shadowy manifestat
 
 [^p490-2]: [Howe]{.sc}.
 
-[^e490-1]: Ed.: See [Ps. xi. 7; xlv. 7]{.iref}.
+[^e490-1]: Ed.: See [Ps. 11:7; 45:7]{.iref}.
 
-[^e490-2]: Ed.: See [Ps. xi. 7]{.iref}; [Hab. i. 13]{.iref}.
+[^e490-2]: Ed.: See [Ps. 11:7]{.iref}; [Hab. 1:13]{.iref}.
 
-[^e490-3]: Ed.: [Isa. vi. 3]{.iref}.
+[^e490-3]: Ed.: [Isa. 6:3]{.iref}.
 
-[^e490-4]: Ed.: [Rev. xv. 4]{.iref}.
+[^e490-4]: Ed.: [Rev. 15:4]{.iref}.
 
-[^e491-1]: Ed.: [Deut. xxxii. 4]{.iref}.
+[^e491-1]: Ed.: [Deut. 32:4]{.iref}.
 
-[^e491-2]: Ed.: [Rom. ii. 14, 15]{.iref}.
+[^e491-2]: Ed.: [Rom. 2:14, 15]{.iref}.
 
-[^e491-3]: Ed.: [Rom. iii. 19]{.iref}.
+[^e491-3]: Ed.: [Rom. 3:19]{.iref}.
 
-[^e491-4]: Ed.: See [Matt. xxv. 24, 26]{.iref}.
+[^e491-4]: Ed.: See [Matt. 25:24, 26]{.iref}.
 
 [^p492-3]: [Howe]{.sc}’s *Posthumous Works.*
 
-[^e492-1]: Ed.: See [Gen. xviii. 25]{.iref}.
+[^e492-1]: Ed.: See [Gen. 18:25]{.iref}.
 
-[^e492-2]: Ed.: See [Rom. ii. 5, 16]{.iref}; [1 Cor. i. 7]{.iref}.
+[^e492-2]: Ed.: See [Rom. 2:5, 16]{.iref}; [1 Cor. 1:7]{.iref}.
 
-[^e492-3]: Ed.: [Luke x. 28]{.iref}.
+[^e492-3]: Ed.: [Luke 10:28]{.iref}.
 
-[^e492-4]: Ed.: [Job xxxiv. 11, 12]{.iref}.
+[^e492-4]: Ed.: [Job 34:11, 12]{.iref}.
 
-[^e493-1]: Ed.: See [Ps. xvi. 2]{.iref}; [Job xxii. 2; xxxv. 7, 8]{.iref}.
+[^e493-1]: Ed.: See [Ps. 16:2]{.iref}; [Job 22:2; 35:7, 8]{.iref}.
 
-[^e493-2]: Ed.: See [Rom. xi. 35]{.iref}.
+[^e493-2]: Ed.: See [Rom. 11:35]{.iref}.
 
-[^e493-3]: Ed.: [Rom. ii. 11]{.iref}.
+[^e493-3]: Ed.: [Rom. 2:11]{.iref}.
 
-[^e493-4]: Ed.: [Deut. x. 17]{.iref}; [Job xxxiv. 19]{.iref}.
+[^e493-4]: Ed.: [Deut. 10:17]{.iref}; [Job 34:19]{.iref}.
 
-[^e494-1]: Ed.: [Gen. ii. 17]{.iref}.
+[^e494-1]: Ed.: [Gen. 2:17]{.iref}.
 
 [^e494-2]: Ed.: A comma follows “scheme” in the 1829 printing. The next word begins a new sentence, so a full stop is printed here.
 
-[^e495-1]: Ed.: [Acts xvii. 31]{.iref}.
+[^e495-1]: Ed.: [Acts 17:31]{.iref}.
 
-[^e495-2]: Ed.: [Matt. xx. 13]{.iref}.
+[^e495-2]: Ed.: [Matt. 20:13]{.iref}.
 
-[^e495-3]: Ed.: See [Matt. xxv. 24, 26]{.iref}.
+[^e495-3]: Ed.: See [Matt. 25:24, 26]{.iref}.
 
-[^e495-4]: Ed.: [Matt. xx. 15]{.iref}; the Authorized Version has “mine own.”
+[^e495-4]: Ed.: [Matt. 20:15]{.iref}; the Authorized Version has “mine own.”
 
-[^p496-4]: The accomplished Quinctilian may be given as an instance of this, and also of what the Apostle calls their sorrowing “without hope.” \[Ed.: 1 Thess. iv. 13.\] In pathetically lamenting the death of his wife and sons, he tells us, that he had lost all taste for study, and that every good parent would condemn him, if he employed his tongue for any other purpose than to accuse the gods, and testify against a Providence: [*Quis enim bonus parens mihi ignoscat, ac non oderit hanc animi mei firmitatem, si quis in me est alius usus vocis, quàm ut incusem deos, superstes omnium meorum, nullam terras despicere providentiam tester?*]{lang=la}—[Instit]{.sc}. lib. vi. \[Tr.: “For what good parent would pardon me, and not hate this firmness of my mind, if I have any other use for my voice than to accuse the gods, that I have outlived all who were mine, and to bear witness that no providence looks down upon the earth?”\]
+[^p496-4]: The accomplished Quinctilian may be given as an instance of this, and also of what the Apostle calls their sorrowing “without hope.” \[Ed.: 1 Thess. 4:13.\] In pathetically lamenting the death of his wife and sons, he tells us, that he had lost all taste for study, and that every good parent would condemn him, if he employed his tongue for any other purpose than to accuse the gods, and testify against a Providence: [*Quis enim bonus parens mihi ignoscat, ac non oderit hanc animi mei firmitatem, si quis in me est alius usus vocis, quàm ut incusem deos, superstes omnium meorum, nullam terras despicere providentiam tester?*]{lang=la}—[Instit]{.sc}. lib. vi. \[Tr.: “For what good parent would pardon me, and not hate this firmness of my mind, if I have any other use for my voice than to accuse the gods, that I have outlived all who were mine, and to bear witness that no providence looks down upon the earth?”\]
 
-[^e496-1]: Ed.: See [Isa. xxvi. 9]{.iref}.
+[^e496-1]: Ed.: See [Isa. 26:9]{.iref}.
 
-[^e496-2]: Ed.: [Ps. xxv. 10]{.iref}.
+[^e496-2]: Ed.: [Ps. 25:10]{.iref}.
 
-[^e497-1]: Ed.: [Rev. xvi. 7]{.iref}; [Ps. lvii. 10; cxlvi. 6]{.iref}; [1 Sam. xv. 29]{.iref}; [Heb. vi. 18]{.iref}; [Deut. vii. 9]{.iref}; [2 Tim. ii. 13]{.iref}.
+[^e497-1]: Ed.: [Rev. 16:7]{.iref}; [Ps. 57:10; 146:6]{.iref}; [1 Sam. 15:29]{.iref}; [Heb. 6:18]{.iref}; [Deut. 7:9]{.iref}; [2 Tim. 2:13]{.iref}.
 
-[^e497-2]: Ed.: [1 John i. 5]{.iref}.
+[^e497-2]: Ed.: [1 John 1:5]{.iref}.
 
-[^e497-3]: Ed.: [2 Tim. ii. 13]{.iref}; [Num. xxiii. 19]{.iref}.
+[^e497-3]: Ed.: [2 Tim. 2:13]{.iref}; [Num. 23:19]{.iref}.
 
-[^e498-1]: Ed.: [Jonah ii. 8]{.iref}.
+[^e498-1]: Ed.: [Jonah 2:8]{.iref}.
 
-[^e498-2]: Ed.: [Heb. x. 23]{.iref}.
+[^e498-2]: Ed.: [Heb. 10:23]{.iref}.
 
 [^p499-5]: *Posthumous Works.*
 
-[^e499-1]: Ed.: [1 Cor. xv. 28]{.iref}.
+[^e499-1]: Ed.: [1 Cor. 15:28]{.iref}.
 
-[^e499-2]: Ed.: [Acts xvii. 28]{.iref}.
+[^e499-2]: Ed.: [Acts 17:28]{.iref}.
 
-[^e500-1]: Ed.: [Matt. v. 8]{.iref}; [1 Thess. iv. 17]{.iref}.
+[^e500-1]: Ed.: [Matt. 5:8]{.iref}; [1 Thess. 4:17]{.iref}.
 
-[^e500-2]: Ed.: See [2 Cor. iii. 18]{.iref}.
+[^e500-2]: Ed.: See [2 Cor. 3:18]{.iref}.
 
-[^e500-3]: Ed.: See [Job xi. 7]{.iref}.
+[^e500-3]: Ed.: See [Job 11:7]{.iref}.
 
-[^e500-4]: Ed.: See [Isa. xlv. 15]{.iref}; [Ps. xcvii. 2]{.iref}.
+[^e500-4]: Ed.: See [Isa. 45:15]{.iref}; [Ps. 97:2]{.iref}.
 
-[^e500-5]: Ed.: See [Neh. ix. 5]{.iref}; [1 Chron. xxix. 11]{.iref}; [Ps. lxxii. 18, 19]{.iref}.
+[^e500-5]: Ed.: See [Neh. 9:5]{.iref}; [1 Chron. 29:11]{.iref}; [Ps. 72:18, 19]{.iref}.

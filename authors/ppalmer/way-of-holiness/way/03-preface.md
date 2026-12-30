@@ -24,4 +24,4 @@ We do not expect our female readers to buy and peruse every book mentioned in th
 
 [^p9-1]: Now one of the bishops of the M. E. Church.
 
-[^p10-1]: Ed.: See Prov. xxvii. 19.
+[^p10-1]: Ed.: See Prov. 27:19.

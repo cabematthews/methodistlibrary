@@ -14,7 +14,7 @@ On this day we should refrain from all ordinary labor and worldly business. The 
 
 From this we learn, *first,* that the obligation of observing the Sabbath, with those who are householders or heads of families, extends to all under their control—to *children,* to *strangers,* or guests sojourning with them, and to domestic animals employed for purposes of labor. The law of the Sabbath forbids all ordinary work on the Lord’s-day, holding the head of the house responsible for all under his control. The spirit of the law will not, however, forbid such acts of labor as may be necessarily connected with the duty of attendance upon the services of religion. Traveling to and from church, and the employment of animals for that purpose, are not here forbidden; but all such employments merely for business or visits of pleasure are plain violations of the Sabbatic institution.
 
-The comment of our Saviour, however, while it sanctions the due observance of the Sabbath, according to the true spirit and design of the institution, condemns the extreme rigor with which the hypocritical Pharisees pretended to adhere to the letter of the Jewish law on the subject, while in reality they cared not for its spirit. He teaches clearly that works of *necessity* or *mercy* may properly be done on the Sabbath. Thus, the necessary preparation of food, both for man and beast, may lawfully be made on the Sabbath-day; but even this preparation, so far as it may conveniently be made on the day before, cannot be []{.pb n="811"}neglected and attended to on the Sabbath without a violation of the law. The visitation of the sick, or of the poor and needy, in order to do good to their souls or bodies, is a work appropriate for the Sabbath, and beautifully harmonizes with our Saviour’s teaching, when he demands: “Is it lawful on the Sabbath-days to do good, or to do evil? to save life, or to destroy it?” [Luke vi. 9]{.iref}.
+The comment of our Saviour, however, while it sanctions the due observance of the Sabbath, according to the true spirit and design of the institution, condemns the extreme rigor with which the hypocritical Pharisees pretended to adhere to the letter of the Jewish law on the subject, while in reality they cared not for its spirit. He teaches clearly that works of *necessity* or *mercy* may properly be done on the Sabbath. Thus, the necessary preparation of food, both for man and beast, may lawfully be made on the Sabbath-day; but even this preparation, so far as it may conveniently be made on the day before, cannot be []{.pb n="811"}neglected and attended to on the Sabbath without a violation of the law. The visitation of the sick, or of the poor and needy, in order to do good to their souls or bodies, is a work appropriate for the Sabbath, and beautifully harmonizes with our Saviour’s teaching, when he demands: “Is it lawful on the Sabbath-days to do good, or to do evil? to save life, or to destroy it?” [Luke 6:9]{.iref}.
 
 II\. But we inquire, What are the [positive duties]{.sc} which the law of this institution requires us to perform on the Sabbath-day?
 
@@ -70,12 +70,12 @@ Finally, the Sabbath is *beneficial as a type of the heavenly rest.* Such it was
 
 :::
 
-[^p810-1]: Ed.: See [Ex. xx. 9, 10]{.iref}.
+[^p810-1]: Ed.: See [Ex. 20:9, 10]{.iref}.
 
-[^p811-1]: Ed.: [Ex. xx. 8]{.iref}.
+[^p811-1]: Ed.: [Ex. 20:8]{.iref}.
 
-[^p812-1]: Ed.: [Heb. x. 25]{.iref}.
+[^p812-1]: Ed.: [Heb. 10:25]{.iref}.
 
-[^p812-2]: Ed.: [Mark ii. 27]{.iref}.
+[^p812-2]: Ed.: [Mark 2:27]{.iref}.
 
-[^p813-1]: Ed.: See [Heb. iv. 9]{.iref}.
+[^p813-1]: Ed.: See [Heb. 4:9]{.iref}.

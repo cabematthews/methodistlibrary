@@ -6,7 +6,7 @@ title: "Sermon 66. The Signs of the Times"
 
 ## Sermon 66. The Signs of the Times
 
-[[Matthew]{.sc} xvi. 3.]{.epi}[^p239-1]
+[[Matthew]{.sc} 16:3.]{.epi}[^p239-1]
 
 *Ye can discern the face of the sky; but can ye not discern the signs of the times?*
 
@@ -18,11 +18,11 @@ title: "Sermon 66. The Signs of the Times"
 
 []{#s66-1-1}I. 1. Let us in the first place, enquire, What times were those, concerning which our Lord is here speaking? It is easy to answer, The times of the Messiah: the times ordained before the foundation of the world wherein it pleased God, to give his only begotten Son, to take our nature upon him, to be *found in fashion as a man,*[^p240-3] to live a life of sorrow and pain, and at length to be *obedient unto death, even the death of the cross; to the end that whosoever believeth on him should not perish, but have everlasting life.*[^p240-4] This was the important time, the signs whereof the Pharisees and Sadducees could not discern. Clear as they were in themselves, yet so thick a veil was upon []{.pb n="241"}the heart of these men that they did not discern the tokens of his coming, though foretold so long before.
 
-[]{#s66-1-2}2. But what were those signs of the coming of that Just One, which had been so long and so clearly foretold? and whereby they might easily have discerned those times, had not the veil been on their heart? They are many in number; but it may suffice to mention a few of them. One of the first is that pointed out in the solemn words, spoken by *Jacob* a little before his death, Gen. xlix. 10. *The Sceptre shall not depart from Judah, nor a Lawgiver from between his feet, until Shiloh come.* All both antient and modern Jews agree, that by *Shiloh* we are to understand the Messiah: who was therefore to come according to the prophecy, *before the Sceptre,* that is, the sovereignty, *departed from Judah.*[^p241-1] But it did without controversy depart from *Judah,* at this very time, an infallible sign, that at this very time *Shiloh,* that is the *Messiah came.*
+[]{#s66-1-2}2. But what were those signs of the coming of that Just One, which had been so long and so clearly foretold? and whereby they might easily have discerned those times, had not the veil been on their heart? They are many in number; but it may suffice to mention a few of them. One of the first is that pointed out in the solemn words, spoken by *Jacob* a little before his death, Gen. 49:10. *The Sceptre shall not depart from Judah, nor a Lawgiver from between his feet, until Shiloh come.* All both antient and modern Jews agree, that by *Shiloh* we are to understand the Messiah: who was therefore to come according to the prophecy, *before the Sceptre,* that is, the sovereignty, *departed from Judah.*[^p241-1] But it did without controversy depart from *Judah,* at this very time, an infallible sign, that at this very time *Shiloh,* that is the *Messiah came.*
 
-[]{#s66-1-3}3. A second eminent sign of those times, the times of the coming of the Messiah, is given us in the third chapter of the prophecy of Malachi *Behold, I send my Messenger, and he shall prepare my way before me:* (v. 1.) *and the Lord, whom ye seek shall suddenly come to his temple.* How manifestly was this fulfilled, first, by the coming of *John the Baptist?* And then by our blessed Lord himself, *coming suddenly to his temple?*[^p241-2] And what sign could be clearer to those that impartially considered the words of the prophet Isaiah, ch. xl. ver. 4,[^p241-3] *The voice of one crying in the wilderness, prepare ye the way of the Lord, make his paths streight!*[^p241-4]
+[]{#s66-1-3}3. A second eminent sign of those times, the times of the coming of the Messiah, is given us in the third chapter of the prophecy of Malachi *Behold, I send my Messenger, and he shall prepare my way before me:* (v. 1.) *and the Lord, whom ye seek shall suddenly come to his temple.* How manifestly was this fulfilled, first, by the coming of *John the Baptist?* And then by our blessed Lord himself, *coming suddenly to his temple?*[^p241-2] And what sign could be clearer to those that impartially considered the words of the prophet Isaiah, ch. 40, ver. 4,[^p241-3] *The voice of one crying in the wilderness, prepare ye the way of the Lord, make his paths streight!*[^p241-4]
 
-[]{#s66-1-4}4. But yet clearer signs than these (if any could be clearer) were the mighty works that he []{.pb n="242"}wrought. Accordingly he himself declares, *The works which I do, they testify of me.*[^p242-1] And to these he explicitly appeals in his answer to the question of *John the Baptist.* (Not proposed, as some have strangely imagined) from any doubt which he had himself: but from a desire of confirming his disciples, who might possibly waver, when their master was taken from their head:) *Art thou he that should come,* the Messiah? *Or look we for another?*[^p242-2] No bare verbal answer could have been so convincing, as what they saw with their own eyes. Jesus therefore referred them to this testimony: *He answered and said unto them, Go and shew John the things which ye hear and see: the blind receive their sight, and the lame walk: the lepers are cleansed, and the deaf hear; the dead are raised up, and the poor have the gospel preached unto them,* Matt. xi. 4, 5.
+[]{#s66-1-4}4. But yet clearer signs than these (if any could be clearer) were the mighty works that he []{.pb n="242"}wrought. Accordingly he himself declares, *The works which I do, they testify of me.*[^p242-1] And to these he explicitly appeals in his answer to the question of *John the Baptist.* (Not proposed, as some have strangely imagined) from any doubt which he had himself: but from a desire of confirming his disciples, who might possibly waver, when their master was taken from their head:) *Art thou he that should come,* the Messiah? *Or look we for another?*[^p242-2] No bare verbal answer could have been so convincing, as what they saw with their own eyes. Jesus therefore referred them to this testimony: *He answered and said unto them, Go and shew John the things which ye hear and see: the blind receive their sight, and the lame walk: the lepers are cleansed, and the deaf hear; the dead are raised up, and the poor have the gospel preached unto them,* Matt. 11:4, 5.
 
 []{#s66-1-5}5. But how then came it to pass, that those who were so sharp-sighted in other things, who could *discern the face of the sky,* were not able to discern those signs, which indicated the coming of the Messiah? They could not discern them, not for want of evidence: this was full and clear: but for want of integrity in themselves; because they were a *wicked and adulterous generation:*[^p242-3] because the perverseness of their hearts spread a cloud over their understanding. Therefore although the Sun of Righteousness shone bright, yet they were insensible of it. They were not willing to be convinced: therefore they remained in ignorance. The light was sufficient: but they shut their eyes that they might not see it. So that they were without excuse, till vengeance came upon them to the uttermost. 
 
@@ -58,136 +58,136 @@ title: "Sermon 66. The Signs of the Times"
 
 [^p239-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. V (London, 1788), pp. 239-252; the title stands on a page of its own, p. 237. The number is that of Thomas Jackson's edition of the *Works* (1829). The Wesley Works Editorial Project dates it August 27, 1787. No earlier printing could be found online, so there are no variants to give.
 
-[^p239-2]: Ed.: Matt. xvi. 1-3.
+[^p239-2]: Ed.: Matt. 16:1-3.
 
-[^p239-3]: Ed.: Matt. xvi. 1.
+[^p239-3]: Ed.: Matt. 16:1.
 
 [^p240-1]: Ed.: 1788 misnumbers this page 238.
 
-[^p240-2]: Ed.: Matt. xvi. 3.
+[^p240-2]: Ed.: Matt. 16:3.
 
-[^p240-3]: Ed.: Phil. ii. 8.
+[^p240-3]: Ed.: Phil. 2:8.
 
-[^p240-4]: Ed.: Phil. ii. 8; John iii. 16.
+[^p240-4]: Ed.: Phil. 2:8; John 3:16.
 
-[^p241-1]: Ed.: Gen. xlix. 10.
+[^p241-1]: Ed.: Gen. 49:10.
 
-[^p241-2]: Ed.: Mal. iii. 1.
+[^p241-2]: Ed.: Mal. 3:1.
 
-[^p241-3]: Ed.: So 1788. The place is Isa. xl. 3.
+[^p241-3]: Ed.: So 1788. The place is Isa. 40:3.
 
-[^p241-4]: Ed.: Matt. iii. 3.
+[^p241-4]: Ed.: Matt. 3:3.
 
-[^p242-1]: Ed.: John v. 36.
+[^p242-1]: Ed.: John 5:36.
 
-[^p242-2]: Ed.: Matt. xi. 3; Luke vii. 19.
+[^p242-2]: Ed.: Matt. 11:3; Luke 7:19.
 
-[^p242-3]: Ed.: Matt. xvi. 4.
+[^p242-3]: Ed.: Matt. 16:4.
 
-[^p243-1]: Ed.: Isa. xi. 9.
+[^p243-1]: Ed.: Isa. 11:9.
 
 [^p243-2]: Ed.: So 1788, for "has been."
 
-[^p243-3]: Ed.: Compare Matt. xxiv. 33.
+[^p243-3]: Ed.: Compare Matt. 24:33.
 
-[^p243-4]: Ed.: Luke xvii. 20.
+[^p243-4]: Ed.: Luke 17:20.
 
-[^p244-1]: Ed.: Luke xvii. 21.
+[^p244-1]: Ed.: Luke 17:21.
 
-[^p244-2]: Ed.: Mark iv. 31.
+[^p244-2]: Ed.: Mark 4:31.
 
-[^p244-3]: Ed.: Matt. xiii. 32.
+[^p244-3]: Ed.: Matt. 13:32.
 
-[^p244-4]: Ed.: Luke xiii. 19.
+[^p244-4]: Ed.: Luke 13:19.
 
-[^p244-5]: Ed.: Luke xiii. 21.
+[^p244-5]: Ed.: Luke 13:21.
 
-[^p244-6]: Ed.: Matt. xi. 5.
+[^p244-6]: Ed.: Matt. 11:5.
 
-[^p244-7]: Ed.: 2 Cor. iv. 6.
+[^p244-7]: Ed.: 2 Cor. 4:6.
 
-[^p244-8]: Ed.: Matt. xi. 5.
+[^p244-8]: Ed.: Matt. 11:5.
 
-[^p244-9]: Ed.: Compare Heb. xii. 1.
+[^p244-9]: Ed.: Compare Heb. 12:1.
 
-[^p245-1]: Ed.: Matt. xi. 5.
+[^p245-1]: Ed.: Matt. 11:5.
 
-[^p245-2]: Ed.: Compare Gal. v. 6.
+[^p245-2]: Ed.: Compare Gal. 5:6.
 
-[^p245-3]: Ed.: Rom. xiv. 17.
+[^p245-3]: Ed.: Rom. 14:17.
 
-[^p245-4]: Ed.: Mark viii. 38.
+[^p245-4]: Ed.: Mark 8:38.
 
-[^p245-5]: Ed.: Compare Matt. vi. 22, 23.
+[^p245-5]: Ed.: Compare Matt. 6:22, 23.
 
-[^p246-1]: Ed.: Compare Rom. xii. 3.
+[^p246-1]: Ed.: Compare Rom. 12:3.
 
-[^p246-2]: Ed.: John v. 44.
+[^p246-2]: Ed.: John 5:44.
 
-[^p246-3]: Ed.: Compare 1 Pet. iii. 9.
+[^p246-3]: Ed.: Compare 1 Pet. 3:9.
 
-[^p246-4]: Ed.: Compare Matt. v. 38.
+[^p246-4]: Ed.: Compare Matt. 5:38.
 
-[^p246-5]: Ed.: Mark viii. 33.
+[^p246-5]: Ed.: Mark 8:33.
 
-[^p246-6]: Ed.: Compare Col. iii. 2.
+[^p246-6]: Ed.: Compare Col. 3:2.
 
-[^p246-7]: Ed.: Rom. i. 25.
+[^p246-7]: Ed.: Rom. 1:25.
 
-[^p246-8]: Ed.: 2 Tim. iii. 4.
+[^p246-8]: Ed.: 2 Tim. 3:4.
 
-[^p247-1]: Ed.: John xii. 40.
+[^p247-1]: Ed.: John 12:40.
 
-[^p247-2]: Ed.: Compare 2 Cor. iv. 4.
+[^p247-2]: Ed.: Compare 2 Cor. 4:4.
 
-[^p247-3]: Ed.: Rev. xxi. 2.
+[^p247-3]: Ed.: Rev. 21:2.
 
-[^p248-1]: Ed.: Luke xvii. 20.
+[^p248-1]: Ed.: Luke 17:20.
 
-[^p248-2]: Ed.: Gal. v. 9.
+[^p248-2]: Ed.: Gal. 5:9.
 
-[^p248-3]: Ed.: Compare Rom. i. 16.
+[^p248-3]: Ed.: Compare Rom. 1:16.
 
-[^p249-1]: Ed.: Acts xvi. 30.
+[^p249-1]: Ed.: Acts 16:30.
 
-[^p249-2]: Ed.: Luke i. 46, 47.
+[^p249-2]: Ed.: Luke 1:46, 47.
 
-[^p249-3]: Ed.: Compare Acts x. 35.
+[^p249-3]: Ed.: Compare Acts 10:35.
 
-[^p250-1]: Ed.: Compare Num. xxiii. 23.
+[^p250-1]: Ed.: Compare Num. 23:23.
 
-[^p250-2]: Ed.: Isa. lxvi. 8.
+[^p250-2]: Ed.: Isa. 66:8.
 
-[^p250-3]: Ed.: Zech. iv. 6.
+[^p250-3]: Ed.: Zech. 4:6.
 
-[^p250-4]: Ed.: Compare Job ix. 12.
+[^p250-4]: Ed.: Compare Job 9:12.
 
-[^p250-5]: Ed.: Matt. xiii. 16, 17.
+[^p250-5]: Ed.: Matt. 13:16, 17.
 
-[^p250-6]: Ed.: Ps. cxviii. 24.
+[^p250-6]: Ed.: Ps. 118:24.
 
-[^p251-1]: Ed.: Compare Mark i. 15.
+[^p251-1]: Ed.: Compare Mark 1:15.
 
-[^p251-2]: Ed.: 2 Tim. i. 6; 1 John i. 7.
+[^p251-2]: Ed.: 2 Tim. 1:6; 1 John 1:7.
 
-[^p251-3]: Ed.: Heb. vi. 1.
+[^p251-3]: Ed.: Heb. 6:1.
 
-[^p251-4]: Ed.: 1 John iv. 18.
+[^p251-4]: Ed.: 1 John 4:18.
 
-[^p251-5]: Ed.: Phil. iii. 14.
+[^p251-5]: Ed.: Phil. 3:14.
 
-[^p251-6]: Ed.: Matt. v. 16.
+[^p251-6]: Ed.: Matt. 5:16.
 
-[^p251-7]: Ed.: Compare Gal. vi. 10.
+[^p251-7]: Ed.: Compare Gal. 6:10.
 
-[^p251-8]: Ed.: Compare 1 Pet. i. 5.
+[^p251-8]: Ed.: Compare 1 Pet. 1:5.
 
-[^p251-9]: Ed.: Compare 2 Tim. i. 12.
+[^p251-9]: Ed.: Compare 2 Tim. 1:12.
 
-[^p251-10]: Ed.: Matt. v. 13.
+[^p251-10]: Ed.: Matt. 5:13.
 
-[^p251-11]: Ed.: Matt. v. 14.
+[^p251-11]: Ed.: Matt. 5:14.
 
-[^p251-12]: Ed.: Matt. v. 15.
+[^p251-12]: Ed.: Matt. 5:15.
 
-[^p252-1]: Ed.: Compare Rom. xii. 12.
+[^p252-1]: Ed.: Compare Rom. 12:12.

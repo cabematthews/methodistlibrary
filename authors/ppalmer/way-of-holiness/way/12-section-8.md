@@ -54,42 +54,42 @@ It was thus, from what she deemed the requirement and spirit of the blessed Bibl
 | “Names, and sects, and parties fall,
 | And Christ alone is all in all.”[^p59-3]
 
-[^p54-1]: Ed.: John xvii. 17.
+[^p54-1]: Ed.: John 17:17.
 
-[^p55-1]: Ed.: Isa. viii. 20.
+[^p55-1]: Ed.: Isa. 8:20.
 
-[^p55-2]: Ed.: Isa. lx. 20.
+[^p55-2]: Ed.: Isa. 60:20.
 
-[^p56-1]: Ed.: See 2 Kings vi. 16, 17.
+[^p56-1]: Ed.: See 2 Kings 6:16, 17.
 
-[^p56-2]: Ed.: 1 Thess. v. 16.
+[^p56-2]: Ed.: 1 Thess. 5:16.
 
-[^p56-3]: Ed.: See 1 Pet. i. 7.
+[^p56-3]: Ed.: See 1 Pet. 1:7.
 
-[^p56-4]: Ed.: See Rom. v. 3.
+[^p56-4]: Ed.: See Rom. 5:3.
 
-[^p56-5]: Ed.: John xv. 5.
+[^p56-5]: Ed.: John 15:5.
 
-[^p57-1]: Ed.: Phil. iv. 13.
+[^p57-1]: Ed.: Phil. 4:13.
 
-[^p57-2]: Ed.: Matt. x. 24.
+[^p57-2]: Ed.: Matt. 10:24.
 
-[^p57-3]: Ed.: 2 Cor. ii. 11.
+[^p57-3]: Ed.: 2 Cor. 2:11.
 
-[^p57-4]: Ed.: Heb. iv. 15.
+[^p57-4]: Ed.: Heb. 4:15.
 
-[^p57-5]: Ed.: Eph. vi. 17.
+[^p57-5]: Ed.: Eph. 6:17.
 
-[^p57-6]: Ed.: Heb. iv. 3.
+[^p57-6]: Ed.: Heb. 4:3.
 
-[^p58-1]: Ed.: See Phil. ii. 5.
+[^p58-1]: Ed.: See Phil. 2:5.
 
-[^p58-2]: Ed.: John ii. 17; Ps. lxix. 9.
+[^p58-2]: Ed.: John 2:17; Ps. 69:9.
 
-[^p58-3]: Ed.: See Rom. xiii. 10.
+[^p58-3]: Ed.: See Rom. 13:10.
 
-[^p59-1]: Ed.: 1 Cor. xiii. 4.
+[^p59-1]: Ed.: 1 Cor. 13:4.
 
-[^p59-2]: Ed.: See Mark iii. 35.
+[^p59-2]: Ed.: See Mark 3:35.
 
 [^p59-3]: Ed.: From Charles Wesley’s hymn “Christ, from whom all blessings flow.”

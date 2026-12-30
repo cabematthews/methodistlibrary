@@ -161,37 +161,37 @@ It is now the third day since her change, and she still gives blessed evidence o
 
 [^p269-1]: Ed.: From Charles Wesley’s hymn “God of my life, what just return.”
 
-[^p270-1]: Ed.: Phil. iv. 13.
+[^p270-1]: Ed.: Phil. 4:13.
 
-[^p271-1]: Ed.: Mal. iv. 2.
+[^p271-1]: Ed.: Mal. 4:2.
 
-[^p271-2]: Ed.: Isa. vi. 8.
+[^p271-2]: Ed.: Isa. 6:8.
 
-[^p271-3]: Ed.: See Num. xxiii. 23.
+[^p271-3]: Ed.: See Num. 23:23.
 
-[^p271-4]: Ed.: Matt. v. 47.
+[^p271-4]: Ed.: Matt. 5:47.
 
-[^p273-1]: Ed.: 1 Cor. xv. 58; 2 Tim. iv. 2.
+[^p273-1]: Ed.: 1 Cor. 15:58; 2 Tim. 4:2.
 
-[^p273-2]: Ed.: See Matt. vi. 20.
+[^p273-2]: Ed.: See Matt. 6:20.
 
-[^p276-1]: Ed.: See Matt. xix. 26; Mark ix. 23.
+[^p276-1]: Ed.: See Matt. 19:26; Mark 9:23.
 
-[^p277-1]: Ed.: See John xvi. 24; Matt. xi. 28.
+[^p277-1]: Ed.: See John 16:24; Matt. 11:28.
 
-[^p277-2]: Ed.: See Ps. xxvi. 2.
+[^p277-2]: Ed.: See Ps. 26:2.
 
-[^p277-3]: Ed.: See Prov. xxiii. 26.
+[^p277-3]: Ed.: See Prov. 23:26.
 
-[^p277-4]: Ed.: See Luke xi. 13.
+[^p277-4]: Ed.: See Luke 11:13.
 
-[^p278-1]: Ed.: See Rom. viii. 26.
+[^p278-1]: Ed.: See Rom. 8:26.
 
 [^p279-1]: Ed.: From one of Isaac Watts’s *Divine Songs* for children, “Almighty God, thy piercing eye.”
 
-[^p281-1]: Ed.: Ps. xxxii. 8.
+[^p281-1]: Ed.: Ps. 32:8.
 
-[^p282-1]: Ed.: Zech. iv. 6.
+[^p282-1]: Ed.: Zech. 4:6.
 
 [^p283-1]: Ed.: From Charles Wesley’s hymn “Come, O thou Traveller unknown.”
 
@@ -201,8 +201,8 @@ It is now the third day since her change, and she still gives blessed evidence o
 
 [^p286-1]: Ed.: From the second stanza of “Traveller’s Song” (1843 edition, p. 255).
 
-[^p286-2]: Ed.: Ps. viii. 2.
+[^p286-2]: Ed.: Ps. 8:2.
 
-[^p287-1]: Ed.: 1 John iv. 19.
+[^p287-1]: Ed.: 1 John 4:19.
 
-[^p288-1]: Ed.: Rev. xix. 6.
+[^p288-1]: Ed.: Rev. 19:6.

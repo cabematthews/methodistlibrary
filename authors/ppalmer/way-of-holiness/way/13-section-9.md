@@ -27,13 +27,13 @@ By the resolve to be a “Bible Christian,” this traveler in the “way of hol
 
 And by the determination to consecrate all upon the altar of sacrifice to God, with the resolve to “enter into the bonds of an everlasting covenant to be wholly the Lord’s for time and eternity,” and then acting in conformity with this decision, *actually laying all upon the altar,* by the most unequivocal Scripture testimony, she laid herself under the most solemn obligation to *believe that the sacrifice became the Lord’s property; and by virtue of the altar upon which the offering was laid, became “holy” and “acceptable.”*
 
-The written testimony of the Old and New Testament Scriptures upon which, to her mind, the *obligation* for this belief rested, was brought out by comparing the design and bearing of the old and new covenant dispensations, thus:—The old ordained that an altar be erected. See []{.pb n="64"}Exod. xxvii, 1, &c. This altar, before being eligible for the reception of offerings, was to be “atoned for,” cleansed, and sanctified. See Exod. xxix, 36, 37. This being done, it was ordained by God to be “an altar most holy; whatsoever toucheth the altar shall be holy.” Being thus proclaimed by the fiat of the Holy One “an altar *most holy,*” whatever *touched* the altar became holy, virtually the *Lord’s property, sanctified to his service.* The sacredness and perpetuity of this ordinance were recognized by “God manifest in the flesh,”[^p64-1] centuries afterward. “The *altar* that sanctifieth the gift.” See Matt. xxiii, 19.
+The written testimony of the Old and New Testament Scriptures upon which, to her mind, the *obligation* for this belief rested, was brought out by comparing the design and bearing of the old and new covenant dispensations, thus:—The old ordained that an altar be erected. See []{.pb n="64"}Exod. 27:1, &c. This altar, before being eligible for the reception of offerings, was to be “atoned for,” cleansed, and sanctified. See Exod. 29:36, 37. This being done, it was ordained by God to be “an altar most holy; whatsoever toucheth the altar shall be holy.” Being thus proclaimed by the fiat of the Holy One “an altar *most holy,*” whatever *touched* the altar became holy, virtually the *Lord’s property, sanctified to his service.* The sacredness and perpetuity of this ordinance were recognized by “God manifest in the flesh,”[^p64-1] centuries afterward. “The *altar* that sanctifieth the gift.” See Matt. 23:19.
 
-As the old dispensation but shadowed forth good things to come,[^p64-2] so under the new Christ is apprehended as the bringer in of a better hope.[^p64-3] “For their sakes I *sanctify* myself, that *they* also may be *sanctified* through the truth,”[^p64-4] said the blessed Saviour, in praying for his disciples. “Neither pray I for *these* alone, but for them also which shall *believe on me* through *their* word.”[^p64-5] Here she beheld the *Christian altar,* so exultingly recognized by the apostle to the Hebrews, in contradistinction to the Jewish altar: Heb. xiii, 10, “We have an altar, whereof they have no right to eat which serve the tabernacle. Wherefore Jesus also, that he []{.pb n="65"}might sanctify the people with his own blood, suffered without the gate. Let us go forth therefore unto him,” &c.[^p65-1] He taketh away the first, that he may establish the *second!*[^p65-2] And here she beheld an “altar most holy.” If, under the old covenant, it was ordained, “Whatsoever toucheth the altar shall be holy,”[^p65-3] her heart, in its confident exultations, said, “How much more shall the blood of Christ, who, through the eternal Spirit, offered himself without spot to God, purge your conscience from dead works to serve the living God!”[^p65-4] Here she beheld the Lamb of God that taketh away the sins of the world![^p65-5]
+As the old dispensation but shadowed forth good things to come,[^p64-2] so under the new Christ is apprehended as the bringer in of a better hope.[^p64-3] “For their sakes I *sanctify* myself, that *they* also may be *sanctified* through the truth,”[^p64-4] said the blessed Saviour, in praying for his disciples. “Neither pray I for *these* alone, but for them also which shall *believe on me* through *their* word.”[^p64-5] Here she beheld the *Christian altar,* so exultingly recognized by the apostle to the Hebrews, in contradistinction to the Jewish altar: Heb. 13:10, “We have an altar, whereof they have no right to eat which serve the tabernacle. Wherefore Jesus also, that he []{.pb n="65"}might sanctify the people with his own blood, suffered without the gate. Let us go forth therefore unto him,” &c.[^p65-1] He taketh away the first, that he may establish the *second!*[^p65-2] And here she beheld an “altar most holy.” If, under the old covenant, it was ordained, “Whatsoever toucheth the altar shall be holy,”[^p65-3] her heart, in its confident exultations, said, “How much more shall the blood of Christ, who, through the eternal Spirit, offered himself without spot to God, purge your conscience from dead works to serve the living God!”[^p65-4] Here she beheld the Lamb of God that taketh away the sins of the world![^p65-5]
 
-It was thus, by “laying all upon this altar,” she, by the most unequivocal Scripture testimony, laid herself under the most sacred obligation to *believe* that the sacrifice became “holy and acceptable,” and virtually the *Lord’s property,* even by virtue of the sanctity of the *altar* upon which it was laid, and continued “holy and acceptable,” so long as kept inviolably upon this hallowed altar. At an early stage of her experience in the “way of holiness,” the Holy Spirit powerfully opened to her understanding the following passage, as corroborative of this view of the subject: Rom. xii, 1, “I beseech you therefore, brethren, by the mercies of God, []{.pb n="66"}that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.”
+It was thus, by “laying all upon this altar,” she, by the most unequivocal Scripture testimony, laid herself under the most sacred obligation to *believe* that the sacrifice became “holy and acceptable,” and virtually the *Lord’s property,* even by virtue of the sanctity of the *altar* upon which it was laid, and continued “holy and acceptable,” so long as kept inviolably upon this hallowed altar. At an early stage of her experience in the “way of holiness,” the Holy Spirit powerfully opened to her understanding the following passage, as corroborative of this view of the subject: Rom. 12:1, “I beseech you therefore, brethren, by the mercies of God, []{.pb n="66"}that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.”
 
-From these important considerations she perceived that it was indeed by the Spirit’s teachings she had been led to “enter into the bonds of an everlasting covenant to be wholly the Lord’s,” inasmuch as by the removal of this offering from off this *hallowing* altar, she should *cease to be holy,* as it is “the altar that sanctifieth the gift.” In this light she also saw why it is, that *all* is so imperatively required, inasmuch as it is the Redeemer who makes the demand for the “living sacrifice,” having purchased *all,* body, soul, and spirit, unto himself. And she wondered not that an offering *consciously* not entire—known by the offerer to be *less* than *all*—is not acceptable, inasmuch as God has pronounced such offerings unacceptable. See Malachi i, 8, 13, 14. And that such an offering is not received, even though the reception of it be greatly desired by the offerer, she thought to be scripturally accounted for by the same prophet, [ii, 13]{.iref to="Mal. ii. 13"}. And that such a one *could not believe* while still halting between the world and an *entire surrender,* she thought fully explained by the words of the Saviour, “How can ye believe who receive honor one of another, []{.pb n="67"}and seek not that honor which cometh from God only?”[^p67-1] And this she believed to be the hinderance with thousands of professed disciples who hear the sayings of Jesus, and desire holiness, and yet, by refusing to come to his terms, affirm that his sayings are hard;[^p67-2] while many go back altogether, and follow the Saviour no more! notwithstanding he so confidently and persuasively affirms, “If any man *will do* his will he shall *know* of the doctrine.”[^p67-3]
+From these important considerations she perceived that it was indeed by the Spirit’s teachings she had been led to “enter into the bonds of an everlasting covenant to be wholly the Lord’s,” inasmuch as by the removal of this offering from off this *hallowing* altar, she should *cease to be holy,* as it is “the altar that sanctifieth the gift.” In this light she also saw why it is, that *all* is so imperatively required, inasmuch as it is the Redeemer who makes the demand for the “living sacrifice,” having purchased *all,* body, soul, and spirit, unto himself. And she wondered not that an offering *consciously* not entire—known by the offerer to be *less* than *all*—is not acceptable, inasmuch as God has pronounced such offerings unacceptable. See Malachi 1:8, 13, 14. And that such an offering is not received, even though the reception of it be greatly desired by the offerer, she thought to be scripturally accounted for by the same prophet, [2:13]{.iref to="Mal. 2:13"}. And that such a one *could not believe* while still halting between the world and an *entire surrender,* she thought fully explained by the words of the Saviour, “How can ye believe who receive honor one of another, []{.pb n="67"}and seek not that honor which cometh from God only?”[^p67-1] And this she believed to be the hinderance with thousands of professed disciples who hear the sayings of Jesus, and desire holiness, and yet, by refusing to come to his terms, affirm that his sayings are hard;[^p67-2] while many go back altogether, and follow the Saviour no more! notwithstanding he so confidently and persuasively affirms, “If any man *will do* his will he shall *know* of the doctrine.”[^p67-3]
 
 It was on coming to *this altar* she was enabled to realize *how* it is that the devotions of the believer, while resting here, are “unto God a sweet savor of Christ,”[^p67-4] inasmuch as no service can be “holy, acceptable” unto God, unless presented through this medium.
 
@@ -80,92 +80,92 @@ It was thus that, through the Spirit’s teachings, she was ready to give an ans
 | Then, in worlds above, for ever,
 | Sweeter still thy truths shall be!
 
-[^p60-1]: Ed.: Heb. x. 19–22.
+[^p60-1]: Ed.: Heb. 10:19–22.
 
 [^p61-1]: Ed.: From Isaac Watts’s hymn “Lord, we are vile, conceived in sin.”
 
-[^p61-2]: Ed.: Tit. iii. 5.
+[^p61-2]: Ed.: Tit. 3:5.
 
-[^p61-3]: Ed.: See Heb. xiii. 9.
+[^p61-3]: Ed.: See Heb. 13:9.
 
 [^p61-4]: Ed.: The closing quotation mark is printed as a single one.
 
-[^p61-5]: Ed.: Heb. vii. 16.
+[^p61-5]: Ed.: Heb. 7:16.
 
-[^p62-1]: Ed.: John iii. 16.
+[^p62-1]: Ed.: John 3:16.
 
-[^p62-2]: Ed.: Rev. xiii. 8.
+[^p62-2]: Ed.: Rev. 13:8.
 
-[^p62-3]: Ed.: See Heb. ii. 9.
+[^p62-3]: Ed.: See Heb. 2:9.
 
-[^p62-4]: Ed.: See 1 Pet. ii. 24; 1 John ii. 2.
+[^p62-4]: Ed.: See 1 Pet. 2:24; 1 John 2:2.
 
-[^p62-5]: Ed.: Acts x. 34.
+[^p62-5]: Ed.: Acts 10:34.
 
-[^p62-6]: Ed.: John xii. 32.
+[^p62-6]: Ed.: John 12:32.
 
-[^p62-7]: Ed.: John xv. 26.
+[^p62-7]: Ed.: John 15:26.
 
-[^p62-8]: Ed.: See John xvi. 8.
+[^p62-8]: Ed.: See John 16:8.
 
-[^p62-9]: Ed.: See Matt. xxii. 4; Luke xiv. 17.
+[^p62-9]: Ed.: See Matt. 22:4; Luke 14:17.
 
-[^p62-10]: Ed.: Rev. xxii. 17.
+[^p62-10]: Ed.: Rev. 22:17.
 
-[^p63-1]: Ed.: 1 John i. 9.
+[^p63-1]: Ed.: 1 John 1:9.
 
-[^p63-2]: Ed.: Heb. v. 9.
+[^p63-2]: Ed.: Heb. 5:9.
 
-[^p64-1]: Ed.: See 1 Tim. iii. 16.
+[^p64-1]: Ed.: See 1 Tim. 3:16.
 
-[^p64-2]: Ed.: See Heb. x. 1.
+[^p64-2]: Ed.: See Heb. 10:1.
 
-[^p64-3]: Ed.: See Heb. vii. 19.
+[^p64-3]: Ed.: See Heb. 7:19.
 
-[^p64-4]: Ed.: John xvii. 19.
+[^p64-4]: Ed.: John 17:19.
 
-[^p64-5]: Ed.: John xvii. 20.
+[^p64-5]: Ed.: John 17:20.
 
-[^p65-1]: Ed.: Heb. xiii. 10, 12, 13.
+[^p65-1]: Ed.: Heb. 13:10, 12, 13.
 
-[^p65-2]: Ed.: Heb. x. 9.
+[^p65-2]: Ed.: Heb. 10:9.
 
-[^p65-3]: Ed.: Exod. xxix. 37.
+[^p65-3]: Ed.: Exod. 29:37.
 
-[^p65-4]: Ed.: Heb. ix. 14.
+[^p65-4]: Ed.: Heb. 9:14.
 
-[^p65-5]: Ed.: See John i. 29.
+[^p65-5]: Ed.: See John 1:29.
 
-[^p67-1]: Ed.: John v. 44.
+[^p67-1]: Ed.: John 5:44.
 
-[^p67-2]: Ed.: See John vi. 60, 66.
+[^p67-2]: Ed.: See John 6:60, 66.
 
-[^p67-3]: Ed.: John vii. 17.
+[^p67-3]: Ed.: John 7:17.
 
-[^p67-4]: Ed.: 2 Cor. ii. 15.
+[^p67-4]: Ed.: 2 Cor. 2:15.
 
-[^p67-5]: Ed.: See Rev. xxi. 8.
+[^p67-5]: Ed.: See Rev. 21:8.
 
-[^p68-1]: Ed.: See Isa. xxxv. 9.
+[^p68-1]: Ed.: See Isa. 35:9.
 
-[^p68-2]: Ed.: John xiv. 6.
+[^p68-2]: Ed.: John 14:6.
 
-[^p68-3]: Ed.: See Heb. xiii. 12.
+[^p68-3]: Ed.: See Heb. 13:12.
 
-[^p68-4]: Ed.: Rom. viii. 26.
+[^p68-4]: Ed.: Rom. 8:26.
 
-[^p69-1]: Ed.: See Rom. vii. 12.
+[^p69-1]: Ed.: See Rom. 7:12.
 
-[^p69-2]: Ed.: See Col. ii. 6.
+[^p69-2]: Ed.: See Col. 2:6.
 
-[^p70-1]: Ed.: Phil. iii. 16.
+[^p70-1]: Ed.: Phil. 3:16.
 
-[^p70-2]: Ed.: See 1 Cor. ii. 5.
+[^p70-2]: Ed.: See 1 Cor. 2:5.
 
-[^p70-3]: Ed.: See Col. ii. 7.
+[^p70-3]: Ed.: See Col. 2:7.
 
-[^p70-4]: Ed.: See 1 Pet. iii. 15.
+[^p70-4]: Ed.: See 1 Pet. 3:15.
 
-[^p71-1]: Ed.: Rev. xix. 11, 13.
+[^p71-1]: Ed.: Rev. 19:11, 13.
 
-[^p71-2]: Ed.: Ps. cxix. 54.
+[^p71-2]: Ed.: Ps. 119:54.

@@ -6,7 +6,7 @@ title: "Sermon 21. Upon Our Lord's Sermon on the Mount, Discourse I"
 
 ## Sermon 21. Upon Our Lord's Sermon on the Mount: Discourse I
 
-[[Matt.]{.sc} v. 1, 2, 3, 4.]{.epi}[^p80-1]
+[[Matt.]{.sc} 5:1, 2, 3, 4.]{.epi}[^p80-1]
 
 *And seeing the multitudes, he went up into a mountain; and when he was set, his disciples came unto him: And he opened his mouth and taught them, saying, Blessed are the poor in spirit; for theirs is the kingdom of heaven. Blessed are they that mourn; for they shall be comforted.*
 
@@ -28,7 +28,7 @@ But may we not justly enquire, who told them this? That some parts of this disco
 
 []{#s21-0-6}6. Perhaps they will say, “That the reason of the thing requires such a restriction to be made.” If it does, it must be on one of these two accounts; because without such a restriction, the discourse would either be apparently absurd, or would contradict some other scripture. But this is not the case. It will plainly appear, when we come to examine the several particulars, that there is no absurdity at all in applying all which our Lord hath here delivered, to all mankind. Neither will it infer any contradiction to any thing else he has delivered, nor to any other scripture whatever. Nay, it will farther appear, that either all the parts of this discourse are to be applied to men in general, or no part; seeing they are all connected together, all joined as the stones in an arch, of which you cannot take one away, without destroying the whole fabrick.
 
-[]{#s21-0-7}7. \* We may, lastly, observe, how our Lord teaches here. And surely, as at all times, so particularly at this he speaks *as never man spake.*[^p85-2] Not as the holy men of old; altho' they also []{.pb n="86"}spoke *as they were moved by the Holy Ghost.*[^p86-1] Not as *Peter* or *James,* or *John* or *Paul.* They were indeed wise master-builders[^p86-2] in his church. But still in this, in the degrees of heavenly wisdom, the servant is not as his Lord.[^p86-3] No, nor even as himself, at any other time, or on any other occasion. It does not appear, that it was ever his design, at any other time or place, to lay down at once the whole plan of his religion, to give us a full prospect of Christianity, to describe at large the nature of that holiness without which no man shall see the Lord.[^p86-4] Particular branches of this he has indeed described, on a thousand different occasions. But never besides here, did he give, of set purpose, a general view of the whole. Nay, we have nothing else of this kind in all the Bible: unless one should except that short sketch of holiness, delivered by God in those ten words or commandments, to *Moses,* on mount *Sinai.* But even here how wide a difference is there between one and the other? *Even that which was made glorious had no glory in this respect, by reason of the glory that excelleth,* 2 Cor. iii. 10.
+[]{#s21-0-7}7. \* We may, lastly, observe, how our Lord teaches here. And surely, as at all times, so particularly at this he speaks *as never man spake.*[^p85-2] Not as the holy men of old; altho' they also []{.pb n="86"}spoke *as they were moved by the Holy Ghost.*[^p86-1] Not as *Peter* or *James,* or *John* or *Paul.* They were indeed wise master-builders[^p86-2] in his church. But still in this, in the degrees of heavenly wisdom, the servant is not as his Lord.[^p86-3] No, nor even as himself, at any other time, or on any other occasion. It does not appear, that it was ever his design, at any other time or place, to lay down at once the whole plan of his religion, to give us a full prospect of Christianity, to describe at large the nature of that holiness without which no man shall see the Lord.[^p86-4] Particular branches of this he has indeed described, on a thousand different occasions. But never besides here, did he give, of set purpose, a general view of the whole. Nay, we have nothing else of this kind in all the Bible: unless one should except that short sketch of holiness, delivered by God in those ten words or commandments, to *Moses,* on mount *Sinai.* But even here how wide a difference is there between one and the other? *Even that which was made glorious had no glory in this respect, by reason of the glory that excelleth,* 2 Cor. 3:10.
 
 []{#s21-0-8}8. Above all, with what amazing love does the Son of God, here reveal his Father's will to man! He does not bring us *again to the mount that burned with fire, nor unto blackness and darkness and tempest.*[^p86-5] He does not speak as when he *thundered out of heaven; when the Highest gave his thunder, hail-stones and coals of fire.*[^p86-6] []{.pb n="87"}He now addresses us with his still, small voice.[^p87-1] *Blessed* or happy *are the poor in spirit.*[^p87-2] Happy are the mourners, the meek; those that hunger after righteousness; the merciful, the pure in heart: happy in the end and in the way; happy in this life, and in life everlasting! As if he had said, Who is he that lusteth to live, and would fain see good days?[^p87-3] Behold, I shew you the thing which your soul longeth for; see the way you have so long sought in vain! The way of pleasantness;[^p87-4] the path to calm, joyous peace, to heaven below and heaven above!
 
@@ -109,342 +109,342 @@ This inward kingdom implies also *joy in the Holy Ghost,*[^p96-8] who seals upon
 
 [^p80-1]: Ed.: The text is that of Wesley's *Works*, vol. II (Bristol, 1771), pp. 80-105. The sermon was first printed in *Sermons on Several Occasions*, vol. II (1748). No copy of that volume, or of its reprints of 1754 and 1769, could be found online, so the text has been compared with the fifth edition of the *Sermons* in four volumes, vol. II (London, 1797), which reprints the text as it stood before Wesley revised it. Its differences of wording are given in the notes. They show what the earlier editions probably read, but have not been checked against them.
 
-[^p80-2]: Matt. iv. 23.
+[^p80-2]: Matt. 4:23.
 
 [^p80-3]: Ver. 12.
 
-[^p80-4]: Ed.: Matt. iv. 23.
+[^p80-4]: Ed.: Matt. 4:23.
 
-[^p80-5]: Ed.: Matt. iv. 25.
+[^p80-5]: Ed.: Matt. 4:25.
 
 [^p81-1]: Ver. 25.
 
-[^p81-2]: Ed.: Matt. v. 1.
+[^p81-2]: Ed.: Matt. 5:1.
 
-[^p81-3]: Ed.: Matt. v. 1; Mark i. 45.
+[^p81-3]: Ed.: Matt. 5:1; Mark 1:45.
 
-[^p81-4]: Ed.: Matt. v. 1, 2.
+[^p81-4]: Ed.: Matt. 5:1, 2.
 
-[^p81-5]: Ed.: Matt. v. 2.
+[^p81-5]: Ed.: Matt. 5:2.
 
-[^p81-6]: Matt. v. 1, &c.
+[^p81-6]: Matt. 5:1, &c.
 
-[^p81-7]: Ed.: Luke viii. 18.
+[^p81-7]: Ed.: Luke 8:18.
 
-[^p81-8]: Ed.: Compare Ps. xciii. 2; ciii. 19.
+[^p81-8]: Ed.: Compare Ps. 93:2; 103:19.
 
-[^p81-9]: Ed.: James iv. 12.
+[^p81-9]: Ed.: James 4:12.
 
-[^p81-10]: Ed.: 2 Thess. i. 9.
+[^p81-10]: Ed.: 2 Thess. 1:9.
 
-[^p81-11]: Ed.: Ps. ciii. 14, *Prayer Book* version.
+[^p81-11]: Ed.: Ps. 103:14, *Prayer Book* version.
 
-[^p81-12]: Ed.: Ps. cxlv. 9, *Prayer Book* version.
+[^p81-12]: Ed.: Ps. 145:9, *Prayer Book* version.
 
-[^p82-1]: Ed.: Compare John xvi. 28.
+[^p82-1]: Ed.: Compare John 16:28.
 
-[^p82-2]: Ed.: Isa. xlii. 7; Luke i. 79.
+[^p82-2]: Ed.: Isa. 42:7; Luke 1:79.
 
-[^p82-3]: Deut. xviii. 19.
+[^p82-3]: Deut. 18:19.
 
-[^p82-4]: Acts iii. 23.
+[^p82-4]: Acts 3:23.
 
-[^p82-5]: Ed.: John xiv. 2.
+[^p82-5]: Ed.: John 14:2.
 
-[^p82-6]: Ed.: John xvii. 5.
+[^p82-6]: Ed.: John 17:5.
 
-[^p82-7]: Ed.: Compare Acts xx. 27.
+[^p82-7]: Ed.: Compare Acts 20:27.
 
-[^p83-1]: Ed.: Wisd. i. 12.
+[^p83-1]: Ed.: Wisd. 1:12.
 
 [^p83-2]: Tr.: "his disciples."
 
-[^p83-3]: Ed.: Compare Matt. xi. 29.
+[^p83-3]: Ed.: Compare Matt. 11:29.
 
-[^p83-4]: Ed.: Matt. v. 2.
+[^p83-4]: Ed.: Matt. 5:2.
 
-[^p83-5]: Ed.: Matt. vii. 28.
+[^p83-5]: Ed.: Matt. 7:28.
 
 [^p83-6]: Tr.: "the multitudes."
 
-[^p84-1]: Ed.: Matt. vii. 28, 29.
+[^p84-1]: Ed.: Matt. 7:28, 29.
 
-[^p84-2]: Ed.: Acts v. 20.
+[^p84-2]: Ed.: Acts 5:20.
 
 [^p84-3]: Ed.: 1797 reads "or the ministers."
 
-[^p85-1]: Ed.: 1 Cor. iv. 6.
+[^p85-1]: Ed.: 1 Cor. 4:6.
 
-[^p85-2]: Ed.: John vii. 46.
+[^p85-2]: Ed.: John 7:46.
 
-[^p86-1]: Ed.: 2 Pet. i. 21.
+[^p86-1]: Ed.: 2 Pet. 1:21.
 
-[^p86-2]: Ed.: 1 Cor. iii. 10.
+[^p86-2]: Ed.: 1 Cor. 3:10.
 
-[^p86-3]: Ed.: Compare John xiii. 16.
+[^p86-3]: Ed.: Compare John 13:16.
 
-[^p86-4]: Ed.: Heb. xii. 14.
+[^p86-4]: Ed.: Heb. 12:14.
 
-[^p86-5]: Ed.: Heb. xii. 18.
+[^p86-5]: Ed.: Heb. 12:18.
 
-[^p86-6]: Ed.: Ps. xviii. 13.
+[^p86-6]: Ed.: Ps. 18:13.
 
-[^p87-1]: Ed.: 1 Kings xix. 12.
+[^p87-1]: Ed.: 1 Kings 19:12.
 
-[^p87-2]: Ed.: Matt. v. 3.
+[^p87-2]: Ed.: Matt. 5:3.
 
-[^p87-3]: Ed.: Compare Ps. xxxiv. 12, *Prayer Book* version.
+[^p87-3]: Ed.: Compare Ps. 34:12, *Prayer Book* version.
 
-[^p87-4]: Ed.: Compare Prov. iii. 17.
+[^p87-4]: Ed.: Compare Prov. 3:17.
 
 [^p87-5]: Ed.: The words recall Pope's *Messiah*: "A God, a God! the vocal hills reply."
 
-[^p87-6]: Tr.: "he who is," the name of God in the Greek of Exod. iii. 14, and in Rev. i. 4.
+[^p87-6]: Tr.: "he who is," the name of God in the Greek of Exod. 3:14, and in Rev. 1:4.
 
-[^p87-7]: Ed.: Rom. ix. 5.
+[^p87-7]: Ed.: Rom. 9:5.
 
 [^p88-1]: Ed.: 1771 prints "in our all" by mistake.
 
-[^p88-2]: Ed.: 2 Tim. iii. 17.
+[^p88-2]: Ed.: 2 Tim. 3:17.
 
-[^p89-1]: Ed.: Compare Luke xiv. 10.
+[^p89-1]: Ed.: Compare Luke 14:10.
 
-[^p89-2]: Ed.: Phil. iii. 13, 16.
+[^p89-2]: Ed.: Phil. 3:13, 16.
 
-[^p89-3]: Ed.: Matt. v. 3.
+[^p89-3]: Ed.: Matt. 5:3.
 
-[^p89-4]: Ed.: Matt. v. 3.
+[^p89-4]: Ed.: Matt. 5:3.
 
-[^p89-5]: Ed.: Matt. v. 3.
+[^p89-5]: Ed.: Matt. 5:3.
 
 [^p89-6]: Ed.: 1797 reads "thoughts."
 
-[^p90-1]: Ed.: 1 Tim. vi. 10.
+[^p90-1]: Ed.: 1 Tim. 6:10.
 
-[^p91-1]: Ed.: Matt. v. 3.
+[^p91-1]: Ed.: Matt. 5:3.
 
-[^p91-2]: Ed.: Rev. iii. 17.
+[^p91-2]: Ed.: Rev. 3:17.
 
-[^p91-3]: Ed.: Rom. vii. 18.
+[^p91-3]: Ed.: Rom. 7:18.
 
-[^p91-4]: Ed.: Rom. xii. 3.
+[^p91-4]: Ed.: Rom. 12:3.
 
-[^p91-5]: Ed.: 1 Tim. vi. 9.
+[^p91-5]: Ed.: 1 Tim. 6:9.
 
-[^p92-1]: Ed.: Eph. iv. 29.
+[^p92-1]: Ed.: Eph. 4:29.
 
-[^p92-2]: Ed.: Compare Eph. iv. 30.
+[^p92-2]: Ed.: Compare Eph. 4:30.
 
-[^p92-3]: Ed.: Compare Ps. li. 3.
+[^p92-3]: Ed.: Compare Ps. 51:3.
 
 [^p92-4]: Ed.: 1771 prints "his" by mistake.
 
-[^p92-5]: Ed.: Ps. xl. 7, *Prayer Book* version.
+[^p92-5]: Ed.: Ps. 40:7, *Prayer Book* version.
 
-[^p92-6]: Ed.: Ecclus. i. 2.
+[^p92-6]: Ed.: Ecclus. 1:2.
 
-[^p92-7]: Ed.: Matt. xxiii. 33.
+[^p92-7]: Ed.: Matt. 23:33.
 
-[^p92-8]: Ed.: Mark ix. 43.
+[^p92-8]: Ed.: Mark 9:43.
 
-[^p92-9]: Ed.: John iii. 18.
+[^p92-9]: Ed.: John 3:18.
 
-[^p92-10]: Ed.: Heb. ii. 3; John iii. 18, 36.
+[^p92-10]: Ed.: Heb. 2:3; John 3:18, 36.
 
-[^p92-11]: Ed.: Matt. xvi. 26.
+[^p92-11]: Ed.: Matt. 16:26.
 
-[^p92-12]: Ed.: Mic. vi. 6.
+[^p92-12]: Ed.: Mic. 6:6.
 
-[^p92-13]: Ed.: Compare Matt. xviii. 28.
+[^p92-13]: Ed.: Compare Matt. 18:28.
 
-[^p93-1]: Ed.: Matt. vii. 18.
+[^p93-1]: Ed.: Matt. 7:18.
 
-[^p93-2]: Ed.: Matt. xix. 26.
+[^p93-2]: Ed.: Matt. 19:26.
 
-[^p93-3]: Ed.: Compare Matt. viii. 25.
+[^p93-3]: Ed.: Compare Matt. 8:25.
 
-[^p93-4]: Ed.: Heb. xii. 1.
+[^p93-4]: Ed.: Heb. 12:1.
 
-[^p94-1]: Ed.: Rom. i. 18.
+[^p94-1]: Ed.: Rom. 1:18.
 
-[^p94-2]: Rom. i. 18, &c.
+[^p94-2]: Rom. 1:18, &c.
 
-[^p94-3]: Ed.: Rom. iii. 19.
+[^p94-3]: Ed.: Rom. 3:19.
 
-[^p94-4]: Ed.: Rom. iii. 20.
+[^p94-4]: Ed.: Rom. 3:20.
 
-[^p94-5]: Ed.: Rom. iii. 22.
+[^p94-5]: Ed.: Rom. 3:22.
 
-[^p94-6]: Ed.: Rom. iii. 28.
+[^p94-6]: Ed.: Rom. 3:28.
 
-[^p94-7]: Ed.: Job xxxiii. 17.
+[^p94-7]: Ed.: Job 33:17.
 
-[^p95-1]: Ed.: 1 John ii. 1.
+[^p95-1]: Ed.: 1 John 2:1.
 
-[^p95-2]: Ed.: Compare Phil. iii. 9.
+[^p95-2]: Ed.: Compare Phil. 3:9.
 
 [^p95-3]: Ed.: 1797 reads "as is well," which gives the sense intended.
 
-[^p95-4]: Ed.: Ps. li. 5, *Prayer Book* version.
+[^p95-4]: Ed.: Ps. 51:5, *Prayer Book* version.
 
-[^p95-5]: Ed.: 1 Pet. v. 6.
+[^p95-5]: Ed.: 1 Pet. 5:6.
 
-[^p96-1]: Ed.: 1 Pet. ii. 24.
+[^p96-1]: Ed.: 1 Pet. 2:24.
 
-[^p96-2]: Ed.: Matt. v. 3.
+[^p96-2]: Ed.: Matt. 5:3.
 
-[^p96-3]: Ed.: Luke xvii. 21.
+[^p96-3]: Ed.: Luke 17:21.
 
-[^p96-4]: Ed.: Rom. xiv. 17.
+[^p96-4]: Ed.: Rom. 14:17.
 
-[^p96-5]: Ed.: Phil. ii. 5.
+[^p96-5]: Ed.: Phil. 2:5.
 
-[^p96-6]: Ed.: Compare Col. iii. 10.
+[^p96-6]: Ed.: Compare Col. 3:10.
 
-[^p96-7]: Ed.: 1 John iv. 19.
+[^p96-7]: Ed.: 1 John 4:19.
 
-[^p96-8]: Ed.: Rom. xiv. 17.
+[^p96-8]: Ed.: Rom. 14:17.
 
-[^p96-9]: Ed.: Rom. iii. 24.
+[^p96-9]: Ed.: Rom. 3:24.
 
-[^p96-10]: Ed.: Rom. iii. 25.
+[^p96-10]: Ed.: Rom. 3:25.
 
-[^p96-11]: Ed.: Eph. i. 14.
+[^p96-11]: Ed.: Eph. 1:14.
 
-[^p96-12]: Ed.: 2 Tim. iv. 8.
+[^p96-12]: Ed.: 2 Tim. 4:8.
 
-[^p96-13]: Ed.: Compare Ps. xvi. 11; xxxvi. 8.
+[^p96-13]: Ed.: Compare Ps. 16:11; 36:8.
 
-[^p97-1]: Ed.: Titus i. 2.
+[^p97-1]: Ed.: Titus 1:2.
 
-[^p97-2]: Ed.: John i. 29.
+[^p97-2]: Ed.: John 1:29.
 
-[^p97-3]: Ed.: 1 John ii. 1.
+[^p97-3]: Ed.: 1 John 2:1.
 
-[^p97-4]: Ed.: 1 John ii. 2.
+[^p97-4]: Ed.: 1 John 2:2.
 
-[^p97-5]: Ed.: Acts xvi. 31.
+[^p97-5]: Ed.: Acts 16:31.
 
-[^p97-6]: Ed.: Zech. xiii. 1; Acts xxii. 16.
+[^p97-6]: Ed.: Zech. 13:1; Acts 22:16.
 
-[^p97-7]: Ed.: Rom. iv. 20.
+[^p97-7]: Ed.: Rom. 4:20.
 
 [^p97-8]: Ed.: Wesley does not say where these lines come from, and the editor has not found the source.
 
-[^p97-9]: Ed.: Compare Matt. xi. 29.
+[^p97-9]: Ed.: Compare Matt. 11:29.
 
-[^p98-1]: Ed.: Compare Isa. xxvii. 3.
+[^p98-1]: Ed.: Compare Isa. 27:3.
 
-[^p98-2]: Ed.: Compare Rom. i. 16.
+[^p98-2]: Ed.: Compare Rom. 1:16.
 
-[^p98-3]: Ed.: Eph. iv. 24.
+[^p98-3]: Ed.: Eph. 4:24.
 
-[^p98-4]: Ed.: Ps. xxx. 6.
+[^p98-4]: Ed.: Ps. 30:6.
 
-[^p98-5]: Ed.: Ps. xxx. 6, *Prayer Book* version.
+[^p98-5]: Ed.: Ps. 30:6, *Prayer Book* version.
 
-[^p99-1]: Ed.: Compare Isa. xl. 31.
+[^p99-1]: Ed.: Compare Isa. 40:31.
 
-[^p99-2]: Ed.: Matt. v. 4.
+[^p99-2]: Ed.: Matt. 5:4.
 
-[^p99-3]: Ed.: Prov. xiii. 12.
+[^p99-3]: Ed.: Prov. 13:12.
 
-[^p99-4]: Ed.: James i. 7.
+[^p99-4]: Ed.: James 1:7.
 
-[^p99-5]: Ed.: Compare Ps. x. 4.
+[^p99-5]: Ed.: Compare Ps. 10:4.
 
-[^p99-6]: Ed.: Ps. xxxix. 7, *Prayer Book* version.
+[^p99-6]: Ed.: Ps. 39:7, *Prayer Book* version.
 
-[^p99-7]: Ed.: Isa. l. 11.
+[^p99-7]: Ed.: Isa. 50:11.
 
-[^p99-8]: Ed.: 1 Pet. i. 8.
+[^p99-8]: Ed.: 1 Pet. 1:8.
 
-[^p99-9]: Ed.: Heb. vi. 5.
+[^p99-9]: Ed.: Heb. 6:5.
 
-[^p100-1]: Ed.: Compare Ps. xxx. 7; civ. 29.
+[^p100-1]: Ed.: Compare Ps. 30:7; 104:29.
 
-[^p100-2]: Ed.: Compare Ps. xlii. 5.
+[^p100-2]: Ed.: Compare Ps. 42:5.
 
-[^p100-3]: Ed.: Ps. xlii. 10.
+[^p100-3]: Ed.: Ps. 42:10.
 
-[^p100-4]: Ed.: Compare Gal. iv. 15.
+[^p100-4]: Ed.: Compare Gal. 4:15.
 
-[^p100-5]: Ed.: Gen. iii. 1.
+[^p100-5]: Ed.: Gen. 3:1.
 
-[^p100-6]: Ed.: Compare Rom. xiv. 1.
+[^p100-6]: Ed.: Compare Rom. 14:1.
 
-[^p100-7]: Ed.: Compare Ps. cxviii. 13.
+[^p100-7]: Ed.: Compare Ps. 118:13.
 
 [^p100-8]: Ed.: John Donne, "A Hymn to God the Father."
 
-[^p101-1]: Ed.: Compare 1 Tim. i. 19.
+[^p101-1]: Ed.: Compare 1 Tim. 1:19.
 
-[^p101-2]: Ed.: Compare Matt. xii. 45.
+[^p101-2]: Ed.: Compare Matt. 12:45.
 
 [^p101-3]: Ed.: Wesley does not say where these lines come from, and the editor has not found the source.
 
-[^p101-4]: Ed.: Heb. xii. 11.
+[^p101-4]: Ed.: Heb. 12:11.
 
-[^p101-5]: Ed.: Ps. xxvii. 14, *Prayer Book* version.
+[^p101-5]: Ed.: Ps. 27:14, *Prayer Book* version.
 
-[^p101-6]: Ed.: Job xvi. 2.
+[^p101-6]: Ed.: Job 16:2.
 
-[^p101-7]: Ed.: Col. ii. 22.
+[^p101-7]: Ed.: Col. 2:22.
 
-[^p101-8]: Ed.: Hos. vi. 3.
+[^p101-8]: Ed.: Hos. 6:3.
 
-[^p101-9]: Ed.: Eph. i. 6.
+[^p101-9]: Ed.: Eph. 1:6.
 
-[^p101-10]: Ed.: Heb. x. 22.
+[^p101-10]: Ed.: Heb. 10:22.
 
-[^p101-11]: Ed.: Heb. x. 34.
+[^p101-11]: Ed.: Heb. 10:34.
 
-[^p101-12]: Ed.: Compare Heb. vi. 18; 2 Thess. ii. 16.
+[^p101-12]: Ed.: Compare Heb. 6:18; 2 Thess. 2:16.
 
-[^p101-13]: Ed.: Heb. vi. 4.
+[^p101-13]: Ed.: Heb. 6:4.
 
-[^p102-1]: Ed.: Rom. viii. 35.
+[^p102-1]: Ed.: Rom. 8:35.
 
-[^p102-2]: Ed.: Rom. viii. 38, 39.
+[^p102-2]: Ed.: Rom. 8:38, 39.
 
-[^p102-3]: Rom. viii. 35, 38, 39.
+[^p102-3]: Rom. 8:35, 38, 39.
 
-[^p102-4]: Ed.: John xvi. 19, 20.
+[^p102-4]: Ed.: John 16:19, 20.
 
-[^p102-5]: Ed.: John xvi. 20.
+[^p102-5]: Ed.: John 16:20.
 
-[^p102-6]: Ed.: John xvi. 22.
+[^p102-6]: Ed.: John 16:22.
 
-[^p102-7]: John xvi. 19-22.
+[^p102-7]: John 16:19-22.
 
-[^p103-1]: Ed.: Rom. xii. 15.
+[^p103-1]: Ed.: Rom. 12:15.
 
-[^p103-2]: Ed.: Num. xvi. 38.
+[^p103-2]: Ed.: Num. 16:38.
 
-[^p103-3]: Ed.: 2 Cor. xi. 29.
+[^p103-3]: Ed.: 2 Cor. 11:29.
 
-[^p103-4]: Ed.: 2 Cor. v. 1.
+[^p103-4]: Ed.: 2 Cor. 5:1.
 
-[^p103-5]: Ed.: Compare Job xxvi. 6.
+[^p103-5]: Ed.: Compare Job 26:6.
 
-[^p103-6]: Ed.: Compare 1 Cor. iii. 19.
+[^p103-6]: Ed.: Compare 1 Cor. 3:19.
 
-[^p104-1]: Ed.: Compare Acts xxvi. 24.
+[^p104-1]: Ed.: Compare Acts 26:24.
 
-[^p104-2]: Ed.: Isa. lxi. 3.
+[^p104-2]: Ed.: Isa. 61:3.
 
-[^p104-3]: Ed.: Ps. lxxxii. 5.
+[^p104-3]: Ed.: Ps. 82:5.
 
-[^p104-4]: Ed.: Compare Rev. vii. 9.
+[^p104-4]: Ed.: Compare Rev. 7:9.
 
-[^p104-5]: Ed.: Isa. lviii. 1.
+[^p104-5]: Ed.: Isa. 58:1.
 
-[^p105-1]: Ed.: Prov. i. 27.
+[^p105-1]: Ed.: Prov. 1:27.
 
-[^p105-2]: Ed.: Ps. cvii. 30, *Prayer Book* version.
+[^p105-2]: Ed.: Ps. 107:30, *Prayer Book* version.
 
-[^p105-3]: Ed.: Compare Isa. xxv. 8.
+[^p105-3]: Ed.: Compare Isa. 25:8.
 
-[^p105-4]: Ed.: Hab. ii. 14.
+[^p105-4]: Ed.: Hab. 2:14.
 
-[^p105-5]: Ed.: Hab. ii. 14; compare Isa. xi. 9.
+[^p105-5]: Ed.: Hab. 2:14; compare Isa. 11:9.

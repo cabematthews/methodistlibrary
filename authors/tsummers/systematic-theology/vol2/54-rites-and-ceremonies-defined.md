@@ -49,4 +49,4 @@ Of these there are obviously two kinds. The first kind consists of all those act
 
 [^e487-3]: Tr.: “That rites.”
 
-[^e488-1]: Ed.: See [Eph. iv. 29]{.iref}.
+[^e488-1]: Ed.: See [Eph. 4:29]{.iref}.

@@ -6,7 +6,7 @@ title: "Part Second, Chapter XXIV. Benefits derived to Man from the Atonement.�
 
 ## Chapter XXIV. Benefits derived to Man from the Atonement.—Concomitants of Justification
 
-[The]{.sc} leading blessings concomitant with justification, are [Regeneration]{.sc} and [adoption]{.sc}; with respect to which we may observe generally, that, although we must distinguish them as being different from each other, and from justification, yet they are not to be separated. They occur at the same time, and they all enter into the experience of the same person; so that no man is justified without being regenerated and adopted, and no man is regenerated and made a son of God, who is not justified. Whenever they are mentioned in Scripture, they, therefore, involve and imply each other; a remark which may preserve us from some errors. Thus, with respect to our heirship, and consequent title to eternal life, in Titus iii. 7, it is grounded upon our *justification:* “For we are justified by his grace, that we should be *heirs* according to the hope of eternal life.”[^e475-1] In 1 Peter i. 3, it is connected with our *regeneration:* “Blessed be God and the Father of our Lord Jesus Christ, who of his abundant mercy hath begotten us again unto a lively hope, by the resurrection of Jesus Christ from the dead, unto an inheritance,” &c.[^e475-2] Again, in Rom. viii. 17, it is grounded upon our *adoption,*—“If children, then heirs.” These passages are a sufficient proof, that justification, regeneration, and []{.pb n="476"}adoption are not distinct and different titles, but constitute one and the same title, through the gift of God in Christ, to the heavenly inheritance. They are attained, too, by the same faith. We are “justified by faith;”[^e476-1] and we are the “children of God by faith in Christ Jesus.”[^e476-2] Accordingly, in the following passages, they are all united as the effect of the same act of faith: “But as many as received him, to them gave he power to become the *sons of God,*” (which appellation includes reconciliation and adoption,) “even to them that *believe* on his name, which were *born,* not of blood, nor of the will of the flesh, nor of the will of man, *but of God;*”[^e476-3] or, in other words, were regenerated.
+[The]{.sc} leading blessings concomitant with justification, are [Regeneration]{.sc} and [adoption]{.sc}; with respect to which we may observe generally, that, although we must distinguish them as being different from each other, and from justification, yet they are not to be separated. They occur at the same time, and they all enter into the experience of the same person; so that no man is justified without being regenerated and adopted, and no man is regenerated and made a son of God, who is not justified. Whenever they are mentioned in Scripture, they, therefore, involve and imply each other; a remark which may preserve us from some errors. Thus, with respect to our heirship, and consequent title to eternal life, in Titus 3:7, it is grounded upon our *justification:* “For we are justified by his grace, that we should be *heirs* according to the hope of eternal life.”[^e475-1] In 1 Peter 1:3, it is connected with our *regeneration:* “Blessed be God and the Father of our Lord Jesus Christ, who of his abundant mercy hath begotten us again unto a lively hope, by the resurrection of Jesus Christ from the dead, unto an inheritance,” &c.[^e475-2] Again, in Rom. 8:17, it is grounded upon our *adoption,*—“If children, then heirs.” These passages are a sufficient proof, that justification, regeneration, and []{.pb n="476"}adoption are not distinct and different titles, but constitute one and the same title, through the gift of God in Christ, to the heavenly inheritance. They are attained, too, by the same faith. We are “justified by faith;”[^e476-1] and we are the “children of God by faith in Christ Jesus.”[^e476-2] Accordingly, in the following passages, they are all united as the effect of the same act of faith: “But as many as received him, to them gave he power to become the *sons of God,*” (which appellation includes reconciliation and adoption,) “even to them that *believe* on his name, which were *born,* not of blood, nor of the will of the flesh, nor of the will of man, *but of God;*”[^e476-3] or, in other words, were regenerated.
 
 The observations which have been made on the subject, in the preceding chapter, will render it the less necessary to dwell here at length upon the nature and extent of Regeneration.
 
@@ -18,7 +18,7 @@ This last point may be proved,
 
 1\. From the nature of justification itself; which takes away the penalty of sin; but that penalty is not only obligation to punishment, but the loss of the sanctifying Spirit, and the curse of being left under the slavery of sin, and under the dominion of Satan. Regeneration is effected by this Spirit restored to us, and is a consequence of our pardon; for though justification in itself is the remission of sin, yet a justified *state* implies a change both in our condition and in our disposition: In our *condition,* as we are in a state of life, not of death, of safety, not of condemnation; in our *disposition,* as regenerate and new creatures.
 
-2\. From Scripture; which affords us direct proof that regeneration is a concomitant of justification: “If any man be [in Christ]{.sc}, he is a new creature.”[^e477-2] It is therefore the result of our entrance into[^e477-3] that state in which we are said to be [in Christ]{.sc}; and the meaning of this phrase is most satisfactorily explained by Rom. viii. 1, considered in connexion with the preceding chapter, from which, in the division of the chapters, it ought not to have been separated. The seventh chapter clearly describes the state of a person *convinced* and *slain* by the law applied by the [Spirit]{.sc}. We may discover, indeed, in this description, certain moral changes, as consenting to the law that it is good; delighting in it after the inward man;[^e477-4] powerful desires; humble confession, &c. The state represented is, however, in fact, one of guilt, spiritual captivity, helplessness, and misery; a state of *condemnation;* and a state of *bondage to sin.* The opposite condition is that of a man “[in Christ]{.sc} []{.pb n="478"}Jesus:” To him “there is no *condemnation*;”[^e478-1] he is forgiven; the *bondage to sin is broken;* he “walks not after the flesh, but after the [Spirit]{.sc}.” To be [in Christ]{.sc}, is, therefore, to be justified; and regeneration instantly follows. We see then the order of the Divine operation in individual experience: Conviction of sin, helplessness and danger; faith; justification; and regeneration. The regenerate state is also called in Scripture *sanctification;* though a distinction is made by the Apostle Paul between that and being “sanctified *wholly,*”[^e478-2]—a doctrine to be afterwards considered. In this regenerate or sanctified state, the former corruptions of the heart may remain, and strive for the mastery; but that which characterizes and distinguishes it from the state of a penitent before justification, before he is “in Christ,” is, that they are not even his inward *habit;* and that they have no *dominion.* Faith unites to Christ; by it we derive “grace and peace from God the Father, and his Son Jesus Christ;”[^e478-3] and enjoy “the communion of the Holy Ghost;”[^e478-4] and this Spirit, as the sanctifying Spirit, is given to us “to abide with us, and to be in us,”[^e478-5] and then we walk, not after the flesh, but after the Spirit.
+2\. From Scripture; which affords us direct proof that regeneration is a concomitant of justification: “If any man be [in Christ]{.sc}, he is a new creature.”[^e477-2] It is therefore the result of our entrance into[^e477-3] that state in which we are said to be [in Christ]{.sc}; and the meaning of this phrase is most satisfactorily explained by Rom. 8:1, considered in connexion with the preceding chapter, from which, in the division of the chapters, it ought not to have been separated. The seventh chapter clearly describes the state of a person *convinced* and *slain* by the law applied by the [Spirit]{.sc}. We may discover, indeed, in this description, certain moral changes, as consenting to the law that it is good; delighting in it after the inward man;[^e477-4] powerful desires; humble confession, &c. The state represented is, however, in fact, one of guilt, spiritual captivity, helplessness, and misery; a state of *condemnation;* and a state of *bondage to sin.* The opposite condition is that of a man “[in Christ]{.sc} []{.pb n="478"}Jesus:” To him “there is no *condemnation*;”[^e478-1] he is forgiven; the *bondage to sin is broken;* he “walks not after the flesh, but after the [Spirit]{.sc}.” To be [in Christ]{.sc}, is, therefore, to be justified; and regeneration instantly follows. We see then the order of the Divine operation in individual experience: Conviction of sin, helplessness and danger; faith; justification; and regeneration. The regenerate state is also called in Scripture *sanctification;* though a distinction is made by the Apostle Paul between that and being “sanctified *wholly,*”[^e478-2]—a doctrine to be afterwards considered. In this regenerate or sanctified state, the former corruptions of the heart may remain, and strive for the mastery; but that which characterizes and distinguishes it from the state of a penitent before justification, before he is “in Christ,” is, that they are not even his inward *habit;* and that they have no *dominion.* Faith unites to Christ; by it we derive “grace and peace from God the Father, and his Son Jesus Christ;”[^e478-3] and enjoy “the communion of the Holy Ghost;”[^e478-4] and this Spirit, as the sanctifying Spirit, is given to us “to abide with us, and to be in us,”[^e478-5] and then we walk, not after the flesh, but after the Spirit.
 
 [Adoption]{.sc} is the second concomitant of justification, and is a large and comprehensive blessing.
 
@@ -34,9 +34,9 @@ The doctrine is, the inward witness or testimony of the Holy Spirit to the adopt
 
 This is taught in several passages of Scripture:—
 
-“For ye have not received the spirit of bondage again to fear, but the Spirit of adoption, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit that we are the children of God.” ([Romans viii. 15, 16.]{.iref}) In this passage it is to be remarked, 1. That the gift of the Spirit spoken of, takes away “*fear,*” being opposed to the personified spirit of the law, or rather, perhaps, to the Holy Spirit in his convincing agency, called the Spirit of bondage, producing “fear,” a servile dread of God as offended. 2. That the “Spirit of God” here mentioned, is not the personified spirit or genius of the Gospel, as some would have it, but “*the Spirit itself,*” or himself, and hence called in the Epistle to the Galatians, in the text adduced below, “*the Spirit of his Son,*” which cannot mean the genius of the Gospel. 3. That he inspires a filial confidence in God as our Father, which is opposed to “the fear” produced by the “spirit of bondage.” 4. That he produces this filial confidence, and enables us to call God our Father, by witnessing, bearing testimony, with our Spirit, “*that we are the children of God.*”
+“For ye have not received the spirit of bondage again to fear, but the Spirit of adoption, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit that we are the children of God.” ([Romans 8:15, 16.]{.iref}) In this passage it is to be remarked, 1. That the gift of the Spirit spoken of, takes away “*fear,*” being opposed to the personified spirit of the law, or rather, perhaps, to the Holy Spirit in his convincing agency, called the Spirit of bondage, producing “fear,” a servile dread of God as offended. 2. That the “Spirit of God” here mentioned, is not the personified spirit or genius of the Gospel, as some would have it, but “*the Spirit itself,*” or himself, and hence called in the Epistle to the Galatians, in the text adduced below, “*the Spirit of his Son,*” which cannot mean the genius of the Gospel. 3. That he inspires a filial confidence in God as our Father, which is opposed to “the fear” produced by the “spirit of bondage.” 4. That he produces this filial confidence, and enables us to call God our Father, by witnessing, bearing testimony, with our Spirit, “*that we are the children of God.*”
 
-“But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law, to redeem them that were under the law, that we might receive the adoption of sons; and because ye are sons, God hath sent forth []{.pb n="480"}the Spirit of his Son into your hearts, crying, Abba, Father.” ([Gal. iv. 4–6.]{.iref})
+“But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law, to redeem them that were under the law, that we might receive the adoption of sons; and because ye are sons, God hath sent forth []{.pb n="480"}the Spirit of his Son into your hearts, crying, Abba, Father.” ([Gal. 4:4–6.]{.iref})
 
 Here, also, are to be noted, 1. The means of our redemption from under (the curse of) the law, the incarnation and sufferings of Christ. 2. That the adoption of sons follows upon our actual redemption from that curse, or, in other words, our pardon. 3. That upon our pardon, the “*Spirit of his Son*” is “*sent forth,*” and that “*into our hearts,*” producing the same effect as that mentioned in the Epistle to the Romans, filial confidence in God,—“*crying, Abba, Father.*” To these are to be added all those passages, so numerous in the New Testament, which express the confidence and the joy of Christians; their friendship with God; their confident access to him as their God; their entire union, and delightful intercourse, with him in spirit.
 
@@ -70,7 +70,7 @@ Of the four opinions just adduced, the first only appears to express the true se
 
 To all true believers, the Almighty is represented as the “God of peace and consolation;”[^e484-4] as “a Father;” as “dwelling in them, and walking in them.”[^e484-5] Nay, there is a marked distinction between the assurances of grace and favour made to penitents, and those made to believers. The declarations as to the former are highly consolatory; but they constantly refer to some future good designed for them by the God before whom they humble themselves, for the encouragement of their seeking prayers and their efforts of trust. “To that man will *I look,*” (a Hebraism for showing favour,) “saith the Lord, who is poor, and of a contrite spirit.”[^e484-6] The “weary and heavy laden” are invited to Christ, that he may “give rest unto their souls.”[^e484-7] The Apostles exhorted men to repent and be baptized, in order to the remission of sins.[^e484-8] But to all who, in the Christian sense, are believers, or who have the faith by which we are justified, the language is much higher: “We have peace with God.”[^e484-9] “We joy in God by whom we have received the atonement.”[^e484-10] They are exhorted “to rejoice in the Lord always.”[^e484-11] “The spirit of bondage” is exchanged for “the Spirit of adoption.”[^e484-12] They are “Christ’s.”[^e484-13] They are “children, []{.pb n="485"}heirs of God, and joint heirs with Christ.”[^e485-1] They “rejoice in hope of the glory of God.”[^e485-2] They are “always confident, knowing, that, whilst at home in the body, they are absent from the Lord; but that when absent from the body they shall be present with the Lord.”[^e485-3]
 
-3\. If then we come to know that this great act of forgiveness has taken place in our favour; that it is vouchsafed to us in particular; and know this with that degree of conviction which lays a sufficient ground of comfort and joy, the simple question is, By what means this knowledge is attained by us? The general promise of pardon alone is, in all the schemes just stated, acknowledged to be insufficient for this purpose; for since that promise is suspended upon conditions, they all profess to explain the means by which we may conclude that we are actually and personally interested in the benefit of the general promise, the conditions being on our part personally fulfilled. The first opinion attributes this to a double testimony, a direct one of the Holy Spirit to our minds, and an indirect one of the same Spirit through our own minds, and founded upon his moral work in them: Or, what is the same thing, the testimony of our own spirit. This twofold testimony we think clearly established by the texts above quoted. For the first, “the Spirit itself,” and the “Spirit of his Son,”[^e485-4] is manifestly the Spirit of God: his office is to give testimony; and the object of the testimony is to declare that we are the sons of God. When also the Apostle, in Rom. viii. 16, says that this Spirit bears witness “*with*” our spirit, he makes our own minds witnesses with him to the same fact, though in a different manner. For though some writers will have the compound to be used here for the simple form of the verb, and render it, “to witness to our spirit;” and instances of this use of the compound verb do occur in the New Testament; yet it agrees both with the literal rendering of the word, and with other passages, to conjoin this testimony of the Holy Spirit with those confirmatory proofs of our adoption which arise from his work within us, and which may, upon examination of our state, be called “the testimony of our own mind or conscience.” To this testimony the Apostle Paul refers in the same chapter: “They that are after the Spirit (do mind) the things of the Spirit.”[^e485-5] “But ye are not in the flesh but in the Spirit, if so be that the Spirit of Christ dwell in you; now if any man have not the Spirit of Christ, he is none of his. For as many as are led by the Spirit of God, they are the sons of God.”[^e485-6] And again, in Galatians: “But if ye be led of the Spirit, ye []{.pb n="486"}are not under the law.”[^e486-1] “But the fruit of the Spirit is love, joy,” &c.[^e486-2]
+3\. If then we come to know that this great act of forgiveness has taken place in our favour; that it is vouchsafed to us in particular; and know this with that degree of conviction which lays a sufficient ground of comfort and joy, the simple question is, By what means this knowledge is attained by us? The general promise of pardon alone is, in all the schemes just stated, acknowledged to be insufficient for this purpose; for since that promise is suspended upon conditions, they all profess to explain the means by which we may conclude that we are actually and personally interested in the benefit of the general promise, the conditions being on our part personally fulfilled. The first opinion attributes this to a double testimony, a direct one of the Holy Spirit to our minds, and an indirect one of the same Spirit through our own minds, and founded upon his moral work in them: Or, what is the same thing, the testimony of our own spirit. This twofold testimony we think clearly established by the texts above quoted. For the first, “the Spirit itself,” and the “Spirit of his Son,”[^e485-4] is manifestly the Spirit of God: his office is to give testimony; and the object of the testimony is to declare that we are the sons of God. When also the Apostle, in Rom. 8:16, says that this Spirit bears witness “*with*” our spirit, he makes our own minds witnesses with him to the same fact, though in a different manner. For though some writers will have the compound to be used here for the simple form of the verb, and render it, “to witness to our spirit;” and instances of this use of the compound verb do occur in the New Testament; yet it agrees both with the literal rendering of the word, and with other passages, to conjoin this testimony of the Holy Spirit with those confirmatory proofs of our adoption which arise from his work within us, and which may, upon examination of our state, be called “the testimony of our own mind or conscience.” To this testimony the Apostle Paul refers in the same chapter: “They that are after the Spirit (do mind) the things of the Spirit.”[^e485-5] “But ye are not in the flesh but in the Spirit, if so be that the Spirit of Christ dwell in you; now if any man have not the Spirit of Christ, he is none of his. For as many as are led by the Spirit of God, they are the sons of God.”[^e485-6] And again, in Galatians: “But if ye be led of the Spirit, ye []{.pb n="486"}are not under the law.”[^e486-1] “But the fruit of the Spirit is love, joy,” &c.[^e486-2]
 
 4\. Two witnesses and a twofold testimony are then sufficiently obvious; but the main consideration is, whether the Holy Spirit gives his testimony directly to the mind, by impression, suggestion, or by whatever other term it may be called, or mediately by our own spirits, in some such way as is described by Bishop Bull in the extract above given; by “illuminating our understandings and assisting our memories in discussing[^e486-3] and recollecting those arguments of hope and comfort within ourselves,” which arise from “the graces which he has produced in us;” or, as it is expressed by Mr. Scott, by “shining upon his own work, exciting their affections into lively exercise, rendering them very efficacious upon their conduct,” and “thus puts the matter beyond doubt; for whilst they feel the spirit of dutiful children towards God, they become satisfied concerning his paternal love to them.”
 
@@ -82,7 +82,7 @@ To this we reply, that though we should become conscious of both repentance and 
 
 If, then, we have no authority from God to conclude, that we are pardoned when faith, in an uncertain degree, is added to repentance, the whole becomes a matter of *inference;* and we argue, that having “repentance and faith,” we are forgiven; in other words, that these are the sufficient evidences of pardon. But repentance and faith are exercised [in order]{.sc} to pardon; that must, therefore, be subsequent to both, and they cannot for that reason, be the evidence of it, or the evidence of pardon might be enjoyed before pardon is actually received, which is absurd. But it has been said, “that we have the testimony of God in his word that when repentance and faith exist, God has infallibly connected pardon with them from the moment they are perceived to exist, and so it may be *surely* inferred from them.” The answer is, that we have no such testimony. We have, through the mercy of God, the promise of pardon to all who repent and believe; but repentance is not pardon, and faith is not pardon, but they are its prerequisites; each is a *sine quâ non,*[^e488-1] but surely not the pardon itself, nor, as we have just seen, can either be considered the evidence of pardon, without an absurdity. They are means to that end; but nothing more: And though God has “infallibly connected” the blessing of pardon with repentance and faith, he has not connected it with *any kind* of repentance, nor with *any kind* of faith; nor with *every degree* of repentance, nor with *every degree* of faith. How then shall we ever know, whether *our* repentance and faith are accepted, unless pardon actually follow them? And as this pardon cannot be attested by them, for the reason above given, and must, therefore, have an attestation of higher authority, and of a distinct kind, the only attestation conceivable which remains is the direct witness of the Holy Spirit. Either this must be acknowledged, or a painful uncertainty as to the *genuineness* or the required *measure and degree* of our repentance and faith, quite destructive of “comfort,” must remain throughout life.
 
-[]{.pb n="489"}6. But if neither our repentance, nor even a consciousness of faith, when joined with it, can be the evidence of the fact of our adoption, it has been urged, that when all those graces which are called the fruits of the Spirit are found in our experience, they, at least, must be sufficient evidence of the fact, without supposing a more direct testimony of the Holy Spirit. The “fruits” thus referred to are those enumerated by St. Paul, in his Epistle to the Galatians: “But the fruit of the Spirit is love, joy, peace, long-suffering, gentleness, goodness,” &c.[^e489-1] Two things will here be granted, and they greatly strengthen the argument for a direct testimony of the Holy Spirit;—that these fruits are found only in those who have been received, by the remission of their sins, into the Divine favour; and that they are fruits of the Spirit of adoption. The first is proved from the connexion of the words which follow: “And they that [are Christ]{.sc}’s have crucified the flesh,” &c.[^e489-2] For to be “Christ’s,” and to be “*in Christ,*” are phrases, with the Apostle, equivalent to being in a state of justification:—“There is no condemnation to them that are *in Christ Jesus.*”[^e489-3] The second is proved by the connexion of the words with [verse 18]{.iref to="Gal. v. 18"}: “But if ye be led by the Spirit, ye are not under the law;” for these words are exactly parallel with [chap. iv. 5, 6]{.iref to="Gal. iv. 5, 6"}, “To redeem them that were under the law, that we might receive the adoption of sons; and because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.” These are, then, the fruits following upon a state of pardon, adoption, and our receiving the Spirit of adoption. We allow that they presuppose pardon; but then they as clearly presuppose the Spirit of adoption, “sent forth into our hearts, crying, Abba, Father;” that is, they not only presuppose our pardon, but pardon previously attested and made known to us; the persuasion of which conveyed to the mind, not by them, but by the Spirit of adoption, is the source of them; at least, of that “love, joy, and peace,” which are mentioned first, and must not be separated, in the argument, from the other. For these “fruits” cannot result from any thing but manifested pardon; they cannot themselves manifest our pardon, for they cannot exist till it is manifested. If we “love God,” it is because we know him as God reconciled; if we have “joy in God,” it is because “we have received the reconciliation;”[^e489-4] if we have peace, it is because, “being justified by faith, we have peace with God, through our Lord Jesus Christ.”[^e489-5] God, conceived of as angry, cannot be the object []{.pb n="490"}of filial love: pardon unfelt supposes guilt and fear still to burden the mind; and guilt, and “joy” and “peace” cannot co-exist. But by the argument of those who make these the *media* of ascertaining the fact of our forgiveness and adoption, we must be supposed to love God, whilst yet we feel him to be angry with us; to rejoice and have peace, whilst the fearful apprehensions of the consequences of unremitted sin are not removed; and if this is impossible, then the ground of our “love,” and “joy,” and “peace,” is pardon revealed and witnessed directly and immediately by the Spirit of adoption.
+[]{.pb n="489"}6. But if neither our repentance, nor even a consciousness of faith, when joined with it, can be the evidence of the fact of our adoption, it has been urged, that when all those graces which are called the fruits of the Spirit are found in our experience, they, at least, must be sufficient evidence of the fact, without supposing a more direct testimony of the Holy Spirit. The “fruits” thus referred to are those enumerated by St. Paul, in his Epistle to the Galatians: “But the fruit of the Spirit is love, joy, peace, long-suffering, gentleness, goodness,” &c.[^e489-1] Two things will here be granted, and they greatly strengthen the argument for a direct testimony of the Holy Spirit;—that these fruits are found only in those who have been received, by the remission of their sins, into the Divine favour; and that they are fruits of the Spirit of adoption. The first is proved from the connexion of the words which follow: “And they that [are Christ]{.sc}’s have crucified the flesh,” &c.[^e489-2] For to be “Christ’s,” and to be “*in Christ,*” are phrases, with the Apostle, equivalent to being in a state of justification:—“There is no condemnation to them that are *in Christ Jesus.*”[^e489-3] The second is proved by the connexion of the words with [verse 18]{.iref to="Gal. 5:18"}: “But if ye be led by the Spirit, ye are not under the law;” for these words are exactly parallel with [chap. 4:5, 6]{.iref to="Gal. 4:5, 6"}, “To redeem them that were under the law, that we might receive the adoption of sons; and because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.” These are, then, the fruits following upon a state of pardon, adoption, and our receiving the Spirit of adoption. We allow that they presuppose pardon; but then they as clearly presuppose the Spirit of adoption, “sent forth into our hearts, crying, Abba, Father;” that is, they not only presuppose our pardon, but pardon previously attested and made known to us; the persuasion of which conveyed to the mind, not by them, but by the Spirit of adoption, is the source of them; at least, of that “love, joy, and peace,” which are mentioned first, and must not be separated, in the argument, from the other. For these “fruits” cannot result from any thing but manifested pardon; they cannot themselves manifest our pardon, for they cannot exist till it is manifested. If we “love God,” it is because we know him as God reconciled; if we have “joy in God,” it is because “we have received the reconciliation;”[^e489-4] if we have peace, it is because, “being justified by faith, we have peace with God, through our Lord Jesus Christ.”[^e489-5] God, conceived of as angry, cannot be the object []{.pb n="490"}of filial love: pardon unfelt supposes guilt and fear still to burden the mind; and guilt, and “joy” and “peace” cannot co-exist. But by the argument of those who make these the *media* of ascertaining the fact of our forgiveness and adoption, we must be supposed to love God, whilst yet we feel him to be angry with us; to rejoice and have peace, whilst the fearful apprehensions of the consequences of unremitted sin are not removed; and if this is impossible, then the ground of our “love,” and “joy,” and “peace,” is pardon revealed and witnessed directly and immediately by the Spirit of adoption.
 
 It has been said, indeed, that love to God may be produced from a consideration of God’s *general love* to mankind in his Son, and that, therefore, the force of the above argument is broken; but we reply, that, in Scripture, Christians are spoken of as “reconciled to God;”[^e490-1] as “translated into the kingdom of his dear Son;”[^e490-2] as “children,” “heirs,” &c.;[^e490-3] and, correspondently with these relations, their love is spoken of as love to God as *their Father,*—love to God as *their God* in covenant, who calls himself “their God,” and them “his people.”[^e490-4] This is the love of God exhibited in the New Testament: And the question is, whether such a love of God as this can spring from a knowledge of his “*general* love to man;” or whether it arises, under the Spirit’s influence, from a persuasion of his pardoning love to us “*individually.*” To clear this, we may divide those who hear the Gospel, or Christians by profession, into the following classes;—the carnal and careless;—the despairing;—the penitent, who seek God with hope as well as desire, now discouraged by their fears, and sunk under their load of conscious guilt, and again encouraged by a degree of hope;—and, lastly, those who are “justified by faith, and have peace with God.”[^e490-5]—The First class know God’s “general love to man;” but it will not be pleaded that they love him.—The Second know the “general love of God to man;” but, thinking themselves exceptions from his mercy, cannot love him on that account.—The Third admit the same “general love of God to man,” and it is the foundation of their *hope;* but does this produce love? The view of his *mercy* in the gift of his Son, and in the general promise, may produce a degree of this emotion, or perhaps more properly of *gratitude;* but do they love his *justice,* under the condemnation of which they feel themselves, and his *holiness,* the awful purity of which makes them afraid? If not, they do not love God as God; that is, as a whole, in all his perfections, the awful as well as the attractive, the alarming []{.pb n="491"}as well as the encouraging; which is, doubtless, the character of the love of those who are justified by faith. But, leaving this nicer distinction, the main question is, Do they love him as a *Father,* as their [God]{.sc} in covenant; with the love which leads up the affections of “peace and joy,” as well as “gentleness, goodness, and fidelity?”—for in this company, so to speak, the Apostle places this grace, where it is a “fruit of the Spirit,”—“the Spirit which they that *believed* on him should receive.”[^e491-1] This is impossible; for these seeking, though hoping penitents, do not regard God as their Father in that special sense in which the word is correlative “to children and heirs;”—they do not regard him as their God in that covenant which says, “I will be merciful to their unrighteousness, and their sins and iniquities I will remember no more; and I will be to them a God, and they shall be to me a people.”[^e491-2] This is what they *seek,* but have not found; and they cannot love God under relations in which they know, and painfully feel, that he does not yet stand to them. They know his “general love to *man,*” but not his pardoning love to *them;* and therefore cannot love him as reconciled to them by the death of his Son. It follows, therefore, that the last class only, the “justified by faith,” bear *that* love to God which is marked by the characters impressed upon it by the Apostles. He is their Father, and they love him as his children: He is their God in covenant; and, as they can, in this appropriating sense, call him *their God,* they love him *correspondently,* though not *adequately.* Their love, therefore, rests upon their persuasion of their *personal* and *individual* interest in his pardoning, adopting, and covenant-fulfilling mercy to *them;* and where these benefits are not personally enjoyed, *this kind* of love to God cannot exist. This, then, we think sufficiently establishes the fact that the Scriptures of the New Testament, when speaking of the love of believers to God, always suppose that it arises from a persuasion of God’s special love to them as *individuals,* and not merely from a knowledge of his “*general* love” to mankind.
 
@@ -98,7 +98,7 @@ Thus it is established, that the witness of the Spirit is direct, and not mediat
 
 “Unto you, because ye are sons, God hath sent forth the Spirit of his Son into your hearts,[^e493-4] to the end ye might know that Christ hath built you upon a rock immovable, that he hath registered your names in the Book of Life.”[^p493-6]
 
-“From adoption flows all Christians’ joy; for the Spirit of adoption is, first, a *witness;* ([Rom. viii. 16;]{.iref}) second, a seal; ([Eph. iv. 30;]{.iref}) third, the pledge and earnest of our inheritance; ([Eph. i. 14;]{.iref}) []{.pb n="494"}setting a holy security on the soul, whereby it rejoiceth, even in affliction, in hope of glory.”[^p494-7]
+“From adoption flows all Christians’ joy; for the Spirit of adoption is, first, a *witness;* ([Rom. 8:16;]{.iref}) second, a seal; ([Eph. 4:30;]{.iref}) third, the pledge and earnest of our inheritance; ([Eph. 1:14;]{.iref}) []{.pb n="494"}setting a holy security on the soul, whereby it rejoiceth, even in affliction, in hope of glory.”[^p494-7]
 
 “This is one great office of the Holy Ghost, to ratify and seal up to us the forgiveness of our sins. ‘In whom after ye believed, ye were sealed with that Holy Spirit of Promise,’” &c.[^e494-1][^p494-8]
 
@@ -114,61 +114,61 @@ Of the four opinions on this subject entertained by Divines, the First alone is 
 
 [James Nichols]{.sc}, Printer, 2, Warwick-Square, Newgate-Street.
 
-[^e475-1]: Ed.: Titus iii. 7 begins, “That being justified by his grace, we should be made heirs.”
+[^e475-1]: Ed.: Titus 3:7 begins, “That being justified by his grace, we should be made heirs.”
 
-[^e475-2]: Ed.: [1 Peter i. 3, 4]{.iref}.
+[^e475-2]: Ed.: [1 Peter 1:3, 4]{.iref}.
 
-[^e476-1]: Ed.: [Rom. v. 1]{.iref}.
+[^e476-1]: Ed.: [Rom. 5:1]{.iref}.
 
-[^e476-2]: Ed.: [Gal. iii. 26]{.iref}.
+[^e476-2]: Ed.: [Gal. 3:26]{.iref}.
 
-[^e476-3]: Ed.: [John i. 12, 13]{.iref}.
+[^e476-3]: Ed.: [John 1:12, 13]{.iref}.
 
-[^e476-4]: Ed.: Compare [Psalm cxix. 32]{.iref}.
+[^e476-4]: Ed.: Compare [Psalm 119:32]{.iref}.
 
-[^e476-5]: Ed.: [1 John iii. 9]{.iref}.
+[^e476-5]: Ed.: [1 John 3:9]{.iref}.
 
-[^e476-6]: Ed.: [Rom. vi. 14]{.iref}.
+[^e476-6]: Ed.: [Rom. 6:14]{.iref}.
 
-[^e476-7]: Ed.: [Rom. vi. 22]{.iref}.
+[^e476-7]: Ed.: [Rom. 6:22]{.iref}.
 
-[^e477-1]: Ed.: Compare [Eph. ii. 10]{.iref}.
+[^e477-1]: Ed.: Compare [Eph. 2:10]{.iref}.
 
-[^e477-2]: Ed.: [2 Cor. v. 17]{.iref}.
+[^e477-2]: Ed.: [2 Cor. 5:17]{.iref}.
 
 [^e477-3]: Ed.: In the 1829 printing the *i* of “into” has slipped down to the head of the next line, which reads “imeaning” for “meaning.”
 
-[^e477-4]: Ed.: Compare [Rom. vii. 16, 22]{.iref}.
+[^e477-4]: Ed.: Compare [Rom. 7:16, 22]{.iref}.
 
-[^e478-1]: Ed.: [Rom. viii. 1]{.iref}.
+[^e478-1]: Ed.: [Rom. 8:1]{.iref}.
 
-[^e478-2]: Ed.: [1 Thess. v. 23]{.iref}.
+[^e478-2]: Ed.: [1 Thess. 5:23]{.iref}.
 
-[^e478-3]: Ed.: Compare [Rom. i. 7]{.iref}.
+[^e478-3]: Ed.: Compare [Rom. 1:7]{.iref}.
 
-[^e478-4]: Ed.: [2 Cor. xiii. 14]{.iref}.
+[^e478-4]: Ed.: [2 Cor. 13:14]{.iref}.
 
-[^e478-5]: Ed.: Compare [John xiv. 16, 17]{.iref}.
+[^e478-5]: Ed.: Compare [John 14:16, 17]{.iref}.
 
-[^e478-6]: Ed.: [Luke xv. 11–32]{.iref}.
+[^e478-6]: Ed.: [Luke 15:11–32]{.iref}.
 
-[^e478-7]: Ed.: [2 Cor. vi. 17, 18]{.iref}.
+[^e478-7]: Ed.: [2 Cor. 6:17, 18]{.iref}.
 
-[^e478-8]: Ed.: [Rom. viii. 17]{.iref}.
+[^e478-8]: Ed.: [Rom. 8:17]{.iref}.
 
-[^e480-1]: Ed.: [Heb. x. 22]{.iref}.
+[^e480-1]: Ed.: [Heb. 10:22]{.iref}.
 
-[^e480-2]: Ed.: [Heb. vi. 11]{.iref}.
+[^e480-2]: Ed.: [Heb. 6:11]{.iref}.
 
-[^e480-3]: Ed.: [Heb. x. 22]{.iref}.
+[^e480-3]: Ed.: [Heb. 10:22]{.iref}.
 
 [^p481-4]: [Wesley]{.sc}’s *Sermons.*
 
-[^e481-1]: Ed.: [Rom. viii. 15]{.iref}.
+[^e481-1]: Ed.: [Rom. 8:15]{.iref}.
 
-[^e481-2]: Ed.: [Rom. viii. 16]{.iref}.
+[^e481-2]: Ed.: [Rom. 8:16]{.iref}.
 
-[^e481-3]: Ed.: [1 Peter iii. 21]{.iref}.
+[^e481-3]: Ed.: [1 Peter 3:21]{.iref}.
 
 [^p482-5]: Dr. [Hill]{.sc}’s *Lectures.*
 
@@ -182,85 +182,85 @@ Of the four opinions on this subject entertained by Divines, the First alone is 
 
 [^p484-1]: Bishop [Brownrigg]{.sc}.
 
-[^e484-1]: Ed.: Compare [1 John iv. 18]{.iref}.
+[^e484-1]: Ed.: Compare [1 John 4:18]{.iref}.
 
-[^e484-2]: Ed.: [Gal. ii. 20]{.iref}.
+[^e484-2]: Ed.: [Gal. 2:20]{.iref}.
 
 [^e484-3]: Tr.: “He does not exclude, but makes his own.”
 
-[^e484-4]: Ed.: Compare [Rom. xv. 5, 33]{.iref}.
+[^e484-4]: Ed.: Compare [Rom. 15:5, 33]{.iref}.
 
-[^e484-5]: Ed.: Compare [2 Cor. vi. 16]{.iref}.
+[^e484-5]: Ed.: Compare [2 Cor. 6:16]{.iref}.
 
-[^e484-6]: Ed.: [Isai. lxvi. 2]{.iref}.
+[^e484-6]: Ed.: [Isai. 66:2]{.iref}.
 
-[^e484-7]: Ed.: Compare [Matt. xi. 28, 29]{.iref}.
+[^e484-7]: Ed.: Compare [Matt. 11:28, 29]{.iref}.
 
-[^e484-8]: Ed.: Compare [Acts ii. 38]{.iref}.
+[^e484-8]: Ed.: Compare [Acts 2:38]{.iref}.
 
-[^e484-9]: Ed.: [Rom. v. 1]{.iref}.
+[^e484-9]: Ed.: [Rom. 5:1]{.iref}.
 
-[^e484-10]: Ed.: [Rom. v. 11]{.iref}.
+[^e484-10]: Ed.: [Rom. 5:11]{.iref}.
 
-[^e484-11]: Ed.: Compare [Phil. iv. 4]{.iref}.
+[^e484-11]: Ed.: Compare [Phil. 4:4]{.iref}.
 
-[^e484-12]: Ed.: [Rom. viii. 15]{.iref}.
+[^e484-12]: Ed.: [Rom. 8:15]{.iref}.
 
-[^e484-13]: Ed.: [1 Cor. iii. 23]{.iref}; [Gal. iii. 29]{.iref}.
+[^e484-13]: Ed.: [1 Cor. 3:23]{.iref}; [Gal. 3:29]{.iref}.
 
-[^e485-1]: Ed.: [Rom. viii. 17]{.iref}.
+[^e485-1]: Ed.: [Rom. 8:17]{.iref}.
 
-[^e485-2]: Ed.: [Rom. v. 2]{.iref}.
+[^e485-2]: Ed.: [Rom. 5:2]{.iref}.
 
-[^e485-3]: Ed.: Compare [2 Cor. v. 6, 8]{.iref}.
+[^e485-3]: Ed.: Compare [2 Cor. 5:6, 8]{.iref}.
 
-[^e485-4]: Ed.: [Rom. viii. 16]{.iref}; [Gal. iv. 6]{.iref}.
+[^e485-4]: Ed.: [Rom. 8:16]{.iref}; [Gal. 4:6]{.iref}.
 
-[^e485-5]: Ed.: [Rom. viii. 5]{.iref}.
+[^e485-5]: Ed.: [Rom. 8:5]{.iref}.
 
-[^e485-6]: Ed.: [Rom. viii. 9, 14]{.iref}.
+[^e485-6]: Ed.: [Rom. 8:9, 14]{.iref}.
 
-[^e486-1]: Ed.: [Gal. v. 18]{.iref}.
+[^e486-1]: Ed.: [Gal. 5:18]{.iref}.
 
-[^e486-2]: Ed.: [Gal. v. 22]{.iref}.
+[^e486-2]: Ed.: [Gal. 5:22]{.iref}.
 
 [^e486-3]: Ed.: So the 1829 printing. The same words of Bishop Bull are given on p. 482 with “discovering” in this place, which is probably the right reading.
 
-[^e487-1]: Ed.: [Rom. v. 1]{.iref}.
+[^e487-1]: Ed.: [Rom. 5:1]{.iref}.
 
-[^e487-2]: Ed.: Compare [Mark xvi. 16]{.iref}; [Rom. x. 9, 11]{.iref}.
+[^e487-2]: Ed.: Compare [Mark 16:16]{.iref}; [Rom. 10:9, 11]{.iref}.
 
 [^e488-1]: Tr.: “A condition that cannot be done without.”
 
-[^e489-1]: Ed.: [Gal. v. 22]{.iref}.
+[^e489-1]: Ed.: [Gal. 5:22]{.iref}.
 
-[^e489-2]: Ed.: [Gal. v. 24]{.iref}.
+[^e489-2]: Ed.: [Gal. 5:24]{.iref}.
 
-[^e489-3]: Ed.: [Rom. viii. 1]{.iref}.
+[^e489-3]: Ed.: [Rom. 8:1]{.iref}.
 
-[^e489-4]: Ed.: [Rom. v. 11]{.iref}, with the marginal reading “reconciliation” for “atonement.” The 1829 printing closes this quotation without opening it; the opening mark is supplied here, where the New York edition has it.
+[^e489-4]: Ed.: [Rom. 5:11]{.iref}, with the marginal reading “reconciliation” for “atonement.” The 1829 printing closes this quotation without opening it; the opening mark is supplied here, where the New York edition has it.
 
-[^e489-5]: Ed.: [Rom. v. 1]{.iref}.
+[^e489-5]: Ed.: [Rom. 5:1]{.iref}.
 
-[^e490-1]: Ed.: Compare [Rom. v. 10]{.iref}; [2 Cor. v. 20]{.iref}.
+[^e490-1]: Ed.: Compare [Rom. 5:10]{.iref}; [2 Cor. 5:20]{.iref}.
 
-[^e490-2]: Ed.: [Col. i. 13]{.iref}.
+[^e490-2]: Ed.: [Col. 1:13]{.iref}.
 
-[^e490-3]: Ed.: [Rom. viii. 17]{.iref}.
+[^e490-3]: Ed.: [Rom. 8:17]{.iref}.
 
-[^e490-4]: Ed.: Compare [Heb. viii. 10]{.iref}; [Rev. xxi. 3]{.iref}.
+[^e490-4]: Ed.: Compare [Heb. 8:10]{.iref}; [Rev. 21:3]{.iref}.
 
-[^e490-5]: Ed.: Compare [Rom. v. 1]{.iref}.
+[^e490-5]: Ed.: Compare [Rom. 5:1]{.iref}.
 
-[^e491-1]: Ed.: [John vii. 39]{.iref}.
+[^e491-1]: Ed.: [John 7:39]{.iref}.
 
-[^e491-2]: Ed.: [Heb. viii. 12, 10]{.iref}. The two verses are quoted in reverse order.
+[^e491-2]: Ed.: [Heb. 8:12, 10]{.iref}. The two verses are quoted in reverse order.
 
-[^e491-3]: Ed.: Compare [Gal. v. 22, 23]{.iref}, where the common version has “faith” for “fidelity.”
+[^e491-3]: Ed.: Compare [Gal. 5:22, 23]{.iref}, where the common version has “faith” for “fidelity.”
 
-[^e492-1]: Ed.: Compare [1 John v. 2, 3]{.iref}.
+[^e492-1]: Ed.: Compare [1 John 5:2, 3]{.iref}.
 
-[^e492-2]: Ed.: [2 Cor. v. 17]{.iref}.
+[^e492-2]: Ed.: [2 Cor. 5:17]{.iref}.
 
 [^p493-2]: *Life of Martin Luther,* by [John Daniel Hermschmid]{.sc}.
 
@@ -272,13 +272,13 @@ Of the four opinions on this subject entertained by Divines, the First alone is 
 
 [^p493-6]: [Hooker]{.sc}’s *Sermon on Jude.*
 
-[^e493-1]: Ed.: Compare [Heb. ix. 14]{.iref}.
+[^e493-1]: Ed.: Compare [Heb. 9:14]{.iref}.
 
 [^e493-2]: Tr.: “I being witness,” the word that closed a royal writ, and so its attestation.
 
-[^e493-3]: Ed.: Compare [Zech. xiii. 1]{.iref}.
+[^e493-3]: Ed.: Compare [Zech. 13:1]{.iref}.
 
-[^e493-4]: Ed.: [Gal. iv. 6]{.iref}.
+[^e493-4]: Ed.: [Gal. 4:6]{.iref}.
 
 [^p494-7]: Archbishop [Usher]{.sc}’s *Sum and Substance of Christian Religion.*
 
@@ -288,28 +288,28 @@ Of the four opinions on this subject entertained by Divines, the First alone is 
 
 [^p494-1]: Dr. [Isaac Barrow]{.sc}’s *Sermon on the Gift of the Holy Ghost.*
 
-[^e494-1]: Ed.: [Eph. i. 13]{.iref}.
+[^e494-1]: Ed.: [Eph. 1:13]{.iref}.
 
-[^e494-2]: Ed.: [Rom. v. 5]{.iref}.
+[^e494-2]: Ed.: [Rom. 5:5]{.iref}.
 
-[^e494-3]: Ed.: [Gal. iv. 6]{.iref}.
+[^e494-3]: Ed.: [Gal. 4:6]{.iref}.
 
-[^e494-4]: Ed.: [Rom. viii. 15, 16]{.iref}.
+[^e494-4]: Ed.: [Rom. 8:15, 16]{.iref}.
 
-[^e494-5]: Ed.: [Rom. viii. 17]{.iref}.
+[^e494-5]: Ed.: [Rom. 8:17]{.iref}.
 
-[^e494-6]: Ed.: [2 Cor. i. 21, 22]{.iref}.
+[^e494-6]: Ed.: [2 Cor. 1:21, 22]{.iref}.
 
-[^e494-7]: Ed.: [Eph. i. 13, 14]{.iref}.
+[^e494-7]: Ed.: [Eph. 1:13, 14]{.iref}.
 
-[^e494-8]: Ed.: [Rom. viii. 15]{.iref}. Barrow translates it in the words that follow.
+[^e494-8]: Ed.: [Rom. 8:15]{.iref}. Barrow translates it in the words that follow.
 
-[^e494-9]: Ed.: [Rom. viii. 14, 16]{.iref}.
+[^e494-9]: Ed.: [Rom. 8:14, 16]{.iref}.
 
 [^p495-2]: [Wesley]{.sc}’s *Sermons,*
 
-[^e495-1]: Ed.: Compare [2 Cor. v. 17]{.iref}.
+[^e495-1]: Ed.: Compare [2 Cor. 5:17]{.iref}.
 
 [^e496-1]: Tr.: “To catch” the crowd: said of an argument meant to please rather than to prove.
 
-[^e496-2]: Ed.: Compare [Rom. iv. 7]{.iref}.
+[^e496-2]: Ed.: Compare [Rom. 4:7]{.iref}.

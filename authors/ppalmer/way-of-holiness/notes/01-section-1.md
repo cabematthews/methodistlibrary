@@ -10,7 +10,7 @@ title: "Section I"
 
 “*Gather up the fragments, that nothing be lost.*”—*The Saviour.*[^p72-1]
 
-“And thou shalt remember all the way which the Lord thy God led thee these forty years in the wilderness, to humble thee and to prove thee, to know what was in thy heart, whether thou wouldst keep his commandments or no. And he humbled thee, and suffered thee to hunger, and fed thee with manna which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the Lord doth man live.”—*Deut.* viii, 2, 3.
+“And thou shalt remember all the way which the Lord thy God led thee these forty years in the wilderness, to humble thee and to prove thee, to know what was in thy heart, whether thou wouldst keep his commandments or no. And he humbled thee, and suffered thee to hunger, and fed thee with manna which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the Lord doth man live.”—*Deut.* 8:2, 3.
 
 On reviewing the entire way by which the Lord had brought her onward through the pilgrimage of life, she saw the faithfulness of God exhibited throughout, in a manner calculated permanently to assure her heart that with him there is, in truth, “no variableness, neither shadow of turning.”[^p72-2]
 
@@ -61,7 +61,7 @@ The place seemed to shine with the glory of God; and she felt that the blessed S
 
 She had no recollection of ever having heard those sweet lines before, and regarded them as spoken directly from the lips of the good Shepherd to her heart; but on observing them some years afterward in a sabbath-school hymn book, she conjectured that the words might have been seed sown in her infant heart at a very early age, when cherished in one of these nurseries of the Lord.
 
-The consolation at this time derived was of several days’ duration, but she again yielded to her former unwise course, and began to measure herself by the standard of experience established by others, instead of going to the law []{.pb n="78"}and the testimony, as enjoined by the word; and it would, as before observed, have been inconsistent with the declarations of that word for her to enjoy an established state of experience, while indulging in such a course. Had she taken “the sword of the Spirit,”[^p78-1] it would have guarded the way of life and happiness, and have prevented this waywardness, by presenting the admonitory sentence of an inspired apostle, “For we dare not make ourselves of the number, or compare ourselves with some that commend themselves, but they measuring themselves by themselves, and comparing themselves among themselves, are not wise.” See 2 Cor. x, 12.
+The consolation at this time derived was of several days’ duration, but she again yielded to her former unwise course, and began to measure herself by the standard of experience established by others, instead of going to the law []{.pb n="78"}and the testimony, as enjoined by the word; and it would, as before observed, have been inconsistent with the declarations of that word for her to enjoy an established state of experience, while indulging in such a course. Had she taken “the sword of the Spirit,”[^p78-1] it would have guarded the way of life and happiness, and have prevented this waywardness, by presenting the admonitory sentence of an inspired apostle, “For we dare not make ourselves of the number, or compare ourselves with some that commend themselves, but they measuring themselves by themselves, and comparing themselves among themselves, are not wise.” See 2 Cor. 10:12.
 
 Had she only taken the word of the Lord as closely to the companionship of her heart during this part of her pilgrimage, as she did in the pathway of after years, when she sought unto it, as the man of her counsel, under all circumstances of difficulty, she would have found
 
@@ -75,23 +75,23 @@ Had she only taken the word of the Lord as closely to the companionship of her h
 | Naught we can ask to make us blest
 | Is in [this book]{.sc} denied.”[^p78-2]
 
-[^p72-1]: Ed.: John vi. 12.
+[^p72-1]: Ed.: John 6:12.
 
-[^p72-2]: Ed.: James i. 17.
+[^p72-2]: Ed.: James 1:17.
 
-[^p73-1]: Ed.: See Exod. ii. 9.
+[^p73-1]: Ed.: See Exod. 2:9.
 
-[^p73-2]: Ed.: See 1 John iii. 14.
+[^p73-2]: Ed.: See 1 John 3:14.
 
 [^p73-3]: Ed.: The first edition (1843, p. 75) has: “In the proportion that these were manifested, she was too often led by these erroneous impressions, to pronounce upon the magnitude of the work wrought in the heart.”
 
 [^p74-1]: Ed.: The closing quotation mark is not in the printing of 1845. It is supplied where the prayer seems to end.
 
-[^p75-1]: Ed.: 2 Kings v. 10–12.
+[^p75-1]: Ed.: 2 Kings 5:10–12.
 
-[^p75-2]: Ed.: See John iv. 48.
+[^p75-2]: Ed.: See John 4:48.
 
-[^p75-3]: Ed.: Isa. vii. 9.
+[^p75-3]: Ed.: Isa. 7:9.
 
 [^p76-1]: Ed.: From Charles Wesley’s hymn “God of all power, and truth, and grace.”
 
@@ -99,6 +99,6 @@ Had she only taken the word of the Lord as closely to the companionship of her h
 
 [^p77-1]: Ed.: From Philip Doddridge’s hymn “See Israel’s gentle Shepherd stand.”
 
-[^p78-1]: Ed.: Eph. vi. 17.
+[^p78-1]: Ed.: Eph. 6:17.
 
 [^p78-2]: Ed.: From Samuel Stennett’s hymn “The counsels of redeeming grace.”

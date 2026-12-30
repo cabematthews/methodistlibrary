@@ -11,7 +11,7 @@ book: "Book II, Part II. The Incarnation of the Son of God"
 
 It is not without good reason that the article so explicitly states that Christ “truly suffered, was crucified, dead, and buried, to reconcile his Father to us, and to be a sacrifice, not only for original guilt, but also for actual sins of men:” this, in fact, was the great end of his incarnation. Let us present a concise *résumé* of this point, noting certain plausible theories which diverge from the teaching of our Confession. First, let us note distinctly what we mean by the incarnation.
 
-By the incarnation we mean the assumption of human nature by the divine. The term, indeed, is a *synecdoche*—a part being put for the whole; and in this case, the lesser part, namely, the flesh—that is, the body. It was suggested by [John i. 14]{.iref}, “And the Word was made flesh, and dwelt among us;” [1 Tim. iii. 16]{.iref}, “God was manifest in the flesh;” and [1 John iv. 3]{.iref}, “Jesus Christ is come in the flesh.” If it can be believed that the Eternal Word (*Logos*) assumed real flesh—that is, a body like our own—it can readily be credited that he took our spiritual nature as well. Few have been inclined to the Apollinarian heresy, that the *Logos* supplied the place of a spiritual nature in the Incarnate Son. No, he had a soul as well as a body—“perfect God and perfect man; of a reasonable soul and human flesh subsisting.” There was no change in the divinity—no change in the humanity: the *Logos* was not properly “made flesh,” but assumed it; the humanity did not absorb the divinity, though it enshrined it—that is to say, was personally united to it; so that the divinity was in the man Jesus as it never was in any other being, and was present where he was as it was present nowhere else. The union was so intimate that, though there was no confusion of the two natures—so that the human intellect, sensibilities, and will remained intact, and corresponding attributes, or powers, remained intact in the divinity—yet there was but one Person. Thus, without any difficulty, we can see []{.pb n="197"}how predicates peculiar to the divine nature may be spoken of as belonging to the human, and predicates peculiar to the human nature may be predicated of the divine. Thus the Son of man raises the dead and judges the world, because he who is man is also God—he does it in his divine nature; and the eternal *Logos* grows in wisdom and stature, endures the infirmities and afflictions of life, and suffers the agonies of death, because he who is God is also man—he experiences all this in his human nature. Thus he is at once finite and infinite, passible and impassible, mortal and immortal—which explains the paradox of the poet:
+By the incarnation we mean the assumption of human nature by the divine. The term, indeed, is a *synecdoche*—a part being put for the whole; and in this case, the lesser part, namely, the flesh—that is, the body. It was suggested by [John 1:14]{.iref}, “And the Word was made flesh, and dwelt among us;” [1 Tim. 3:16]{.iref}, “God was manifest in the flesh;” and [1 John 4:3]{.iref}, “Jesus Christ is come in the flesh.” If it can be believed that the Eternal Word (*Logos*) assumed real flesh—that is, a body like our own—it can readily be credited that he took our spiritual nature as well. Few have been inclined to the Apollinarian heresy, that the *Logos* supplied the place of a spiritual nature in the Incarnate Son. No, he had a soul as well as a body—“perfect God and perfect man; of a reasonable soul and human flesh subsisting.” There was no change in the divinity—no change in the humanity: the *Logos* was not properly “made flesh,” but assumed it; the humanity did not absorb the divinity, though it enshrined it—that is to say, was personally united to it; so that the divinity was in the man Jesus as it never was in any other being, and was present where he was as it was present nowhere else. The union was so intimate that, though there was no confusion of the two natures—so that the human intellect, sensibilities, and will remained intact, and corresponding attributes, or powers, remained intact in the divinity—yet there was but one Person. Thus, without any difficulty, we can see []{.pb n="197"}how predicates peculiar to the divine nature may be spoken of as belonging to the human, and predicates peculiar to the human nature may be predicated of the divine. Thus the Son of man raises the dead and judges the world, because he who is man is also God—he does it in his divine nature; and the eternal *Logos* grows in wisdom and stature, endures the infirmities and afflictions of life, and suffers the agonies of death, because he who is God is also man—he experiences all this in his human nature. Thus he is at once finite and infinite, passible and impassible, mortal and immortal—which explains the paradox of the poet:
 
 > | Let earth and heaven combine,
 > | Angels and men agree,
@@ -26,7 +26,7 @@ By the incarnation we mean the assumption of human nature by the divine. The ter
 > | Infant of days he here became,
 > | And bore the mild Immanuel’s name.
 
-In a popular way, we speak of the Incarnation and Nativity of Christ as identical. This is natural, as we take no cognizance of him till his birth. But, as is confessed in the Nicene Creed—“who for us men, and for our salvation, came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary”—he really became incarnate in the womb of the Virgin. The divine *Logos* was mysteriously united to the humanity, when that was originated by the power of the Holy Ghost. ([Luke i. 35.]{.iref}) It is only a deeper mystery, though of the same kind, with that which we encounter in the union of the divinity with the humanity during the infancy of the Son of God.
+In a popular way, we speak of the Incarnation and Nativity of Christ as identical. This is natural, as we take no cognizance of him till his birth. But, as is confessed in the Nicene Creed—“who for us men, and for our salvation, came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary”—he really became incarnate in the womb of the Virgin. The divine *Logos* was mysteriously united to the humanity, when that was originated by the power of the Holy Ghost. ([Luke 1:35.]{.iref}) It is only a deeper mystery, though of the same kind, with that which we encounter in the union of the divinity with the humanity during the infancy of the Son of God.
 
 The controversy, therefore, between the Nestorians and the Catholics, or orthodox, in regard to the application of the terms *Theotokos, Deipara, Mater Dei*—Mother of God—is a war of words, as neither party held on the one hand that Jesus was a mere man at his birth (as some of the Gnostics taught), nor on the other, that his divine nature was begotten of the substance of the Virgin—it was hypostatically, or personally, united with it—that is all: “God of the substance of the Father, begotten before all []{.pb n="198"}worlds, and man of the substance of his mother, born in the world.” As, in order to purge ourselves of heresy, and declare our orthodoxy, it is not necessary for us to speak of the Virgin as the “mother of God,” especially as the title has been so misunderstood and abused to superstitious and idolatrous purposes, it may as well be ignored. So it is a vain and curious thing to inquire how the soul of Christ originated, whether by creation or traduction. All that is necessary is to confess that he was so conceived in the womb, and born of the Virgin, as to be her true, human son—she being in the proper sense his real mother, producing him as other mothers produce their children, except the miraculous conception; while, by virtue of that miraculous conception through the power of the Holy Ghost, he was perfectly immaculate—being, in the womb, at his birth, and ever after, free from all taint of inherent and inherited depravity, and also of all actual sin. Our Confession well defines it: “Two whole and perfect natures, that is to say, the Godhead and manhood, were joined together in one Person, never to be divided, whereof is one Christ, very God, and very man.” From the moment when his divinity was hypostatically united with his humanity in the womb of the Virgin, to all eternity that union remains. The divinity was never separated from the humanity—not on the cross; not when his spirit was in paradise, and his body in the tomb; not when his humanity was glorified in the ascension; not now while he is on the mediatorial throne; not, as some vainly dream, when he shall deliver up the mediatorial kingdom to the Father: “the God” will forever “shine gracious through the man.”
 
@@ -46,7 +46,7 @@ And thus “the Word was made flesh, and dwelt among us; and we beheld his glory
 
 6. Neither was there a change of the humanity into divinity—the dream of the Monophysites, the followers of Eutyches, in the fifth century. As the infinite cannot become finite, so the finite cannot become infinite. Was not that which was begotten of the substance of the Virgin like the Virgin of whom it was born? Was it not a man—“of a reasonable soul and human flesh subsisting?” So was it at the conception, so was it at the birth. And did not Jesus exhibit all the proofs of manhood, as well as all the tokens of Godhead, while he remained upon the earth? Does he not now, and will he not forever, display both these natures in his one mysterious Person, as he is seated “on the right hand of the Majesty on high?”[^e200-2]
 
-7. We say, “one mysterious Person.” For while we must not convert one nature into another—the divine into the human, nor the human into the divine—we must not divide the Person of our Lord, “who, although he be God and man, yet is he but one Christ”—contrary to the vague error imputed to the Nestorians. No, there is a duality of nature, but a unity of person. The Greek and Latin fathers did not scruple to call Mary “the mother of God,”[^p200-3] as well as the mother of the Son of God, or []{.pb n="201"}the Son of man, because the hypostatic union took place before the birth of Christ. The divine nature was not superinduced upon him after his birth, at his baptism, or at any other time, but at his conception. If the Nestorians had simply scrupled to call Mary “the mother of God,” on the ground that divinity cannot be properly the subject of maternity, as God cannot be born of the substance of a woman, their scruples might have been allowed; but their scruples are said to have gone further than that: they absurdly maintained (as reported of them) that there are two persons as well as two natures in Christ. But that is not so. He who was born of the Virgin was God as well as man at the time of his birth; and as we say that God suffered and died, meaning that a person who was God as well as man suffered and died, though the divine nature did not suffer and die, because it is impassible and immortal, so it is said that God was born of the Virgin, because he who was God as well as man was so born—though the divine nature was united to the humanity by incarnation, and not by the natural process of maternity. As the two natures were then united, so they are “never to be divided.” Yet some say they are to be divided. By a misunderstanding of [1 Cor. xv. 24–28]{.iref} they infer that when Christ shall deliver up the kingdom to God, even the Father, the *Logos* will be separated from the humanity of Christ, leaving the latter “to remain forever the most highly honored created or begotten existence in the universe.”[^p201-1] This Neo-Nestorianism is as absurd as it is unscriptural. It is a modification of the heresy of Marcellus and Photinus, who taught that the *Logos* will be resolved into the Father, and the humanity will cease to exist. They did not know what to do with it when separated from the divinity. But the Nicene Fathers properly maintained that the union begun in the incarnation will never be dissolved; that Christ in his glorified humanity will be seated forever at the right hand of the Father; and that his “kingdom shall have no end”[^e201-1]—a clause inserted in the Nicene Creed against the heresy which denies the eternity of the kingdom of Christ.
+7. We say, “one mysterious Person.” For while we must not convert one nature into another—the divine into the human, nor the human into the divine—we must not divide the Person of our Lord, “who, although he be God and man, yet is he but one Christ”—contrary to the vague error imputed to the Nestorians. No, there is a duality of nature, but a unity of person. The Greek and Latin fathers did not scruple to call Mary “the mother of God,”[^p200-3] as well as the mother of the Son of God, or []{.pb n="201"}the Son of man, because the hypostatic union took place before the birth of Christ. The divine nature was not superinduced upon him after his birth, at his baptism, or at any other time, but at his conception. If the Nestorians had simply scrupled to call Mary “the mother of God,” on the ground that divinity cannot be properly the subject of maternity, as God cannot be born of the substance of a woman, their scruples might have been allowed; but their scruples are said to have gone further than that: they absurdly maintained (as reported of them) that there are two persons as well as two natures in Christ. But that is not so. He who was born of the Virgin was God as well as man at the time of his birth; and as we say that God suffered and died, meaning that a person who was God as well as man suffered and died, though the divine nature did not suffer and die, because it is impassible and immortal, so it is said that God was born of the Virgin, because he who was God as well as man was so born—though the divine nature was united to the humanity by incarnation, and not by the natural process of maternity. As the two natures were then united, so they are “never to be divided.” Yet some say they are to be divided. By a misunderstanding of [1 Cor. 15:24–28]{.iref} they infer that when Christ shall deliver up the kingdom to God, even the Father, the *Logos* will be separated from the humanity of Christ, leaving the latter “to remain forever the most highly honored created or begotten existence in the universe.”[^p201-1] This Neo-Nestorianism is as absurd as it is unscriptural. It is a modification of the heresy of Marcellus and Photinus, who taught that the *Logos* will be resolved into the Father, and the humanity will cease to exist. They did not know what to do with it when separated from the divinity. But the Nicene Fathers properly maintained that the union begun in the incarnation will never be dissolved; that Christ in his glorified humanity will be seated forever at the right hand of the Father; and that his “kingdom shall have no end”[^e201-1]—a clause inserted in the Nicene Creed against the heresy which denies the eternity of the kingdom of Christ.
 
 8. We must not confound the two natures in Christ, as if in the union there was some compromise, the divinity surrendering some of its properties, and the humanity surrendering some—a []{.pb n="202"}third essence, a *tertium quid*, being the result. This ancient heresy, which has been revived in our day, was opposed by the Fathers; the so-called Athanasian Creed proscribes it in these words: “One altogether, not by confusion of substance, but by unity of person. For as the reasonable soul and flesh is one man, so God and man is one Christ.” The material nature of man is not confounded with his immaterial in order to constitute him one person; so the human is not confounded with the divine in Christ to constitute him one person. When it is said the Word was made flesh it must not be supposed it means that Christ had nothing of man but the flesh, the material nature, to which the Word was joined. This was a vagary of Arius.
 
@@ -63,7 +63,7 @@ And thus “the Word was made flesh, and dwelt among us; and we beheld his glory
 
 It was not until the late Pope, Pius IX., ascended the papal throne that the heresy which had been long developing in the Romish Church—that the Virgin herself was conceived and born without sin—was made a dogma necessary to be believed. The indorsement of such a heresy was a fit prelude to the Vatican Council’s decree which makes the Pope infallible!
 
-13. “That holy thing” which was born of the Virgin was real humanity. Christ was “very man”—that is, a true, real man, just as any of us, with the exception of sin, which is adventitious to our nature. This is a point of fundamental importance. Hence John says: “Hereby know ye the Spirit of God; every spirit that confesseth that Jesus Christ is come in the flesh is of God. And every spirit that confesseth not that Jesus Christ is come in the flesh is not of God; and this is that spirit of antichrist, whereof ye have heard that it should come, and even now already is it in the world.”[^p204-1] It is generally thought that John here alludes to the Docetists, or Phantastists, a sect of Gnostics that denied the proper humanity of Christ. They absurdly held that Jesus was not what he seemed to be; that he was only a man in *appearance*—hence the name given to this sect;[^p204-2] that he merely *seemed* to be a human infant, boy, man; that he did not *really* suffer what he *seemed* to endure—that is, it was all a sham! It is said that Simon Magus was the father of this preposterous heresy—a fit paternity! These Gnostics, of course, denied the resurrection of Christ, for if he had no real body to suffer and die, he had none to rise from the dead. Thus the denial of the proper incarnation of Christ caused a denial of his resurrection; and it may be well for those who are now denying his real resurrection to see if this will not, by a reverse process, cause a denial of his incarnation. What impudence is it in those who hold such views to profess and call themselves Christians! They had better, like Renan and Strauss, renounce []{.pb n="205"}the Christian name. Was not Jesus a real infant when Mary bore him, and Herod sought to kill him? Was he not a real boy when he went up with his friends to Jerusalem, tarried in the temple conversing with the doctors, and, returning to Nazareth, was subject to his mother and reputed father, and grew in wisdom and stature, and in favor with God and man? Was he not a real man when he was baptized by John, when he fasted in the wilderness, when he hungered and thirsted, when he “came eating and drinking”[^e205-1] like other men, waking and sleeping, experiencing fatigue and repose, sweating and bleeding, bowing his head and giving up the ghost? Was not this body like any other corpse when it was laid in Joseph’s tomb? And after his resurrection did he not say to his disciples, who “were terrified and affrighted, and supposed that they had seen a spirit,”[^e205-2] “Behold my hands and my feet, that it is I myself: handle me and see, for a spirit hath not flesh and bones, as ye see me have?” Did he not eat with them, as he had been accustomed to eat with them before his passion? ([Luke xxiv. 36–43.]{.iref}) And was this a mere make-believe eating, such as might be imagined of a phantom? He who can believe all this has unlimited credulity and can accept all the tales of the Talmud and the fables of the Koran! Heresies are like fashions in dress—they come and go and come again. Sometimes it is *fashionable* to deny the essential divinity of our Lord; at other times it is the fashion to deny his proper humanity; and we should not be at all surprised if those who are not satisfied with “the common salvation,” as a thing too vulgar for them, should revive from its state of suspended animation the groundless heresy of the docetists, who denied that Jesus Christ had come in the flesh. They might just as well deny his proper incarnation as deny his real resurrection: they cannot consistently deny the latter and affirm the former. Meanwhile we shall still profess “the faith once delivered to the saints:”[^e205-3] “God was manifested in the flesh;”[^e205-4] “And the Word was made flesh, and dwelt among us; and we beheld his glory, the glory as of the only begotten of the Father, full of grace and truth.”[^e205-5]
+13. “That holy thing” which was born of the Virgin was real humanity. Christ was “very man”—that is, a true, real man, just as any of us, with the exception of sin, which is adventitious to our nature. This is a point of fundamental importance. Hence John says: “Hereby know ye the Spirit of God; every spirit that confesseth that Jesus Christ is come in the flesh is of God. And every spirit that confesseth not that Jesus Christ is come in the flesh is not of God; and this is that spirit of antichrist, whereof ye have heard that it should come, and even now already is it in the world.”[^p204-1] It is generally thought that John here alludes to the Docetists, or Phantastists, a sect of Gnostics that denied the proper humanity of Christ. They absurdly held that Jesus was not what he seemed to be; that he was only a man in *appearance*—hence the name given to this sect;[^p204-2] that he merely *seemed* to be a human infant, boy, man; that he did not *really* suffer what he *seemed* to endure—that is, it was all a sham! It is said that Simon Magus was the father of this preposterous heresy—a fit paternity! These Gnostics, of course, denied the resurrection of Christ, for if he had no real body to suffer and die, he had none to rise from the dead. Thus the denial of the proper incarnation of Christ caused a denial of his resurrection; and it may be well for those who are now denying his real resurrection to see if this will not, by a reverse process, cause a denial of his incarnation. What impudence is it in those who hold such views to profess and call themselves Christians! They had better, like Renan and Strauss, renounce []{.pb n="205"}the Christian name. Was not Jesus a real infant when Mary bore him, and Herod sought to kill him? Was he not a real boy when he went up with his friends to Jerusalem, tarried in the temple conversing with the doctors, and, returning to Nazareth, was subject to his mother and reputed father, and grew in wisdom and stature, and in favor with God and man? Was he not a real man when he was baptized by John, when he fasted in the wilderness, when he hungered and thirsted, when he “came eating and drinking”[^e205-1] like other men, waking and sleeping, experiencing fatigue and repose, sweating and bleeding, bowing his head and giving up the ghost? Was not this body like any other corpse when it was laid in Joseph’s tomb? And after his resurrection did he not say to his disciples, who “were terrified and affrighted, and supposed that they had seen a spirit,”[^e205-2] “Behold my hands and my feet, that it is I myself: handle me and see, for a spirit hath not flesh and bones, as ye see me have?” Did he not eat with them, as he had been accustomed to eat with them before his passion? ([Luke 24:36–43.]{.iref}) And was this a mere make-believe eating, such as might be imagined of a phantom? He who can believe all this has unlimited credulity and can accept all the tales of the Talmud and the fables of the Koran! Heresies are like fashions in dress—they come and go and come again. Sometimes it is *fashionable* to deny the essential divinity of our Lord; at other times it is the fashion to deny his proper humanity; and we should not be at all surprised if those who are not satisfied with “the common salvation,” as a thing too vulgar for them, should revive from its state of suspended animation the groundless heresy of the docetists, who denied that Jesus Christ had come in the flesh. They might just as well deny his proper incarnation as deny his real resurrection: they cannot consistently deny the latter and affirm the former. Meanwhile we shall still profess “the faith once delivered to the saints:”[^e205-3] “God was manifested in the flesh;”[^e205-4] “And the Word was made flesh, and dwelt among us; and we beheld his glory, the glory as of the only begotten of the Father, full of grace and truth.”[^e205-5]
 
 14. We cannot countenance the *quasi* Platonian notion that the Eternal *Logos* would have been incarnated if man had never sinned and stood in need of reconciliation to God—that man was originally created in the image of God, with proleptic reference []{.pb n="206"}to the incarnate *Logos*, and thus he is styled the Son of man, as the archetype of humanity. There is not a *scintilla* of evidence of this in revelation, and we see no reason for it whatever.
 
@@ -174,27 +174,27 @@ In his first advent he came as a man: in his second advent he shall also come as
 
 Let us, then, with joy and gratitude, celebrate his first coming as “the Babe of Bethlehem”—avail ourselves of all the blessings which result from his wonderful incarnation, that we may be prepared to hail with rapture his second coming “without sin unto salvation.”[^e214-4]
 
-[^e198-1]: Ed.: [John i. 14]{.iref}.
+[^e198-1]: Ed.: [John 1:14]{.iref}.
 
 [^p199-1]: [ὁμοιούσιος]{lang=grc} but not [ὁμοούσιος]{lang=grc}. \[Tr.: “Of like substance,” but not “of the same substance.”\]
 
-[^e199-1]: Ed.: [1 John iv. 14]{.iref}.
+[^e199-1]: Ed.: [1 John 4:14]{.iref}.
 
 [^p199-2]: *Vide* “Outlines of Theology,” by L. T. Townsend, D.D. New York: Nelson & Phillips.
 
 [^p200-1]: See a complete refutation of this heresy in Watson’s Theological Dictionary, under “Pre-existence of Christ.”
 
-[^e200-1]: Ed.: [John i. 14]{.iref}.
+[^e200-1]: Ed.: [John 1:14]{.iref}.
 
-[^p200-2]: [Καὶ ὁ λόγος σὰρξ ἐγένετο]{lang=grc}. \[Tr.: “And the Word was made flesh.”\] ([John i. 14.]{.iref})
+[^p200-2]: [Καὶ ὁ λόγος σὰρξ ἐγένετο]{lang=grc}. \[Tr.: “And the Word was made flesh.”\] ([John 1:14.]{.iref})
 
-[^e200-2]: Ed.: [Heb. i. 3]{.iref}.
+[^e200-2]: Ed.: [Heb. 1:3]{.iref}.
 
 [^p200-3]: [Θεοτόκος]{lang=grc}, *Deipara*. \[Tr.: “Mother of God;” literally, “she who bore God.”\]
 
 [^p201-1]: “Outlines of Theology,” by L. T. Townsend, D.D.
 
-[^e201-1]: Ed.: See [Luke i. 33]{.iref}.
+[^e201-1]: Ed.: See [Luke 1:33]{.iref}.
 
 [^p202-1]: The word is [ψυχή]{lang=grc}. \[Tr.: “Soul.”\]
 
@@ -202,102 +202,102 @@ Let us, then, with joy and gratitude, celebrate his first coming as “the Babe 
 
 [^p202-3]: [Νοῦς, πνεῦμα, ψυχή]{lang=grc}. \[Tr.: “Mind, spirit, soul.”\]
 
-[^p202-4]: [Luke ii. 52; x. 21; xxii. 41–44; Matt. xxvi. 38–44; John xi. 33–38; Mark iii. 5; Heb. v. 7, xii. 2]{.iref}.
+[^p202-4]: [Luke 2:52; 10:21; 22:41–44; Matt. 26:38–44; John 11:33–38; Mark 3:5; Heb. 5:7, 12:2]{.iref}.
 
-[^e202-1]: Ed.: See [Gal. iv. 4]{.iref}.
+[^e202-1]: Ed.: See [Gal. 4:4]{.iref}.
 
-[^e202-2]: Ed.: [Luke ii. 4]{.iref}.
+[^e202-2]: Ed.: [Luke 2:4]{.iref}.
 
-[^e202-3]: Ed.: See [Gen. iii. 15]{.iref}.
+[^e202-3]: Ed.: See [Gen. 3:15]{.iref}.
 
-[^p202-5]: [Gen. iii. 15]{.iref}; [Luke ii.]{.iref}; [Matt. ii.; John vii. 42; Rom. i. 4; Gal. iv. 4; Heb. ii. 14–18; Rev. xxii. 16]{.iref}.
+[^p202-5]: [Gen. 3:15]{.iref}; [Luke 2]{.iref}; [Matt. 2; John 7:42; Rom. 1:4; Gal. 4:4; Heb. 2:14–18; Rev. 22:16]{.iref}.
 
-[^e203-1]: Ed.: [Rom. viii. 3]{.iref}.
+[^e203-1]: Ed.: [Rom. 8:3]{.iref}.
 
-[^e203-2]: Ed.: [1 John iii. 5]{.iref}.
+[^e203-2]: Ed.: [1 John 3:5]{.iref}.
 
-[^p204-1]: [1 John iv. 2, 3]{.iref}.
+[^p204-1]: [1 John 4:2, 3]{.iref}.
 
 [^p204-2]: [Δοκηταί]{lang=grc} (Lat. *Docetæ*), from [δοκέω]{lang=grc}, to seem.
 
-[^e205-1]: Ed.: [Matt. xi. 19]{.iref}.
+[^e205-1]: Ed.: [Matt. 11:19]{.iref}.
 
-[^e205-2]: Ed.: [Luke xxiv. 37]{.iref}.
+[^e205-2]: Ed.: [Luke 24:37]{.iref}.
 
 [^e205-3]: Ed.: See [Jude 3]{.iref}.
 
-[^e205-4]: Ed.: See [1 Tim. iii. 16]{.iref}.
+[^e205-4]: Ed.: See [1 Tim. 3:16]{.iref}.
 
-[^e205-5]: Ed.: [John i. 14]{.iref}.
+[^e205-5]: Ed.: [John 1:14]{.iref}.
 
-[^e208-1]: Ed.: [Heb. i. 3]{.iref}.
+[^e208-1]: Ed.: [Heb. 1:3]{.iref}.
 
-[^e208-2]: Ed.: [John xiv. 9]{.iref}.
+[^e208-2]: Ed.: [John 14:9]{.iref}.
 
-[^e208-3]: Ed.: See [2 Chron. vi. 18]{.iref}.
+[^e208-3]: Ed.: See [2 Chron. 6:18]{.iref}.
 
-[^e208-4]: Ed.: [2 Cor. iii. 18]{.iref}.
+[^e208-4]: Ed.: [2 Cor. 3:18]{.iref}.
 
-[^e208-5]: Ed.: [2 Cor. iv. 6]{.iref}.
+[^e208-5]: Ed.: [2 Cor. 4:6]{.iref}.
 
-[^e209-1]: Ed.: [John vii. 46]{.iref}.
+[^e209-1]: Ed.: [John 7:46]{.iref}.
 
-[^e209-2]: Ed.: See [Heb. i. 2]{.iref}.
+[^e209-2]: Ed.: See [Heb. 1:2]{.iref}.
 
-[^e209-3]: Ed.: [John i. 14]{.iref}.
+[^e209-3]: Ed.: [John 1:14]{.iref}.
 
-[^e210-1]: Ed.: [1 John ii. 6]{.iref}.
+[^e210-1]: Ed.: [1 John 2:6]{.iref}.
 
-[^e210-2]: Ed.: [Job xiv. 4]{.iref}.
+[^e210-2]: Ed.: [Job 14:4]{.iref}.
 
-[^e210-3]: Ed.: See [Rom. vi. 22]{.iref}.
+[^e210-3]: Ed.: See [Rom. 6:22]{.iref}.
 
 [^e210-4]: Ed.: See [Jude 24]{.iref}.
 
-[^e210-5]: Ed.: [2 Cor. iii. 18]{.iref}.
+[^e210-5]: Ed.: [2 Cor. 3:18]{.iref}.
 
-[^e211-1]: Ed.: [Acts iv. 12]{.iref}.
+[^e211-1]: Ed.: [Acts 4:12]{.iref}.
 
-[^e211-2]: Ed.: [Rom. v. 10]{.iref}.
+[^e211-2]: Ed.: [Rom. 5:10]{.iref}.
 
-[^e211-3]: Ed.: [Rom. iv. 25]{.iref}.
+[^e211-3]: Ed.: [Rom. 4:25]{.iref}.
 
-[^e211-4]: Ed.: [Rom. iii. 24–26]{.iref}.
+[^e211-4]: Ed.: [Rom. 3:24–26]{.iref}.
 
-[^e211-5]: Ed.: [Eph. i. 7]{.iref}.
+[^e211-5]: Ed.: [Eph. 1:7]{.iref}.
 
-[^e211-6]: Ed.: [1 John i. 7]{.iref}.
+[^e211-6]: Ed.: [1 John 1:7]{.iref}.
 
-[^e211-7]: Ed.: [1 Pet. i. 19]{.iref}.
+[^e211-7]: Ed.: [1 Pet. 1:19]{.iref}.
 
-[^e212-1]: Ed.: [Phil. ii. 8]{.iref}.
+[^e212-1]: Ed.: [Phil. 2:8]{.iref}.
 
-[^e212-2]: Ed.: [Heb. ix. 14]{.iref}.
+[^e212-2]: Ed.: [Heb. 9:14]{.iref}.
 
-[^e212-3]: Ed.: [Eph. v. 2]{.iref}.
+[^e212-3]: Ed.: [Eph. 5:2]{.iref}.
 
-[^e212-4]: Ed.: [Heb. ix. 26]{.iref}.
+[^e212-4]: Ed.: [Heb. 9:26]{.iref}.
 
-[^e212-5]: Ed.: [Heb. ix. 28]{.iref}.
+[^e212-5]: Ed.: [Heb. 9:28]{.iref}.
 
-[^e212-6]: Ed.: [Heb. x. 10]{.iref}.
+[^e212-6]: Ed.: [Heb. 10:10]{.iref}.
 
-[^e212-7]: Ed.: [Heb. x. 12]{.iref}.
+[^e212-7]: Ed.: [Heb. 10:12]{.iref}.
 
-[^e212-8]: Ed.: See [Isa. l. 6]{.iref}.
+[^e212-8]: Ed.: See [Isa. 50:6]{.iref}.
 
-[^e212-9]: Ed.: See [Matt. xxvi. 38]{.iref}.
+[^e212-9]: Ed.: See [Matt. 26:38]{.iref}.
 
-[^e212-10]: Ed.: [Isa. liii. 12]{.iref}.
+[^e212-10]: Ed.: [Isa. 53:12]{.iref}.
 
-[^e212-11]: Ed.: [Isa. liii. 6]{.iref}.
+[^e212-11]: Ed.: [Isa. 53:6]{.iref}.
 
-[^e212-12]: Ed.: [Heb. iv. 15]{.iref}.
+[^e212-12]: Ed.: [Heb. 4:15]{.iref}.
 
-[^e214-1]: Ed.: [Acts xvii. 31]{.iref}.
+[^e214-1]: Ed.: [Acts 17:31]{.iref}.
 
-[^e214-2]: Ed.: [Ps. ciii. 14]{.iref}.
+[^e214-2]: Ed.: [Ps. 103:14]{.iref}.
 
-[^e214-3]: Ed.: [1 John ii. 28]{.iref}.
+[^e214-3]: Ed.: [1 John 2:28]{.iref}.
 
-[^e214-4]: Ed.: [Heb. ix. 28]{.iref}.
+[^e214-4]: Ed.: [Heb. 9:28]{.iref}.

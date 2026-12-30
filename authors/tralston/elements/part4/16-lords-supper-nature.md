@@ -8,17 +8,17 @@ title: "Chapter XV. The Lord’s-Supper—Its Origin and Nature"
 
 I\. [Its origin.]{.sc}—This we give in Scripture language. The inspired record is found in the following passages, viz.:
 
-“And as they were eating, Jesus took bread, and blessed it, and brake it, and gave it to the disciples, and said, Take, eat; this is my body. And he took the cup, and gave thanks, and gave it to them, saying, Drink ye all of it; for this is my blood of the new testament, which is shed for many for the remission of sins. But I say unto you, I will not drink henceforth of this fruit of the vine, until that day when I drink it new with you in my Father’s kingdom.” [Matt. xxvi. 26-29]{.iref}.
+“And as they were eating, Jesus took bread, and blessed it, and brake it, and gave it to the disciples, and said, Take, eat; this is my body. And he took the cup, and gave thanks, and gave it to them, saying, Drink ye all of it; for this is my blood of the new testament, which is shed for many for the remission of sins. But I say unto you, I will not drink henceforth of this fruit of the vine, until that day when I drink it new with you in my Father’s kingdom.” [Matt. 26:26-29]{.iref}.
 
-“And as they did eat, Jesus took bread, and blessed, and brake it, and gave to them, and said, Take, eat; this is my body. And he took the cup, and when he had given thanks, he gave it to them; and they all drank of it. And he said unto them, This is my blood of the new testament, which is shed for many. Verily I say unto you, I will drink no more of the fruit of the vine, until that day that I drink it new in the kingdom of God.” [Mark xiv. 22-25]{.iref}.
+“And as they did eat, Jesus took bread, and blessed, and brake it, and gave to them, and said, Take, eat; this is my body. And he took the cup, and when he had given thanks, he gave it to them; and they all drank of it. And he said unto them, This is my blood of the new testament, which is shed for many. Verily I say unto you, I will drink no more of the fruit of the vine, until that day that I drink it new in the kingdom of God.” [Mark 14:22-25]{.iref}.
 
-“And when the hour was come, he sat down, and the twelve apostles with him. And he said unto them, With desire I have desired to eat this passover with you before I suffer; for I say unto you, I will not any more eat thereof, until it be fulfilled in the kingdom of God. And he took the cup, and gave thanks, and said, Take this, and divide it among yourselves; for I say unto you, I will not drink of the fruit of the vine, until the kingdom of God shall come. And he took bread, and gave thanks, and brake it, and gave unto them, saying, This is my body which is given for you; this do in remembrance of me. Likewise also the cup after supper, saying, This cup is the new testament in my blood, which is shed for you.” [Luke xxii. 14-20]{.iref}.
+“And when the hour was come, he sat down, and the twelve apostles with him. And he said unto them, With desire I have desired to eat this passover with you before I suffer; for I say unto you, I will not any more eat thereof, until it be fulfilled in the kingdom of God. And he took the cup, and gave thanks, and said, Take this, and divide it among yourselves; for I say unto you, I will not drink of the fruit of the vine, until the kingdom of God shall come. And he took bread, and gave thanks, and brake it, and gave unto them, saying, This is my body which is given for you; this do in remembrance of me. Likewise also the cup after supper, saying, This cup is the new testament in my blood, which is shed for you.” [Luke 22:14-20]{.iref}.
 
 The apostolic comment upon this institution is recorded in the following scriptures, viz.:
 
-“The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion []{.pb n="995"}of the body of Christ? For we being many are one bread, and one body; for we are all partakers of that one bread.” [1 Cor. x. 16, 17]{.iref}.
+“The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion []{.pb n="995"}of the body of Christ? For we being many are one bread, and one body; for we are all partakers of that one bread.” [1 Cor. 10:16, 17]{.iref}.
 
-“For I have received of the Lord that which also I delivered unto you, That the Lord Jesus, the same night in which he was betrayed, took bread; and when he had given thanks, he brake it, and said, Take, eat; this is my body, which is broken for you; this do in remembrance of me. After the same manner also he took the cup, when he had supped, saying, This cup is the new testament in my blood; this do ye, as oft as ye drink it, in remembrance of me. For as often as ye eat this bread, and drink this cup, ye do show the Lord’s death till he come. Wherefore, whosoever shall eat this bread, and drink this cup of the Lord, unworthily, shall be guilty of the body and blood of the Lord. But let a man examine himself, and so let him eat of that bread, and drink of that cup.” [1 Cor. xi. 23-28]{.iref}.
+“For I have received of the Lord that which also I delivered unto you, That the Lord Jesus, the same night in which he was betrayed, took bread; and when he had given thanks, he brake it, and said, Take, eat; this is my body, which is broken for you; this do in remembrance of me. After the same manner also he took the cup, when he had supped, saying, This cup is the new testament in my blood; this do ye, as oft as ye drink it, in remembrance of me. For as often as ye eat this bread, and drink this cup, ye do show the Lord’s death till he come. Wherefore, whosoever shall eat this bread, and drink this cup of the Lord, unworthily, shall be guilty of the body and blood of the Lord. But let a man examine himself, and so let him eat of that bread, and drink of that cup.” [1 Cor. 11:23-28]{.iref}.
 
 II\. We next consider the [nature]{.sc} of this ordinance.
 
@@ -70,10 +70,10 @@ Hence we conclude that, in this ordinance,
 
 :::
 
-[^p996-1]: Ed.: [John xv. 5]{.iref}.
+[^p996-1]: Ed.: [John 15:5]{.iref}.
 
-[^p997-1]: Ed.: See [Luke xxii. 20]{.iref}.
+[^p997-1]: Ed.: See [Luke 22:20]{.iref}.
 
-[^p997-2]: Ed.: See [Heb. ix. 28]{.iref}.
+[^p997-2]: Ed.: See [Heb. 9:28]{.iref}.
 
 [^p998-1]: Ed.: The word “is” is not printed. It is supplied.

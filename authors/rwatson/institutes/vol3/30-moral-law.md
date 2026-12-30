@@ -22,7 +22,7 @@ No precepts of a purely political nature, that is, which respect the civil subje
 
 In like manner St. Paul, after having strenuously maintained the doctrine of justification by faith alone, anticipates an objection by asking, “Do we then make void the law through faith?” and subjoins, “God forbid: Yea, we *establish* the law;”[^e220-3] meaning by “the law,” as the context and his argument show, the moral and not the ceremonial law.
 
-After such declarations it is worse than trifling for any to contend that, in order to establish the authority of the moral law of the Jews over Christians, it ought to have been formally re-enacted. To this we may, however, further reply, not only that many important moral principles and rules found in the Old Testament were never *formally* enacted among the Jews, were traditional from an earlier age, and received at different times the more indirect authority of inspired recognition; but, to put the matter in a stronger light, that all the leading moral precepts of the Jewish Scriptures are, in point of fact, proposed in a manner which has the full force of formal re-enactment, as the laws of the Christian Church. This argument, from the want of formal re-enactment, has therefore no weight. The summary of the law and the Prophets, which is to love God with all our heart, and to serve Him with all our strength, and to love our neighbour as ourselves, is unquestionably enjoined, and even re-enacted by the Christian Lawgiver. When our []{.pb n="221"}Lord is explicitly asked by “one who came unto him and said, Good Master, what good thing shall I do, that I may have eternal life?”[^e221-1] the answer given shows that the moral law contained in the Decalogue is so in force under the Christian dispensation, that obedience to it is necessary to final salvation:—“If thou wilt enter into life, keep the commandments.” And that nothing ceremonial is intended by this term, is manifest from what follows: “He saith unto him, Which? Jesus said, Thou shalt do no murder. Thou shalt not commit adultery. Thou shalt not steal,” &c. ([Matt. xix. 17-19.]{.iref}) Here, also, we have all the force of a formal re-enactment of the Decalogue, a part of it being evidently put for the whole. Nor were it difficult to produce passages from the discourses of Christ and the writings of the Apostles, which enjoin all the precepts of this law taken separately, by their authority, as indispensable parts of Christian duty, and that, too, under their original sanctions of life and death; so that the two circumstances which form the true character of [a law]{.sc} in its highest sense, [divine authority]{.sc} and [penal sanctions]{.sc}, are found as truly in the New Testament as in the Old. It will not, for instance, be contended, that the New Testament does not enjoin the acknowledgment and worship of one God alone; nor that it does not prohibit idolatry; nor that it does not level its maledictions against false and profane swearing; nor that the Apostle Paul does not use the very words of the fifth commandment preceptively when he says, “Honour thy father and mother, which is the first commandment with promise;” (Ephesians vi. 2;) nor that murder, adultery, theft, false witness, and covetousness are not all prohibited under pain of exclusion from the kingdom of God. Thus, then, we have the whole Decalogue brought into the Christian code of morals by a distinct injunction of its separate precepts, and by their recognition as of permanent and unchangeable obligation; the fourth commandment, respecting the Sabbath only, being so far excepted, that its injunction is not so expressly marked. This, however, is no exception in fact; for besides that its original place in the two tables sufficiently distinguishes it from all positive, ceremonial, and typical precepts, and gives it a moral character in respect of its *ends,* which are, First, *mercy* to servants and cattle, and, Second, the *worship* of Almighty God, undisturbed by worldly interruptions and cares, it is necessarily included in that “law” which our Lord declares he came not to destroy, or abrogate; in that “law” which St. Paul declares to be “established by faith,”[^e221-2] []{.pb n="222"}and among those “commandments” which our Lord *declares* must be “kept,” if any one would “enter into life.”[^e222-2] To this, also, the practice of the Apostles is to be added, who did not cease themselves from keeping one day in seven holy, nor teach others so to do; but gave to “the Lord’s day”[^e222-1] that eminence and sanctity in the Christian Church which the seventh day had in the Jewish, by consecrating it to holy uses; an alteration not affecting the precept at all, except in an unessential circumstance, (if indeed in that,) and in which we may suppose them to act under Divine suggestion.
+After such declarations it is worse than trifling for any to contend that, in order to establish the authority of the moral law of the Jews over Christians, it ought to have been formally re-enacted. To this we may, however, further reply, not only that many important moral principles and rules found in the Old Testament were never *formally* enacted among the Jews, were traditional from an earlier age, and received at different times the more indirect authority of inspired recognition; but, to put the matter in a stronger light, that all the leading moral precepts of the Jewish Scriptures are, in point of fact, proposed in a manner which has the full force of formal re-enactment, as the laws of the Christian Church. This argument, from the want of formal re-enactment, has therefore no weight. The summary of the law and the Prophets, which is to love God with all our heart, and to serve Him with all our strength, and to love our neighbour as ourselves, is unquestionably enjoined, and even re-enacted by the Christian Lawgiver. When our []{.pb n="221"}Lord is explicitly asked by “one who came unto him and said, Good Master, what good thing shall I do, that I may have eternal life?”[^e221-1] the answer given shows that the moral law contained in the Decalogue is so in force under the Christian dispensation, that obedience to it is necessary to final salvation:—“If thou wilt enter into life, keep the commandments.” And that nothing ceremonial is intended by this term, is manifest from what follows: “He saith unto him, Which? Jesus said, Thou shalt do no murder. Thou shalt not commit adultery. Thou shalt not steal,” &c. ([Matt. 19:17-19.]{.iref}) Here, also, we have all the force of a formal re-enactment of the Decalogue, a part of it being evidently put for the whole. Nor were it difficult to produce passages from the discourses of Christ and the writings of the Apostles, which enjoin all the precepts of this law taken separately, by their authority, as indispensable parts of Christian duty, and that, too, under their original sanctions of life and death; so that the two circumstances which form the true character of [a law]{.sc} in its highest sense, [divine authority]{.sc} and [penal sanctions]{.sc}, are found as truly in the New Testament as in the Old. It will not, for instance, be contended, that the New Testament does not enjoin the acknowledgment and worship of one God alone; nor that it does not prohibit idolatry; nor that it does not level its maledictions against false and profane swearing; nor that the Apostle Paul does not use the very words of the fifth commandment preceptively when he says, “Honour thy father and mother, which is the first commandment with promise;” (Ephesians 6:2;) nor that murder, adultery, theft, false witness, and covetousness are not all prohibited under pain of exclusion from the kingdom of God. Thus, then, we have the whole Decalogue brought into the Christian code of morals by a distinct injunction of its separate precepts, and by their recognition as of permanent and unchangeable obligation; the fourth commandment, respecting the Sabbath only, being so far excepted, that its injunction is not so expressly marked. This, however, is no exception in fact; for besides that its original place in the two tables sufficiently distinguishes it from all positive, ceremonial, and typical precepts, and gives it a moral character in respect of its *ends,* which are, First, *mercy* to servants and cattle, and, Second, the *worship* of Almighty God, undisturbed by worldly interruptions and cares, it is necessarily included in that “law” which our Lord declares he came not to destroy, or abrogate; in that “law” which St. Paul declares to be “established by faith,”[^e221-2] []{.pb n="222"}and among those “commandments” which our Lord *declares* must be “kept,” if any one would “enter into life.”[^e222-2] To this, also, the practice of the Apostles is to be added, who did not cease themselves from keeping one day in seven holy, nor teach others so to do; but gave to “the Lord’s day”[^e222-1] that eminence and sanctity in the Christian Church which the seventh day had in the Jewish, by consecrating it to holy uses; an alteration not affecting the precept at all, except in an unessential circumstance, (if indeed in that,) and in which we may suppose them to act under Divine suggestion.
 
 Thus, then, we have the obligation of the whole Decalogue as fully established in the New Testament as in the Old, as if it had been formally re-enacted; and that no formal re-enactment of it took place, is itself a presumptive proof that it was never regarded by the Lawgiver as temporary, which the formality of republication might have supposed.
 
@@ -94,40 +94,40 @@ We must not here confound the will of God as the source of moral *obligation,* w
 
 To the revealed will of God we may now turn for information on the interesting subject of morals, and we shall find that the Ethics of Christianity have a glory and perfection which philosophy has never heightened, and which its only true office is to display, and to keep before the attention of mankind.
 
-[^e218-1]: Ed.: Compare [John xvi. 13]{.iref}.
+[^e218-1]: Ed.: Compare [John 16:13]{.iref}.
 
-[^e219-1]: Ed.: [Heb. viii. 5; x. 1]{.iref}; [Col. ii. 17]{.iref}.
+[^e219-1]: Ed.: [Heb. 8:5; 10:1]{.iref}; [Col. 2:17]{.iref}.
 
-[^e219-2]: Ed.: [John iv. 21–23]{.iref}.
+[^e219-2]: Ed.: [John 4:21–23]{.iref}.
 
-[^e220-1]: Ed.: [Matt. v. 17]{.iref}.
+[^e220-1]: Ed.: [Matt. 5:17]{.iref}.
 
-[^e220-2]: Ed.: [Matt. v. 19]{.iref}.
+[^e220-2]: Ed.: [Matt. 5:19]{.iref}.
 
-[^e220-3]: Ed.: [Rom. iii. 31]{.iref}.
+[^e220-3]: Ed.: [Rom. 3:31]{.iref}.
 
-[^e221-1]: Ed.: [Matt. xix. 16]{.iref}.
+[^e221-1]: Ed.: [Matt. 19:16]{.iref}.
 
-[^e221-2]: Ed.: [Rom. iii. 31]{.iref}.
+[^e221-2]: Ed.: [Rom. 3:31]{.iref}.
 
-[^e222-1]: Ed.: [Rev. i. 10]{.iref}.
+[^e222-1]: Ed.: [Rev. 1:10]{.iref}.
 
-[^e222-2]: Ed.: [Matt. xix. 17]{.iref}.
+[^e222-2]: Ed.: [Matt. 19:17]{.iref}.
 
 [^e224-1]: Tr.: “In itself.”
 
-[^e226-1]: Ed.: [Exod. iii. 3]{.iref}.
+[^e226-1]: Ed.: [Exod. 3:3]{.iref}.
 
 [^p227-7]: M\. le Feore, preceptor of Louis XIII, not unaptly called Casuistry, “The art of quibbling with God.” \[Ed.: “Le Feore” is so in the original, probably for Nicolas Le Fèvre, preceptor of Louis XIII.\]
 
-[^e227-1]: Ed.: [John xxi. 25]{.iref}.
+[^e227-1]: Ed.: [John 21:25]{.iref}.
 
-[^e227-2]: Ed.: [Heb. iv. 13]{.iref}.
+[^e227-2]: Ed.: [Heb. 4:13]{.iref}.
 
-[^e230-1]: Ed.: Compare [Heb. xii. 9]{.iref}.
+[^e230-1]: Ed.: Compare [Heb. 12:9]{.iref}.
 
-[^e230-2]: Ed.: [Heb. i. 3]{.iref}.
+[^e230-2]: Ed.: [Heb. 1:3]{.iref}.
 
-[^e230-3]: Ed.: [Acts xvii. 26]{.iref}.
+[^e230-3]: Ed.: [Acts 17:26]{.iref}.
 
 [^p232-8]: [Payne’s]{.sc} *Elements of Mental and Moral Science.*

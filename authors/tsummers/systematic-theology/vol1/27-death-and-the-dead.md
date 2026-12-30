@@ -21,7 +21,7 @@ In the article of death, the senses cease their functions; the nerves of motion,
 > | And like a clock worn out with eating time,
 > | The weary wheels of life at last stand still.
 
-“Then shall the dust return to the earth as it was, and the spirit shall return unto God, who gave it.” Observation attests the former proposition; Scripture, the latter. ([Eccl. xii. 7.]{.iref})
+“Then shall the dust return to the earth as it was, and the spirit shall return unto God, who gave it.” Observation attests the former proposition; Scripture, the latter. ([Eccl. 12:7.]{.iref})
 
 ## § 2. Solemnity of Death
 
@@ -31,7 +31,7 @@ Nothing is more commonplace than death—nothing more solemn. Its solemnity aris
 
 2. It is uncertain, as to the time of its occurrence. “There is a time to die;”[^e331-2] but when it will come no mortal knows. The determined suicide, the condemned prisoner may have his plan []{.pb n="332"}frustrated, as in the case of Cowper, or his reprieve posted to him at the supreme moment. The schemes and purposes for longevity may be burst like bubbles in a moment. So uncertain is the time of our leaving this earthly scene.
 
-3. *It is universal*. “For we must needs die, and are as water spilt on the ground, which cannot be gathered up again; neither doth God respect any person.” ([2 Sam. xiv. 14.]{.iref}) “Death knocks alike at the rich man’s palace and the poor man’s gate.”
+3. *It is universal*. “For we must needs die, and are as water spilt on the ground, which cannot be gathered up again; neither doth God respect any person.” ([2 Sam. 14:14.]{.iref}) “Death knocks alike at the rich man’s palace and the poor man’s gate.”
 
 4. *It is irreversible*. Two of our race, besides the representative of our race, “the Son of man,” had the sentence reversed, so that though in a sense Enoch and Elijah may have died, and Christ certainly did die, yet the former in a moment, and the latter in a short time, were restored to bodily life and invested with immortality. We know of no other exceptions—unless we take into account those who shall be alive at the second Advent of Christ, and who shall “be changed,” as were Enoch and Elijah. Those who were raised by miracle soon died again; their revivification was a miraculous event, designed to subserve special ends, in which is not included any communication concerning the mysteries of the other world, into which they were probably not initiated—the return to their earthly existence being, of course, previously known to the Lord, the Life-giver.
 
@@ -40,7 +40,7 @@ Nothing is more commonplace than death—nothing more solemn. Its solemnity aris
 > | He told it not; or something sealed
 > | The lips of that evangelist.
 
-5. *It is penal*. “By one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned.”[^e332-1] “The body is dead because of sin.” ([Rom. v. 12; viii. 10.]{.iref}) “The last enemy that shall be destroyed is death.” ([1 Cor. xv. 26.]{.iref}) Infants die, not as the young of the inferior animals die, by a law of nature; but because they belong to a sinning race. Neither Adam nor his descendants would have died but for sin. The glorious fact that the curse is transmuted into a blessing by the redemption of the second Adam, who has abolished death, and brought life and immortality to light through the gospel, does not disprove the point in question, but rather confirms it. If grim death has lost his sting, and wears an angel’s face, it is only toward infants who have never personally sinned, and believers who have secured an interest in the inheritance []{.pb n="333"}of eternal life beyond the grave, procured for them by Him who is the Conqueror of death, and who is the Resurrection and the Life. The scientist comparing the bodies of men with the bodies of inferior animals, and looking at the laws to which the former as well as the latter are subject, may infer that they were created alike mortal. But all that can be proved in this case is, that man was created with a contingent liability to die, but at the same time with the prerogative not to die—the conditions being articulately stated in [Gen. ii., iii.]{.iref}: Obey God—eat of the tree of life—and live forever, the earthly paradisaical life in due time being exchanged, without dying, for the heavenly. Disobey God—eat of the forbidden tree—and die, the body being disintegrated as are the bodies of animals, and the soul being separated from God, which is spiritual death, and finally sentenced to perpetual banishment from God, which is eternal death. This would have been the result, and Adam’s posterity would have died seminally in him, but for the intervention of the second Adam, as Paul tells us. ([Rom. v.; 1 Cor. xv.]{.iref}) *Cf.* Wisdom ii. 23: “For God created man to be immortal, and made him to be an image of his own eternity. Nevertheless, through envy of the devil, came death into the world.”
+5. *It is penal*. “By one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned.”[^e332-1] “The body is dead because of sin.” ([Rom. 5:12; 8:10.]{.iref}) “The last enemy that shall be destroyed is death.” ([1 Cor. 15:26.]{.iref}) Infants die, not as the young of the inferior animals die, by a law of nature; but because they belong to a sinning race. Neither Adam nor his descendants would have died but for sin. The glorious fact that the curse is transmuted into a blessing by the redemption of the second Adam, who has abolished death, and brought life and immortality to light through the gospel, does not disprove the point in question, but rather confirms it. If grim death has lost his sting, and wears an angel’s face, it is only toward infants who have never personally sinned, and believers who have secured an interest in the inheritance []{.pb n="333"}of eternal life beyond the grave, procured for them by Him who is the Conqueror of death, and who is the Resurrection and the Life. The scientist comparing the bodies of men with the bodies of inferior animals, and looking at the laws to which the former as well as the latter are subject, may infer that they were created alike mortal. But all that can be proved in this case is, that man was created with a contingent liability to die, but at the same time with the prerogative not to die—the conditions being articulately stated in [Gen. 2, 3]{.iref}: Obey God—eat of the tree of life—and live forever, the earthly paradisaical life in due time being exchanged, without dying, for the heavenly. Disobey God—eat of the forbidden tree—and die, the body being disintegrated as are the bodies of animals, and the soul being separated from God, which is spiritual death, and finally sentenced to perpetual banishment from God, which is eternal death. This would have been the result, and Adam’s posterity would have died seminally in him, but for the intervention of the second Adam, as Paul tells us. ([Rom. 5; 1 Cor. 15]{.iref}) *Cf.* Wisdom 2:23: “For God created man to be immortal, and made him to be an image of his own eternity. Nevertheless, through envy of the devil, came death into the world.”
 
 ## § 3. Separation of the Soul and the Body
 
@@ -150,7 +150,7 @@ We have engaged to keep from the enchantments of imagination; but we must say th
 
 ## § 10. No Universalism
 
-There is no necessity of verging toward universalism in extending this merciful provision to many in Christendom who are born and bred in circumstances but little better than those which surround the heathen on the Ganges or the Yang-tse-Kiang. No; []{.pb n="343"}this is not universalism. The principle does not apply to such as are specified in the account of the great assize in [Matt. xxv.]{.iref}, who for their dereliction of well-known duty are sentenced to “everlasting punishment.”
+There is no necessity of verging toward universalism in extending this merciful provision to many in Christendom who are born and bred in circumstances but little better than those which surround the heathen on the Ganges or the Yang-tse-Kiang. No; []{.pb n="343"}this is not universalism. The principle does not apply to such as are specified in the account of the great assize in [Matt. 25]{.iref}, who for their dereliction of well-known duty are sentenced to “everlasting punishment.”
 
 ## § 11. No Purgatory
 
@@ -164,39 +164,39 @@ As there is no purgatory in the other world, so there is no new probation there�
 
 ## § 13. Degrees in the Future State
 
-The Bible evidently teaches us that by the law of moral attraction every one leaving this world will go to his own place in the next, whether heaven or hell—purgatory there is none. Moral affinity and capacity will determine every man’s eternal destiny. Thus well-instructed and cultured believers will move in a higher sphere than heathens, infants, and others whose characters were not formed under so favorable conditions. This will, indeed, result in great inequalities in heaven; but it is revealed in the Scriptures that there are various degrees of glory in heaven as there are various degrees of retribution in hell—variety runs through all the universe—and “every man shall receive his own reward according to his own labor.”[^e344-1] Some will “scarcely be saved;” they will pass as it were unobserved into some obscure nook in Paradise, wondering themselves at their admission. Others who have done some good service for “the Captain of their salvation”[^e344-2] shall have an ovation decreed them; while others, who have well “contested the noble contest” ([τὸν ἀγῶνα τὸν καλὸν ἠγώνισμαι]{lang=grc}, [2 Tim. iv. 7]{.iref}), shall enjoy a triumph—“an entrance shall be ministered unto them abundantly into the everlasting kingdom of our Lord and Saviour Jesus Christ”—they shall be forever housed in the *triumphalis domus*, the most splendid mansion in the Father’s house—they shall be
+The Bible evidently teaches us that by the law of moral attraction every one leaving this world will go to his own place in the next, whether heaven or hell—purgatory there is none. Moral affinity and capacity will determine every man’s eternal destiny. Thus well-instructed and cultured believers will move in a higher sphere than heathens, infants, and others whose characters were not formed under so favorable conditions. This will, indeed, result in great inequalities in heaven; but it is revealed in the Scriptures that there are various degrees of glory in heaven as there are various degrees of retribution in hell—variety runs through all the universe—and “every man shall receive his own reward according to his own labor.”[^e344-1] Some will “scarcely be saved;” they will pass as it were unobserved into some obscure nook in Paradise, wondering themselves at their admission. Others who have done some good service for “the Captain of their salvation”[^e344-2] shall have an ovation decreed them; while others, who have well “contested the noble contest” ([τὸν ἀγῶνα τὸν καλὸν ἠγώνισμαι]{lang=grc}, [2 Tim. 4:7]{.iref}), shall enjoy a triumph—“an entrance shall be ministered unto them abundantly into the everlasting kingdom of our Lord and Saviour Jesus Christ”—they shall be forever housed in the *triumphalis domus*, the most splendid mansion in the Father’s house—they shall be
 
 > | Foremost of the saints in light,
 > | Nearest the eternal throne.
 
-[^e331-1]: Ed.: [Eccl. ix. 5]{.iref}.
+[^e331-1]: Ed.: [Eccl. 9:5]{.iref}.
 
-[^e331-2]: Ed.: [Eccl. iii. 2]{.iref}.
+[^e331-2]: Ed.: [Eccl. 3:2]{.iref}.
 
-[^e332-1]: Ed.: [Rom. v. 12]{.iref}.
+[^e332-1]: Ed.: [Rom. 5:12]{.iref}.
 
 [^e334-1]: Tr.: “Fall.”
 
-[^e335-1]: Ed.: [1 Cor. xv. 37]{.iref}.
+[^e335-1]: Ed.: [1 Cor. 15:37]{.iref}.
 
-[^e336-1]: Ed.: [1 Cor. xv. 49]{.iref}.
+[^e336-1]: Ed.: [1 Cor. 15:49]{.iref}.
 
-[^e336-2]: Ed.: See [1 Cor. xv. 50]{.iref}.
+[^e336-2]: Ed.: See [1 Cor. 15:50]{.iref}.
 
-[^e336-3]: Ed.: [1 Cor. xv. 51]{.iref}.
+[^e336-3]: Ed.: [1 Cor. 15:51]{.iref}.
 
-[^e336-4]: Ed.: [1 Cor. xv. 52]{.iref}.
+[^e336-4]: Ed.: [1 Cor. 15:52]{.iref}.
 
 [^e337-1]: Ed.: The text prints this closing quotation mark, without an opening one.
 
-[^p338-1]: “What in modern times has been called the immortality of the soul,” says Bishop Martensen (“Christian Dogmatics,” p. 451), “is only a meager and faint reflection of the rich hope of Christianity. Christian hope does not merely expect immortality, which is a negative theory, but eternal life, including not only the resurrection of the soul and spirit, but the resurrection of the body. And Christianity does not merely embrace the perfection of the individual man; the perfection of the individual is only one part of the perfection of the entire kingdom, yea, of the whole creation ([Rom. viii. 18–24; Phil. iii. 20, 21]{.iref}), which is accomplished at the same time with our Lord’s Second Advent, to judge both the quick and the dead. Christian hope, therefore, takes the form of an apocalyptic vision, embracing in its view Christ and his fellowship, the Church and the world, history and nature, death and Hades, resurrection and judgment, heaven and hell. Science can present the fullness of Christian hope in the generality of thought only. It is because Christian hope refers us to an activity which lies beyond the conditions of experience, because eternal life has its natural side, which within these conditions we cannot understand, our knowledge is necessarily partial and restricted. While science, therefore, can present these prophetical parts of doctrine only in general terms, it must be left to Christian art and poetry to anticipate individual views of this subject in images full of presage, those views being embodied in the canonical apocalypse, which is presented in its fullness in the Revelation of St. John.”—T.
+[^p338-1]: “What in modern times has been called the immortality of the soul,” says Bishop Martensen (“Christian Dogmatics,” p. 451), “is only a meager and faint reflection of the rich hope of Christianity. Christian hope does not merely expect immortality, which is a negative theory, but eternal life, including not only the resurrection of the soul and spirit, but the resurrection of the body. And Christianity does not merely embrace the perfection of the individual man; the perfection of the individual is only one part of the perfection of the entire kingdom, yea, of the whole creation ([Rom. 8:18–24; Phil. 3:20, 21]{.iref}), which is accomplished at the same time with our Lord’s Second Advent, to judge both the quick and the dead. Christian hope, therefore, takes the form of an apocalyptic vision, embracing in its view Christ and his fellowship, the Church and the world, history and nature, death and Hades, resurrection and judgment, heaven and hell. Science can present the fullness of Christian hope in the generality of thought only. It is because Christian hope refers us to an activity which lies beyond the conditions of experience, because eternal life has its natural side, which within these conditions we cannot understand, our knowledge is necessarily partial and restricted. While science, therefore, can present these prophetical parts of doctrine only in general terms, it must be left to Christian art and poetry to anticipate individual views of this subject in images full of presage, those views being embodied in the canonical apocalypse, which is presented in its fullness in the Revelation of St. John.”—T.
 
-[^e339-1]: Ed.: [Rev. iv. 8]{.iref}.
+[^e339-1]: Ed.: [Rev. 4:8]{.iref}.
 
-[^e339-2]: Ed.: [Rev. vii. 15]{.iref}.
+[^e339-2]: Ed.: [Rev. 7:15]{.iref}.
 
-[^e340-1]: Ed.: [Matt. xix. 14]{.iref}.
+[^e340-1]: Ed.: [Matt. 19:14]{.iref}.
 
-[^e344-1]: Ed.: [1 Cor. iii. 8]{.iref}.
+[^e344-1]: Ed.: [1 Cor. 3:8]{.iref}.
 
-[^e344-2]: Ed.: [Heb. ii. 10]{.iref}.
+[^e344-2]: Ed.: [Heb. 2:10]{.iref}.

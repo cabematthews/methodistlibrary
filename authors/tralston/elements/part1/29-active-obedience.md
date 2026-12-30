@@ -26,7 +26,7 @@ This scheme has been advocated by high Calvinists, and lies at the foundation of
 
 1\. *It is perfectly gratuitous, there being not a single text in the Bible to which we can appeal as having announced any such doctrine.*
 
-[]{.pb n="375"}It is true that it is said, in reference to Messiah, [Jer. xxiii. 6]{.iref}: “And this is the name whereby he shall be called, The Lord our Righteousness.” And St. Paul, in [1 Cor. i. 30]{.iref}, says that Christ “of God is made unto us wisdom, and *righteousness,* and sanctification, and redemption.”
+[]{.pb n="375"}It is true that it is said, in reference to Messiah, [Jer. 23:6]{.iref}: “And this is the name whereby he shall be called, The Lord our Righteousness.” And St. Paul, in [1 Cor. 1:30]{.iref}, says that Christ “of God is made unto us wisdom, and *righteousness,* and sanctification, and redemption.”
 
 In reference to these passages we remark, 1. There is no evidence that Christ’s personal righteousness is here referred to at all—it is rather “his obedience unto *death, even the death of the cross.*”[^p375-1] 2. It is neither here asserted that Christ’s righteousness shall be ours, nor that it shall be imputed to us. Only it is said, “The name by which he shall be called is, The Lord our Righteousness;” and, “He shall be made unto us righteousness,” etc. The plain meaning is, that he is the source, or fountain, from which our righteousness or justification is derived. But this is vastly different from saying that his keeping of the moral law is imputed to us, or to be acknowledged instead of our having kept it. Christ is said to be “the resurrection,” “our life,” “our peace,” etc. But surely we must not hence infer that his rising from the dead, his living, and his possession of peace, are to be imputed to us as though we had done these things in him, and had no right to any farther resurrection, life, or peace! And yet the argument is precisely the same in this and the former case. Indeed, the entire notion that Christ was our representative in such close sense that what he did or suffered we did or suffered in him, is flatly contradictory to the whole tenor of Scripture on the subject. It is nowhere said that we obeyed or suffered in Christ; but the language is, “He suffered for us.” The Scripture doctrine is, not that we obeyed in Christ, but that, through “his obedience unto death,” our disobedience is forgiven.
 
@@ -78,7 +78,7 @@ There is a twofold righteousness or justification—*primary* and *ultimate.* Th
 
 On the subject in hand, we quote the following from an acute writer: “If our sins have been expiated by the obedience of the life of Christ, either a perfect expiation has been thus made for all of them, or an imperfect one for some of them. The first cannot be asserted, for then it would follow that Christ had died in vain; for, as he died to expiate our sins, he would not have accounted it necessary to offer such an expiation for them, if they had been already expiated by the obedience of his life. And the latter cannot be maintained, because Christ has yielded perfect obedience to the law of God; wherefore, if he have performed that for the expiation of our sins, he must necessarily, through that obedience, have expiated all of them perfectly.” (Piscator.)
 
-But hear the language of St. Paul on this subject:—[Gal. ii. 21]{.iref}: “If righteousness be by the law, then *Christ died in vain.*” This whole scheme of justification by the active obedience of Christ drives necessarily to the dreadful consequence here presented by the apostle. It allows no adequate reason whatever for the death of Christ. The apostle argues that justification by the law renders nugatory the death of Christ. And what, we ask, is this scheme of the imputed active obedience of Christ, but justification by law? Even if we admit that the moral law kept by the Saviour was different from that law spoken of by the apostle when he discards justification by the law, the argument will only be the stronger for that admission; for if justification by the Mosaic law renders the death of Christ unnecessary, how much more must justification by that superior law which the Saviour kept render the death of Christ unnecessary! The argument is plain and simple: if we are perfectly justified in the active moral obedience of Christ, we can need no more.
+But hear the language of St. Paul on this subject:—[Gal. 2:21]{.iref}: “If righteousness be by the law, then *Christ died in vain.*” This whole scheme of justification by the active obedience of Christ drives necessarily to the dreadful consequence here presented by the apostle. It allows no adequate reason whatever for the death of Christ. The apostle argues that justification by the law renders nugatory the death of Christ. And what, we ask, is this scheme of the imputed active obedience of Christ, but justification by law? Even if we admit that the moral law kept by the Saviour was different from that law spoken of by the apostle when he discards justification by the law, the argument will only be the stronger for that admission; for if justification by the Mosaic law renders the death of Christ unnecessary, how much more must justification by that superior law which the Saviour kept render the death of Christ unnecessary! The argument is plain and simple: if we are perfectly justified in the active moral obedience of Christ, we can need no more.
 
 \(4) Again: this scheme confounds the two covenants, and makes the covenant of grace, in every particular, the same as the covenant of works; or, in other words, it denies that there is such a thing as the []{.pb n="382"}covenant of grace, and puts man under the same law, and requires the same mode of justification, before the Fall and under the gospel.
 
@@ -118,19 +118,19 @@ From the arguments which we have briefly sketched, we think it clear that a fall
 
 :::
 
-[^p375-1]: Ed.: See [Phil. ii. 8]{.iref}.
+[^p375-1]: Ed.: See [Phil. 2:8]{.iref}.
 
-[^p376-1]: Ed.: See [2 Pet. i. 17]{.iref}.
+[^p376-1]: Ed.: See [2 Pet. 1:17]{.iref}.
 
-[^p378-1]: Ed.: See [Isa. lxiii. 1]{.iref}.
+[^p378-1]: Ed.: See [Isa. 63:1]{.iref}.
 
-[^p379-1]: Ed.: See [James ii. 10]{.iref}.
+[^p379-1]: Ed.: See [James 2:10]{.iref}.
 
-[^p380-1]: Ed.: [1 Pet. i. 19]{.iref}.
+[^p380-1]: Ed.: [1 Pet. 1:19]{.iref}.
 
 [^p380-2]: Ed.: No stop can be seen after “garment” in the printed page. The semicolon is supplied.
 
-[^p380-3]: Ed.: See [Matt. xx. 28]{.iref}.
+[^p380-3]: Ed.: See [Matt. 20:28]{.iref}.
 
 [^p379-2]: Ed.: The mark after this word looks like a full stop in the printed page. It is given as a comma, as the sense requires.
 

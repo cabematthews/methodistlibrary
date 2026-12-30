@@ -84,49 +84,49 @@ The apostles of Christ were equally exultant in their expressions upon this subj
 
 :::
 
-[^p708-1]: Ed.: [Jer. xiii. 23]{.iref}.
+[^p708-1]: Ed.: [Jer. 13:23]{.iref}.
 
-[^p709-1]: Ed.: [2 Pet. i. 21]{.iref}.
+[^p709-1]: Ed.: [2 Pet. 1:21]{.iref}.
 
-[^p710-1]: Ed.: [John iii. 2]{.iref}.
+[^p710-1]: Ed.: [John 3:2]{.iref}.
 
-[^p710-2]: Ed.: See [Matt. ix. 6]{.iref}.
+[^p710-2]: Ed.: See [Matt. 9:6]{.iref}.
 
-[^p710-3]: Ed.: [John v. 6]{.iref}.
+[^p710-3]: Ed.: [John 5:6]{.iref}.
 
-[^p710-4]: Ed.: See [Matt. xi. 5]{.iref}.
+[^p710-4]: Ed.: See [Matt. 11:5]{.iref}.
 
-[^p710-5]: Ed.: [Matt. xiv. 36]{.iref}.
+[^p710-5]: Ed.: [Matt. 14:36]{.iref}.
 
-[^p710-6]: Ed.: [Matt. viii. 20]{.iref}; [Luke ix. 58]{.iref}.
+[^p710-6]: Ed.: [Matt. 8:20]{.iref}; [Luke 9:58]{.iref}.
 
-[^p711-1]: Ed.: [Luke xxiii. 34]{.iref}.
+[^p711-1]: Ed.: [Luke 23:34]{.iref}.
 
-[^p711-2]: Ed.: [Matt. vii. 28]{.iref}; [Matt. xxii. 33]{.iref}; [Mark i. 22]{.iref}; [Luke iv. 32]{.iref}.
+[^p711-2]: Ed.: [Matt. 7:28]{.iref}; [Matt. 22:33]{.iref}; [Mark 1:22]{.iref}; [Luke 4:32]{.iref}.
 
-[^p711-3]: Ed.: [Matt. vii. 29]{.iref}.
+[^p711-3]: Ed.: [Matt. 7:29]{.iref}.
 
-[^p712-1]: Ed.: [John xix. 4]{.iref}; [John xix. 6]{.iref}.
+[^p712-1]: Ed.: [John 19:4]{.iref}; [John 19:6]{.iref}.
 
-[^p712-2]: Ed.: [John xix. 6]{.iref}.
+[^p712-2]: Ed.: [John 19:6]{.iref}.
 
-[^p712-3]: Ed.: See [Matt. xxvii. 54]{.iref}.
+[^p712-3]: Ed.: See [Matt. 27:54]{.iref}.
 
-[^p716-1]: Ed.: See [Rom. iii. 26]{.iref}.
+[^p716-1]: Ed.: See [Rom. 3:26]{.iref}.
 
-[^p717-1]: Ed.: See [2 Cor. iv. 2]{.iref}.
+[^p717-1]: Ed.: See [2 Cor. 4:2]{.iref}.
 
-[^p717-2]: Ed.: [2 Tim. i. 10]{.iref}.
+[^p717-2]: Ed.: [2 Tim. 1:10]{.iref}.
 
-[^p717-3]: Ed.: [1 Cor. xv. 19]{.iref}.
+[^p717-3]: Ed.: [1 Cor. 15:19]{.iref}.
 
-[^p717-4]: Ed.: See [Ps. xvii. 15; xvi. 9]{.iref}; and xxiii. 4, 6.
+[^p717-4]: Ed.: See [Ps. 17:15; 16:9]{.iref}; and 23:4, 6.
 
-[^p717-5]: Ed.: See [2 Cor. iv. 17]{.iref} to v. 1.
+[^p717-5]: Ed.: See [2 Cor. 4:17]{.iref} to 5:1.
 
-[^p717-6]: Ed.: [1 Pet. i. 4]{.iref}.
+[^p717-6]: Ed.: [1 Pet. 1:4]{.iref}.
 
-[^p718-1]: Ed.: [1 John iii. 2]{.iref}.
+[^p718-1]: Ed.: [1 John 3:2]{.iref}.
 
 [^p713-1]: Ed.: No comma can be seen here in the printed page. It is supplied.
 

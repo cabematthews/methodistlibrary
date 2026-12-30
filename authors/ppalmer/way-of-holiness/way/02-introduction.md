@@ -18,8 +18,8 @@ and is ever lurking about his heavenward way, ready with well-circumstanced devi
 
 It will be observed, throughout, that with this traveler, the [Bible]{.sc} was the all-commanding chart by which the propriety of each successive step was determined, and the work is now sent forth to the world, with the fervent prayer that its perusal may be helpful toward inspiring the reader with more confirmed views of the infinite importance and excellency of the Scriptures.
 
-[^p6-1]: Ed.: Job xxxviii. 11.
+[^p6-1]: Ed.: Job 38:11.
 
-[^p6-2]: Ed.: Hos. vi. 3.
+[^p6-2]: Ed.: Hos. 6:3.
 
 [^p6-3]: Ed.: Compare “Angels your march oppose,” in Charles Wesley’s hymn “Hark, how the watchmen cry.”
