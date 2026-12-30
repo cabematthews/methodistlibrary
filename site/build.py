@@ -30,9 +30,9 @@ def template(name):
 def icons(root):
     """The links that give a page the library's book and flame in the browser tab and on a phone's
     home screen. ?v= makes browsers fetch a changed icon: raise it with each new drawing. root leads back to the front page."""
-    return (f'<link rel="icon" href="{root}logo/icon.png?v=2" sizes="96x96" type="image/png">\n'
-            f'<link rel="icon" href="{root}logo/icon.svg?v=2" type="image/svg+xml">\n'
-            f'<link rel="apple-touch-icon" href="{root}logo/touch-icon.png?v=4">')
+    return (f'<link rel="icon" href="{root}logo/icon.png?v=3" sizes="96x96" type="image/png">\n'
+            f'<link rel="icon" href="{root}logo/icon.svg?v=3" type="image/svg+xml">\n'
+            f'<link rel="apple-touch-icon" href="{root}logo/touch-icon.png?v=5">')
 
 
 def copy_logo():
