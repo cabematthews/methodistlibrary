@@ -28,13 +28,13 @@ We have to ask in what sense, and under what conditions, scripture is a final au
 
 [2. What is the testimony of scripture itself?]{.q #p64-q2b}
 
-It everywhere assumes to be a final authority: *To the law and to the testimony!*[Isa. viii. 20.]{.ref} *Do ye not* [therefore]{.sc} *err, because ye know not the scriptures?*[Mark xii. 24.]{.ref} It appeals to itself always, and never to anything else save for confirmation of its own words.
+It everywhere assumes to be a final authority: *To the law and to the testimony!*[Isa. 8:20.]{.ref} *Do ye not* [therefore]{.sc} *err, because ye know not the scriptures?*[Mark 12:24.]{.ref} It appeals to itself always, and never to anything else save for confirmation of its own words.
 
 [3. Does not all this refer to the Old Testament and the dispensation of the letter?]{.q #p64-q3}
 
 \(1) The same reason which demanded a final standard in the old economy demanded it much more in the new: the new []{.pb n="65"}containing not only the infallible interpretation of the old but also its own new truth of supreme importance.
 
-\(2) Hence the writings of the New Testament professedly give *the mind of Christ*[1 Cor. ii. 16.]{.ref} and that as *confirmed unto us by them that heard.*[Heb. ii. 3.]{.ref} They are added to *the other scriptures.*[2 Peter iii. 16.]{.ref}
+\(2) Hence the writings of the New Testament professedly give *the mind of Christ*[1 Cor. 2:16.]{.ref} and that as *confirmed unto us by them that heard.*[Heb. 2:3.]{.ref} They are added to *the other scriptures.*[2 Peter 3:16.]{.ref}
 
 [4. Still, all this is only their own witness to themselves?]{.q #p65-q4}
 
@@ -52,7 +52,7 @@ It either makes reason the basis of man's universal religion, and then denies th
 
 [3. And how does our Rule of Faith meet this?]{.q #p65-q3}
 
-\(1) By conceding to reason its own province, as the minister of faith: a province allowing private interpretation to the man *that is spiritual.*[1 Cor. ii. 15.]{.ref} (2) By prescribing its limits: *The natural man receiveth not the things of the Spirit of God.*[1 Cor. ii. 14.]{.ref} (3) By appealing to reason itself, which ought to admit that the most important truths in a revelation from heaven concerning spiritual and eternal realities must be beyond the limits of reason, whether as a discoverer or as an interpreter.
+\(1) By conceding to reason its own province, as the minister of faith: a province allowing private interpretation to the man *that is spiritual.*[1 Cor. 2:15.]{.ref} (2) By prescribing its limits: *The natural man receiveth not the things of the Spirit of God.*[1 Cor. 2:14.]{.ref} (3) By appealing to reason itself, which ought to admit that the most important truths in a revelation from heaven concerning spiritual and eternal realities must be beyond the limits of reason, whether as a discoverer or as an interpreter.
 
 [4. What is Traditionalism?]{.q #p65-q4b}
 
@@ -60,7 +60,7 @@ The system which accepts scripture as the rule of faith, but qualifies this in t
 
 [5. And how does our Rule of Faith meet this?]{.q #p66-q5}
 
-As in the case of Rationalism. (1) By conceding the great importance of tradition in its own place, as transmitting the testimony of the church to the books of scripture and its early interpretation of them. (2) By denying that tradition has ever been allowed a place co-ordinate with the inspired scriptures. *Teaching as their doctrines the precepts of men:*[Matt. xv. 9.]{.ref}[^p66-1] this sentence of our Lord condemned what afterwards became the vast fabric of the Jewish Talmud, and forbids any Christian imitation of it. (3) An appeal to the results of the principle of a double standard in the history of the ancient church is its most effectual condemnation: decisions contrary to the word of God, and contrary to each other, abound.
+As in the case of Rationalism. (1) By conceding the great importance of tradition in its own place, as transmitting the testimony of the church to the books of scripture and its early interpretation of them. (2) By denying that tradition has ever been allowed a place co-ordinate with the inspired scriptures. *Teaching as their doctrines the precepts of men:*[Matt. 15:9.]{.ref}[^p66-1] this sentence of our Lord condemned what afterwards became the vast fabric of the Jewish Talmud, and forbids any Christian imitation of it. (3) An appeal to the results of the principle of a double standard in the history of the ancient church is its most effectual condemnation: decisions contrary to the word of God, and contrary to each other, abound.
 
 [6. What is the relation to this of the theory of development?]{.q #p66-q6}
 
@@ -78,4 +78,4 @@ Only such objections as may rather be turned into cautions; such as the differen
 
 \(1) That the rule of faith is only the standard by which all confessions are to be tested. (2) That as to the essentials of Christianity there is a wide range of evangelical unanimity. (3) That the individual is responsible for his private judgment, and has the promise of the Teaching Spirit.
 
-[^p66-1]: Ed.: Both printings have in the margin "Matt. v. 9," a misprint; the words are at Matt. xv. 9.
+[^p66-1]: Ed.: Both printings have in the margin "Matt. v. 9," a misprint; the words are at Matt. 15:9.

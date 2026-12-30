@@ -47,7 +47,7 @@ First, as matter of revelation, which gives it a large place; and then in relati
 
 [3. Is not this too extensive a field of inquiry?]{.q #p95-q3b}
 
-We are shut up to a few plain principles: First, it must []{.pb n="96"}be remembered that theology regards the question as one of pure faith: *By faith we understand.*[Heb. xi. 3.]{.ref} It must, secondly, be remembered that we have to do with the created universe mainly as the sphere of redemption.
+We are shut up to a few plain principles: First, it must []{.pb n="96"}be remembered that theology regards the question as one of pure faith: *By faith we understand.*[Heb. 11:3.]{.ref} It must, secondly, be remembered that we have to do with the created universe mainly as the sphere of redemption.
 
 [4. Does not science conflict with revelation here?]{.q #p96-q4}
 
@@ -57,7 +57,7 @@ Science has absolutely nothing to say about creation proper. Its reasonings conc
 
 [1. How does revelation speak of God as Creator?]{.q #p96-q1}
 
-It begins with the truth that *God created the heaven and the earth.*[Gen. i. 1.]{.ref} But the Three Persons of the Godhead are connected with the process of creation. *The Spirit of God moved upon the face of the waters.*[Gen. i. 2.]{.ref} Of the Son it is said that *without Him was not anything made that hath been made.*[John i. 3.]{.ref}
+It begins with the truth that *God created the heaven and the earth.*[Gen. 1:1.]{.ref} But the Three Persons of the Godhead are connected with the process of creation. *The Spirit of God moved upon the face of the waters.*[Gen. 1:2.]{.ref} Of the Son it is said that *without Him was not anything made that hath been made.*[John 1:3.]{.ref}
 
 [2. What is the special relation of the Three Persons to the creature, as disclosed in the later scripture?]{.q #p96-q2}
 
@@ -65,7 +65,7 @@ It is somewhat similar to that which They sustain to redemption: Their relation 
 
 [3. How are the Divine attributes related to creation?]{.q #p96-q3}
 
-\(1) All the relative attributes are displayed in the universe and are to be understood in its laws: power and wisdom supremely. (2) But the freedom of the Divine will, or His good pleasure, originated all: *Of Thy will they were, and were created.*[Rev. iv. 11.]{.ref} (3) Majesty and other terms indicating the supremacy or lordship of the Creator, ascribe to Him His glory.
+\(1) All the relative attributes are displayed in the universe and are to be understood in its laws: power and wisdom supremely. (2) But the freedom of the Divine will, or His good pleasure, originated all: *Of Thy will they were, and were created.*[Rev. 4:11.]{.ref} (3) Majesty and other terms indicating the supremacy or lordship of the Creator, ascribe to Him His glory.
 
 [4. Is not the glory of the Divine attributes to be regarded as the end of creation?]{.q #p96-q4b}
 
@@ -81,7 +81,7 @@ All things were called into existence by God.
 
 [2. Does revelation teach that this was from nothing?]{.q #p97-q2}
 
-"From nothing" has no meaning. Scripture says that the Son was *before all things,* spiritual or material;[Col. i. 16, 17.]{.ref} that God *calleth the things that are not as though they were;*[Rom. iv. 17.]{.ref} and that *What is seen hath not been made out of things which do appear.*[Heb. xi. 3.]{.ref}
+"From nothing" has no meaning. Scripture says that the Son was *before all things,* spiritual or material;[Col. 1:16, 17.]{.ref} that God *calleth the things that are not as though they were;*[Rom. 4:17.]{.ref} and that *What is seen hath not been made out of things which do appear.*[Heb. 11:3.]{.ref}
 
 [3. What is the full force of these passages?]{.q #p97-q3}
 
@@ -99,7 +99,7 @@ By confining it mainly to the Cosmos, or ordered universe.
 
 [2. Is the distinction found in scripture?]{.q #p97-q2b}
 
-When it is said that by faith we understand that *the worlds have been framed by the word of God*[Heb. xi. 3.]{.ref} we are taught that the successive ages of the universe were brought into order by creative fiats. This secondary creation is most spoken of.
+When it is said that by faith we understand that *the worlds have been framed by the word of God*[Heb. 11:3.]{.ref} we are taught that the successive ages of the universe were brought into order by creative fiats. This secondary creation is most spoken of.
 
 [3. Then the construction of the world is matter of faith?]{.q #p97-q3b}
 
@@ -111,11 +111,11 @@ The Mosaic account of the creation; which, like the events it describes, we rece
 
 [5. Is the Mosaic record, strictly speaking, a history?]{.q #p98-q5}
 
-It is that kind of history which it pleases God to give for the assistance of faith when He describes the visible appearance of His *invisible things,* even *His everlasting power and Godhead.*[Rom. i. 20.]{.ref} A literal history was impossible; what we have is the Divine symbolical teaching of certain great lessons.
+It is that kind of history which it pleases God to give for the assistance of faith when He describes the visible appearance of His *invisible things,* even *His everlasting power and Godhead.*[Rom. 1:20.]{.ref} A literal history was impossible; what we have is the Divine symbolical teaching of certain great lessons.
 
 [6. Is this teaching independent of scientific verification?]{.q #p98-q6}
 
-In one sense, it must be so: *by faith we understand.*[Heb. xi. 3.]{.ref} But, in another sense, it is not independent: science will in due time go far towards explaining the laws of the beginning and the laws the operation of which will bring the end.
+In one sense, it must be so: *by faith we understand.*[Heb. 11:3.]{.ref} But, in another sense, it is not independent: science will in due time go far towards explaining the laws of the beginning and the laws the operation of which will bring the end.
 
 [7. Meanwhile, what is the teaching of the Mosaic record?]{.q #p98-q7}
 

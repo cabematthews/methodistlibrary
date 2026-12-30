@@ -46,11 +46,11 @@ Not every book as such: but He quoted the scriptures as they were generally quot
 
 [5. Has He directly or indirectly sanctioned the canon as such?]{.q #p60-q5}
 
-The three main divisions---*the law of Moses, and the Prophets, and the Psalms*[Luke xxiv. 44.]{.ref}---imply what is meant by the canon. Nor did He charge the corrupters of the interpretation with corrupting the text itself.[Matt. xv. 6.]{.ref} Though the Septuagint is often used, the apocryphal books are never directly quoted.
+The three main divisions---*the law of Moses, and the Prophets, and the Psalms*[Luke 24:44.]{.ref}---imply what is meant by the canon. Nor did He charge the corrupters of the interpretation with corrupting the text itself.[Matt. 15:6.]{.ref} Though the Septuagint is often used, the apocryphal books are never directly quoted.
 
 [6. Does the Old Testament itself give any support?]{.q #p60-q6}
 
-From the first reference to the *Book of the law*[Deut. xxxi. 26.]{.ref} onwards there is reference to one *Book of the Lord,*[Isa. xxxiv. 16.]{.ref} as distinguished from all other literature. After the captivities the limits of this were defined ([B.c]{.sc}. 450-300) probably by a council of scribes.
+From the first reference to the *Book of the law*[Deut. 31:26.]{.ref} onwards there is reference to one *Book of the Lord,*[Isa. 34:16.]{.ref} as distinguished from all other literature. After the captivities the limits of this were defined ([B.c]{.sc}. 450-300) probably by a council of scribes.
 
 ### § 2. The New-Testament Canon
 
@@ -114,7 +114,7 @@ We must accept these facts: (1) that it has not pleased the Author of scripture 
 
 Here it is important to make some distinctions.
 
-\(1) When the question touches the entire fabric of the Old Testament, and an attempt is made to show that the Pentateuch and the subsequent books of the Old Testament were, like the writings of the prophets themselves, productions of a later age and records of an imaginary history, it becomes vital: unless that kind of criticism is discredited the canon must be given up. The same may be said of the attempts to reduce the genuine New Testament to a very few original documents. As to these attacks on the canon, the student may be sure that the further he advances in his study the more surely will he *know the certainty concerning the things* in the faith of which he has been brought up.[Luke i. 4.]{.ref}
+\(1) When the question touches the entire fabric of the Old Testament, and an attempt is made to show that the Pentateuch and the subsequent books of the Old Testament were, like the writings of the prophets themselves, productions of a later age and records of an imaginary history, it becomes vital: unless that kind of criticism is discredited the canon must be given up. The same may be said of the attempts to reduce the genuine New Testament to a very few original documents. As to these attacks on the canon, the student may be sure that the further he advances in his study the more surely will he *know the certainty concerning the things* in the faith of which he has been brought up.[Luke 1:4.]{.ref}
 
 \(2) There are some doubtful points as to the canon---not affecting the inspiration or canonical authority of scripture generally---which must be left or may be left to the conscientious private judgment of the inquirer.
 

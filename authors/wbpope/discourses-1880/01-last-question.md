@@ -11,7 +11,7 @@ scan_leaf: "-342"
 
 # XX. The Last Question and Command
 
-> *"Lovest thou Me? Follow thou Me."*—[[John]{.sc} xxi. 16, 22.]{.epi}
+> *"Lovest thou Me? Follow thou Me."*—[[John]{.sc} 21:16, 22.]{.epi}
 
 Our Lord here closes His earthly relations with Simon Peter by a most solemn question, which He had never put to him or to any man before, followed by a command which, in this full personal form, He had never laid on him or any other. It seems as if his heavenly Director was here summing up in two short emphatic sentences the whole substance of His spiritual discipline of three years. But Simon Peter is the representative of every true Christian. The narrative requires us to keep him in view throughout, but we must all along think of our individual selves. Each one of us is the Thou made here so emphatic; each one of us must reply to the appeal and receive the injunction for himself.
 

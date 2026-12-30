@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # XV. The Tongues of Fire[^p270-0]
 
-> *"And there appeared unto them cloven tongues like as of fire, and it sat upon each of them. And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance."*—[[Acts]{.sc} ii. 3, 4.]{.epi}
+> *"And there appeared unto them cloven tongues like as of fire, and it sat upon each of them. And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance."*—[[Acts]{.sc} 2:3, 4.]{.epi}
 
 The first part of this sentence marks the end of the ancient symbol of the Divine presence among His people; the latter part introduces the great Reality which superseded and displaced it for ever.
 

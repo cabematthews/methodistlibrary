@@ -31,7 +31,7 @@ That we have to do with the Saviour's work as finished once for all on behalf of
 
 [3. Show the propriety of the term Ministry.]{.q #p145-q3}
 
-Ministry is the word used by the Lord Himself: *The Son of man came not to be ministered unto, but to minister, and to give His life a ransom for many.*[Matt. xx. 28.]{.ref} It includes doing and suffering, both on earth and in heaven: which no other word does. But the Mediatorial Work is a more familiar phrase.
+Ministry is the word used by the Lord Himself: *The Son of man came not to be ministered unto, but to minister, and to give His life a ransom for many.*[Matt. 20:28.]{.ref} It includes doing and suffering, both on earth and in heaven: which no other word does. But the Mediatorial Work is a more familiar phrase.
 
 [4. And that of the term Mediatorial.]{.q #p145-q4}
 
@@ -61,7 +61,7 @@ In three ways: the purpose is described by various terms; this is connected with
 
 [1. Which of these words must be used?]{.q #p146-q1b}
 
-Both: with a third added including counsel. *According to the purpose of Him who worketh all things according to the counsel of His will:*[Eph. i. 11.]{.ref} here we have [θέλημα]{lang=grc}, decree; [βουλή]{lang=grc}, deliberative counsel; [πρόθεσις]{lang=grc}, purpose before the mind. These terms we may rearrange and transpose: their deep combined meaning is inexhaustible, and what is wanting in one is supplied by the others.
+Both: with a third added including counsel. *According to the purpose of Him who worketh all things according to the counsel of His will:*[Eph. 1:11.]{.ref} here we have [θέλημα]{lang=grc}, decree; [βουλή]{lang=grc}, deliberative counsel; [πρόθεσις]{lang=grc}, purpose before the mind. These terms we may rearrange and transpose: their deep combined meaning is inexhaustible, and what is wanting in one is supplied by the others.
 
 [2. What is the result on our doctrine?]{.q #p146-q2b}
 
@@ -73,9 +73,9 @@ No: that idea is what it means to avoid. We may speak of a plan of salvation, th
 
 [4. But does not this make the purpose too absolutely matter of will?]{.q #p147-q4}
 
-\(1) The will is that of love: *God is love;*[1 John iv. 8.]{.ref} and He *so loved the world that He gave His only-begotten Son.*[John iii. 16.]{.ref}
+\(1) The will is that of love: *God is love;*[1 John 4:8.]{.ref} and He *so loved the world that He gave His only-begotten Son.*[John 3:16.]{.ref}
 
-\(2) *The determinate counsel and foreknowledge of God*[Acts ii. 23.]{.ref} only executed His *good pleasure*[Eph. i. 9.]{.ref} for the salvation of man. It has nowhere the character of an independent decree; but this word [εὐδοκία]{lang=grc}[^p147-2] goes on from beginning to end of the evangelical history, shedding a certain tender sympathy over the idea.
+\(2) *The determinate counsel and foreknowledge of God*[Acts 2:23.]{.ref} only executed His *good pleasure*[Eph. 1:9.]{.ref} for the salvation of man. It has nowhere the character of an independent decree; but this word [εὐδοκία]{lang=grc}[^p147-2] goes on from beginning to end of the evangelical history, shedding a certain tender sympathy over the idea.
 
 [5. Is this last point literally and universally true?]{.q #p147-q5}
 
@@ -83,7 +83,7 @@ There is no instance to the contrary. Every reference to the eternal counsel is 
 
 [6. Does not all this resolve the eternal decree rather into a purpose of grace to the elect than a purpose of salvation for all?]{.q #p147-q6}
 
-There is purpose of design ([ἵνα]{lang=grc}[^p147-3]) and purpose of result ([ὥστε]{lang=grc}[^p147-4]). Both are used of the philanthropy of God or His love to the race. But there is no doubt that the [result]{.sc} in the congregation of brethren gathered round the Eternal Son is generally spoken of as the [design]{.sc}: believers are *foreordained to be conformed to the image of His Son.*[Rom. viii. 29.]{.ref}
+There is purpose of design ([ἵνα]{lang=grc}[^p147-3]) and purpose of result ([ὥστε]{lang=grc}[^p147-4]). Both are used of the philanthropy of God or His love to the race. But there is no doubt that the [result]{.sc} in the congregation of brethren gathered round the Eternal Son is generally spoken of as the [design]{.sc}: believers are *foreordained to be conformed to the image of His Son.*[Rom. 8:29.]{.ref}
 
 ### § 2. The Trinity of Redemption
 
@@ -117,7 +117,7 @@ Subordination is a thought of man, and in human language has associations which 
 
 [8. How does the language of scripture support this doctrine?]{.q #p149-q8}
 
-One passage will be the key to many: St. John says of [God]{.sc} that *He loved us, and sent His Son,* adding that *the Father hath sent the Son to be the Saviour of the world.*[1 John iv. 10---14.]{.ref} Thus God and the Father are interchangeable terms; as here, so generally in the New Testament. Again, the same Saviour is also *God our Saviour,*[Tit. ii. 10.]{.ref} in the epistle which distinguishes *God the Father and Christ Jesus our Saviour,*[Tit. i. 4.]{.ref} and speaks of *our great God and Saviour Jesus Christ.*[Tit. ii. 13.]{.ref} And the Holy Ghost is *the Spirit which is the Lord.*[2 Cor. iii. 18.]{.ref}
+One passage will be the key to many: St. John says of [God]{.sc} that *He loved us, and sent His Son,* adding that *the Father hath sent the Son to be the Saviour of the world.*[1 John 4:10---14.]{.ref} Thus God and the Father are interchangeable terms; as here, so generally in the New Testament. Again, the same Saviour is also *God our Saviour,*[Tit. 2:10.]{.ref} in the epistle which distinguishes *God the Father and Christ Jesus our Saviour,*[Tit. 1:4.]{.ref} and speaks of *our great God and Saviour Jesus Christ.*[Tit. 2:13.]{.ref} And the Holy Ghost is *the Spirit which is the Lord.*[2 Cor. 3:18.]{.ref}
 
 ### § 3. The Eternal Purpose Accomplished in Time
 
@@ -125,11 +125,11 @@ One passage will be the key to many: St. John says of [God]{.sc} that *He loved 
 
 In a variety of phrases which more or less borrow the language of time.
 
-\(1) The gospel is said to be *the revelation of the mystery which hath been kept in silence through times eternal:*[Rom. xvi. 25.]{.ref} of which we can only say that times are, as it were, lost in eternity, but nevertheless continue their name.
+\(1) The gospel is said to be *the revelation of the mystery which hath been kept in silence through times eternal:*[Rom. 16:25.]{.ref} of which we can only say that times are, as it were, lost in eternity, but nevertheless continue their name.
 
-\(2) The counsel is said to have been bound up with the eternal gift of Christ, *purposed in Him,*[Eph. i. 10.]{.ref} Who was *the Beloved* in heaven and on earth: the incarnate Son was *the mystery of God,*[Col. ii. 2.]{.ref} not indeed here of His essence but of His will for man.
+\(2) The counsel is said to have been bound up with the eternal gift of Christ, *purposed in Him,*[Eph. 1:10.]{.ref} Who was *the Beloved* in heaven and on earth: the incarnate Son was *the mystery of God,*[Col. 2:2.]{.ref} not indeed here of His essence but of His will for man.
 
-\(3) This purpose is presented as foreknowledge: the Redeemer *was foreknown indeed before the foundation of the world.*[1 Peter i. 20.]{.ref} St. Peter here outruns the other disciple, who speaks only of *the Lamb that hath been slain from the foundation of the world.*[Rev. xiii. 8.]{.ref} Their combination is of great importance.
+\(3) This purpose is presented as foreknowledge: the Redeemer *was foreknown indeed before the foundation of the world.*[1 Peter 1:20.]{.ref} St. Peter here outruns the other disciple, who speaks only of *the Lamb that hath been slain from the foundation of the world.*[Rev. 13:8.]{.ref} Their combination is of great importance.
 
 [2. What is the bearing of all these testimonies?]{.q #p149-q2}
 
@@ -139,7 +139,7 @@ That the redeeming purpose was or is outside of the []{.pb n="150"}manifestation
 
 It shows the point where eternity joins time: the eternal purpose was actual at the beginning of human history; and the fulness of time was virtually come in Paradise itself.
 
-[4. But what is the scriptural Fulness of the Time?[Gal. iv. 4.]{.ref}]{.q #p150-q4}
+[4. But what is the scriptural Fulness of the Time?[Gal. 4:4.]{.ref}]{.q #p150-q4}
 
 The period when the purpose of redemption was accomplished in the incarnation of the Son of God: this being viewed (I) as a period fixed in the counsel itself; and (2) as a period when the world itself was ripe for it.
 
@@ -149,7 +149,7 @@ As the end of a series of preparatory covenant dispensations, given in progressi
 
 [6. And how as it respects the latter?]{.q #p150-q6}
 
-As the end of a long trial of the endeavour of mankind: this was the negative preparation in the Gentile world, which *through its wisdom knew not God.*[1 Cor. i. 21.]{.ref}
+As the end of a long trial of the endeavour of mankind: this was the negative preparation in the Gentile world, which *through its wisdom knew not God.*[1 Cor. 1:21.]{.ref}
 
 [7. What were the characteristics of the Divine preparation?]{.q #p150-q7}
 
@@ -157,11 +157,11 @@ Progressive foreannouncement in prophecy and type, generally; and, particularly,
 
 [8. Define prophecy and type in their relations.]{.q #p150-q8}
 
-Prophecy is the prediction of the coming of the Redeemer in word; type is the prediction in act. The types and prophecies of Christ go on together through the Old Testament. They begin human history: Adam was the first *Type* or *figure of Him that was to come;*[Rom. v. 14.]{.ref} and the first prophecy was: *It*---her Seed---*shall bruise thy head.*[Gen. iii. 15.]{.ref} Isaac was a type, and []{.pb n="151"}the prophecy was: *In thy Seed shall all the nations of the earth be blessed.*[Gen. xxii. 18.]{.ref} Solomon was a type, and the prophecy was: *I will set up thy Seed after thee, ... and I will establish the throne of His kingdom for ever.*[2 Sam. vii. 13.]{.ref} This threefold reference to the One Seed---of the woman, of Abraham, and of David---illustrates a law.
+Prophecy is the prediction of the coming of the Redeemer in word; type is the prediction in act. The types and prophecies of Christ go on together through the Old Testament. They begin human history: Adam was the first *Type* or *figure of Him that was to come;*[Rom. 5:14.]{.ref} and the first prophecy was: *It*---her Seed---*shall bruise thy head.*[Gen. 3:15.]{.ref} Isaac was a type, and []{.pb n="151"}the prophecy was: *In thy Seed shall all the nations of the earth be blessed.*[Gen. 22:18.]{.ref} Solomon was a type, and the prophecy was: *I will set up thy Seed after thee, ... and I will establish the throne of His kingdom for ever.*[2 Sam. 7:13.]{.ref} This threefold reference to the One Seed---of the woman, of Abraham, and of David---illustrates a law.
 
 [9. What is the connection between the general foreannouncement and the specific dispensations?]{.q #p151-q9}
 
-The promises concerning the coming Christ were given and preserved in successive revelations limited to a chosen people *at sundry times* or *in divers portions;*[Heb. i. 1.]{.ref} and the measures according to which these were meted out or dispensed by God are expressed by the word dispensations.
+The promises concerning the coming Christ were given and preserved in successive revelations limited to a chosen people *at sundry times* or *in divers portions;*[Heb. 1:1.]{.ref} and the measures according to which these were meted out or dispensed by God are expressed by the word dispensations.
 
 [10. Does the scriptural word for dispensation note this?]{.q #p151-q10}
 
@@ -169,7 +169,7 @@ Not precisely: there is one word, [οἰκονομία]{lang=grc}[^p151-1], whic
 
 [11. But does not economy connote stewardship?]{.q #p151-q11}
 
-Yes: and in that sense the New Testament speaks of only two economies: the Israelites *were intrusted with the oracles of God,*[Rom. iii. 2.]{.ref} and *Moses indeed was faithful in all his house;*[Heb. iii. 5, 6.]{.ref} in the Christian economy *Christ as a Son* is *over God's house,* and the apostles under Him had *the dispensation of the fulness of the times*[Eph. i. 10.]{.ref} committed to them.
+Yes: and in that sense the New Testament speaks of only two economies: the Israelites *were intrusted with the oracles of God,*[Rom. 3:2.]{.ref} and *Moses indeed was faithful in all his house;*[Heb. 3:5, 6.]{.ref} in the Christian economy *Christ as a Son* is *over God's house,* and the apostles under Him had *the dispensation of the fulness of the times*[Eph. 1:10.]{.ref} committed to them.
 
 [12. What is the relation to this of the word covenant?]{.q #p151-q12}
 
@@ -183,7 +183,7 @@ One only, but divided into three branches.
 
 []{.pb n="152"}[14. What was the one covenant?]{.q #p152-q14}
 
-The covenant of grace appointed for the human race in Christ: Who is called the *covenant of the people,*[Isa. xlix. 8.]{.ref} its mediator, its promise, and its administrator from the beginning.
+The covenant of grace appointed for the human race in Christ: Who is called the *covenant of the people,*[Isa. 49:8.]{.ref} its mediator, its promise, and its administrator from the beginning.
 
 [15. How was this divided into three branches?]{.q #p152-q15}
 
@@ -191,7 +191,7 @@ God entered into covenants with mankind before the law; with the peculiar people
 
 [16. What was its peculiarity before the law?]{.q #p152-q16}
 
-\(1) That it was repeatedly renewed with individuals as representing the world: Adam, Noah, Abraham. (2) That the covenant was ratified with Abraham as at once representing the world and the chosen race of his descendants. Thus as the last of the universal covenants and the first of the limited, it is introduced with deep solemnity in the great covenant chapter.[Gen. xv. 18.]{.ref}
+\(1) That it was repeatedly renewed with individuals as representing the world: Adam, Noah, Abraham. (2) That the covenant was ratified with Abraham as at once representing the world and the chosen race of his descendants. Thus as the last of the universal covenants and the first of the limited, it is introduced with deep solemnity in the great covenant chapter.[Gen. 15:18.]{.ref}
 
 [17. What peculiarity had the covenant under the law?]{.q #p152-q17}
 
@@ -199,37 +199,37 @@ It was national; had circumcision and the passover as its signs and seals; engag
 
 [18. Where was it established and how?]{.q #p152-q18}
 
-After the people had left Egypt; and *by the hand of a mediator,*[Gal. iii. 19.]{.ref} Moses.
+After the people had left Egypt; and *by the hand of a mediator,*[Gal. 3:19.]{.ref} Moses.
 
 [19. Was there but one covenant under the law?]{.q #p152-q19}
 
-\(1) Only one, called in the New Testament *the first* and *the old.*[Heb. ix. 1; viii. 13.]{.ref} (2) But under it there were certain subordinate covenants entered into with types of the Messiah and foreshadowing His offices: for instance, Aaron, Samuel, and David.
+\(1) Only one, called in the New Testament *the first* and *the old.*[Heb. 9:1; 8:13.]{.ref} (2) But under it there were certain subordinate covenants entered into with types of the Messiah and foreshadowing His offices: for instance, Aaron, Samuel, and David.
 
 [20. What is its character under the gospel?]{.q #p152-q20}
 
-\(1) It is *new* and *better* and unchangeable or *everlasting:*[Heb. viii. 8, 6.]{.ref} this last Old-Testament word being paraphrased in the New.[Isa. lv. 3.]{.ref}
+\(1) It is *new* and *better* and unchangeable or *everlasting:*[Heb. 8:8, 6.]{.ref} this last Old-Testament word being paraphrased in the New.[Isa. 55:3.]{.ref}
 
-[]{.pb n="153"}\(2) It is *established* or *enacted* upon *better promises:*[Heb. viii. 6.]{.ref} promises that is of the filial inheritance.
+[]{.pb n="153"}\(2) It is *established* or *enacted* upon *better promises:*[Heb. 8:6.]{.ref} promises that is of the filial inheritance.
 
-\(3) Hence it is elevated into a *testament:* the promises become ours through *the death of the Testator.*[Heb. ix. 16.]{.ref}
+\(3) Hence it is elevated into a *testament:* the promises become ours through *the death of the Testator.*[Heb. 9:16.]{.ref}
 
-\(4) That death is the ratification of all the covenants in one for ever: *the new testament* (or *covenant*) *in My blood.*[1 Cor. xi. 25.]{.ref}
+\(4) That death is the ratification of all the covenants in one for ever: *the new testament* (or *covenant*) *in My blood.*[1 Cor. 11:25.]{.ref}
 
-\(5) It is universal: that is, its provisions are offered to all, and every man may *set his seal to this, that God is true.*[John iii. 33.]{.ref}
+\(5) It is universal: that is, its provisions are offered to all, and every man may *set his seal to this, that God is true.*[John 3:33.]{.ref}
 
-\(6) It is particular also: He who is *the one mediator* ([μεσίτης]{lang=grc}) between God and men, as *a ransom for all,*[1 Tim. ii. 6.]{.ref} is the *surety* ([ἔγγυος]{lang=grc}) as between God and believers.[Heb. vii. 22.]{.ref} But this must be reserved.
+\(6) It is particular also: He who is *the one mediator* ([μεσίτης]{lang=grc}) between God and men, as *a ransom for all,*[1 Tim. 2:6.]{.ref} is the *surety* ([ἔγγυος]{lang=grc}) as between God and believers.[Heb. 7:22.]{.ref} But this must be reserved.
 
 [21. By what terms is the accomplishment of the eternal purpose described?]{.q #p153-q21}
 
-\(1) As the *economy* or *dispensation of the fulness of times:*[Eph. i. 10.]{.ref} when all former dispensations were perfected.
+\(1) As the *economy* or *dispensation of the fulness of times:*[Eph. 1:10.]{.ref} when all former dispensations were perfected.
 
-\(2) As *the revelation of the mystery through times eternal kept in silence:*[Rom. xvi. 25.]{.ref} all the secrets of heaven being disclosed.[Matt. xiii. 11, 35.]{.ref} This sublime view is common to our Lord and St. Paul: the psalmist having given the note.[Ps. lxxviii. 2.]{.ref}
+\(2) As *the revelation of the mystery through times eternal kept in silence:*[Rom. 16:25.]{.ref} all the secrets of heaven being disclosed.[Matt. 13:11, 35.]{.ref} This sublime view is common to our Lord and St. Paul: the psalmist having given the note.[Ps. 78:2.]{.ref}
 
-\(3) As the *end* or *consummation of the ages,*[Heb. ix. 26.]{.ref} or *the fulness of the time,*[Gal. iv. 4.]{.ref} or the *last days.*[Acts ii. 17.]{.ref}
+\(3) As the *end* or *consummation of the ages,*[Heb. 9:26.]{.ref} or *the fulness of the time,*[Gal. 4:4.]{.ref} or the *last days.*[Acts 2:17.]{.ref}
 
 [22. What is the emphasis on the last days?]{.q #p153-q22}
 
-In nearly the same phrase we have three characteristics of the perfect economy described. (1) The final revelation of the Divine will *in His Son.*[Heb. i. 2.]{.ref} (2) The finished atonement in His *precious blood,* Who was manifested *at the end of the times.*[1 Pet. i. 20.]{.ref} (3) The bestowment of the *Spirit upon all flesh.*[Acts ii. 17.]{.ref}
+In nearly the same phrase we have three characteristics of the perfect economy described. (1) The final revelation of the Divine will *in His Son.*[Heb. 1:2.]{.ref} (2) The finished atonement in His *precious blood,* Who was manifested *at the end of the times.*[1 Pet. 1:20.]{.ref} (3) The bestowment of the *Spirit upon all flesh.*[Acts 2:17.]{.ref}
 
 [23. In what sense may the purpose be said to have been accomplished?]{.q #p153-q23}
 
@@ -243,7 +243,7 @@ Many on subordinate points; but one preeminently that is limited to it: that con
 
 []{.pb n="154"}[2. Is the germ of this controversy in scripture?]{.q #p154-q2}
 
-Only in the epistle to the Romans does it appear as matter of discussion; but neither there nor anywhere is the election or hardening carried up to eternity. The ways of God with Jew or Gentile in time are the subject; and we are warned off from controversy as to *His ways past tracing out.*[Rom. xi. 33.]{.ref}
+Only in the epistle to the Romans does it appear as matter of discussion; but neither there nor anywhere is the election or hardening carried up to eternity. The ways of God with Jew or Gentile in time are the subject; and we are warned off from controversy as to *His ways past tracing out.*[Rom. 11:33.]{.ref}
 
 [3. What course has it taken in Christian times?]{.q #p154-q3}
 

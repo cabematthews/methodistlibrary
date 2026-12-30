@@ -48,7 +48,7 @@ By those systems, ancient and modern, which admit the being of God as the Cause 
 
 [7. May evolution be made consistent with our doctrine?]{.q #p111-q7}
 
-The scriptural account of the secondary creation or formation of all things combines creation and providence: there are the creative epochs, in the intervals of which providence works []{.pb n="112"}ceaselessly by the development of types. Natural selection, heredity, and the survival of the best types are terms which are all but used in the scriptures: the middle one is used. Under the seventh secular day of Moses we now live: there is no longer creative intervention; but the Creator still works in a regular development which preserves the original types.[John v. 17.]{.ref}
+The scriptural account of the secondary creation or formation of all things combines creation and providence: there are the creative epochs, in the intervals of which providence works []{.pb n="112"}ceaselessly by the development of types. Natural selection, heredity, and the survival of the best types are terms which are all but used in the scriptures: the middle one is used. Under the seventh secular day of Moses we now live: there is no longer creative intervention; but the Creator still works in a regular development which preserves the original types.[John 5:17.]{.ref}
 
 [8. Does not science demand far more than this?]{.q #p112-q8}
 

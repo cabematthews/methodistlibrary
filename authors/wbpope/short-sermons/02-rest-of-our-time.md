@@ -11,7 +11,7 @@ scan_leaf: "10"
 
 # The Rest of Our Time[^p1-0]
 
-[[1 Peter]{.sc} iv. 2.]{.epi}
+[[1 Peter]{.sc} 4:2.]{.epi}
 
 Simon Peter, the Apostle of the Last Things, gives us in this expression a profitable key-note for our new-year's meditations; one which will awaken an instant response in the spirits of all who, living habitually under the conviction of the supreme value of time, are chastened into more than ordinary solemnity by the revolution of another of its larger cycles. *The rest of our time in the flesh* is one of the members of an impressive antithesis: its correlative will instantly occur to the ear which is familiar with St. Peter's Epistles—*the time past of our life.* Were we now to isolate these words, to strip them of their appendages in the text, and regard them as one sentence with its two related counterparts, we should not pervert the intention of the Holy Ghost, or do violence to the direct meaning of the Apostle. Our reflection would then occupy a point between the time that has been, and the time that is to be. Looking backward, we should review the past portion of our little life, with all its accomplished and registered realities; and, looking forward, we should contemplate the unborn future, with all its obligations and possibilities: making the *review* of what is past serve to guide our *resolutions* for what is yet to come. A more suggestive point of observation the soul cannot occupy. It is well for us sometimes—oftener, indeed, than once in the year—to bid the sun of our life stand still, and to make the fleeting present turn its face, Janus-like, to the past and the future; summing up in deep solemnity what *has been,* that we may determine what by God's grace *shall be.* Of course we are thinking of such retrospect and prospect as a Christian man should take, who is working out his own salvation; one of St. Peter's "strangers scattered abroad," who, called out of time, and elected for eternity, are striving with "all diligence" to "make their calling and election sure."
 
@@ -47,5 +47,5 @@ W. B. P.
 
 [^p1-0]: Ed.: Signed "W. B. P.," Hull. It opens the volume (fifth series, vol. ii.) and was written for the new year.
 [^p7-1]: Tr.: "ghosts."
-[^p7-2]: Tr.: "it suffices." The Latin (Vulgate) of 1 Peter iv. 3, for "may suffice."
+[^p7-2]: Tr.: "it suffices." The Latin (Vulgate) of 1 Peter 4:3, for "may suffice."
 [^p8-1]: Ed.: there is a blot before "end" in the copy used. "End" fits the sense and is probably the whole word.

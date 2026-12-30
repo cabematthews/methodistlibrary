@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # XIV. The Pentecostal Test[^p251-0]
 
-> *"Have ye received the Holy Ghost since ye believed?"*—[[Acts]{.sc} xix. 2.]{.epi}
+> *"Have ye received the Holy Ghost since ye believed?"*—[[Acts]{.sc} 19:2.]{.epi}
 
 Much in this narrative is obscure, connected with historical circumstances of which we know little. But there is one thing plain enough, and of universal importance; that the apostle makes the conscious reception of the Holy Ghost a test to detect and explain an imperfect Christianity. Travelling up and down in the service of the gospel he finds at Ephesus a little company of "disciples," who were in some sort Christians, but Christians separated from the common body, and strangely ignorant of the common doctrine and worship. To that company he joins himself for a season. He enters among them with apostolical authority as a sacred inquisitor; and very soon perceives the secret of their isolation. He notes the absence of something essential to the religion he was raised up both to preach and to defend from perversion. The defect which he himself marks, he makes them feel, by putting an abrupt question at the end of their service: "Did ye when ye believed receive the Holy Ghost?" These men prove to be as sincere as they were ignorant; what measure of []{.pb n="252"}light they enjoyed had prepared them for more. They explain their case; they receive fuller instruction; they then and there are baptised into Jesus; and the signs and wonders of a little Pentecost for themselves accompany their full admission to all the privileges of the Christian community.
 

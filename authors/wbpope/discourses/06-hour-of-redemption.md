@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # VI. The Hour of Redemption
 
-> *And Jesus answered them, saying, The hour is come, that the Son of man should be glorified.*—[[John]{.sc} xii. 23.]{.epi}
+> *And Jesus answered them, saying, The hour is come, that the Son of man should be glorified.*—[[John]{.sc} 12:23.]{.epi}
 
 [It]{.sc} was given to St John, long after the other evangelists had described the passion, to add some details of the deepest interest. Not, indeed, that he has anything to impart known only to himself. He was not admitted to any communion with the depths of the Saviour's emotions which was denied to his brethren; and the mysteries which he was one of the three who witnessed are precisely those that he has passed by unmentioned. The Transfiguration and Gethsemane are not in his record. Nor does he ever assume to interpret from the depths of his own contemplation what the others had not explained. Like them, he only testifies that which he saw and heard; never presuming to utter a single word of his own comment. The long and []{.pb n="97"}precious supplements that he has given embrace events and conversations preceding the atonement, witnessed and heard by the whole company of the disciples, but reserved for his narrative. And he narrates all without interpreting.
 

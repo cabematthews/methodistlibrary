@@ -12,13 +12,13 @@ scan_repeat: "367"
 
 # XXI. The Last Days
 
-> *"It shall come to pass in the last days."*—[[Isaiah]{.sc} ii.]{.epi}
+> *"It shall come to pass in the last days."*—[[Isaiah]{.sc} 2]{.epi}
 >
-> *"God, Who at sundry times and in divers manners spake in times past unto the fathers by the prophets, hath in these last days spoken unto us by His Son."*—[[Heb]{.sc}. i. 1.]{.epi}
+> *"God, Who at sundry times and in divers manners spake in times past unto the fathers by the prophets, hath in these last days spoken unto us by His Son."*—[[Heb]{.sc}. 1:1.]{.epi}
 >
-> *"Who verily was foreordained before the foundation of the world, but was manifest in these last times."*—[1 [Peter]{.sc} i.]{.epi}
+> *"Who verily was foreordained before the foundation of the world, but was manifest in these last times."*—[1 [Peter]{.sc} 1]{.epi}
 >
-> *"It shall come to pass in the last days, saith God, I will pour out of My Spirit upon all flesh."*—[[Acts]{.sc} ii. 17.]{.epi}
+> *"It shall come to pass in the last days, saith God, I will pour out of My Spirit upon all flesh."*—[[Acts]{.sc} 2:17.]{.epi}
 
 From the time when the prophet Isaiah used this expression down to the end of Scripture it is found continually occurring. The successors of Isaiah took it from him and made it their watchword when they pointed to the great hereafter. And when the apostles came into the heritage of the prophets they also adopted this term: by it, or some close variation upon it, describing the fulfilment of what their forerunners in the Old Testament had predicted. It is observable, however, that neither in the Old Testament nor in the New is the phrase precisely interpreted. It is found in a considerable variety of combinations, each of which gives it a specific shade of meaning, while all must be united if we would do it full justice. A brief exhibition of the practical uses to which the name "last days" is applied, set []{.pb n="361"}forth in their order, may be a profitable tribute to the season of our present celebration. And may the Spirit of the Christian economy rest upon us all!
 
@@ -88,4 +88,4 @@ Then we must regard ourselves as living on the []{.pb n="375"}threshold of time,
 
 [^p368-1]: Ed.: printed "solitary glory." with a full stop.
 [^p368-2]: Ed.: so printed, with no comma after the second "Holy".
-[^p374-1]: Ed.: so printed; "of old" was probably meant. The question is that of [Matt. xi. 3]{.iref}.
+[^p374-1]: Ed.: so printed; "of old" was probably meant. The question is that of [Matt. 11:3]{.iref}.

@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # IX. Seeking and Waiting
 
-> *"The Lord is good to them that wait for Him, to the soul that seeketh Him."*—[[Lamentations]{.sc} iii. 25.]{.epi}
+> *"The Lord is good to them that wait for Him, to the soul that seeketh Him."*—[[Lamentations]{.sc} 3:25.]{.epi}
 
 Throughout the Scriptures the two terms Seeking and Waiting run parallel as describing prayer, earnest and effectual prayer, in all its acts and offices. The command to seek the Lord and the command to wait on the Lord have the same general meaning, and the same general promises are given to each. But in this passage they are for once combined: their combination suggesting a certain difference between them, and the perfection of devotion which results from their union. Each has in it the blessedness of prayer: but each has a character of its own as qualifying the other; and both, in their unity, form the highest devotion. Let us, in dependence on the help of the Spirit of grace and supplication, consider their association and mutual influence: as they together make up the idea of all prayer generally, which is the activity of the soul passively waiting on God; as they are united in the humble and lowly pursuit of the God of salvation; as they form the spirit of intense and persevering devotion in the religious life; as they represent the confidence and submission of individual requests; []{.pb n="156"}and, finally, as they are melted into one in the highest form of the devotional life in God.
 

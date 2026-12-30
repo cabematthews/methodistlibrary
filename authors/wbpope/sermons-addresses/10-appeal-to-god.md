@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # X. St. Paul's Appeal to God[^p175-0]
 
-> *"God is my witness, Whom I serve with my spirit in the gospel of His Son."*—[[Romans]{.sc} i. 9.]{.epi}[^p175-1]
+> *"God is my witness, Whom I serve with my spirit in the gospel of His Son."*—[[Romans]{.sc} 1:9.]{.epi}[^p175-1]
 
 [My dear Brethren]{.sc},—In the course of the ministry to which you are this day separated you will be much under the guidance of the apostle Paul. His gospel, as he terms it, will be your gospel: not, of course, as his, but as the gospel of the grace of God taught by its most comprehensive expositor. The words which I have read give me occasion to suggest that he will guide and instruct you almost as much by his example as by his formal theology. It is more true of St. Paul than of any other writer in the New Testament, that his personal experience is his teaching exemplified. He clothes himself with his own precepts as with a garment; nor is there one pre-eminent and distinctive exhibition of evangelical truth presented in his letters which is not evidently set forth in himself as a living epistle. He will often be in his own person the text of your future sermons.
 

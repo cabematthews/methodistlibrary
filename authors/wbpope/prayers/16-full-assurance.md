@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # The Full Assurance of Knowledge
 
-> "For I would that ye knew what great conflict I have for you, and for them at Laodicea, and for as many as have not seen my face in the flesh; that their hearts might be comforted, being knit together in love and unto all riches of the full assurance of understanding, to the acknowledgment of the mystery of God, and of the Father, and of Christ; in whom are hid all the treasures of wisdom and knowledge. And this I say, lest any man should beguile you with enticing words."—[Col. ii. 1--4.]{.epi}
+> "For I would that ye knew what great conflict I have for you, and for them at Laodicea, and for as many as have not seen my face in the flesh; that their hearts might be comforted, being knit together in love and unto all riches of the full assurance of understanding, to the acknowledgment of the mystery of God, and of the Father, and of Christ; in whom are hid all the treasures of wisdom and knowledge. And this I say, lest any man should beguile you with enticing words."—[Col. 2:1--4.]{.epi}
 
 The second Colossian Prayer rises if possible into a higher region. It is the sequel of the first, inasmuch as it shows at once the end of all practical obedience, and the ground of all practical knowledge in the "acknowledgment of the mystery of God which is Christ, in whom are hid all the treasures of wisdom and knowledge."
 

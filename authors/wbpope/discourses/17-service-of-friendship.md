@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # XVII. The Service of Friendship
 
-> *Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you.*—[[John]{.sc} xv. 15.]{.epi}
+> *Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you.*—[[John]{.sc} 15:15.]{.epi}
 
 [The]{.sc} general impression left upon our minds by these words is this, that the Lord regards His disciples as at once servants and friends: the former relation qualifying the latter, and the latter elevating the former. Those who heard Him were not permitted to misapprehend His meaning; for He went on to expound it at length. They did not understand that He released them from the bonds of an absolute service when He demanded from them the service of love; they did not suppose that He abated the ardour of their friendship when He required from them the love of perfect []{.pb n="309"}obedience. They felt that the two terms, blended so closely in His discourse, must be blended also in their experience. And we who overhear these words, and have an equal interest in them with the apostles, must strive for ourselves to enter into the spirit of this combination of sentiments towards our common Master.
 

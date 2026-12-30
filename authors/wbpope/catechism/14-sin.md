@@ -50,7 +50,7 @@ As it is his revolt against Divine law, it is the act of his creaturely will; as
 
 [7. What is the leading definition of man's sin in Scripture?]{.q #p116-q7}
 
-The final, and as it were generic term is [ἁμαρτία]{lang=grc}, sin as not attaining a mark prescribed; *All have sinned, and fall short of the glory of God.*[Rom. iii. 23.]{.ref} But the last definition is that *Sin is lawlessness;* and *Every one that doeth sin doeth also lawlessness,* [τὴν ἀνομίαν]{lang=grc}:[1 John iii. 4.]{.ref} here to be without law is to be against law.
+The final, and as it were generic term is [ἁμαρτία]{lang=grc}, sin as not attaining a mark prescribed; *All have sinned, and fall short of the glory of God.*[Rom. 3:23.]{.ref} But the last definition is that *Sin is lawlessness;* and *Every one that doeth sin doeth also lawlessness,* [τὴν ἀνομίαν]{lang=grc}:[1 John 3:4.]{.ref} here to be without law is to be against law.
 
 [8. Where then is the seat of sin to be first sought?]{.q #p116-q8}
 
@@ -58,7 +58,7 @@ In the will which governs the act of the person.
 
 [9. Is this a full account of the seat of sin?]{.q #p116-q9}
 
-No: the will is only the executive of the personality of the man. He is the sinner; *the things which proceed out of the mouth*---and also the will---*come forth out of the heart,*[Matt. xv. 18.]{.ref} whence are all the manifestations of evil, in the mind and in the affection as well as in the will.
+No: the will is only the executive of the personality of the man. He is the sinner; *the things which proceed out of the mouth*---and also the will---*come forth out of the heart,*[Matt. 15:18.]{.ref} whence are all the manifestations of evil, in the mind and in the affection as well as in the will.
 
 [10. What effect has this on the doctrine of sin?]{.q #p116-q10}
 
@@ -74,7 +74,7 @@ That is the mystery of the origin of evil, which it is not possible for the fini
 
 []{.pb n="117"}[13. Is there any difference between sin and evil?]{.q #p117-q13}
 
-Sin is the cause of evil; but the effect is wider than the cause. Evil is the opposite of that good which is the harmony of the universal creation of God and the blessedness of the intelligent creature. There was evil before human sin: the sin of man gave him *the knowledge of good and evil*[Gen. ii. 17.]{.ref} as a distinction already existing.
+Sin is the cause of evil; but the effect is wider than the cause. Evil is the opposite of that good which is the harmony of the universal creation of God and the blessedness of the intelligent creature. There was evil before human sin: the sin of man gave him *the knowledge of good and evil*[Gen. 2:17.]{.ref} as a distinction already existing.
 
 [14. How may the distinction be referred to human sin?]{.q #p117-q14}
 
@@ -96,7 +96,7 @@ That on the mind, or reason, of the personality created in the image of God, the
 
 [4. But is not this itself the conscience?]{.q #p117-q4}
 
-No: conscience is not, strictly, the faculty that discerns between right and wrong, though this meaning is generally attached to the word. It is man's privity to himself, or with himself, [συνείδησις]{lang=grc}[^p117-1], as to his own conformity to the law otherwise given. *They show the work of the law written in their hearts, their conscience bearing witness therewith, and their thoughts one with another accusing or else excusing.*[Rom. ii. 15.]{.ref}
+No: conscience is not, strictly, the faculty that discerns between right and wrong, though this meaning is generally attached to the word. It is man's privity to himself, or with himself, [συνείδησις]{lang=grc}[^p117-1], as to his own conformity to the law otherwise given. *They show the work of the law written in their hearts, their conscience bearing witness therewith, and their thoughts one with another accusing or else excusing.*[Rom. 2:15.]{.ref}
 
 []{.pb n="118"}[5. Are sin and guilt or the conscience of sin inseparable?]{.q #p118-q5}
 
@@ -108,7 +108,7 @@ Guilt is the imputation of the act, and the sinner guilty of the fault, which is
 
 [7. How is this distinction preserved in the terminology?]{.q #p118-q7}
 
-\(1) The sinner is guilty, or [αἴτιος]{lang=grc}, having in himself the [αἰτία]{lang=grc}, or cause, of his sin. *They found no cause,* or *charge,* or *guilt, of death in Him.*[Acts xiii. 28.]{.ref} (2) He is guilty, or [ἔνοχος]{lang=grc}, obnoxious to judgment: as in *Guilty of an eternal sin,* or *In danger of eternal condemnation,*[Mark iii. 29.]{.ref} and *In danger of the judgment.*[Matt. v. 21.]{.ref}
+\(1) The sinner is guilty, or [αἴτιος]{lang=grc}, having in himself the [αἰτία]{lang=grc}, or cause, of his sin. *They found no cause,* or *charge,* or *guilt, of death in Him.*[Acts 13:28.]{.ref} (2) He is guilty, or [ἔνοχος]{lang=grc}, obnoxious to judgment: as in *Guilty of an eternal sin,* or *In danger of eternal condemnation,*[Mark 3:29.]{.ref} and *In danger of the judgment.*[Matt. 5:21.]{.ref}
 
 [8. Are the guilt of the act and the guilt of the consequences always united?]{.q #p118-q8}
 
@@ -130,7 +130,7 @@ That punishment is inflicted in requital of offence and is []{.pb n="119"}not me
 
 [3. How does Scripture express these two points?]{.q #p119-q3}
 
-*Vengeance* ([ἐκδίκησις]{lang=grc}) *is Mine, I will recompense* ([ἀνταποδώσω]{lang=grc}), *saith the Lord:*[Rom. xii. 19.]{.ref} the former as to God; the latter as to man; and together speaking of strict retribution.
+*Vengeance* ([ἐκδίκησις]{lang=grc}) *is Mine, I will recompense* ([ἀνταποδώσω]{lang=grc}), *saith the Lord:*[Rom. 12:19.]{.ref} the former as to God; the latter as to man; and together speaking of strict retribution.
 
 [4. Is not separation from God the sole and sufficient punishment of sin?]{.q #p119-q4}
 
@@ -150,11 +150,11 @@ To say that punishment is only or mainly correction.
 
 [8. How are we guarded against this error?]{.q #p119-q8}
 
-The term [παιδεία]{lang=grc}, correction or *chastening,*[Heb. xii. 7.]{.ref} always connotes the purpose of bringing the sinner to repentance, or of disciplining God's children not yet wholly delivered from sin. Punishment as such has no such design: the terms expressing it, such as death, destruction, imply a totally different purpose.
+The term [παιδεία]{lang=grc}, correction or *chastening,*[Heb. 12:7.]{.ref} always connotes the purpose of bringing the sinner to repentance, or of disciplining God's children not yet wholly delivered from sin. Punishment as such has no such design: the terms expressing it, such as death, destruction, imply a totally different purpose.
 
 []{.pb n="120"}[9. What then is punishment in the teaching of the Bible?]{.q #p120-q9}
 
-The manifestation of the wrath of God, which is the expression of His holiness and justice: not for the amendment of the sinner but for the vindication of the law against him, *against all ungodliness and unrighteousness of men.*[Rom. i. 18.]{.ref}
+The manifestation of the wrath of God, which is the expression of His holiness and justice: not for the amendment of the sinner but for the vindication of the law against him, *against all ungodliness and unrighteousness of men.*[Rom. 1:18.]{.ref}
 
 [10. What is the proper punishment of sin inflicted by the Divine wrath?]{.q #p120-q10}
 
@@ -162,7 +162,7 @@ The supreme and only punishment threatened against sin is death: the death of th
 
 [11. Is this death the extinction of the soul?]{.q #p120-q11}
 
-Assuredly not: the condemned spirits exist still; and it is *everlasting punishment*[Matt. xxv. 46.]{.ref} that is threatened against obdurate human sinners. There is no word for extinction in the Bible.
+Assuredly not: the condemned spirits exist still; and it is *everlasting punishment*[Matt. 25:46.]{.ref} that is threatened against obdurate human sinners. There is no word for extinction in the Bible.
 
 [12. Do we not read that the first threatening was that of physical and temporal death?]{.q #p120-q12}
 
@@ -178,7 +178,7 @@ These also must be deferred to a later stage: we have to do only with sin and de
 
 [15. But is not this whole doctrine inconsistent with the infinite love of God?]{.q #p120-q15}
 
-God only can say what is consistent with His love. But we must remember: (1) That these truths run through revelation; (2) that they are reflected in the constitution of nature, and in the human conscience, as also in the courts of human law which are the reflection of the Divine (*I have said, Ye are gods*[Ps. lxxxii. 6.]{.ref}); and (3) that, so far as the race of mankind []{.pb n="121"}is concerned, they are to be studied at the foot of the cross. *Who knoweth the power of Thine anger?*[Ps. xc. 11.]{.ref}
+God only can say what is consistent with His love. But we must remember: (1) That these truths run through revelation; (2) that they are reflected in the constitution of nature, and in the human conscience, as also in the courts of human law which are the reflection of the Divine (*I have said, Ye are gods*[Ps. 82:6.]{.ref}); and (3) that, so far as the race of mankind []{.pb n="121"}is concerned, they are to be studied at the foot of the cross. *Who knoweth the power of Thine anger?*[Ps. 90:11.]{.ref}
 
 [16. How does this last text bear on the whole question?]{.q #p121-q16}
 
@@ -190,7 +190,7 @@ The Divine anger is a power ([ὀργή]{lang=grc}[^p121-1]) infinite as His bei
 
 \(2) It proves also that the expression of that wrath cannot be merely for chastisement or correction: this could not be vicarious, though punishment may in a certain sense be so.
 
-\(3) The solemn declaration is that *Christ redeemed us from the curse of the law, having become a curse for us.*[Gal. iii. 13.]{.ref} And *Him who knew no sin He made to be sin on our behalf, that we might become the righteousness of God in Him.*[2 Cor. v. 21.]{.ref} With these we must compare the two parallel revelations of wrath and righteousness in the forefront of the Epistle to the Romans.[Rom. i. 17, 18.]{.ref}
+\(3) The solemn declaration is that *Christ redeemed us from the curse of the law, having become a curse for us.*[Gal. 3:13.]{.ref} And *Him who knew no sin He made to be sin on our behalf, that we might become the righteousness of God in Him.*[2 Cor. 5:21.]{.ref} With these we must compare the two parallel revelations of wrath and righteousness in the forefront of the Epistle to the Romans.[Rom. 1:17, 18.]{.ref}
 
 [18. How does the constitution of nature illustrate it?]{.q #p121-q18}
 
@@ -198,7 +198,7 @@ The Divine anger is a power ([ὀργή]{lang=grc}[^p121-1]) infinite as His bei
 
 [19. And how the human conscience?]{.q #p121-q19}
 
-By the inextinguishable sentiment that connects wrongdoing with the desert of due punishment. That wrath which is *revealed from heaven*[Rom. i. 18.]{.ref} may be said also to be revealed within the human heart: the true voice of man's conscience for ever acknowledges the righteousness of the Divine anger.
+By the inextinguishable sentiment that connects wrongdoing with the desert of due punishment. That wrath which is *revealed from heaven*[Rom. 1:18.]{.ref} may be said also to be revealed within the human heart: the true voice of man's conscience for ever acknowledges the righteousness of the Divine anger.
 
 [^p117-1]: Tr.: "Conscience"; literally, "a knowing with."
 [^p118-1]: Tr.: "Guilt of the fault."

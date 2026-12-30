@@ -44,19 +44,19 @@ It is expressed generally by two leading terms: [ἀποκάλυψις]{lang=grc
 
 []{.pb n="18"}[3. How is the distinction of natural and supernatural established?]{.q #p18-q3}
 
-\(1) We read everywhere in Scripture of a universal revelation in nature. *That which may be known of God is manifest,*[Rom. i. 19, 20]{.ref} and in the framework of the universe *the invisible things of Him since the creation of the world are clearly seen: His everlasting power* is as it were *perceived,* and His *Divinity* inferred as behind it.
+\(1) We read everywhere in Scripture of a universal revelation in nature. *That which may be known of God is manifest,*[Rom. 1:19, 20]{.ref} and in the framework of the universe *the invisible things of Him since the creation of the world are clearly seen: His everlasting power* is as it were *perceived,* and His *Divinity* inferred as behind it.
 
-\(2) But in connection with this, we read also of a special revelation over and above that which is general: a light shining above the light of the sun in nature, in Him *Who was manifested in the flesh,*[1 Tim. iii. 16.]{.ref}[Rom. xvi. 25.]{.ref} and which also is clearly seen *according to the revelation of the mystery.*
+\(2) But in connection with this, we read also of a special revelation over and above that which is general: a light shining above the light of the sun in nature, in Him *Who was manifested in the flesh,*[1 Tim. 3:16.]{.ref}[Rom. 16:25.]{.ref} and which also is clearly seen *according to the revelation of the mystery.*
 
 [4. What is the relation between the two?]{.q #p18-q4}
 
-\(1) The former, or natural revelation, is the ground of the latter: first the Son *lighteth every man;* and then, as *coming into the world,* He specially unveils the Godhead to whomsoever He *willeth to reveal Him.*[Matt. xi. 27.]{.ref}
+\(1) The former, or natural revelation, is the ground of the latter: first the Son *lighteth every man;* and then, as *coming into the world,* He specially unveils the Godhead to whomsoever He *willeth to reveal Him.*[Matt. 11:27.]{.ref}
 
-\(2) Its deficiencies also are the reason for it. *The world through its wisdom knew not God,*[1 Cor. i. 21, 30.]{.ref} and then it was His will to send the Redeemer *Who was made unto us wisdom from God.*
+\(2) Its deficiencies also are the reason for it. *The world through its wisdom knew not God,*[1 Cor. 1:21, 30.]{.ref} and then it was His will to send the Redeemer *Who was made unto us wisdom from God.*
 
 [5. Why do we limit the term revelation to the supernatural?]{.q #p18-q5}
 
-\(1) Because in Scripture it is always so limited. Every use of the term Apocalypse points to the higher manifestations. Even those applications which seem to be less important have to do with redemption: such as *I went up by revelation,*[Gal. ii. 2.]{.ref} which has some connection with the pleasure of God *to reveal His Son*[Gal. i. 16.]{.ref} in the Apostle.
+\(1) Because in Scripture it is always so limited. Every use of the term Apocalypse points to the higher manifestations. Even those applications which seem to be less important have to do with redemption: such as *I went up by revelation,*[Gal. 2:2.]{.ref} which has some connection with the pleasure of God *to reveal His Son*[Gal. 1:16.]{.ref} in the Apostle.
 
 \(2) Because the objects or subjects of this revelation are of so transcendent a nature that we appropriate the word to them: when the sun is risen there can be no other light.
 
@@ -68,7 +68,7 @@ Supernatural revelation is either objective, what is revealed [to]{.sc} the rece
 
 \(1) Supremely, the being of God and man's true relations to Him: the Divinity manifest in nature becomes the Father and the Son and the Holy Spirit.
 
-\(2) The great mystery of Christ and human redemption: the secret *kept in silence through times eternal.*[Rom. xvi. 25.]{.ref}
+\(2) The great mystery of Christ and human redemption: the secret *kept in silence through times eternal.*[Rom. 16:25.]{.ref}
 
 \(3) The nature of religion and its eternal issues.
 
@@ -96,7 +96,7 @@ The sum of all revelation is really the mystery of Christ, of God manifested in 
 
 [2. Explain these two more particularly.]{.q #p19-q2}
 
-\(1) In His person, God and Man, Christ is the sum and substance of all revelation: [the Truth]{.sc}.[John xiv. 6.]{.ref}
+\(1) In His person, God and Man, Christ is the sum and substance of all revelation: [the Truth]{.sc}.[John 14:6.]{.ref}
 
 []{.pb n="20"}\(2) In His teaching, our Lord gives us all truth: making all former and lower revelations His own by taking them up into His personal communications, and by adding all that is necessary for man as a probationary creature.
 
@@ -106,7 +106,7 @@ There have been many revelations, but to us there is only one. Divine revelation
 
 [4. What is the precise force of this last phrase?]{.q #p20-q4}
 
-It signifies that the teaching of Christ is made up of *things most surely believed*[Luke i. 1.]{.ref} by Christians, or *fully established;* that it is not a Christian philosophy, which may be the ground of speculation; nor a mere historical record of events.
+It signifies that the teaching of Christ is made up of *things most surely believed*[Luke 1:1.]{.ref} by Christians, or *fully established;* that it is not a Christian philosophy, which may be the ground of speculation; nor a mere historical record of events.
 
 [5. But surely it is accepted as a historical record?]{.q #p20-q5}
 
@@ -124,7 +124,7 @@ This is a difficult question: as the revelation of nature was held in unrighteou
 
 \(1) Sometimes in the New Testament we read of the []{.pb n="21"}*faith which was* [once for all]{.sc} *delivered unto the saints:*[Jude 3.]{.ref} this may be accepted and even be hereditarily transmitted.
 
-\(2) But generally the faith is regarded as an internal principle in virtue of which the believer says *Jesus is Lord.*[1 Cor. xii. 3.]{.ref}
+\(2) But generally the faith is regarded as an internal principle in virtue of which the believer says *Jesus is Lord.*[1 Cor. 12:3.]{.ref}
 
 \(3) The union of these is a perfect acceptance of Divine revelation. The truth becomes Your *most holy faith.*
 
@@ -158,7 +158,7 @@ Only the Atheist and the Pantheist and the Materialist. If there is a God, perso
 
 [3. But if it is said that there can be no distinction between the mind's consciousness and revelation from without?]{.q #p22-q3}
 
-Then we must reply that the very consciousness is a revelation from without: there is no knowledge of things seen but through Him who is *the light of the world.*[John ix. 5.]{.ref} Then the same is true of things not seen. But it is enough to say that as man, the image of God, can act upon the mind of his fellow, the infinite Mind can act upon all as He will.
+Then we must reply that the very consciousness is a revelation from without: there is no knowledge of things seen but through Him who is *the light of the world.*[John 9:5.]{.ref} Then the same is true of things not seen. But it is enough to say that as man, the image of God, can act upon the mind of his fellow, the infinite Mind can act upon all as He will.
 
 [4. Who represent the second class?]{.q #p22-q4}
 

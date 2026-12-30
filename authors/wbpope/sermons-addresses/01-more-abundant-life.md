@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # I. The More Abundant Life[^p1-0]
 
-> *"I am come that they might have life, and that they might have it more abundantly."*—[[John]{.sc} x. 10.]{.epi}
+> *"I am come that they might have life, and that they might have it more abundantly."*—[[John]{.sc} 10:10.]{.epi}
 
 We can hardly fail to mark that the emphasis rests upon the last clause of this memorable saying, and upon its final word: "that they might have life, and have it more abundantly" or "[more]{.sc}." It is a word which our Lord spoke only once, without explaining it to those who heard Him: He left it, so to speak, for the interpretation of a future day, and to be pondered by His people for ever. We feel, while we hear it, that it contains a truth of infinite meaning, and of boundless application for our faith and our hope.
 

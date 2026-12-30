@@ -46,11 +46,11 @@ Not when rightly understood. The word new is a relative one, and has three meani
 
 [1. What is the full meaning of the term lawgiver?]{.q #p293-q1b}
 
-It has two senses. First and chiefly, that of a supreme authority in imposing moral law: *There is one lawgiver.*[Jas. iv. 12.]{.ref} Subordinately, that of a delegate or minister appointed to deliver and set in order the various ordinances of that supreme Lawgiver: *Did not Moses give you the law?*[John vii. 19.]{.ref}
+It has two senses. First and chiefly, that of a supreme authority in imposing moral law: *There is one lawgiver.*[Jas. 4:12.]{.ref} Subordinately, that of a delegate or minister appointed to deliver and set in order the various ordinances of that supreme Lawgiver: *Did not Moses give you the law?*[John 7:19.]{.ref}
 
 [2. In which sense is our Lord the lawgiver?]{.q #p293-q2b}
 
-In both. As the Eternal Son, He has Divine authority: *that all may honour the Son, even as they honour the Father.*[John v. 23.]{.ref} As the Incarnate Lord, He is set as *a Son over His own house*[Heb. iii. 6.]{.ref} []{.pb n="294"}with a delegated supremacy. In both, as united, He is the fountain of law: *Hear ye Him!*[Matt. xvii. 5.]{.ref}
+In both. As the Eternal Son, He has Divine authority: *that all may honour the Son, even as they honour the Father.*[John 5:23.]{.ref} As the Incarnate Lord, He is set as *a Son over His own house*[Heb. 3:6.]{.ref} []{.pb n="294"}with a delegated supremacy. In both, as united, He is the fountain of law: *Hear ye Him!*[Matt. 17:5.]{.ref}
 
 [3. Do we note any distinction between these in the New Testament?]{.q #p294-q3}
 
@@ -64,9 +64,9 @@ Undoubtedly there is; as the doctrine of the three offices has shown. (1) As to 
 
 Yes: but in this matter we must carefully distinguish.
 
-\(1) The Son was made *under the law,*[Gal. iv. 4.]{.ref} as He was made *a curse for us*[Gal. iii. 13.]{.ref} and was made *flesh:*[John i. 14.]{.ref} being in these three respects still essentially Divine. It was God who became flesh, the Blessed One who bore the curse, and the Lawgiver above law who *learned obedience:*[Heb. v. 8.]{.ref} that is, who learned, not to obey, but what His suffering obedience meant and required.
+\(1) The Son was made *under the law,*[Gal. 4:4.]{.ref} as He was made *a curse for us*[Gal. 3:13.]{.ref} and was made *flesh:*[John 1:14.]{.ref} being in these three respects still essentially Divine. It was God who became flesh, the Blessed One who bore the curse, and the Lawgiver above law who *learned obedience:*[Heb. 5:8.]{.ref} that is, who learned, not to obey, but what His suffering obedience meant and required.
 
-\(2) His example was that of perfect love to God and man: shown in His absolute self-sacrifice, to which indeed His character as exemplary is generally limited throughout the New Testament. But it must be remembered that He is the supreme model ([ὑπόδειγμα]{lang=grc}) of our aspiration, rather than the example of our religion in detail:[John xiii. 15.]{.ref} a perfect [exemplar]{.sc} rather than a perfect [example]{.sc},
+\(2) His example was that of perfect love to God and man: shown in His absolute self-sacrifice, to which indeed His character as exemplary is generally limited throughout the New Testament. But it must be remembered that He is the supreme model ([ὑπόδειγμα]{lang=grc}) of our aspiration, rather than the example of our religion in detail:[John 13:15.]{.ref} a perfect [exemplar]{.sc} rather than a perfect [example]{.sc},
 
 [6. What were the characteristics of our Lord's legislation?]{.q #p294-q6}
 
@@ -74,11 +74,11 @@ It must be viewed in respect of the moral law generally, and particularly of tha
 
 []{.pb n="295"}[7. How did He treat the Jewish law?]{.q #p295-q7}
 
-He honoured it at all points as being Himself a minister of the circumcision. But in honouring it He dissolved it as it was a ceremonial law, fulfilled in Himself the great reality: this however was clearly seen only after Pentecost. The political laws of the old theocracy were silently changed into the laws of the new kingdom of heaven. Of the moral law, as running through the Mosaic legislation, and summed up in the decalogue, He specially said: *I came not to destroy, but to fulfil.*[Matt. v. 17.]{.ref}
+He honoured it at all points as being Himself a minister of the circumcision. But in honouring it He dissolved it as it was a ceremonial law, fulfilled in Himself the great reality: this however was clearly seen only after Pentecost. The political laws of the old theocracy were silently changed into the laws of the new kingdom of heaven. Of the moral law, as running through the Mosaic legislation, and summed up in the decalogue, He specially said: *I came not to destroy, but to fulfil.*[Matt. 5:17.]{.ref}
 
 [8. What was His relation to moral law generally?]{.q #p295-q8}
 
-He came to restore man to obedience, *The end of the law unto righteousness.*[Rom. x. 4.]{.ref} This may be said to have been the ultimate design of His whole work. Hence His doctrine is the foundation of ethics: the particular doctrines of the faith are all bound up with morals; and morals or godliness are their crown and end.
+He came to restore man to obedience, *The end of the law unto righteousness.*[Rom. 10:4.]{.ref} This may be said to have been the ultimate design of His whole work. Hence His doctrine is the foundation of ethics: the particular doctrines of the faith are all bound up with morals; and morals or godliness are their crown and end.
 
 #### § 2. The Christian Law and Ethical Science
 
@@ -154,15 +154,15 @@ They might be summed up in one word, [love]{.sc}, as itself the summary of all l
 
 [4. How has our Lord connected love and law?]{.q #p298-q4}
 
-\(1) By making all duty, that is, the whole of practical religion, one in the love of God. This precept, found in the law,[Deut. vi. 5.]{.ref} He for the first time stamped as the [great and first commandment]{.sc}.
+\(1) By making all duty, that is, the whole of practical religion, one in the love of God. This precept, found in the law,[Deut. 6:5.]{.ref} He for the first time stamped as the [great and first commandment]{.sc}.
 
-\(2) By combining with this a *second like unto it,* which He for the first time declared to contain all duty to man: *Thou shalt love thy neighbour as thyself.*[Matt. xxii. 38, 39.]{.ref}
+\(2) By combining with this a *second like unto it,* which He for the first time declared to contain all duty to man: *Thou shalt love thy neighbour as thyself.*[Matt. 22:38, 39.]{.ref}
 
-\(3) Thus making all true self-love and love of the neighbour one; and placing that unity in the love of God which []{.pb n="299"}must be *from all thy heart, and from all thy soul, and from all thy mind, and from all thy strength.*[Mark xii. 30.]{.ref} All other love must be part of the love of God and flow from it.
+\(3) Thus making all true self-love and love of the neighbour one; and placing that unity in the love of God which []{.pb n="299"}must be *from all thy heart, and from all thy soul, and from all thy mind, and from all thy strength.*[Mark 12:30.]{.ref} All other love must be part of the love of God and flow from it.
 
 [5. Was not this in the old legislation?]{.q #p299-q5}
 
-The precepts were there, but not as combined; and not as the compendium of all duty: *in these two commandments hangeth the whole law, and the prophets*[Matt. xxii. 40.]{.ref} (not only [ἐκ]{lang=grc} but [ἐν]{lang=grc}[^p299-1]).
+The precepts were there, but not as combined; and not as the compendium of all duty: *in these two commandments hangeth the whole law, and the prophets*[Matt. 22:40.]{.ref} (not only [ἐκ]{lang=grc} but [ἐν]{lang=grc}[^p299-1]).
 
 [6. What effect had this on later teaching?]{.q #p299-q6}
 
@@ -170,23 +170,23 @@ The hour when our Lord thus spoke was the most glorious crisis in morals; and it
 
 [7. How does St. Paul pay his tribute?]{.q #p299-q7}
 
-\(1) *The end of the charge is charity,*[1 Tim. i. 5.]{.ref} even as *Christ is the end of the law.*[Rom. x. 4.]{.ref}
+\(1) *The end of the charge is charity,*[1 Tim. 1:5.]{.ref} even as *Christ is the end of the law.*[Rom. 10:4.]{.ref}
 
-\(2) In his hymn to charity he shows that all religion is love: negatively, without it *I am nothing,* and positively, *the greatest of these is love.*[1 Cor. xiii. 2, 13.]{.ref}
+\(2) In his hymn to charity he shows that all religion is love: negatively, without it *I am nothing,* and positively, *the greatest of these is love.*[1 Cor. 13:2, 13.]{.ref}
 
-\(3) With special reference to the neighbour, he says, *love, therefore, is the fulfilment of law,*[Rom. xiii. 10.]{.ref} and *the bond of perfectness.*[Col. iii. 14.]{.ref}
+\(3) With special reference to the neighbour, he says, *love, therefore, is the fulfilment of law,*[Rom. 13:10.]{.ref} and *the bond of perfectness.*[Col. 3:14.]{.ref}
 
 [8. And how St. Peter?]{.q #p299-q8}
 
-Not so expressly. But as he makes faith the beginning or [ἀρχή]{lang=grc}, so he makes love the end or [τέλος]{lang=grc} *charity* of religion: *and to love of the brethren, charity* [or love]{.sc}.[2 Pet. i. 7.]{.ref}
+Not so expressly. But as he makes faith the beginning or [ἀρχή]{lang=grc}, so he makes love the end or [τέλος]{lang=grc} *charity* of religion: *and to love of the brethren, charity* [or love]{.sc}.[2 Pet. 1:7.]{.ref}
 
 [9. What is St. James's testimony?]{.q #p299-q9}
 
-He calls love *the royal law:*[Jas. ii. 8.]{.ref} with reference, however, to the Lord's second commandment, concerning which he adds, *If ye fulfil it ye do well* ([τελεῖτε]{lang=grc}[^p299-2], a great word).
+He calls love *the royal law:*[Jas. 2:8.]{.ref} with reference, however, to the Lord's second commandment, concerning which he adds, *If ye fulfil it ye do well* ([τελεῖτε]{lang=grc}[^p299-2], a great word).
 
 [10. And how does St. John crown the whole?]{.q #p299-q10}
 
-He alone absolutely makes all religion love: not, as the others, referring it to the neighbour: *God is love; and he that abideth in love abideth in God,* and *God abideth in him. Perfect love casteth out fear.*[1 John iv. 16---18.]{.ref}
+He alone absolutely makes all religion love: not, as the others, referring it to the neighbour: *God is love; and he that abideth in love abideth in God,* and *God abideth in him. Perfect love casteth out fear.*[1 John 4:16---18.]{.ref}
 
 []{.pb n="300"}[11. Does all this mean that love is substituted for law?]{.q #p300-q11}
 
@@ -198,19 +198,19 @@ In that it is the fulfiller as well as the fulfilment.
 
 [13. How is it the fulfiller?]{.q #p300-q13}
 
-\(1) It is the strongest principle of our nature: as regenerate it *worketh through love.*[Gal. v. 6.]{.ref}
+\(1) It is the strongest principle of our nature: as regenerate it *worketh through love.*[Gal. 5:6.]{.ref}
 
-\(2) As delight in God and gratitude for redemption, it is the response of God's love. *We love because He first loved us.*[1 John iv. 19.]{.ref}
+\(2) As delight in God and gratitude for redemption, it is the response of God's love. *We love because He first loved us.*[1 John 4:19.]{.ref}
 
-\(3) It is the guardian of the law: jealous of its honour. *O how love I Thy law!*[Ps. cxix. 97.]{.ref}
+\(3) It is the guardian of the law: jealous of its honour. *O how love I Thy law!*[Ps. 119:97.]{.ref}
 
-\(4) It is the expositor of law where it does not speak in precepts: abounding *in knowledge and all discernment.*[Phil. i. 9.]{.ref}
+\(4) It is the expositor of law where it does not speak in precepts: abounding *in knowledge and all discernment.*[Phil. 1:9.]{.ref}
 
-\(5) It is the infallible arbiter in cases of casuistry. *She hath wrought a good work upon Me.*[Matt. xxvi. 10.]{.ref}
+\(5) It is the infallible arbiter in cases of casuistry. *She hath wrought a good work upon Me.*[Matt. 26:10.]{.ref}
 
 [14. What effect on Christian ethics has this whole doctrine?]{.q #p300-q14}
 
-If love is the unity of law and fulfilment, then (1) we need not fall short of obedience, and (2) we cannot go beyond it in works of supererogation. Both these are established by *If there be any other commandment,*[Rom. xiii. 9.]{.ref} rightly understood.
+If love is the unity of law and fulfilment, then (1) we need not fall short of obedience, and (2) we cannot go beyond it in works of supererogation. Both these are established by *If there be any other commandment,*[Rom. 13:9.]{.ref} rightly understood.
 
 ##### Spirituality of Interpretation
 
@@ -220,29 +220,29 @@ As to the law itself, that all its precepts have an application wider than the l
 
 [16. How has the Lord given prominence to this?]{.q #p300-q16}
 
-Throughout His teaching; but especially in the sermon on the mount. In the first part of it the spiritual meaning is brought out: as, for instance, that the prohibition of murder and adultery extends to every form of anger and lust.[Matt. v. 22.]{.ref} In the second part, the single eye is explained and illustrated.[Matt. vi. 22.]{.ref} The breadth of the law and the obedience of the heart are the two leading ideas of the whole discourse.
+Throughout His teaching; but especially in the sermon on the mount. In the first part of it the spiritual meaning is brought out: as, for instance, that the prohibition of murder and adultery extends to every form of anger and lust.[Matt. 5:22.]{.ref} In the second part, the single eye is explained and illustrated.[Matt. 6:22.]{.ref} The breadth of the law and the obedience of the heart are the two leading ideas of the whole discourse.
 
 []{.pb n="301"}[17. Can the spiritual interpretation be called a new principle of the Christian legislation?]{.q #p301-q17}
 
-By no means. The best heathen morality laid stress upon it. The Mosaic legislation used the very words which have been quoted as giving the characteristic of Christianity: *And the Lord thy God will circumcise thine heart, and the heart of thy seed, to love the Lord thy God with all thine heart.* And again: *The word is very nigh unto thee, in thy mouth, and in thy heart, that thou mayest do it.*[Deut. xxx. 6, 14.]{.ref}
+By no means. The best heathen morality laid stress upon it. The Mosaic legislation used the very words which have been quoted as giving the characteristic of Christianity: *And the Lord thy God will circumcise thine heart, and the heart of thy seed, to love the Lord thy God with all thine heart.* And again: *The word is very nigh unto thee, in thy mouth, and in thy heart, that thou mayest do it.*[Deut. 30:6, 14.]{.ref}
 
 [18. Did not these passages point onward to the gospel?]{.q #p301-q18}
 
-Yes; but they had their application on the way. The ethics of psalmist and prophet are in the highest strain of spirituality: *Thy commandment is exceeding broad! Thy word have I hid in mine heart!*[Ps. cxix. 96, 11.]{.ref}
+Yes; but they had their application on the way. The ethics of psalmist and prophet are in the highest strain of spirituality: *Thy commandment is exceeding broad! Thy word have I hid in mine heart!*[Ps. 119:96, 11.]{.ref}
 
 [19. What means then the preeminence of the gospel as a ministration of the Spirit?]{.q #p301-q19}
 
-Undoubtedly it was the characteristic of the old covenant that its legislation was a *ministration of death, written and engraven on stones,* and *of the letter;*[2 Cor. iii. 7, 6.]{.ref} while the new covenant is a *ministration of the Spirit.* The latter brings the spiritual meaning in Christ of the typical letter in Moses; and also the spiritual power of the Holy Ghost, from which alone the true obedience can flow.
+Undoubtedly it was the characteristic of the old covenant that its legislation was a *ministration of death, written and engraven on stones,* and *of the letter;*[2 Cor. 3:7, 6.]{.ref} while the new covenant is a *ministration of the Spirit.* The latter brings the spiritual meaning in Christ of the typical letter in Moses; and also the spiritual power of the Holy Ghost, from which alone the true obedience can flow.
 
 [20. What form does the principle take in the later New Testament?]{.q #p301-q20}
 
-It is more closely linked with the fully developed doctrines of regeneration and the indwelling Spirit. The law is regarded as spoken [to]{.sc} the spiritual inner man: *he that is spiritual judgeth all things.*[1 Cor. ii. 15.]{.ref} It is written [on]{.sc} *their heart.*[Heb. viii. 10.]{.ref} And it is obeyed [from]{.sc} *the heart.*[Rom. vi. 17.]{.ref}
+It is more closely linked with the fully developed doctrines of regeneration and the indwelling Spirit. The law is regarded as spoken [to]{.sc} the spiritual inner man: *he that is spiritual judgeth all things.*[1 Cor. 2:15.]{.ref} It is written [on]{.sc} *their heart.*[Heb. 8:10.]{.ref} And it is obeyed [from]{.sc} *the heart.*[Rom. 6:17.]{.ref}
 
 [21. How then may we state the application of this principle in Christian legislation?]{.q #p301-q21}
 
 \(1) In the interpretation of the moral code of the Old Testament generally and of the decalogue in particular: every []{.pb n="302"}one of the ten words of which must have a large and spiritual meaning put into its letter.
 
-\(2) In the interpretation of the Lord's own precepts: for instance, in those which were designed for a transitional state, such as *Sell all thou hast!*[Luke xviii. 22.]{.ref}
+\(2) In the interpretation of the Lord's own precepts: for instance, in those which were designed for a transitional state, such as *Sell all thou hast!*[Luke 18:22.]{.ref}
 
 \(3) In the application of every precept universally, which, as it has a letter, so must have a much wider meaning than the letter.
 
@@ -262,11 +262,11 @@ As to the latter first and chiefly: perfect obedience is unconsciousness of law,
 
 [25. How can that be?]{.q #p302-q25}
 
-The supreme proof is the supreme illustration: our Lord's perfect love to God and man was expressed in the [must]{.sc} of a most perfect obedience: *I must be about My Father's business.*[Luke ii. 49.]{.ref} But absolute necessity in Him was absolute freedom.
+The supreme proof is the supreme illustration: our Lord's perfect love to God and man was expressed in the [must]{.sc} of a most perfect obedience: *I must be about My Father's business.*[Luke 2:49.]{.ref} But absolute necessity in Him was absolute freedom.
 
 [26. As our ethical Master does He apply this to us?]{.q #p302-q26}
 
-He graciously promises to make us partakers of His own liberty: *If therefore the Son shall make you free, ye shall be free indeed.*[John viii. 36.]{.ref} Again: *If a man love Me, he will keep My word.*[John xiv. 23.]{.ref} And, *If ye are led by the Spirit, ye are not under the law.*[Gal. v. 18.]{.ref}
+He graciously promises to make us partakers of His own liberty: *If therefore the Son shall make you free, ye shall be free indeed.*[John 8:36.]{.ref} Again: *If a man love Me, he will keep My word.*[John 14:23.]{.ref} And, *If ye are led by the Spirit, ye are not under the law.*[Gal. 5:18.]{.ref}
 
 [27. How does the term liberty apply to the law itself as external?]{.q #p302-q27}
 
@@ -286,11 +286,11 @@ It rejoices in being no longer under the law as a law that condemns. And it rejo
 
 [31. What is the latter, Antinomianism?]{.q #p303-q31}
 
-As doctrinal, it holds that Christ has vicariously fulfilled the law as well as suffered its penalty: that therefore believers have nothing to do with law. As practical, it abuses its liberty to licentiousness. These are *the enemies of the cross of Christ.*[Phil. iii. 18.]{.ref}
+As doctrinal, it holds that Christ has vicariously fulfilled the law as well as suffered its penalty: that therefore believers have nothing to do with law. As practical, it abuses its liberty to licentiousness. These are *the enemies of the cross of Christ.*[Phil. 3:18.]{.ref}
 
 [32. What is Christian liberty, as protecting from this?]{.q #p303-q32}
 
-Its watchword is the doctrine that the gospel is *the perfect law of liberty:*[Jas. i. 25.]{.ref} its perfection being that its liberty is *under law to Christ,*[1 Cor. ix. 21.]{.ref} and that its law is the *royal law*[Jas. ii. 8.]{.ref} of love.
+Its watchword is the doctrine that the gospel is *the perfect law of liberty:*[Jas. 1:25.]{.ref} its perfection being that its liberty is *under law to Christ,*[1 Cor. 9:21.]{.ref} and that its law is the *royal law*[Jas. 2:8.]{.ref} of love.
 
 [33. Are there any other applications of the principle?]{.q #p303-q33}
 
@@ -316,11 +316,11 @@ By saying that as there is One Lawgiver His methods have been one throughout rev
 
 [4. Is then the moral legislation and is the standard of morals in the Old Testament the same as that of the New?]{.q #p304-q4}
 
-Yes: allowance being made (1) for the great principles already referred to; and (2) for the special adaptation of many statutes *not good*---not good---not permanently good---to the hardness of the people's hearts;[Ezek. xx. 25.]{.ref} and remembering further that (3) many actions recorded in the history of the ancients are simply recorded but not approved.
+Yes: allowance being made (1) for the great principles already referred to; and (2) for the special adaptation of many statutes *not good*---not good---not permanently good---to the hardness of the people's hearts;[Ezek. 20:25.]{.ref} and remembering further that (3) many actions recorded in the history of the ancients are simply recorded but not approved.
 
 [5. How does this affect the decalogue?]{.q #p304-q5}
 
-The decalogue---the [ten words]{.sc}---was originally written on two tables of stone: it is now written *in fleshy tables of the heart.*[2 Cor. iii. 3.]{.ref} Afterwards it was written in the Book; and there it still stands, the same in the New Testament as in the Old: being in neither, strictly speaking, the code of all duty. It is for ever the remembrancer of manifold obligation; but is insufficient as the basis of a Christian ethical system.
+The decalogue---the [ten words]{.sc}---was originally written on two tables of stone: it is now written *in fleshy tables of the heart.*[2 Cor. 3:3.]{.ref} Afterwards it was written in the Book; and there it still stands, the same in the New Testament as in the Old: being in neither, strictly speaking, the code of all duty. It is for ever the remembrancer of manifold obligation; but is insufficient as the basis of a Christian ethical system.
 
 []{.pb n="305"}[6. What traces of system are to be found?]{.q #p305-q6}
 
@@ -376,17 +376,17 @@ They are really one; but, regarded as duties, they may be discharged outwardly, 
 
 As active and passive: obedience and resignation.
 
-\(1) To the former belong the doing God's will, which is called also doing righteousness.[1 John iii. 7.]{.ref} It is the habit of surrendering the will, honouring the letter and spirit of law, and by Divine grace obeying every known command at all costs.
+\(1) To the former belong the doing God's will, which is called also doing righteousness.[1 John 3:7.]{.ref} It is the habit of surrendering the will, honouring the letter and spirit of law, and by Divine grace obeying every known command at all costs.
 
 \(2) To the latter resignation to the Divine dispensations, which are His will expressed in act; surrender to the guidance of God; and submission to His will in special tribulations.
 
 [4. What is the special dignity of this grace?]{.q #p307-q4}
 
-Beyond every other it may be said to sum up all religion. It was the ideal of the best systems outside of revelation, especially in the East, where however it degenerated into fatalism. It was the leading feature of religion in the Old Testament; and the first prayer of Christianity is *Thy will be done!*[Matt. vi. 10.]{.ref} done by us, and on us, and in us.
+Beyond every other it may be said to sum up all religion. It was the ideal of the best systems outside of revelation, especially in the East, where however it degenerated into fatalism. It was the leading feature of religion in the Old Testament; and the first prayer of Christianity is *Thy will be done!*[Matt. 6:10.]{.ref} done by us, and on us, and in us.
 
 [5. What is its specifically Christian character?]{.q #p307-q5}
 
-The redeeming work of Christ is the ground of our righteousness before God;[1 Cor. i. 30.]{.ref} He Himself is the example and standard of our internal righteousness, *as He is righteous;*[1 John iii. 3---7.]{.ref} and all the obedience of righteousness is offered to Him as well as through Him: *Whatsoever I command you.*[John xv. 14.]{.ref} *Do all in the name of the Lord Jesus:*[Col. iii. 17.]{.ref} where [all]{.sc} is emphatic.
+The redeeming work of Christ is the ground of our righteousness before God;[1 Cor. 1:30.]{.ref} He Himself is the example and standard of our internal righteousness, *as He is righteous;*[1 John 3:3---7.]{.ref} and all the obedience of righteousness is offered to Him as well as through Him: *Whatsoever I command you.*[John 15:14.]{.ref} *Do all in the name of the Lord Jesus:*[Col. 3:17.]{.ref} where [all]{.sc} is emphatic.
 
 [6. And how may the spirit of fidelity be considered?]{.q #p307-q6}
 
@@ -396,7 +396,7 @@ This the Christian duty[^p307-1] as faithful discharge of a trust: a principle o
 
 \(1) Religion is regarded as fidelity in the general probation: Christians are of [οἱ πιστοί]{lang=grc}, believers or the faithful. (2) Christ is a Master who assigns to every Christian a charge: generally over himself, and specifically over others in what is called in modern language a vocation.
 
-\(3) The whole conduct of religion is faithfulness in that which is least and that which is greatest.[Lu. xvi. 10.]{.ref}
+\(3) The whole conduct of religion is faithfulness in that which is least and that which is greatest.[Lu. 16:10.]{.ref}
 
 []{.pb n="308"}\(4) Death is the surrender of the trust, and judgment the examination into our conduct in its discharge.
 
@@ -406,19 +406,19 @@ Vocation or calling is used only of the gospel generally; specific trusts are sp
 
 [9. How is the universal stewardship introduced?]{.q #p308-q9}
 
-We as servants are also stewards;[Luke xii. 42, 43.]{.ref} and the stewardship includes our natural and acquired endowments. *Ye are not your own* extends to all: *Glorify God in your body,*[1 Cor. vi. 19, 20.]{.ref} suggests that our physical health is part of the charge. The parable of the unjust steward shows that wealth is;[Luke xvi. 9, 10, 13.]{.ref} and the two parables, of the *ten pounds* distributed equally,[Luke xix. 13.]{.ref} and of the seven *talents* distributed unequally according to our *several ability,*[Matt. xxv. 15.]{.ref} extends the law to every kind of special endowment.
+We as servants are also stewards;[Luke 12:42, 43.]{.ref} and the stewardship includes our natural and acquired endowments. *Ye are not your own* extends to all: *Glorify God in your body,*[1 Cor. 6:19, 20.]{.ref} suggests that our physical health is part of the charge. The parable of the unjust steward shows that wealth is;[Luke 16:9, 10, 13.]{.ref} and the two parables, of the *ten pounds* distributed equally,[Luke 19:13.]{.ref} and of the seven *talents* distributed unequally according to our *several ability,*[Matt. 25:15.]{.ref} extends the law to every kind of special endowment.
 
 [10. What are the ethics of stewardship?]{.q #p308-q10}
 
-\(1) Fidelity in the spirit. Of the lowest of all stewards the apostle speaks as *shewing all good fidelity:*[Titus ii. 10.]{.ref} the only grace called good; and only on this occasion, till the *good and faithful servant*[Matt. xxv. 23.]{.ref} is praised by the Supreme Lord and Judge.
+\(1) Fidelity in the spirit. Of the lowest of all stewards the apostle speaks as *shewing all good fidelity:*[Titus 2:10.]{.ref} the only grace called good; and only on this occasion, till the *good and faithful servant*[Matt. 25:23.]{.ref} is praised by the Supreme Lord and Judge.
 
-\(2) In the Christian stewardship singleness of eye: self being always subordinate to the Master's interest: *No servant can serve two masters.*[Luke xvi. 13.]{.ref}
+\(2) In the Christian stewardship singleness of eye: self being always subordinate to the Master's interest: *No servant can serve two masters.*[Luke 16:13.]{.ref}
 
-\(3) Conscientiousness: that is, anxiety to be *faithful in that which is least,*[Luke xvi. 10.]{.ref} and training the conscience accordingly.
+\(3) Conscientiousness: that is, anxiety to be *faithful in that which is least,*[Luke 16:10.]{.ref} and training the conscience accordingly.
 
 [11. What then is this training of the conscience?]{.q #p308-q11}
 
-The habit of so living as never to be conscious of neglecting what is right. *Herein do I also exercise myself to have a conscience void of offence:*[Acts xxiv. 16.]{.ref} not training himself to know the right, but always to do it; thus keeping the consciousness clear.
+The habit of so living as never to be conscious of neglecting what is right. *Herein do I also exercise myself to have a conscience void of offence:*[Acts 24:16.]{.ref} not training himself to know the right, but always to do it; thus keeping the consciousness clear.
 
 ##### § 2. The Ethics of Regeneration
 
@@ -430,11 +430,11 @@ As the duties required for the maintenance of the new []{.pb n="309"}life; as th
 
 There are three ethical conditions to be noted:
 
-\(1) Union with Christ becomes abiding, not without our concurrence: *Abide in Me, and I in you!*[John xv. 4.]{.ref} is a precept.
+\(1) Union with Christ becomes abiding, not without our concurrence: *Abide in Me, and I in you!*[John 15:4.]{.ref} is a precept.
 
 \(2) The use of those means of grace which are the nourishment of the new life: prayer generally, but specially the hearing of the word, meditation on it, and communion with the Lord in the holy supper and in the whole of life.
 
-\(3) Those who [live]{.sc} *by the Spirit,*[Gal. v. 25.]{.ref} Who is *the Spirit of life,*[Rom. viii. 2.]{.ref} are exhorted *by the Spirit* to [walk]{.sc}.
+\(3) Those who [live]{.sc} *by the Spirit,*[Gal. 5:25.]{.ref} Who is *the Spirit of life,*[Rom. 8:2.]{.ref} are exhorted *by the Spirit* to [walk]{.sc}.
 
 [3. What are the graces of the new life?]{.q #p309-q3}
 
@@ -446,17 +446,17 @@ Passively, as the reflecting His image; actively as the imitation of His example
 
 [5. Can the former be called a duty?]{.q #p309-q5}
 
-Christian ethics include the preparations of the heart and its intense desires for the perfect likeness of Jesus. We *are changed into the same image, even as from the Lord the Spirit;*[2 Cor. iii. 18.]{.ref} but much of our religion consists in not thwarting or retarding, but promoting, the processes of this transformation.
+Christian ethics include the preparations of the heart and its intense desires for the perfect likeness of Jesus. We *are changed into the same image, even as from the Lord the Spirit;*[2 Cor. 3:18.]{.ref} but much of our religion consists in not thwarting or retarding, but promoting, the processes of this transformation.
 
 [6. Under what aspect is the imitation of Jesus presented?]{.q #p309-q6}
 
 \(1) The Lord's character is our standard and pattern, to which we are to aspire as Divine excellence in human form.
 
-\(2) But the processes and individual acts of our religious life have not their example in Him, *Who knew no sin.*[2 Cor. v. 21.]{.ref}
+\(2) But the processes and individual acts of our religious life have not their example in Him, *Who knew no sin.*[2 Cor. 5:21.]{.ref}
 
 []{.pb n="310"}[7. How are the graces of adoption shewn to the world?]{.q #p310-q7}
 
-By the maintenance of the dignity of the *children of God without blemish in the midst of a crooked and perverse generation:*[Phil. ii. 15.]{.ref} the ethical principle which aims to walk worthy of our predestination *to be conformed to the image of His Son.*[Rom. viii. 29.]{.ref}[^p310-1]
+By the maintenance of the dignity of the *children of God without blemish in the midst of a crooked and perverse generation:*[Phil. 2:15.]{.ref} the ethical principle which aims to walk worthy of our predestination *to be conformed to the image of His Son.*[Rom. 8:29.]{.ref}[^p310-1]
 
 [8. What is the relation of filial ethics to the interior conflict?]{.q #p310-q8}
 
@@ -464,15 +464,15 @@ A very important one: pervading the New Testament as the gradual victory of the 
 
 [9. Can the more precise relation of these be given?]{.q #p310-q9}
 
-\(1) In the former Christ is regarded as our life; and the ethics belong to our *fellowship* with His passion and resurrection.[Phil. iii. 10, 11.]{.ref} In the latter the Spirit of Christ is regarded as our life, and the ethics belong to our being *led by the Spirit.*[Gal. v. 18.]{.ref}
+\(1) In the former Christ is regarded as our life; and the ethics belong to our *fellowship* with His passion and resurrection.[Phil. 3:10, 11.]{.ref} In the latter the Spirit of Christ is regarded as our life, and the ethics belong to our being *led by the Spirit.*[Gal. 5:18.]{.ref}
 
 \(2) Both shew that the sublime principle of Christian ethics is the conflict unto victory in union with our Head.
 
-\(3) The ethics of both are taught by St. Paul as the contrast of vices and virtues: the former as *the works of the flesh* which *they that are of Christ Jesus have crucified:* and the latter the living *fruit of the Spirit.*[Gal. v. 19, 22.]{.ref} The two catalogues are a complete epitome of this class of ethics.
+\(3) The ethics of both are taught by St. Paul as the contrast of vices and virtues: the former as *the works of the flesh* which *they that are of Christ Jesus have crucified:* and the latter the living *fruit of the Spirit.*[Gal. 5:19, 22.]{.ref} The two catalogues are a complete epitome of this class of ethics.
 
 [10. What are the graces and duties pertaining to our fellowship with the cross?]{.q #p310-q10}
 
-Absolute and habitual self-denial, or renunciation of the self of sin.[Luke ix. 23.]{.ref} (1) The crucifixion of the flesh with its passive affection and active lusts;[Gal. v. 24.]{.ref} this whole self of the old man it is a Christian duty to hate and devote to death. (2) The mortification of self in individual tendencies to evil: *Mortify, therefore* (or, *make dead*) *your members which are upon the earth.*[Col. iii. 5.]{.ref} (3) Those who have once for all *put off the old man*[Col. iii. 9.]{.ref} have nevertheless to fight against the flesh not entirely destroyed.
+Absolute and habitual self-denial, or renunciation of the self of sin.[Luke 9:23.]{.ref} (1) The crucifixion of the flesh with its passive affection and active lusts;[Gal. 5:24.]{.ref} this whole self of the old man it is a Christian duty to hate and devote to death. (2) The mortification of self in individual tendencies to evil: *Mortify, therefore* (or, *make dead*) *your members which are upon the earth.*[Col. 3:5.]{.ref} (3) Those who have once for all *put off the old man*[Col. 3:9.]{.ref} have nevertheless to fight against the flesh not entirely destroyed.
 
 [11. What are the subordinate ethics that arise here?]{.q #p310-q11}
 
@@ -490,19 +490,19 @@ It includes the maintenance of the spirit of consecration and the renunciation o
 
 [2. In what sense is consecration an ethical duty?]{.q #p311-q2}
 
-Religion begins with the presentation of self to God; it is our obligation to reckon ourselves with all that we have and are as His and not our own;[Rom. vi. 17, 13; xii. 1.]{.ref} renewing the dedication perpetually, and with deep solemnity at set times.[1 Cor. vi. 19.]{.ref}
+Religion begins with the presentation of self to God; it is our obligation to reckon ourselves with all that we have and are as His and not our own;[Rom. 6:17, 13; 12:1.]{.ref} renewing the dedication perpetually, and with deep solemnity at set times.[1 Cor. 6:19.]{.ref}
 
 [3. What follows from this?]{.q #p311-q3}
 
-The principle that the ultimate intention of life must be to *glorify God:*[1 Cor. vi. 20.]{.ref} which is a peculiarly Christian idea and the watchword of the ethics of sanctification. It is negative, the ordering every act in such a way that the honour of it may be the Lord's alone;[1 Cor. x. 31.]{.ref} and positive, so living that the glory of God's holiness may shine through us.[1 Pet. iv. 11.]{.ref}
+The principle that the ultimate intention of life must be to *glorify God:*[1 Cor. 6:20.]{.ref} which is a peculiarly Christian idea and the watchword of the ethics of sanctification. It is negative, the ordering every act in such a way that the honour of it may be the Lord's alone;[1 Cor. 10:31.]{.ref} and positive, so living that the glory of God's holiness may shine through us.[1 Pet. 4:11.]{.ref}
 
 [4. What is the renunciation required?]{.q #p311-q4}
 
 Supremely, that of sin and of self; subordinately, that of Satan and the world.
 
-[]{.pb n="312"}\(1) Of sin; because holiness unto the Lord is separation from sin, viewed as impurity: *from all defilement of flesh and spirit,*[2 Cor. vii. 1.]{.ref} sensual and spiritual. Of self: the Christian law does not allow self to be the final aim in any the least action of life.
+[]{.pb n="312"}\(1) Of sin; because holiness unto the Lord is separation from sin, viewed as impurity: *from all defilement of flesh and spirit,*[2 Cor. 7:1.]{.ref} sensual and spiritual. Of self: the Christian law does not allow self to be the final aim in any the least action of life.
 
-\(2) As Satan is *the god of this world,*[2 Cor. iv. 4.]{.ref}[Eph. ii. 2.]{.ref} this *present evil world,*[Gal. i. 4.]{.ref} he is to be renounced, resisted, and defied.[Jas. iv. 7.]{.ref}
+\(2) As Satan is *the god of this world,*[2 Cor. 4:4.]{.ref}[Eph. 2:2.]{.ref} this *present evil world,*[Gal. 1:4.]{.ref} he is to be renounced, resisted, and defied.[Jas. 4:7.]{.ref}
 
 [5. Show the connection between sanctification and devotion.]{.q #p312-q5}
 
@@ -510,11 +510,11 @@ The word devotion means dedication to another, that is to God; and as God is the
 
 [6. And what do these include?]{.q #p312-q6}
 
-As they pertain to personal duty, they mean that the heart is a temple in which God is sanctified:[1 Pet. iii. 15.]{.ref} God, the Holy Trinity, in the Son. The spirit of reverence or awe, of habitual practice of the presence of God, and occasional meditation on His perfections; habitual gratitude and occasional thanksgiving; habitual spirit of prayer and occasional acts of worship. Thus union with God, the highest privilege of the created spirit, is to be reached; or rather be for ever confirmed.
+As they pertain to personal duty, they mean that the heart is a temple in which God is sanctified:[1 Pet. 3:15.]{.ref} God, the Holy Trinity, in the Son. The spirit of reverence or awe, of habitual practice of the presence of God, and occasional meditation on His perfections; habitual gratitude and occasional thanksgiving; habitual spirit of prayer and occasional acts of worship. Thus union with God, the highest privilege of the created spirit, is to be reached; or rather be for ever confirmed.
 
 [7. Does this exhaust the ethical range of sanctification?]{.q #p312-q7}
 
-That cannot be exhausted. There is no grace of the soul, no duty of life, which is not to be hallowed on the altar. The ethics of sanctification include the whole sum of life and act as the soul *abideth in God*[1 John iv. 16.]{.ref} and its works are *wrought in God.*[John iii. 21.]{.ref}
+That cannot be exhausted. There is no grace of the soul, no duty of life, which is not to be hallowed on the altar. The ethics of sanctification include the whole sum of life and act as the soul *abideth in God*[1 John 4:16.]{.ref} and its works are *wrought in God.*[John 3:21.]{.ref}
 
 ##### § 4. Ethics of the Probationary Estate
 
@@ -528,33 +528,33 @@ We have the duties arising (i) from our present peril; (2) from our grounds of c
 
 [3. What are the duties arising from our danger?]{.q #p313-q3}
 
-Of two classes, springing from one common principle of spiritual caution. (1) As to the internal peril, self-distrust, remembering that the heart is deceitful, impels to habitual self-examination, or the careful scrutiny of secret motives and secret tendencies to evil. As the danger is from without, this becomes watchfulness, which our Lord stamped with deep emphasis, *Watch and pray:*[Matt. xxvi. 40.]{.ref} this being both wakefulness and caution.[1 Cor. xvi. 13.]{.ref}[1 Peter v. 8.]{.ref}
+Of two classes, springing from one common principle of spiritual caution. (1) As to the internal peril, self-distrust, remembering that the heart is deceitful, impels to habitual self-examination, or the careful scrutiny of secret motives and secret tendencies to evil. As the danger is from without, this becomes watchfulness, which our Lord stamped with deep emphasis, *Watch and pray:*[Matt. 26:40.]{.ref} this being both wakefulness and caution.[1 Cor. 16:13.]{.ref}[1 Peter 5:8.]{.ref}
 
 [4. What are the ethics of confidence?]{.q #p313-q4}
 
 They are as prominent as the ethics of fear, and preserve them from excess.
 
-\(1) At their root is glorying or rejoicing in the Lord: the former objective, in Him;[1 Cor. i. 31.]{.ref} the latter subjective, in ourselves.[Phil. iv. 4.]{.ref}
+\(1) At their root is glorying or rejoicing in the Lord: the former objective, in Him;[1 Cor. 1:31.]{.ref} the latter subjective, in ourselves.[Phil. 4:4.]{.ref}
 
-\(2) A true estimate of our foes: of their strength, and of their weakness.[Eph. vi. 10---18.]{.ref}[Jas. iv. 7.]{.ref} This inspires that vigour and courage which the New Testament so much dwells upon.[1 Cor. xvi. 13.]{.ref}
+\(2) A true estimate of our foes: of their strength, and of their weakness.[Eph. 6:10---18.]{.ref}[Jas. 4:7.]{.ref} This inspires that vigour and courage which the New Testament so much dwells upon.[1 Cor. 16:13.]{.ref}
 
-\(3) Decision of purpose: *purpose of heart.*[Acts xi. 23.]{.ref} This is the guard against undue scrupulosity, and the morbid fear of self which becomes despondency.[1 Cor. ix. 26, 27.]{.ref}
+\(3) Decision of purpose: *purpose of heart.*[Acts 11:23.]{.ref} This is the guard against undue scrupulosity, and the morbid fear of self which becomes despondency.[1 Cor. 9:26, 27.]{.ref}
 
-\(4) Hope, both as a virtue and as a duty, is found in universal ethics, but in Christianity shines resplendent. It is subjectively the active expectation of future good;[Rom. viii. 24, 25.]{.ref} and Christ is *our hope*[1 Tim. i. 1.]{.ref} objectively. It is a duty to *hope perfectly;*[1 Pet. i. 13.]{.ref} it is a grace, *the patience of hope;*[1 Thess. i. 3.]{.ref} and it *putteth not to shame.*[Rom. v. 5.]{.ref}
+\(4) Hope, both as a virtue and as a duty, is found in universal ethics, but in Christianity shines resplendent. It is subjectively the active expectation of future good;[Rom. 8:24, 25.]{.ref} and Christ is *our hope*[1 Tim. 1:1.]{.ref} objectively. It is a duty to *hope perfectly;*[1 Pet. 1:13.]{.ref} it is a grace, *the patience of hope;*[1 Thess. 1:3.]{.ref} and it *putteth not to shame.*[Rom. 5:5.]{.ref}
 
-\(5) Patience, which has two forms: endurance under pressure; persistence against difficulty.[Rom. v. 3, 4; ii. 7.]{.ref} The latter includes patience with self; both are preservatives against undue fear.
+\(5) Patience, which has two forms: endurance under pressure; persistence against difficulty.[Rom. 5:3, 4; 2:7.]{.ref} The latter includes patience with self; both are preservatives against undue fear.
 
 [5. How are the ethics of the relation between time and eternity treated?]{.q #p313-q5}
 
 They arise in great variety throughout the scriptures, but in the New Testament especially; appearing as principles of conduct, as positive duties, and as the highest graces.
 
-[]{.pb n="314"}\(1) The habitual weighing eternity against time is laid down by our Lord as a fundamental regulative principle, even as the motive of all religion.[Luke ix. 25.]{.ref} And there is no ethical duty more pervasive than that of regarding life as a pilgrimage: on the one hand, contemning or not loving the world through which we pass,[1 John ii. 15.]{.ref} and, on the other, aiming at heaven as our true home and permanent commonwealth.[Phil. iii. 20.]{.ref}
+[]{.pb n="314"}\(1) The habitual weighing eternity against time is laid down by our Lord as a fundamental regulative principle, even as the motive of all religion.[Luke 9:25.]{.ref} And there is no ethical duty more pervasive than that of regarding life as a pilgrimage: on the one hand, contemning or not loving the world through which we pass,[1 John 2:15.]{.ref} and, on the other, aiming at heaven as our true home and permanent commonwealth.[Phil. 3:20.]{.ref}
 
-\(2) The graces of religion to be cultivated accordingly are deadness to the present life and heavenly-mindedness.[Col. iii. 1, 2.]{.ref} These are the constant aspiration and the noblest finish of the perfect Christian character.
+\(2) The graces of religion to be cultivated accordingly are deadness to the present life and heavenly-mindedness.[Col. 3:1, 2.]{.ref} These are the constant aspiration and the noblest finish of the perfect Christian character.
 
 [6. How are the ethics of future judgment to be viewed?]{.q #p314-q6}
 
-\(1) They teach us to regard ourselves as forming a character which will then be *made manifest.*[2 Cor. v. 10.]{.ref} (2) They impose the duty of thinking, speaking, and acting, as those who have to give account of every act, word, and thought. (3) They bring that future reckoning into the habitual self-judgment of the present life.[Jas. ii. 12.]{.ref}
+\(1) They teach us to regard ourselves as forming a character which will then be *made manifest.*[2 Cor. 5:10.]{.ref} (2) They impose the duty of thinking, speaking, and acting, as those who have to give account of every act, word, and thought. (3) They bring that future reckoning into the habitual self-judgment of the present life.[Jas. 2:12.]{.ref}
 
 [7. How may we, finally, connect these ethics with those which have preceded?]{.q #p314-q7}
 
@@ -568,7 +568,7 @@ Individual character and discharge of duty to others are always united: there is
 
 [2. What is the special aspect of this in Christianity?]{.q #p314-q2}
 
-It regards every man as a body of which Christ is the Head:[1 Cor. xi. 3.]{.ref} and every man also as a member of the corporate body []{.pb n="315"}of which Christ is the Head.[Col. i. 18.]{.ref}[^p315-1] Hence the word [edification]{.sc} ([οἰκοδομή]{lang=grc}), or building up, is a new term which embraces all interior and exterior religion.[1 Cor. xiv. 4.]{.ref}
+It regards every man as a body of which Christ is the Head:[1 Cor. 11:3.]{.ref} and every man also as a member of the corporate body []{.pb n="315"}of which Christ is the Head.[Col. 1:18.]{.ref}[^p315-1] Hence the word [edification]{.sc} ([οἰκοδομή]{lang=grc}), or building up, is a new term which embraces all interior and exterior religion.[1 Cor. 14:4.]{.ref}
 
 [3. What distribution is suggested by the New Testament?]{.q #p315-q3}
 
@@ -590,7 +590,7 @@ Charity in him who performs the duty is the very love of God in man for man; and
 
 [4. How is love stamped as universal?]{.q #p315-q4}
 
-By our Lord's second commandment *like unto* the first;[Matt. xxii. 39.]{.ref} by His catholic interpretation of the neighbour, His own unlimited love being the standard of ours;[1 John iii. 16.]{.ref} by St. Peter's placing love beyond brotherly kindness;[2 Pet. i. 7.]{.ref} and by St. Paul's unique description of Divine love, the pattern of ours, as *philanthropy,*[Tit. iii. 4.]{.ref} and as the *fulfilment of the law.*[Rom. xiii. 10.]{.ref}
+By our Lord's second commandment *like unto* the first;[Matt. 22:39.]{.ref} by His catholic interpretation of the neighbour, His own unlimited love being the standard of ours;[1 John 3:16.]{.ref} by St. Peter's placing love beyond brotherly kindness;[2 Pet. 1:7.]{.ref} and by St. Paul's unique description of Divine love, the pattern of ours, as *philanthropy,*[Tit. 3:4.]{.ref} and as the *fulfilment of the law.*[Rom. 13:10.]{.ref}
 
 []{.pb n="316"}[5. What are the gradations of universal love?]{.q #p316-q5}
 
@@ -598,7 +598,7 @@ It is benevolence as desiring, or beneficence as practising, good to all; it is 
 
 [6. What is universal justice?]{.q #p316-q6}
 
-It is the obligation to respect the rights of all men and in the widest sense to render *to all their dues.*[Rom. xiii. 7.]{.ref}
+It is the obligation to respect the rights of all men and in the widest sense to render *to all their dues.*[Rom. 13:7.]{.ref}
 
 [7. From what is it distinguished as universal?]{.q #p316-q7}
 
@@ -606,7 +606,7 @@ It is the obligation to respect the rights of all men and in the widest sense to
 
 [8. What does it include as universal?]{.q #p316-q8}
 
-The rendering by man to man all human rights. Man has a right in himself, and justice forbids slavery; to his possessions, and it forbids both in spirit and act all robbery; to his character, and it protects him against positive slander and negative detraction; to his dignity as created in the image of God, and it is justice that says *Honour all men.*[1 Pet. ii. 17.]{.ref}
+The rendering by man to man all human rights. Man has a right in himself, and justice forbids slavery; to his possessions, and it forbids both in spirit and act all robbery; to his character, and it protects him against positive slander and negative detraction; to his dignity as created in the image of God, and it is justice that says *Honour all men.*[1 Pet. 2:17.]{.ref}
 
 [9. What is the sublime peculiarity of Christian ethics here?]{.q #p316-q9}
 
@@ -620,7 +620,7 @@ The family is throughout scripture regarded as the foundation of all society; it
 
 [2. What is the Christian meaning of the household?]{.q #p316-q2}
 
-Christianity is described both as the household or family []{.pb n="317"}and as the temple of God: the two ideas blending. Hence Christians are the [οἰκεῖοι]{lang=grc} (domestics) of God[Eph. ii. 19.]{.ref}[^p317-1] and of the faith.[Gal. vi. 10.]{.ref} But, just as every Christian is a temple, while all are the temple, so, while all are the household, each family is such: under a master of the house, the members of which are husband, wife, children, master or mistress, servants ([οἰκέται]{lang=grc}), slaves ([δοῦλοι]{lang=grc}).
+Christianity is described both as the household or family []{.pb n="317"}and as the temple of God: the two ideas blending. Hence Christians are the [οἰκεῖοι]{lang=grc} (domestics) of God[Eph. 2:19.]{.ref}[^p317-1] and of the faith.[Gal. 6:10.]{.ref} But, just as every Christian is a temple, while all are the temple, so, while all are the household, each family is such: under a master of the house, the members of which are husband, wife, children, master or mistress, servants ([οἰκέται]{lang=grc}), slaves ([δοῦλοι]{lang=grc}).
 
 [3. What is its obligation?]{.q #p317-q3}
 
@@ -636,21 +636,21 @@ Congregational religion and family religion are as a rule quite distinct. But un
 
 [6. What are the Christian ethics of the estate of marriage?]{.q #p317-q6}
 
-\(1) Our Lord has set His seal on monogamy as the original institution of the Creator.[Mark x. 6.]{.ref}
+\(1) Our Lord has set His seal on monogamy as the original institution of the Creator.[Mark 10:6.]{.ref}
 
-\(2) St. Paul gives the highest possible dignity to this estate by making it an emblem and illustration of the union betwixt *Christ and the church,*[Eph. v. 32.]{.ref} which is *the Lamb's wife.*[Rev. xxi. 9.]{.ref}
+\(2) St. Paul gives the highest possible dignity to this estate by making it an emblem and illustration of the union betwixt *Christ and the church,*[Eph. 5:32.]{.ref} which is *the Lamb's wife.*[Rev. 21:9.]{.ref}
 
-\(3) Accordingly, the Christian man and wife are *joint-heirs of the grace of life;*[1 Pet. iii. 7.]{.ref} their union is *undefiled* in itself; and must be kept undefiled.[Heb. xiii. 4.]{.ref}
+\(3) Accordingly, the Christian man and wife are *joint-heirs of the grace of life;*[1 Pet. 3:7.]{.ref} their union is *undefiled* in itself; and must be kept undefiled.[Heb. 13:4.]{.ref}
 
-[]{.pb n="318"}\(4) It is indissoluble in its nature;[Mark x. 9.]{.ref} divorce is not permitted by the new legislation except for conjugal infidelity and desertion;[Matt. xix. 9.]{.ref} and the forsaken wife should *remain unmarried.*[1 Cor. vii. 15, 11.]{.ref}
+[]{.pb n="318"}\(4) It is indissoluble in its nature;[Mark 10:9.]{.ref} divorce is not permitted by the new legislation except for conjugal infidelity and desertion;[Matt. 19:9.]{.ref} and the forsaken wife should *remain unmarried.*[1 Cor. 7:15, 11.]{.ref}
 
 [7. What are the ethics of the parental and filial relations?]{.q #p318-q7}
 
-These are released from some rigorous enactments of the Jewish law, on the one hand; and, on the other, are, in common with all relations, but with special emphasis, elevated and hallowed *in the Lord.*[Eph. vi. 1.]{.ref}
+These are released from some rigorous enactments of the Jewish law, on the one hand; and, on the other, are, in common with all relations, but with special emphasis, elevated and hallowed *in the Lord.*[Eph. 6:1.]{.ref}
 
-\(1) Parents are taught to regard their offspring as *holy,*[1 Cor. vii. 14.]{.ref} that is, as by their birthright the Redeemer's property in a special sense, of which their baptism is the sign and seal; and to educate them in His *nurture and admonition.*[Eph. vi. 4.]{.ref}
+\(1) Parents are taught to regard their offspring as *holy,*[1 Cor. 7:14.]{.ref} that is, as by their birthright the Redeemer's property in a special sense, of which their baptism is the sign and seal; and to educate them in His *nurture and admonition.*[Eph. 6:4.]{.ref}
 
-\(2) Children are taught to *obey their parents in all things,*[Col. iii. 20.]{.ref} and in due time to *requite their parents.*[1 Tim. v. 4.]{.ref} Here *in the Lord*[Eph. vi. 1.]{.ref} derives special significance from the Lord's own perfect example in His twelfth year.[Luke ii. 51.]{.ref}
+\(2) Children are taught to *obey their parents in all things,*[Col. 3:20.]{.ref} and in due time to *requite their parents.*[1 Tim. 5:4.]{.ref} Here *in the Lord*[Eph. 6:1.]{.ref} derives special significance from the Lord's own perfect example in His twelfth year.[Luke 2:51.]{.ref}
 
 ##### § 3. Social and Commercial and Political Ethics
 
@@ -664,11 +664,11 @@ It is indirect in this sense, that the Christian law is a leaven which gradually
 
 []{.pb n="319"}[3. Give some illustrations of this.]{.q #p319-q3}
 
-\(1) The relation of the church to the world, its fellowships and its ways of life, requires that the disciples of Jesus should carry religion everywhere: *in the midst of a crooked and perverse generation* being *blameless and harmless* and *seen as lights.*[Phil. ii. 15.]{.ref} They are not permitted to *go out of the world.*[1 Cor. v. 10.]{.ref}
+\(1) The relation of the church to the world, its fellowships and its ways of life, requires that the disciples of Jesus should carry religion everywhere: *in the midst of a crooked and perverse generation* being *blameless and harmless* and *seen as lights.*[Phil. 2:15.]{.ref} They are not permitted to *go out of the world.*[1 Cor. 5:10.]{.ref}
 
 \(2) Many social and political evils have been and are encountered by the indirect influence of Christian ethics: such as slavery, war, and some unbecoming public pastimes.
 
-\(3) There is no form of government which its influence has not indirectly penetrated: that influence which the apostles describe and recommend.[Matt. xxii. 21.]{.ref}[Rom. xiii.]{.ref}
+\(3) There is no form of government which its influence has not indirectly penetrated: that influence which the apostles describe and recommend.[Matt. 22:21.]{.ref}[Rom. 13.]{.ref}
 
 [4. What is meant by Christian ethics remaining as ideals?]{.q #p319-q4}
 
@@ -676,7 +676,7 @@ Within the Christian church all the laws of Christ should be supreme: the sermon
 
 [5. Can this be proved or illustrated by nearer examples?]{.q #p319-q5}
 
-On the one side, St. Paul severely condemns having *lawsuits one with another,* especially as *before unbelievers.*[1 Cor. vi. 6.]{.ref} But, on the other side, he himself appealed to Cæsar,[Acts xxv. 11.]{.ref} and he had his Lord's sanction and authority for not refusing to plead before unbelievers.[Luke xii. 12.]{.ref}
+On the one side, St. Paul severely condemns having *lawsuits one with another,* especially as *before unbelievers.*[1 Cor. 6:6.]{.ref} But, on the other side, he himself appealed to Cæsar,[Acts 25:11.]{.ref} and he had his Lord's sanction and authority for not refusing to plead before unbelievers.[Luke 12:12.]{.ref}
 
 [6. How does this apply to the ethics of commerce?]{.q #p319-q6}
 
@@ -688,23 +688,23 @@ This was not obedience to a precept, but a special charisma, as it were, of the 
 
 []{.pb n="320"}[8. What is the strain of legislation on this subject?]{.q #p320-q8}
 
-It is generally defensive, warning against laying up treasure as such,[Matt. vi. 19.]{.ref}[^p320-1] and apart from the necessities of capital, or the due provision for the household. It also makes charity prominent: *To give to him that needeth.*[Eph. iv. 28.]{.ref} How wide an application this admits may be seen in our Lord's parable of the Unjust Steward;[Luke xvi.]{.ref} in the hospitality of Gaius;[3 John.]{.ref}[^p320-2] and in the sanctification of Christian wealth in all ages. Nowhere, however, more impressively than in St. Paul's instruction to Timothy. There we have the warning side first, and then the encouraging side, of the possession of riches:[1 Tim. vi. 9, 10, 17---19.]{.ref} in the one it seems almost impossible to be rich and a Christian; in the other riches are retained and made profitable in the Christian service; and thus the two passages are complementary.
+It is generally defensive, warning against laying up treasure as such,[Matt. 6:19.]{.ref}[^p320-1] and apart from the necessities of capital, or the due provision for the household. It also makes charity prominent: *To give to him that needeth.*[Eph. 4:28.]{.ref} How wide an application this admits may be seen in our Lord's parable of the Unjust Steward;[Luke 16.]{.ref} in the hospitality of Gaius;[3 John.]{.ref}[^p320-2] and in the sanctification of Christian wealth in all ages. Nowhere, however, more impressively than in St. Paul's instruction to Timothy. There we have the warning side first, and then the encouraging side, of the possession of riches:[1 Tim. 6:9, 10, 17---19.]{.ref} in the one it seems almost impossible to be rich and a Christian; in the other riches are retained and made profitable in the Christian service; and thus the two passages are complementary.
 
 [9. How does it apply to political society?]{.q #p320-q9}
 
-\(1) Christianity in the clearest manner recognises that *the powers* [that be]{.sc} *are ordained of God,* because [there is]{.sc} *no power but of God.*[Rom. xiii. 1.]{.ref} Our Lord in a certain sense coordinates Divine and human authority: *Render therefore unto Cæsar the things that are Cæsar's; and unto God the things that are God's.*[Matt. xxii. 21.]{.ref} And His apostle also: *Fear God; honour the king.*[1 Peter ii. 17.]{.ref}
+\(1) Christianity in the clearest manner recognises that *the powers* [that be]{.sc} *are ordained of God,* because [there is]{.sc} *no power but of God.*[Rom. 13:1.]{.ref} Our Lord in a certain sense coordinates Divine and human authority: *Render therefore unto Cæsar the things that are Cæsar's; and unto God the things that are God's.*[Matt. 22:21.]{.ref} And His apostle also: *Fear God; honour the king.*[1 Peter 2:17.]{.ref}
 
-\(2) Accordingly, the duty to pray for the government and its administration,[1 Tim. ii. 1, 2.]{.ref} to respect the laws, to pay tribute, and to live lives of peaceable citizenship, is everywhere inculcated.[Rom. xiii. 1---7.]{.ref}
+\(2) Accordingly, the duty to pray for the government and its administration,[1 Tim. 2:1, 2.]{.ref} to respect the laws, to pay tribute, and to live lives of peaceable citizenship, is everywhere inculcated.[Rom. 13:1---7.]{.ref}
 
 [10. Is nothing further said as to the relations between the church and the state?]{.q #p320-q10}
 
-Nothing in precept and little in prophecy. New-Testament legislation is for Christians as members and subjects of the kingdom of Christ, which is *not of this world.*[John xviii. 36.]{.ref} And the prophetic intimations, whether of the Old or of the New Testament, never suggest a blending of church and state.
+Nothing in precept and little in prophecy. New-Testament legislation is for Christians as members and subjects of the kingdom of Christ, which is *not of this world.*[John 18:36.]{.ref} And the prophetic intimations, whether of the Old or of the New Testament, never suggest a blending of church and state.
 
 [11. How then do they speak of it?]{.q #p320-q11}
 
-\(1) In the ancient scripture, where church and state are one in the Theocracy, it is predicted that kings and nations will bring their support and their treasures into the church of Christ,[Isa. xlix. 23.]{.ref}[Isa. lx. 3---17.]{.ref}[Hagg. ii. 7.]{.ref} or that they will oppose it and be crushed.[Ps. ii. 9.]{.ref}
+\(1) In the ancient scripture, where church and state are one in the Theocracy, it is predicted that kings and nations will bring their support and their treasures into the church of Christ,[Isa. 49:23.]{.ref}[Isa. 60:3---17.]{.ref}[Hagg. 2:7.]{.ref} or that they will oppose it and be crushed.[Ps. 2:9.]{.ref}
 
-[]{.pb n="321"}\(2) In the Apocalypse the alliance of temporal and spiritual power is foreannounced as one form of Antichrist;[Rev. xiii. 4.]{.ref} while in the same prophecy *the kingdom of the world is become of our Lord and His Christ.*[Rev. xi. 15.]{.ref}
+[]{.pb n="321"}\(2) In the Apocalypse the alliance of temporal and spiritual power is foreannounced as one form of Antichrist;[Rev. 13:4.]{.ref} while in the same prophecy *the kingdom of the world is become of our Lord and His Christ.*[Rev. 11:15.]{.ref}
 
 \(3) But throughout the scripture it is assumed that Christianity must gradually mould every social and political constitution, while perfectly distinct from any of its forms.
 
@@ -725,7 +725,7 @@ Historically, throughout the corruptions of Christendom. In their principle, the
 [^p299-1]: Tr.: "From" and "in."
 [^p299-2]: Tr.: "Ye fulfil," "ye bring to perfection."
 [^p307-1]: Ed.: So printed; "is" seems to be wanting.
-[^p310-1]: Ed.: Both printings have in the margin "Rom. viii. 22;" the words are at Rom. viii. 29.
+[^p310-1]: Ed.: Both printings have in the margin "Rom. viii. 22;" the words are at Rom. 8:29.
 [^p311-1]: Ed.: Both printings have "§ 5.;" it stands between § 2 and § 4.
 [^p315-1]: Ed.: Both printings have in the margin (on p. 314) "1 Col. i. 18," a misprint.
 [^p316-1]: Ed.: The section sign is wanting in both printings.

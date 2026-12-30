@@ -8,9 +8,9 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 # Perfecting Conversion
 
-> "Yet lackest thou one thing."—[[Luke]{.sc} xviii. 22.]{.epi}
+> "Yet lackest thou one thing."—[[Luke]{.sc} 18:22.]{.epi}
 >
-> "If thou wilt be perfect."—[[Matt]{.sc}. xix. 21.]{.epi}
+> "If thou wilt be perfect."—[[Matt]{.sc}. 19:21.]{.epi}
 
 The one thing which stamps our narrative with special importance is this: that it gives, if not the only account, at least the fullest account, of our Lord's method of dealing with a candidate for His service. The proof of this will appear in due course. The reason of it was simply that there was a great difficulty here to be overcome: a very great difficulty indeed, so great that we know not whether this convert was won or lost. Our Lord's treatment of that difficulty is the pith of the record; undoubtedly the reason why it is given to us so fully, so elaborately, and by no less than three witnesses. It is the standing testimony of our Saviour's rigorous enforcement of His terms of discipleship. The whole hangs on the word Perfect, as applied to the commencement of religion; and to the tone and emphasis with which that word was uttered.
 
@@ -48,7 +48,7 @@ But there is here, as everywhere in our Saviour's dealings with candidates for H
 
 Though it is certainly true that our Lord enjoins here a perfect beginning, it is true also that He sets another and a higher perfection before us as the end. The sentence is so ordered that it fulfils its design to the candidate and beginner, and then enlarges its horizon to infinity. The first perfection was the supply of the one thing that the young man lacked: that must never be forgotten. But that one thing supplied, and the conversion made perfect, the way is then open for the pursuit of another perfection, which is no other than the following of Christ. That command sums up all. To follow Christ is the way to perfection; and it is perfection itself. It is the way to the treasure in heaven; and it is already the treasure on earth, which heaven has nothing to surpass. We are, however, dwelling on the encouragement which our Lord gives to those who come to Him. And surely there is no stimulant more stimulating than the promise which is command or the command which is promise, "Come and follow Me." But to what is this an encouragement? Simply and solely to the perfect conversion. And to this let us return in conclusion: it has been our one subject hitherto and must be to the end. We may not pursue the topics suggested by the following of Jesus and the rewards of heaven: they []{.pb n="211"}would lead us away from the one point that, in order to following Christ and reaching everlasting happiness, there must be a perfect conversion. It is as if the Lord were urging us by that argument to a perfect and complete compliance with the hard terms which He sets before beginners. He fixes His eyes upon us individually and says, "Wilt thou be perfect? Then renounce all for Me: your reward shall be that a perfect religion shall follow." But His will is that we should close with that other word: "With men this is impossible; but with God all things are possible." From beginning to end the requirements of the Christian religion are absolutely beyond the power of mortal man. This is no less true of the first step than it is of the last. Therefore whosoever would enter on the Christian course must forsake and renounce himself, and put himself into the hands of his heavenly Master. Then will he[^p211-1] find that with God all things are possible; and reach at once, with no effort of his own save that of abandoning himself to Divine power, the perfection which ends the coming to Christ and begins the following of Him: to Whom be glory for ever. Amen.
 
-[^p200-1]: Ed.: Printed "called"; corrected to "callest," as in [Mark x. 18]{.iref}.
+[^p200-1]: Ed.: Printed "called"; corrected to "callest," as in [Mark 10:18]{.iref}.
 
 [^p203-1]: Ed.: Printed "came"; corrected to "come," as the sense requires (compare "come back to Me a perfect disciple," p. 208).
 

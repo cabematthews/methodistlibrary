@@ -8,7 +8,7 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 # Perfecting Holiness
 
-> "Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God."—[2 [Cor]{.sc}. vii. 1.]{.epi}
+> "Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God."—[2 [Cor]{.sc}. 7:1.]{.epi}
 
 We have lately been dwelling on our Lord's enforcement of a perfect conversion at the outset of the Christian course: marking that the only time He impressed on any individual the requirement of perfectness had chiefly reference to the beginning of religion, though not excluding the ulterior perfectness to which the earlier would lead. Now here we have a solitary exhortation of the apostle Paul, urging us all to the pursuit and attainment of perfect holiness. As the Saviour required of the young ruler that he should go away and renounce all and come back, thus "perfecting his conversion," so St. Paul requires of all who are converted that they keep before them a very high standard of excellence, and so aim at it that they may be always "perfecting their holiness." The expression is a peculiar one: nothing precisely similar occurs elsewhere. We shall therefore do well to fix our thoughts upon it, as it illustrates and is illustrated by the whole context, making it the keynote. In the light of that context it will appear that this "perfecting," or "accomplishing," refers to a lofty standard of holiness which is []{.pb n="213"}imposed on us by our relation to God and His temple, which His promises encourage us to attain, and which must be the object of our own pursuit. May the Divine Spirit open us to His own will![^p213-1]
 
@@ -52,6 +52,6 @@ We must not forget, in conclusion, that these last words "in the fear of God" we
 
 [^p213-1]: Ed.: So printed; perhaps for "open to us His own will."
 
-[^p214-1]: Ed.: So in the print; but the words are those of Eliphaz ([Job iv. 18; xv. 15]{.iref}).
+[^p214-1]: Ed.: So in the print; but the words are those of Eliphaz ([Job 4:18; 15:15]{.iref}).
 
 [^p218-1]: Ed.: So printed; but the contrast that follows ("not consecration, which is external ... but interior purity") suggests that "interior" was meant.

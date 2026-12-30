@@ -106,33 +106,33 @@ Allegory teaches truth through parable not based on fact. Myth invents both the 
 
 \(1) The record of Beginnings in Genesis requires it: as symbolical teaching is based on history in the first chapter so it is in the second.
 
-\(2) The New Testament treats the narrative as historical. Our Lord assumes this when he says, *He which made them at the beginning, made them male and female,*[Matt. xix. 4.]{.ref} and speaks of the *Murderer from the beginning.*[John viii. 44.]{.ref} So does St. Paul when he says that *the serpent beguiled Eve through his subtilty,*[2 Cor. xi. 3.]{.ref} and throughout his doctrine of original sin and death.
+\(2) The New Testament treats the narrative as historical. Our Lord assumes this when he says, *He which made them at the beginning, made them male and female,*[Matt. 19:4.]{.ref} and speaks of the *Murderer from the beginning.*[John 8:44.]{.ref} So does St. Paul when he says that *the serpent beguiled Eve through his subtilty,*[2 Cor. 11:3.]{.ref} and throughout his doctrine of original sin and death.
 
 [15. How may we understand the positive law and its sanction?]{.q #p125-q15}
 
 \(1) The law of God was engraven on the heart of man, but not as law proper: the one positive or special commandment []{.pb n="126"}was a test of obedience. Thus it pleased God that His creatures should in one sense already know the distinction of good and evil.
 
-\(2) *The tree of the knowledge of good and evil*[Gen. ii. 17.]{.ref} was both law and sanction of law. Sanction means the protection thrown around commandment, whether by promise or threatening; but the deterrent sanction alone was necessary, and that took the form of prediction, *Thou shalt surely die.*[Gen. ii. 17.]{.ref}
+\(2) *The tree of the knowledge of good and evil*[Gen. 2:17.]{.ref} was both law and sanction of law. Sanction means the protection thrown around commandment, whether by promise or threatening; but the deterrent sanction alone was necessary, and that took the form of prediction, *Thou shalt surely die.*[Gen. 2:17.]{.ref}
 
 \(3) To abstain from the tree would be obedience: the knowledge of good as good. To eat of it would be disobedience, and bring the conscious knowledge of evil too. Before eating, the knowledge was theoretical; afterwards it was practical.
 
 [16. How is temptation from without described?]{.q #p126-q16}
 
-\(1) Man had no sinful [ἐπιθυμία]{lang=grc}, or lust, by which he might be *drawn away and enticed:*[Jas. i. 14.]{.ref} only innocent desire for spiritual and sensuous gratification which might become sinful, the natural concupiscence which might turn to *evil concupiscence* ([ἐπιθυμίαν κακήν]{lang=grc}).[Col. iii. 5.]{.ref}
+\(1) Man had no sinful [ἐπιθυμία]{lang=grc}, or lust, by which he might be *drawn away and enticed:*[Jas. 1:14.]{.ref} only innocent desire for spiritual and sensuous gratification which might become sinful, the natural concupiscence which might turn to *evil concupiscence* ([ἐπιθυμίαν κακήν]{lang=grc}).[Col. 3:5.]{.ref}
 
-\(2) The tempter, Satan, himself the original sinner, was permitted to assail that innocent desire, whether spiritual or sensuous: the former by urging *Ye shall be as gods;*[Gen. iii. 5.]{.ref} the latter by acting on the desire to eat the forbidden fruit.
+\(2) The tempter, Satan, himself the original sinner, was permitted to assail that innocent desire, whether spiritual or sensuous: the former by urging *Ye shall be as gods;*[Gen. 3:5.]{.ref} the latter by acting on the desire to eat the forbidden fruit.
 
 [17. Can we understand the process of interior temptation?]{.q #p126-q17}
 
-We cannot; since the only temptation of which we have experience assails a mother lust already in man, *his own lust.*[Jas. i. 14.]{.ref} Our Lord, without that lust, was tempted; but He could not sin, being the Son of God. It is vain therefore to speculate as to a mystery which is unfathomable. Suffice that the mystery stands revealed before us: fact shows that the creature may come to a guilty consciousness of a self separated from God.
+We cannot; since the only temptation of which we have experience assails a mother lust already in man, *his own lust.*[Jas. 1:14.]{.ref} Our Lord, without that lust, was tempted; but He could not sin, being the Son of God. It is vain therefore to speculate as to a mystery which is unfathomable. Suffice that the mystery stands revealed before us: fact shows that the creature may come to a guilty consciousness of a self separated from God.
 
 [18. What was the resulting sin?]{.q #p126-q18}
 
 \(1) In its hidden secret the sin began in listening to another than God; from that moment Satan became virtually the god of this world.
 
-\(2) As we see its working, it was first sensual, *The tree was*[Gen. iii. 6.]{.ref} []{.pb n="127"}*good for food* and *pleasant to the eyes:* and then spiritual, it was *to be desired to make one wise.*
+\(2) As we see its working, it was first sensual, *The tree was*[Gen. 3:6.]{.ref} []{.pb n="127"}*good for food* and *pleasant to the eyes:* and then spiritual, it was *to be desired to make one wise.*
 
-\(3) But in both *the spirit of the mind* must have been,[Eph. iv. 23.]{.ref} then as always, the seat of the transgression.
+\(3) But in both *the spirit of the mind* must have been,[Eph. 4:23.]{.ref} then as always, the seat of the transgression.
 
 [19. In what sense was this the fall of man?]{.q #p127-q19}
 
@@ -140,17 +140,17 @@ We cannot; since the only temptation of which we have experience assails a mothe
 
 [20. Is the beginning of human sin called in Scripture the fall?]{.q #p127-q20}
 
-Indirectly it is. St. Paul teaches that *By the trespass of the one the many died.*[Rom. v. 15.]{.ref} In the apocryphal book of Wisdom this word is translated fall: Wisdom is said to have "preserved the first formed (or protoplast) father of the world, and brought him out of his fall."[Wisd. x. 1.]{.ref} In both places the word is [παράπτωμα]{lang=grc}.
+Indirectly it is. St. Paul teaches that *By the trespass of the one the many died.*[Rom. 5:15.]{.ref} In the apocryphal book of Wisdom this word is translated fall: Wisdom is said to have "preserved the first formed (or protoplast) father of the world, and brought him out of his fall."[Wisd. 10:1.]{.ref} In both places the word is [παράπτωμα]{lang=grc}.
 
 [21. Why then have we spoken of the fall of man or mankind?]{.q #p127-q21}
 
 \(1) Because Adam, the first man, was the natural head of the human race; even as Christ, the last Adam, is its spiritual head.
 
-\(2) Eve *being beguiled fell in the transgression,*[1 Tim. ii. 14.]{.ref} received the first doom and the first promise. She was only *the mother of all living,*[Gen. iii. 20.]{.ref} but Adam was the father and representative of all.
+\(2) Eve *being beguiled fell in the transgression,*[1 Tim. 2:14.]{.ref} received the first doom and the first promise. She was only *the mother of all living,*[Gen. 3:20.]{.ref} but Adam was the father and representative of all.
 
 [22. What was the immediate consequence of the fall?]{.q #p127-q22}
 
-\(1) Man died by separation from God: a mystery known in its effects; (2) he felt the *sting of death*[1 Cor. xv. 56.]{.ref} which is the conscience of sin; (3) he fell under the bondage of Satan, who *had the power of death;*[Heb. ii. 14.]{.ref} (4) and his moral nature became disordered: so that his spirit became enslaved to the flesh, and the world over which he was to rule began to rule over him.
+\(1) Man died by separation from God: a mystery known in its effects; (2) he felt the *sting of death*[1 Cor. 15:56.]{.ref} which is the conscience of sin; (3) he fell under the bondage of Satan, who *had the power of death;*[Heb. 2:14.]{.ref} (4) and his moral nature became disordered: so that his spirit became enslaved to the flesh, and the world over which he was to rule began to rule over him.
 
 ### § 2. Original Sin under the Covenant of Grace
 
@@ -164,29 +164,29 @@ By combining and weighing many particulars, first in the history of the fall, an
 
 [3. What indications have we in the early narrative?]{.q #p128-q3}
 
-\(1) The judgments threatened or predicted were evidently arrested. Though man's body was *dead because of sin,*[Rom. viii. 10.]{.ref} that death was only a coming evil; though his soul was *alienated from the life of God,*[Eph. iv. 18.]{.ref} God came to the sinner and still communed with him; though he fell under the bondage of Satan, he heard it said to Satan, *It*---the seed of the woman---shall *bruise thy head;*[Gen. iii. 15.]{.ref} though he found the earth outside different from the garden whence he was driven, it was yet to sustain the life that was already redeemed.
+\(1) The judgments threatened or predicted were evidently arrested. Though man's body was *dead because of sin,*[Rom. 8:10.]{.ref} that death was only a coming evil; though his soul was *alienated from the life of God,*[Eph. 4:18.]{.ref} God came to the sinner and still communed with him; though he fell under the bondage of Satan, he heard it said to Satan, *It*---the seed of the woman---shall *bruise thy head;*[Gen. 3:15.]{.ref} though he found the earth outside different from the garden whence he was driven, it was yet to sustain the life that was already redeemed.
 
-\(2) While the religious history of Adam and Eve is passed over, we see that the worship of God by sacrifice[Gen. iv. 3.]{.ref} enters into the narrative as an established fact and runs on unbroken. In short, a new method of approach to the Divine Being glides blessedly into the outer world of man's banishment.
+\(2) While the religious history of Adam and Eve is passed over, we see that the worship of God by sacrifice[Gen. 4:3.]{.ref} enters into the narrative as an established fact and runs on unbroken. In short, a new method of approach to the Divine Being glides blessedly into the outer world of man's banishment.
 
 \(3) Thus an unrevealed Saviour seems to intercept the full effects of sin: coming in as it were between the fall and the propagation of the fallen race.
 
 [4. What is the teaching of the New Testament?]{.q #p128-q4}
 
-\(1) Generally that Adam was the type of *Him that was to come:*[Rom. v. 14.]{.ref} not the type of [what]{.sc} should come to his posterity, but a personal type of a personal Antitype.
+\(1) Generally that Adam was the type of *Him that was to come:*[Rom. 5:14.]{.ref} not the type of [what]{.sc} should come to his posterity, but a personal type of a personal Antitype.
 
 \(2) The original transgression and death its penalty are revealed in their full spiritual meaning.
 
 \(3) Every description of original sin as such and every allusion to it is, without exception, connected more or less directly with the grace of the atonement.
 
-\(4) The symbols of the garden of probation have their []{.pb n="129"}interpretation: *The tree of life,*[Rev. ii. 7.]{.ref} and *That old serpent, called the devil and Satan,*[Rev. xii. 9.]{.ref} especially. We gather that the tree of life was the sign or sacrament of immortality; and that exclusion from it shut the human race up to another way of life.
+\(4) The symbols of the garden of probation have their []{.pb n="129"}interpretation: *The tree of life,*[Rev. 2:7.]{.ref} and *That old serpent, called the devil and Satan,*[Rev. 12:9.]{.ref} especially. We gather that the tree of life was the sign or sacrament of immortality; and that exclusion from it shut the human race up to another way of life.
 
 [5. What is the doctrine of the two Adams?]{.q #p129-q5}
 
-Strictly speaking, there is no such doctrine in Scripture. St. Paul once calls the Redeemer *the last Adam,* as distinguished from *the first man Adam:*[1 Cor. xv. 45, 47.]{.ref} and this in reference to the resurrection. *The first man is of the earth, earthy: the second man is of heaven.* Comparing this with other teaching, theology has made Adam and Christ two several heads.
+Strictly speaking, there is no such doctrine in Scripture. St. Paul once calls the Redeemer *the last Adam,* as distinguished from *the first man Adam:*[1 Cor. 15:45, 47.]{.ref} and this in reference to the resurrection. *The first man is of the earth, earthy: the second man is of heaven.* Comparing this with other teaching, theology has made Adam and Christ two several heads.
 
 [6. How far does the parallel hold?]{.q #p129-q6}
 
-\(1) If *in the Christ,* the last Adam at the end of the race, *all shall be made alive,* even as *in Adam,*[1 Cor. xv. 22.]{.ref} at the beginning of the race, *all die,* the two heads must each include all mankind.
+\(1) If *in the Christ,* the last Adam at the end of the race, *all shall be made alive,* even as *in Adam,*[1 Cor. 15:22.]{.ref} at the beginning of the race, *all die,* the two heads must each include all mankind.
 
 \(2) But, while the race receives some benefit from its better Head, He is really the Father only of a new humanity, spiritually and not naturally receiving life from Him. And it is the relation between that universal benefit and this more limited one which concerns the doctrine of original sin.
 
@@ -196,13 +196,13 @@ Strictly speaking, there is no such doctrine in Scripture. St. Paul once calls t
 
 St. Paul, in what may be called the classical chapter on the subject of sin, unfolds its genesis in the following way:
 
-\(1) In a fivefold gradation, he traces it to Adam. *Through one man sin entered into the world, and death through sin; and* so *death passed unto all men, for that* (or, *on the ground that*) *all sinned.*[Rom. v. 12---19.]{.ref} They did not die for their own sin, yet sin was imputed to them in its consequences *from Adam unto Moses, even over them that had not sinned after the likeness of Adam's transgression.* More specifically, *by the trespass of the one the many died;* and still more so, *the judgment came of one unto condemnation.* And that condemnation was death []{.pb n="130"}in full sway: *by one man's offence death reigned by one.* And upon all the race: *by the offence of one it came upon all men to condemnation:* and many were *made sinners.*
+\(1) In a fivefold gradation, he traces it to Adam. *Through one man sin entered into the world, and death through sin; and* so *death passed unto all men, for that* (or, *on the ground that*) *all sinned.*[Rom. 5:12---19.]{.ref} They did not die for their own sin, yet sin was imputed to them in its consequences *from Adam unto Moses, even over them that had not sinned after the likeness of Adam's transgression.* More specifically, *by the trespass of the one the many died;* and still more so, *the judgment came of one unto condemnation.* And that condemnation was death []{.pb n="130"}in full sway: *by one man's offence death reigned by one.* And upon all the race: *by the offence of one it came upon all men to condemnation:* and many were *made sinners.*
 
-\(2) Beginning with the second of the five, St. Paul introduces *Him that was to come,* and *the gift by the grace of the* [one man]{.sc};[Rom. v. 14---19.]{.ref} which came *of many trespasses unto justification,* or an act of original righteousness parallel with original condemnation; through which they that make it their own *shall reign in life by One, Jesus Christ.* For *by the obedience of One shall,* in this higher sense, *many be made righteous.*
+\(2) Beginning with the second of the five, St. Paul introduces *Him that was to come,* and *the gift by the grace of the* [one man]{.sc};[Rom. 5:14---19.]{.ref} which came *of many trespasses unto justification,* or an act of original righteousness parallel with original condemnation; through which they that make it their own *shall reign in life by One, Jesus Christ.* For *by the obedience of One shall,* in this higher sense, *many be made righteous.*
 
-\(3) And all this follows a fourfold description of the character of universal sin as in man, each description being connected with the atonement: *While we were yet* [weak]{.sc}, *in due season Christ died for the* [ungodly]{.sc}. *While we were yet* [sinners]{.sc} *Christ died for us. While we were* [enemies]{.sc}, *we were reconciled to God.*[Rom. v. 6, 8, 10.]{.ref} The cross is in the middle of the four.
+\(3) And all this follows a fourfold description of the character of universal sin as in man, each description being connected with the atonement: *While we were yet* [weak]{.sc}, *in due season Christ died for the* [ungodly]{.sc}. *While we were yet* [sinners]{.sc} *Christ died for us. While we were* [enemies]{.sc}, *we were reconciled to God.*[Rom. 5:6, 8, 10.]{.ref} The cross is in the middle of the four.
 
-\(4) Throughout the whole [the gift]{.sc} *by the* [grace]{.sc} *of the One Man*[Rom. v. 15.]{.ref} reigns and governs the doctrine. The [grace]{.sc} is the fountain opened for sin and uncleanness at the beginning of the world; and the [gift]{.sc}, the Free Gift, is that grace in its first and most universal form.
+\(4) Throughout the whole [the gift]{.sc} *by the* [grace]{.sc} *of the One Man*[Rom. 5:15.]{.ref} reigns and governs the doctrine. The [grace]{.sc} is the fountain opened for sin and uncleanness at the beginning of the world; and the [gift]{.sc}, the Free Gift, is that grace in its first and most universal form.
 
 [8. Is this doctrine of original condemnation and grace taught only by St. Paul and in this chapter alone?]{.q #p130-q8}
 
@@ -230,27 +230,27 @@ They may be classed under three heads: (1) those which represent the benefit of 
 
 [13. Show the bearing of the first.]{.q #p131-q13}
 
-It is said that the sacrificial Lamb was *foreknown indeed before the foundation of the world, and slain from the foundation of the world.*[1 Peter i. 20.]{.ref}[Rev. xiii. 8.]{.ref} The benefit of the atonement is twofold as it respects the world: as a propitiation it abolished the condemnation of the race, and as an atonement or reconciliation it procured the Spirit of grace.
+It is said that the sacrificial Lamb was *foreknown indeed before the foundation of the world, and slain from the foundation of the world.*[1 Peter 1:20.]{.ref}[Rev. 13:8.]{.ref} The benefit of the atonement is twofold as it respects the world: as a propitiation it abolished the condemnation of the race, and as an atonement or reconciliation it procured the Spirit of grace.
 
 [14. May we call this a restoration of the Spirit?]{.q #p131-q14}
 
-It is better to say that the Spirit was not totally withdrawn. The Son, in whose image man was made, did not leave the race, though He is said to be a Gift to man.[John iii. 16, iv. 10.]{.ref} So the Spirit did not leave the race, though He also is said to be a Gift.[John vii. 39.]{.ref} The *gift* ([δωρεά]{lang=grc}) applies to both, though in this passage it refers rather to release from condemnation.[Rom. v. 15---17.]{.ref}
+It is better to say that the Spirit was not totally withdrawn. The Son, in whose image man was made, did not leave the race, though He is said to be a Gift to man.[John 3:16, 4:10.]{.ref} So the Spirit did not leave the race, though He also is said to be a Gift.[John 7:39.]{.ref} The *gift* ([δωρεά]{lang=grc}) applies to both, though in this passage it refers rather to release from condemnation.[Rom. 5:15---17.]{.ref}
 
 [15. What evidence do we find in the history of the fall?]{.q #p131-q15}
 
-The consciousness of guilt in our first parents was also the sense of shame: *they knew that they were naked* and *hid themselves.*[Gen. iii. 7, 8.]{.ref} This does not permit the thought of an entire death of the spiritual nature: shame is the dawn of repentance.
+The consciousness of guilt in our first parents was also the sense of shame: *they knew that they were naked* and *hid themselves.*[Gen. 3:7, 8.]{.ref} This does not permit the thought of an entire death of the spiritual nature: shame is the dawn of repentance.
 
 [16. What in the early development of sin?]{.q #p131-q16}
 
-We see that, though *every imagination of the thoughts of* []{.pb n="132"}*his heart was only evil continually,*[Gen. vi. 5, 3.]{.ref} yet the Spirit of God strove with the sinner: *My Spirit shall not always judge in man; in their wandering they are flesh.* Here it is probable that the flesh has the full meaning which our Saviour gave it.
+We see that, though *every imagination of the thoughts of* []{.pb n="132"}*his heart was only evil continually,*[Gen. 6:5, 3.]{.ref} yet the Spirit of God strove with the sinner: *My Spirit shall not always judge in man; in their wandering they are flesh.* Here it is probable that the flesh has the full meaning which our Saviour gave it.
 
 [17. And what in general allusions to original depravity in the Old Testament?]{.q #p132-q17}
 
-Two may here stand for many: that of Job, *Who can bring a clean thing out of an unclean? Not one;*[Job xiv. 4.]{.ref} and that of David, *In sin did my mother conceive me.*[Ps. li. 5.]{.ref} But these and all like them make inbred sin ground of appeal to the mercy of God, as if the very depravity had a claim upon compassion.
+Two may here stand for many: that of Job, *Who can bring a clean thing out of an unclean? Not one;*[Job 14:4.]{.ref} and that of David, *In sin did my mother conceive me.*[Ps. 51:5.]{.ref} But these and all like them make inbred sin ground of appeal to the mercy of God, as if the very depravity had a claim upon compassion.
 
 [18. What is the Saviour's testimony above referred to?]{.q #p132-q18}
 
-\(1) *That which is born of the flesh is flesh.*[John iii. 6.]{.ref} Here we must note two things: that original depravity is called the flesh as in the beginning of human history; and that our Lord introduces this inherited bias only to parallel it with the new birth: *That which is born of the Spirit is spirit.* Thus, as we have seen that the testimonies to original condemnation are bound up with those of an original relief, so original depravity is bound up with original provision to neutralise it. (2) When our Lord said, *If ye then being evil know how to give good gifts unto your children,*[Matt. vii. 11.]{.ref} He most clearly asserted both original sin and original grace in human nature.
+\(1) *That which is born of the flesh is flesh.*[John 3:6.]{.ref} Here we must note two things: that original depravity is called the flesh as in the beginning of human history; and that our Lord introduces this inherited bias only to parallel it with the new birth: *That which is born of the Spirit is spirit.* Thus, as we have seen that the testimonies to original condemnation are bound up with those of an original relief, so original depravity is bound up with original provision to neutralise it. (2) When our Lord said, *If ye then being evil know how to give good gifts unto your children,*[Matt. 7:11.]{.ref} He most clearly asserted both original sin and original grace in human nature.
 
 [19. What influence has this on the doctrine?]{.q #p132-q19}
 
@@ -258,11 +258,11 @@ It shows that something is left in man for redemption to work upon; that the ima
 
 [20. What justifies our attributing this to the influence of the Holy Spirit?]{.q #p132-q20}
 
-He is and ever has been the Administrator of the mediatorial work of Christ; and as He is *the Spirit of grace*[Heb. x. 29.]{.ref} all tendencies to good must come from Him.
+He is and ever has been the Administrator of the mediatorial work of Christ; and as He is *the Spirit of grace*[Heb. 10:29.]{.ref} all tendencies to good must come from Him.
 
 []{.pb n="133"}[21. What light does this shed upon human nature?]{.q #p133-q21}
 
-It shows that it was not utterly marred; and explains how the *inward man*[Rom. vii. 22.]{.ref} still remained, not without the germ of good. It accounts also for the Gentiles having *the work of the law written in their hearts,*[Rom. ii. 15.]{.ref} and gives their true force to St. Paul's words: *though He be not far from each one of us.*[Acts xvii. 27, 22.]{.ref}
+It shows that it was not utterly marred; and explains how the *inward man*[Rom. 7:22.]{.ref} still remained, not without the germ of good. It accounts also for the Gentiles having *the work of the law written in their hearts,*[Rom. 2:15.]{.ref} and gives their true force to St. Paul's words: *though He be not far from each one of us.*[Acts 17:27, 22.]{.ref}
 
 [22. How does it bear on the freedom of the will?]{.q #p133-q22}
 
@@ -270,11 +270,11 @@ The freedom of the will, strictly speaking, was unaffected by the fall; though a
 
 [23. What terms are used in the New Testament to define original sin as depravity?]{.q #p133-q23}
 
-Sin generally, as when this is said to have *reigned in death;*[Rom. v. 21.]{.ref} but it is spoken of by St. Paul as *My flesh,* or the *Law in my members,*[Rom. vii. 23.]{.ref} or *The carnal mind.*[Rom. viii. 7.]{.ref} It is not selfishness, nor the old man: the former is a manifestation of the flesh, and the latter connotes figuratively its growth to maturity.
+Sin generally, as when this is said to have *reigned in death;*[Rom. 5:21.]{.ref} but it is spoken of by St. Paul as *My flesh,* or the *Law in my members,*[Rom. 7:23.]{.ref} or *The carnal mind.*[Rom. 8:7.]{.ref} It is not selfishness, nor the old man: the former is a manifestation of the flesh, and the latter connotes figuratively its growth to maturity.
 
 [24. Then the flesh is the main definition?]{.q #p133-q24}
 
-Yes, the flesh has two meanings in Scripture: human nature as in the body of transitoriness, and in that sense our Saviour *partook of the same;*[Heb. ii. 14.]{.ref} human nature as swayed by sin, and our Lord came only *in the likeness of sinful flesh.*[Rom. viii. 3.]{.ref}
+Yes, the flesh has two meanings in Scripture: human nature as in the body of transitoriness, and in that sense our Saviour *partook of the same;*[Heb. 2:14.]{.ref} human nature as swayed by sin, and our Lord came only *in the likeness of sinful flesh.*[Rom. 8:3.]{.ref}
 
 ### § 3. Original and Actual Sin
 
@@ -288,7 +288,7 @@ It is said to be present but latent until the law awakens it: there is a time wh
 
 []{.pb n="134"}[3. How does St. Paul assert this?]{.q #p134-q3}
 
-In Romans vii., which contains as it were the history of sin in man, he says that he was *alive apart from the law once,* but *sin revived and I died.*[Rom. vii. 9.]{.ref} *For through the law cometh the knowledge of sin:*[Rom. iii. 20.]{.ref} in a certain sense this is as true in every man of his race as in Adam himself.
+In Romans 7, which contains as it were the history of sin in man, he says that he was *alive apart from the law once,* but *sin revived and I died.*[Rom. 7:9.]{.ref} *For through the law cometh the knowledge of sin:*[Rom. 3:20.]{.ref} in a certain sense this is as true in every man of his race as in Adam himself.
 
 [4. But does not this make the appearance of sin in the individual his own fall?]{.q #p134-q4}
 
@@ -308,7 +308,7 @@ Life is not more diversified than the sin of life. But there are certain princip
 
 \(3) Viewed as to law, sin is of commission or omission; it is also voluntary or involuntary: this last being subdivided into sins of ignorance, precipitancy, and infirmity.
 
-\(4) In respect to temptation, sin is *the lust of the flesh,* or *the lust of the eyes,* or *the vainglory of life.*[1 John ii. 16.]{.ref}
+\(4) In respect to temptation, sin is *the lust of the flesh,* or *the lust of the eyes,* or *the vainglory of life.*[1 John 2:16.]{.ref}
 
 [7. What may be said of such a classification?]{.q #p134-q7}
 
@@ -316,23 +316,23 @@ That all sins are manifestations of one and the selfsame []{.pb n="135"}principl
 
 [8. What is the Scriptural doctrine as to the degrees of sin?]{.q #p135-q8}
 
-In both Testaments degrees of guilt are recognised: (1) in the Old, we read of secret sins and presumptuous sins; of sins for which atonement was accepted and of sins for which the Levitical economy provided no remission. (2) In the New, our Lord speaks of the debtor of *five hundred pence* and of *fifty;*[Luke vii. 41.]{.ref} and, still more expressly, of him that had *the greater sin.*[John xix. 11.]{.ref}
+In both Testaments degrees of guilt are recognised: (1) in the Old, we read of secret sins and presumptuous sins; of sins for which atonement was accepted and of sins for which the Levitical economy provided no remission. (2) In the New, our Lord speaks of the debtor of *five hundred pence* and of *fifty;*[Luke 7:41.]{.ref} and, still more expressly, of him that had *the greater sin.*[John 19:11.]{.ref}
 
 [9. How does the New Testament apply this truth?]{.q #p135-q9}
 
-\(1) To show that Divine mercy, through the great atonement, extends to all transgression: the Divine charity that *shall cover a multitude of sins*[Jas. v. 20.]{.ref} as the pattern of the human.
+\(1) To show that Divine mercy, through the great atonement, extends to all transgression: the Divine charity that *shall cover a multitude of sins*[Jas. 5:20.]{.ref} as the pattern of the human.
 
 \(2) To direct our thought to the one centre and source of all evil: the fountain which must be cleansed.
 
-\(3) To impress on us that, notwithstanding the tolerance of God, *whosoever shall keep the whole law, and yet stumble in one point, he is become guilty of all.*[Jas. ii. 10.]{.ref}
+\(3) To impress on us that, notwithstanding the tolerance of God, *whosoever shall keep the whole law, and yet stumble in one point, he is become guilty of all.*[Jas. 2:10.]{.ref}
 
 [10. What is taught as to the progress and stages of sin?]{.q #p135-q10}
 
-\(1) That acts of transgression form the general character and specific habits: towards this every deed contributes, however insensibly, in those who become *accustomed to do evil.*[Jer. xiii. 23.]{.ref}
+\(1) That acts of transgression form the general character and specific habits: towards this every deed contributes, however insensibly, in those who become *accustomed to do evil.*[Jer. 13:23.]{.ref}
 
-\(2) That resistance to grace strengthens the power to resist: till men become *branded in their own conscience*[1 Tim. iv. 2.]{.ref} and always *resist the Holy Ghost.*[Acts vii. 51.]{.ref}
+\(2) That resistance to grace strengthens the power to resist: till men become *branded in their own conscience*[1 Tim. 4:2.]{.ref} and always *resist the Holy Ghost.*[Acts 7:51.]{.ref}
 
-\(3) Sin then becomes either insensibility or hypocrisy or blasphemy: three stages, or different forms of the final stage, which are distinguished in Scripture. The first denotes that the heart is *hardened by the deceitfulness of sin;*[Heb. iii. 13.]{.ref} the second, that indifference to Divine things makes a pretence to honour them; and the third utters the feeling of the heart in impious contempt of God and religion.
+\(3) Sin then becomes either insensibility or hypocrisy or blasphemy: three stages, or different forms of the final stage, which are distinguished in Scripture. The first denotes that the heart is *hardened by the deceitfulness of sin;*[Heb. 3:13.]{.ref} the second, that indifference to Divine things makes a pretence to honour them; and the third utters the feeling of the heart in impious contempt of God and religion.
 
 \(4) And these issue in what the Scriptures call hardening []{.pb n="136"}or reprobation; which is the anticipation in this world of the final sentence: sin and punishment united in one.
 
@@ -340,11 +340,11 @@ In both Testaments degrees of guilt are recognised: (1) in the Old, we read of s
 
 The sentence, already passed, upon the sin against the Holy Ghost: as that sin is generally called which is thrice in the New Testament excluded from hope.
 
-\(1) By our Saviour, who says: *Whosoever shall blaspheme against the Holy Spirit hath never forgiveness, but is guilty of an eternal sin.*[Mark iii. 29.]{.ref} This is the rejection of the last and clearest manifestation of God the Holy Trinity.
+\(1) By our Saviour, who says: *Whosoever shall blaspheme against the Holy Spirit hath never forgiveness, but is guilty of an eternal sin.*[Mark 3:29.]{.ref} This is the rejection of the last and clearest manifestation of God the Holy Trinity.
 
-\(2) In the Epistle to the Hebrews those who do not *press on unto perfection,* but reject the Saviour and *put Him to an open shame,* are for ever unforgiven, because *there remaineth no more a sacrifice for sins:*[Heb. vi. 1, 6, x. 26.]{.ref} they renounce the only refuge.
+\(2) In the Epistle to the Hebrews those who do not *press on unto perfection,* but reject the Saviour and *put Him to an open shame,* are for ever unforgiven, because *there remaineth no more a sacrifice for sins:*[Heb. 6:1, 6, 10:26.]{.ref} they renounce the only refuge.
 
-\(3) And therefore, in St. John's language, they commit *a sin unto death,*[1 John v. 16.]{.ref} for which the apostle does not exhort us to pray.
+\(3) And therefore, in St. John's language, they commit *a sin unto death,*[1 John 5:16.]{.ref} for which the apostle does not exhort us to pray.
 
 [12. Is such a sin consistent with probation under the infinite mercy of God?]{.q #p136-q12}
 
@@ -352,7 +352,7 @@ In each instance the sin is supposed to shut itself from mercy. But no man can c
 
 [13. What is the character of sin in the regenerate?]{.q #p136-q13}
 
-Strictly speaking, it is reduced to original sin: for *whosoever is begotten of God doeth no sin.*[1 John iii. 9.]{.ref} That original sin is [the flesh]{.sc} which, in its first expression of itself, *lusteth against the Spirit;* but the regenerate have *crucified the flesh, with the passions and the lusts thereof;*[Gal. v. 17, 24.]{.ref} and this gives their sin a peculiar character and aggravation. But for such sins there is a special intercession: *We have an Advocate with the Father.*[1 John ii. 1.]{.ref}
+Strictly speaking, it is reduced to original sin: for *whosoever is begotten of God doeth no sin.*[1 John 3:9.]{.ref} That original sin is [the flesh]{.sc} which, in its first expression of itself, *lusteth against the Spirit;* but the regenerate have *crucified the flesh, with the passions and the lusts thereof;*[Gal. 5:17, 24.]{.ref} and this gives their sin a peculiar character and aggravation. But for such sins there is a special intercession: *We have an Advocate with the Father.*[1 John 2:1.]{.ref}
 
 [14. How are actual sins effectually done away?]{.q #p136-q14}
 
@@ -360,7 +360,7 @@ Only by the removal of the sin that is behind all.
 
 [15. Meanwhile is sin imputed to the regenerate?]{.q #p136-q15}
 
-*There is therefore now no condemnation to them that are in Christ Jesus.*[Rom. viii. 1.]{.ref} But the evil that remains "hath of itself the []{.pb n="137"}nature of sin," requiring the constant virtue of the blood which *cleanseth us from all sin,*[1 John i. 7.]{.ref} and the constant exercise of penitence.
+*There is therefore now no condemnation to them that are in Christ Jesus.*[Rom. 8:1.]{.ref} But the evil that remains "hath of itself the []{.pb n="137"}nature of sin," requiring the constant virtue of the blood which *cleanseth us from all sin,*[1 John 1:7.]{.ref} and the constant exercise of penitence.
 
 ### § 4. Historical[^p137-1]
 
@@ -494,7 +494,7 @@ It holds rightly that there is no liberty of indifference in the human will, whi
 
 \(3) It is not supposed that sin is a new entity in the soul: the essentials of human nature are unimpaired.
 
-\(4) The redemption of the whole race, as determined before sin began and beginning with it, is the one solution given for our present estate of probation. The *Fountain opened*[Zech. xiii. 1.]{.ref} in Paradise itself *for sin and for uncleanness* may have two historical meanings given to it: one for the origin of the evil, the other for the origin of the remedy. But this leads to the next Book.
+\(4) The redemption of the whole race, as determined before sin began and beginning with it, is the one solution given for our present estate of probation. The *Fountain opened*[Zech. 13:1.]{.ref} in Paradise itself *for sin and for uncleanness* may have two historical meanings given to it: one for the origin of the evil, the other for the origin of the remedy. But this leads to the next Book.
 
 [^p127-1]: NY: New York reads "And passive" in place of "It was passive."
 [^p127-2]: Tr.: "A falling aside," "a trespass."

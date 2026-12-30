@@ -8,7 +8,7 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 # The Sign Immanuel
 
-> "And they shall call His name Immanuel."—[[Matt]{.sc}. i. 23.]{.epi}
+> "And they shall call His name Immanuel."—[[Matt]{.sc}. 1:23.]{.epi}
 
 Twice this wonderful word occurs in Holy Scripture: once in the Old Testament prophecy, and once in the New Testament fulfilment; once in Isaiah and once in St. Matthew. On this glad day we have to do only with the fulfilment. But there is one thing connected with the prophecy that will give us our keynote. When it pleased Jehovah to encourage King Ahaz by his servant the prophet—at the time that the King was in sore distress about the invasion of his enemies—He bade him ask any sign "either in the depth or in the height." The hypocritical king would not tempt God by choosing a sign for himself. Then the Lord gave him the sign of the birth of a son of a virgin: a sign that was to him both encouragement and warning. Who that child, the typical Immanuel, was we need not ask. Suffice that the profound meaning of the sign was for the distant future. This day tells us its unfathomable meaning.
 
@@ -56,6 +56,6 @@ Since the incarnation, God is in the midst of us in the person of the Son throug
 
 Thus I have endeavoured to explain the wonderful sign which the Old Testament gave to the New, which the prophet gave to the evangelist, and which the Holy Spirit gives to us on this festival. What multitudes are this day considering the sign under what variety of aspects! Most of them, however, regard the Infant alone; and it seems almost treason against the majesty of the day to think of any other than the Babe of Bethlehem. Let us too pay our homage to the Child. But let us pay it as those did who came from the East with their gifts. What was it that made them bring to Bethlehem their gold and frankincense and myrrh? Did they bring them to a mere human babe? Assuredly not. They were taught by the Spirit to see in that New-born One the Eternal Son of God. They indeed said that they were come to []{.pb n="132"}Him "who was born King of the Jews." But we doubt not that they saw in the Child Jesus more than the King of the Jews. At any rate, if they did not, we do; and pay our Christmas homage to the Infant of days who is at the same time Immanuel, God with us: to Whom with the Father and the Holy Ghost be glory for ever!
 
-[^p120-1]: Ed.: The print has "Ahab," here and on p. 124. The sign was given to Ahaz ([Isa. vii. 10-14]{.iref}), whom Pope names rightly on p. 116.
+[^p120-1]: Ed.: The print has "Ahab," here and on p. 124. The sign was given to Ahaz ([Isa. 7:10-14]{.iref}), whom Pope names rightly on p. 116.
 
 [^p124-1]: Ed.: The print has "Ahab." See the note on p. 120.

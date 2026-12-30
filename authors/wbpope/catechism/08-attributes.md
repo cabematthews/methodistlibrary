@@ -34,7 +34,7 @@ It means that it is the dignity of the human mind to be capable of at least thin
 
 [2. What qualification is here necessary?]{.q #p77-q2}
 
-It must be remembered that the same revelation which speaks of God as in Himself unconditioned or absolute or []{.pb n="78"}unrelated to things, speaks of Him as having internal relations. But the internal properties of the Divine essence---His unity and triune subsistences---are not attributes. The only exception might seem to be love; but that is called the very nature of God: *God is love,* and *Love is of God* ([ἐκ]{lang=grc}[^p78-1]).[1 John iv. 8, 7.]{.ref}
+It must be remembered that the same revelation which speaks of God as in Himself unconditioned or absolute or []{.pb n="78"}unrelated to things, speaks of Him as having internal relations. But the internal properties of the Divine essence---His unity and triune subsistences---are not attributes. The only exception might seem to be love; but that is called the very nature of God: *God is love,* and *Love is of God* ([ἐκ]{lang=grc}[^p78-1]).[1 John 4:8, 7.]{.ref}
 
 [3. Which then are the absolute attributes?]{.q #p78-q3}
 
@@ -46,23 +46,23 @@ Together they express in human language our conception of an incomprehensible es
 
 [5. How is the spirituality of God taught?]{.q #p78-q5}
 
-In the Old Testament as opposed to materiality. Our Lord's new revelation is, *God is spirit:*[John iv. 24.]{.ref} His only definition.
+In the Old Testament as opposed to materiality. Our Lord's new revelation is, *God is spirit:*[John 4:24.]{.ref} His only definition.
 
 [6. What attributes hang upon this?]{.q #p78-q6}
 
-Personality: God is a Spirit [Whom]{.sc} we must worship as *the Father* in spirit,[John iv. 23.]{.ref} and He is *the Father of spirits.*[Heb. xii. 9.]{.ref} Immutability or simplicity of nature: *Who only hath immortality.*[1 Tim. vi. 16.]{.ref} But here the term [nature]{.sc} is not so appropriate as [essence]{.sc}.
+Personality: God is a Spirit [Whom]{.sc} we must worship as *the Father* in spirit,[John 4:23.]{.ref} and He is *the Father of spirits.*[Heb. 12:9.]{.ref} Immutability or simplicity of nature: *Who only hath immortality.*[1 Tim. 6:16.]{.ref} But here the term [nature]{.sc} is not so appropriate as [essence]{.sc}.
 
 [7. How is the infinity of God taught?]{.q #p78-q7}
 
-In the scripture as immensity, in relation, or rather out of relation, to space: *Behold, heaven and the heaven of heavens cannot contain Thee;*[2 Chron. vi. 18.]{.ref}[Gen. xxi. 33.]{.ref} and eternity, in relation, or out of relation, to time: He is *the everlasting God,* or *the God of eternity.* Hence springs the self-sufficiency of the Divine essence, as being absolute: *I am the First and I am the Last, and beside Me there is no God.*[Isa. xliv. 6.]{.ref} His being is therefore necessary being. And from all this follows the Divine unity, as an attribute: there can be only one such Being.
+In the scripture as immensity, in relation, or rather out of relation, to space: *Behold, heaven and the heaven of heavens cannot contain Thee;*[2 Chron. 6:18.]{.ref}[Gen. 21:33.]{.ref} and eternity, in relation, or out of relation, to time: He is *the everlasting God,* or *the God of eternity.* Hence springs the self-sufficiency of the Divine essence, as being absolute: *I am the First and I am the Last, and beside Me there is no God.*[Isa. 44:6.]{.ref} His being is therefore necessary being. And from all this follows the Divine unity, as an attribute: there can be only one such Being.
 
 []{.pb n="79"}[8. Is then the infinity of God only a negative idea?]{.q #p79-q8}
 
-The term infinite has a negative form, but infinity in the human mind is its highest positive idea: we measure limitation by it, and do not measure it by limitation. *He hath set eternity in their heart:*[Eccles. iii. 11.]{.ref} the deepest mystery in our nature.
+The term infinite has a negative form, but infinity in the human mind is its highest positive idea: we measure limitation by it, and do not measure it by limitation. *He hath set eternity in their heart:*[Eccles. 3:11.]{.ref} the deepest mystery in our nature.
 
 [9. Are these attributes ascribed to the Trinity?]{.q #p79-q9}
 
-The Son is *the Lord, the Spirit,*[2 Cor. iii. 18.]{.ref} Who by *Eternal Spirit offered Himself.*[Heb. ix. 14.]{.ref} The Third Person is revealed preeminently by this name. And of the Son it is said that all things outside of the Divine essence are the works of His hands: *They shall be changed; but Thou art the same.*[Heb. i. 12.]{.ref} The self-sufficiency of God is that of the Three Persons in eternal communion; having in Themselves the possibilities of the created universe and of the [absolute]{.sc} attributes becoming [relative]{.sc}.
+The Son is *the Lord, the Spirit,*[2 Cor. 3:18.]{.ref} Who by *Eternal Spirit offered Himself.*[Heb. 9:14.]{.ref} The Third Person is revealed preeminently by this name. And of the Son it is said that all things outside of the Divine essence are the works of His hands: *They shall be changed; but Thou art the same.*[Heb. 1:12.]{.ref} The self-sufficiency of God is that of the Three Persons in eternal communion; having in Themselves the possibilities of the created universe and of the [absolute]{.sc} attributes becoming [relative]{.sc}.
 
 [10. What is the sum on this subject?]{.q #p79-q10}
 
@@ -100,15 +100,15 @@ It takes the lead in creation, as the Triune will; it contradicts pantheism; it 
 
 [8. What is the relation of omnipotence to this?]{.q #p80-q8}
 
-It is expressed thus, *He hath done whatsoever He hath pleased;*[Jer. xxxii. 17.]{.ref}[Psalm cxv. 3.]{.ref} but not all that He can do is it God's will to do. Omnipotence is assigned to the Supreme [via causalitatis]{.sc}[^p80-1]; it simply accounts for all that is. Hence it is impressed on our minds in our idea of causation; everything has its cause, and the [First Cause]{.sc} is the will of God executed by omnipotence, the attribute which ministers to His will. Hence, further, every difficulty that can arise here must be carried higher: to what we call purpose in God as the Holy Trinity.
+It is expressed thus, *He hath done whatsoever He hath pleased;*[Jer. 32:17.]{.ref}[Psalm 115:3.]{.ref} but not all that He can do is it God's will to do. Omnipotence is assigned to the Supreme [via causalitatis]{.sc}[^p80-1]; it simply accounts for all that is. Hence it is impressed on our minds in our idea of causation; everything has its cause, and the [First Cause]{.sc} is the will of God executed by omnipotence, the attribute which ministers to His will. Hence, further, every difficulty that can arise here must be carried higher: to what we call purpose in God as the Holy Trinity.
 
 []{.pb n="81"}[9. How does scripture treat the Divine Omnipresence?]{.q #p81-q9}
 
-God is present in all His Divinity everywhere: *Do not I fill heaven and earth?*[Jer. xxiii. 24.]{.ref} But it is better to say that all things are present to God: *In Him we live and move and have our being.*[Acts xvii. 28.]{.ref}
+God is present in all His Divinity everywhere: *Do not I fill heaven and earth?*[Jer. 23:24.]{.ref} But it is better to say that all things are present to God: *In Him we live and move and have our being.*[Acts 17:28.]{.ref}
 
 [10. And how is Omniscience related to this?]{.q #p81-q10}
 
-\(1) The universal presence of God is essentially His universal knowledge: *All things are naked and laid open*[Heb. iv. 13.]{.ref} before His eyes. (2) The God of eternity, becoming the God of time, knows the past and the future as such: remembrance, observation, and foreknowledge belong to Him whose *understanding is infinite,*[Ps. cxlvii. 5.]{.ref} or beyond reckoning. (3) The most impressive aspect of the attribute is the foreknowledge that is bound up with what man calls contingency.
+\(1) The universal presence of God is essentially His universal knowledge: *All things are naked and laid open*[Heb. 4:13.]{.ref} before His eyes. (2) The God of eternity, becoming the God of time, knows the past and the future as such: remembrance, observation, and foreknowledge belong to Him whose *understanding is infinite,*[Ps. 147:5.]{.ref} or beyond reckoning. (3) The most impressive aspect of the attribute is the foreknowledge that is bound up with what man calls contingency.
 
 [11. What is Wisdom as an attribute of God?]{.q #p81-q11}
 
@@ -116,11 +116,11 @@ It is ascribed by God to Himself as the use of that infinite understanding in th
 
 [12. And what is Goodness?]{.q #p81-q12}
 
-The lovingkindness which wills the welfare of the creature as such. *The earth is full of the goodness of the Lord.*[Ps. xxxiii. 5.]{.ref} It has many names, as signifying the diffusive kind-ness which is *over all His works.*[Ps. cxlv. 9.]{.ref} The existence of evil may be thought to conflict with this. But without reason; for *the goodness of God endureth continually*[Ps. lii. 1.]{.ref} in contending with sin and its consequences. The origin of evil is sealed from us.
+The lovingkindness which wills the welfare of the creature as such. *The earth is full of the goodness of the Lord.*[Ps. 33:5.]{.ref} It has many names, as signifying the diffusive kind-ness which is *over all His works.*[Ps. 145:9.]{.ref} The existence of evil may be thought to conflict with this. But without reason; for *the goodness of God endureth continually*[Ps. 52:1.]{.ref} in contending with sin and its consequences. The origin of evil is sealed from us.
 
 [13. Are all these attributes assigned to the Three Persons?]{.q #p81-q13}
 
-In the Old Testament the Word or Wisdom of God and His Spirit represent all the Divine attributes in the creaturely universe. In the New Testament Christ is *the power of God and the wisdom of God;*[1 Cor. i. 24.]{.ref} while *the Spirit searcheth all things, yea, the deep things of God.*[1 Cor. ii. 10.]{.ref} But both the Son and the Spirit are in the economies of creation and redemption regarded rather as the Agents by Whom the attributes are exercised. Moreover, the Son in His estate of humiliation displays them []{.pb n="82"}no further than they are capable of being manifested in human nature. Though as Divine He has all the perfections of Deity, omnipotence, omnipresence, and omniscience are limited by the sphere of His incarnate work.
+In the Old Testament the Word or Wisdom of God and His Spirit represent all the Divine attributes in the creaturely universe. In the New Testament Christ is *the power of God and the wisdom of God;*[1 Cor. 1:24.]{.ref} while *the Spirit searcheth all things, yea, the deep things of God.*[1 Cor. 2:10.]{.ref} But both the Son and the Spirit are in the economies of creation and redemption regarded rather as the Agents by Whom the attributes are exercised. Moreover, the Son in His estate of humiliation displays them []{.pb n="82"}no further than they are capable of being manifested in human nature. Though as Divine He has all the perfections of Deity, omnipotence, omnipresence, and omniscience are limited by the sphere of His incarnate work.
 
 ### § 3. Moral Attributes; or, Attributes related to the Moral Creature
 
@@ -170,7 +170,7 @@ In two ways: (1) As the attribute which expresses the separation of God from all
 
 [3. How then are sinners partakers of His holiness?]{.q #p83-q3}
 
-Through the intervention of atonement only. *Ye shall be holy; for I am holy!*[1 Pet. i. 16, 22.]{.ref} is said to those who have purified their souls in the way ordained of God. The atonement at once protects Divine holiness and restores it to man.
+Through the intervention of atonement only. *Ye shall be holy; for I am holy!*[1 Pet. 1:16, 22.]{.ref} is said to those who have purified their souls in the way ordained of God. The atonement at once protects Divine holiness and restores it to man.
 
 [4. How is the justice of God related to this?]{.q #p83-q4}
 
@@ -194,7 +194,7 @@ By theories of righteousness which make it simply the conformity of God to His o
 
 [7. What is its defence?]{.q #p84-q7}
 
-\(1) This current idea of righteousness will not suit many passages of scripture: especially that one which speaks *of the righteous judgment of God, Who will render to every man according to his works.*[Rom. ii. 5, 6.]{.ref}
+\(1) This current idea of righteousness will not suit many passages of scripture: especially that one which speaks *of the righteous judgment of God, Who will render to every man according to his works.*[Rom. 2:5, 6.]{.ref}
 
 \(2) There are other attributes, and names of attributes, which express that softer idea of righteousness.
 
@@ -210,9 +210,9 @@ In two ways: (1) as the attribute that provides salvation; and (2) administers t
 
 [2. Does love in God supremely provide and administer salvation?]{.q #p84-q2}
 
-\(1) Not as of necessity: for it is displayed only on conditions. *Herein is love .... that He loved us and sent His Son to be the propitiation for our sins.*[1 John iv. 10.]{.ref} And hence it is only shewn to man in Christ: it is reserved for the atonement.
+\(1) Not as of necessity: for it is displayed only on conditions. *Herein is love .... that He loved us and sent His Son to be the propitiation for our sins.*[1 John 4:10.]{.ref} And hence it is only shewn to man in Christ: it is reserved for the atonement.
 
-\(2) But it is supreme: as sending the Greatest Gift;[John iii. 16.]{.ref} as throwing always the restraint of mercy over the judgment of []{.pb n="85"}God;[Jas. ii. 13.]{.ref} and thus presiding over the beginning and the end of redemption, though not as silencing righteousness.
+\(2) But it is supreme: as sending the Greatest Gift;[John 3:16.]{.ref} as throwing always the restraint of mercy over the judgment of []{.pb n="85"}God;[Jas. 2:13.]{.ref} and thus presiding over the beginning and the end of redemption, though not as silencing righteousness.
 
 [3. What forms does love take?]{.q #p85-q3}
 

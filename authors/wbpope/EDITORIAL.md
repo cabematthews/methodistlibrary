@@ -7,16 +7,17 @@
 | Large-type summary statement | `::: thesis` ... `:::` |
 | Pope's smallest run-in heads (when a fifth heading level is already in use) | `[Wonderful Works of God]{.minor-head}` |
 | Margin topic note | `[Spirituality.]{.side}` at the point where it stands |
-| Margin scripture reference | `[John iv. 24.]{.ref}` after the words it stands beside |
+| Margin scripture reference | `[John 4:24.]{.ref}` after the words it stands beside |
 | Small capitals | `[God is Spirit]{.sc}` |
-| Reference of a discourse's text | `[1 [John]{.sc} v. 10.]{.epi}` after the text |
-| Scripture reference that does not name its book | `[verse 12]{.iref to="Rom. ix. 12"}`: says what it means, for the Scripture index (see below) |
+| Reference of a discourse's text | `[1 [John]{.sc} 5:10.]{.epi}` after the text |
+| Scripture reference that does not name its book | `[verse 12]{.iref to="Rom. 9:12"}`: says what it means, for the Scripture index (see below) |
+| Reference that keeps its Roman numerals, because it is quoted as printed | `[Rom. xv. 19]{.as-printed}`; not needed where it stands alone in quotation marks in an editor's note |
 | Italic (scripture quotations, emphasis) | `*...*` as printed |
 | Greek / Hebrew | `[...]{lang=grc}` / `[...]{lang=he}` |
 | Original page break | `[]{.pb n="288"}` at the first word of the page |
 | Paragraph label (for 1875 comparison) | `[]{#label}` at the start of the paragraph, or at the word where a passage matching 1875 begins; the same label in both editions ; two labels together (`[]{#a}[]{#b}`) mark two 1875 paragraphs joined in the second edition; a second-edition paragraph with no 1875 match still gets its own label (from its margin note) |
 | Question in the Higher Catechism | `[2. Then is the testimony to the Trinity a testimony also to the Unity?]{.q #p72-q2}`: page and number; a number that occurs twice on a page (because a new section begins there) takes `b`, then `c` |
-| Scripture passage set at the head of a prayer (*The Prayers of St. Paul*) | `> "..."—[1 Thess. iii. 12, 13.]{.epi}` |
+| Scripture passage set at the head of a prayer (*The Prayers of St. Paul*) | `> "..."—[1 Thess. 3:12, 13.]{.epi}` |
 | Editorial note | footnote beginning `Ed.:` |
 | Translation | footnote beginning `Tr.:` |
 | New York 1881 difference | footnote beginning `NY:` |
@@ -28,15 +29,15 @@
 
 `site/scripture.py` finds the references by itself: in the margin, in the running text, in headings and in the author's notes. The same file serves the Methodist Library (`site/scripture.py` in cabematthews/methodistlibrary): when one copy is changed, change the other. Only a few things have to be marked in the text:
 
-- A reference that does not name its book: `[verse 12]{.iref to="Rom. ix. 12"}`, `[21.]{.ref to="1 Cor. i. 21"}`. The word printed stays as it is.
+- A reference that does not name its book: `[verse 12]{.iref to="Rom. 9:12"}`, `[21.]{.ref to="1 Cor. 1:21"}`. The word printed stays as it is.
 - Something that is not a Scripture reference, or must stay out: `{.iref to=""}`.
-- The text of a sermon and the verses that a commentary explains: `{.epi}`, or `{.iref .main to="1 John i. 1"}`. Their pages are in bold in the index.
+- The text of a sermon and the verses that a commentary explains: `{.epi}`, or `{.iref .main to="1 John 1:1"}`. Their pages are in bold in the index.
 - An editor's note counts only where the reference in it is marked `{.iref}`, where it holds nothing but references, or where it is a translation (`Tr.:`). These pages stand in square brackets in the index.
 
 Quotations that carry no reference, in the text or in a note, are not in the index.
 
 ## Rules (decided with Rev. Matthews, Dec. 2026)
-1. Keep Pope's spelling, capitals, punctuation and his form of scripture references ("2 Chron. vi. 18.").
+1. Keep Pope's spelling, capitals and punctuation.
 2. Rejoin words broken at line ends; keep Pope's own hyphens.
 3. Fix OCR misreadings silently. Every change to what the printer set is footnoted.
 4. Every editorial judgment call is footnoted where it is made, with the evidence.
@@ -47,6 +48,7 @@ Quotations that carry no reference, in the text or in a note, are not in the ind
 9. A full stop missing at the end of a side-note (where the printer dropped it) is supplied without a note.
 10. Running heads, printer's signatures and the volume contents pages are not reproduced (contents are regenerated).
 11. Where the editor is sure the text is wrong (for example a scripture reference that does not match the verse quoted), it is corrected in the text even if both printings agree, and the original reading is given in the note. Where there is doubt, the text is left as printed and the doubt noted.
+12. Scripture references have the chapter in Arabic numerals, with a colon before the verse ("Rom. 8:3, 4"), where the old printings have Roman numerals ("Rom. viii. 3, 4"). Pope's names and abbreviations for the books of the Bible, and the order and punctuation of the verses, are kept. This change is not footnoted. A reference that a note quotes as a misprint or a variant of a printing stays as printed. References to other books than the Bible (and the Apocrypha) keep their Roman numerals. `site/arabic.py` makes the change, and `site/arabic.py --check` lists any that were missed. (Decided with Rev. Matthews, 29 December 2026.)
 
 ## How New York is collated
 Every page of New York is compared word for word with London by machine (OCR text of both scans), and every word that differs is checked against the page images. Differences in punctuation alone, or a stop missing through worn type, are hard to catch this way: where one is noticed on the images it is footnoted, but the collation does not claim to be complete for punctuation. The OCR reads the margins poorly, so margin references are compared by machine only roughly; any margin reference that looks wrong in London is checked on the New York page image.

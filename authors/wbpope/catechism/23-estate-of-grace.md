@@ -22,15 +22,15 @@ It is so: always remembering, however, that the state of nature is itself more o
 
 [3. How is this state described in the New Testament?]{.q #p222-q3}
 
-As *The grace wherein we stand,*[Rom. v. 2.]{.ref} or *Our common salvation,*[Jude 3.]{.ref} or *The communion of the Holy Spirit,*[2 Cor. xiii. 14.]{.ref}[^p222-1] or our being *In Christ.*[2 Cor. v. 17.]{.ref}
+As *The grace wherein we stand,*[Rom. 5:2.]{.ref} or *Our common salvation,*[Jude 3.]{.ref} or *The communion of the Holy Spirit,*[2 Cor. 13:14.]{.ref}[^p222-1] or our being *In Christ.*[2 Cor. 5:17.]{.ref}
 
 [4. Are there no other terms or phrases that describe it?]{.q #p222-q4}
 
-Less directly, and in more special relations, it is said to be *Receiving the reconciliation,*[Rom. v. 11.]{.ref} or *Having the life,*[1 John v. 12.]{.ref} or possessing *The firstfruits of the Spirit.*[Rom. viii. 23.]{.ref}
+Less directly, and in more special relations, it is said to be *Receiving the reconciliation,*[Rom. 5:11.]{.ref} or *Having the life,*[1 John 5:12.]{.ref} or possessing *The firstfruits of the Spirit.*[Rom. 8:23.]{.ref}
 
 [5. What is specially meant by the state of grace?]{.q #p222-q5}
 
-St. Paul says that *by faith we have had our access into this grace wherein we stand:*[Rom. v. 2.]{.ref} all the words are emphatic, and teach that grace is a sphere or state into which penitent believers are admitted, which they occupy together, and in which they prepare for glory. Grace was given outside, or we could not have entered; but *grace reigns*[Rom. v. 21.]{.ref} within. Hence it is said that we are *not under law, but under grace.*[Rom. vi. 14.]{.ref} The grace that brought Christ to us and us to Christ here puts on its perfection and imparts its highest gifts.
+St. Paul says that *by faith we have had our access into this grace wherein we stand:*[Rom. 5:2.]{.ref} all the words are emphatic, and teach that grace is a sphere or state into which penitent believers are admitted, which they occupy together, and in which they prepare for glory. Grace was given outside, or we could not have entered; but *grace reigns*[Rom. 5:21.]{.ref} within. Hence it is said that we are *not under law, but under grace.*[Rom. 6:14.]{.ref} The grace that brought Christ to us and us to Christ here puts on its perfection and imparts its highest gifts.
 
 []{.pb n="223"}[6. What is the leading idea in the word Grace?]{.q #p223-q6}
 
@@ -48,11 +48,11 @@ They are procured by the virtue of the death of Christ toward God. That virtue t
 
 [9. How are they one in our union with Christ?]{.q #p223-q9}
 
-\(1) We are to *become the righteousness of God in Him;*[2 Cor. v. 21.]{.ref} and are accepted through *His grace, which He freely bestowed on us in the Beloved.*[Eph. i. 6.]{.ref} (2) *If any man is in Christ, he is a new creature;*[2 Cor. v. 17.]{.ref}[^p223-2] and (3) we are *sanctified in Christ Jesus.*[1 Cor. i. 2.]{.ref}
+\(1) We are to *become the righteousness of God in Him;*[2 Cor. 5:21.]{.ref} and are accepted through *His grace, which He freely bestowed on us in the Beloved.*[Eph. 1:6.]{.ref} (2) *If any man is in Christ, he is a new creature;*[2 Cor. 5:17.]{.ref}[^p223-2] and (3) we are *sanctified in Christ Jesus.*[1 Cor. 1:2.]{.ref}
 
 [10. Does all this mean that these blessings are given for Christ's sake?]{.q #p223-q10}
 
-"For Christ's sake" is in Scripture simply "in Christ:" *As God also in Christ forgave you.*[Eph. iv. 32.]{.ref} Both ideas are sacred; but that of union with Christ implies that the believer is really one with Christ in the virtue of His atoning death to sin and in the virtue of His life-giving Spirit. This is the deepest earthly mystery of grace.
+"For Christ's sake" is in Scripture simply "in Christ:" *As God also in Christ forgave you.*[Eph. 4:32.]{.ref} Both ideas are sacred; but that of union with Christ implies that the believer is really one with Christ in the virtue of His atoning death to sin and in the virtue of His life-giving Spirit. This is the deepest earthly mystery of grace.
 
 []{.pb n="224"}[11. Is there then no consecutive order in the communication of these blessings?]{.q #p224-q11}
 
@@ -120,11 +120,11 @@ Usually they are; but a few, such as faith and love, belong to the phraseology o
 
 [2. Is not Christianity made, here at the outset, too legal?]{.q #p226-q2}
 
-The Saviour came not *to destroy the law;* He bids us to seek first the kingdom of God and *His righteousness.*[Matt. v. 17; vi. 33.]{.ref} And St. Paul says that in the Gospel *we establish law.*[Rom. iii. 31.]{.ref} The substance of Christianity is *the perfect law, the law of liberty.*[James i. 25.]{.ref}
+The Saviour came not *to destroy the law;* He bids us to seek first the kingdom of God and *His righteousness.*[Matt. 5:17; 6:33.]{.ref} And St. Paul says that in the Gospel *we establish law.*[Rom. 3:31.]{.ref} The substance of Christianity is *the perfect law, the law of liberty.*[James 1:25.]{.ref}
 
 [3. Does not the Gospel, having delivered us from the sentence of the law, train us to a perfection independent of law?]{.q #p226-q3}
 
-No: for the whole business of religion, from beginning to end, is transacted in the mediatorial court; *that the requirement* (or *righteousness*) *of the law might be fulfilled in us.*[Rom. viii. 4.]{.ref} Christianity makes its children *bondservants unto righteousness:*[Rom. vi. 18.]{.ref} though the service is perfect freedom.
+No: for the whole business of religion, from beginning to end, is transacted in the mediatorial court; *that the requirement* (or *righteousness*) *of the law might be fulfilled in us.*[Rom. 8:4.]{.ref} Christianity makes its children *bondservants unto righteousness:*[Rom. 6:18.]{.ref} though the service is perfect freedom.
 
 #### § 2. Righteousness
 
@@ -134,11 +134,11 @@ The state or character which is conformed to the standard of the Divine law. Tha
 
 [2. Can fallen man thus satisfy the law?]{.q #p226-q2b}
 
-He cannot satisfy it save by suffering its penalty. He is by nature both condemned and without strength: *under the law.*[Rom. vi. 14.]{.ref}
+He cannot satisfy it save by suffering its penalty. He is by nature both condemned and without strength: *under the law.*[Rom. 6:14.]{.ref}
 
 []{.pb n="227"}[3. How is the phrase "righteousness of God" used in the New Testament?]{.q #p227-q3}
 
-To signify that new and special righteousness which in the gospel God provides and accepts. This righteousness of God is called the righteousness of Christ and the righteousness of faith as opposed to man's [own]{.sc} righteousness[Rom. x. 3.]{.ref} and to that of *the law* or of *works.*[Phil. iii. 9.]{.ref}
+To signify that new and special righteousness which in the gospel God provides and accepts. This righteousness of God is called the righteousness of Christ and the righteousness of faith as opposed to man's [own]{.sc} righteousness[Rom. 10:3.]{.ref} and to that of *the law* or of *works.*[Phil. 3:9.]{.ref}
 
 [4. In what sense is it a special righteousness?]{.q #p227-q4}
 
@@ -150,7 +150,7 @@ Through the virtue of Christ's atoning satisfaction, righteousness is imputed to
 
 [6. Is it then Christ's righteousness as well as the righteousness of God?]{.q #p227-q6}
 
-The phrase "righteousness of Christ" is never used; nor is that said to be imputed. But He is *made unto us righteousness,*[1 Cor. i. 30.]{.ref} and we *are made the righteousness of God in Him.*[2 Cor. v. 21.]{.ref}
+The phrase "righteousness of Christ" is never used; nor is that said to be imputed. But He is *made unto us righteousness,*[1 Cor. 1:30.]{.ref} and we *are made the righteousness of God in Him.*[2 Cor. 5:21.]{.ref}
 
 [7. Is there here any real difference?]{.q #p227-q7}
 
@@ -166,7 +166,7 @@ First, it is put to the account of all the world in that God is reconciled to th
 
 [10. What is that righteousness of Christ which is reckoned to us in its benefit?]{.q #p228-q10}
 
-His one great obedience, active and passive,---these being essentially one,---whereby He is *the Lord our righteousness.*[Jer. xxiii. 6.]{.ref}[^p228-1]
+His one great obedience, active and passive,---these being essentially one,---whereby He is *the Lord our righteousness.*[Jer. 23:6.]{.ref}[^p228-1]
 
 [11. Is the personal righteousness of Christ Himself reckoned to the believer as his own?]{.q #p228-q11}
 
@@ -182,15 +182,15 @@ Yes: it is the Divine method of placing man at all points and for ever in his ri
 
 [14. In what sense was this called a new method?]{.q #p228-q14}
 
-Its grounds and nature are fully revealed only in the Gospel; but this righteousness alone has been valid and sufficient in all ages. Through the mediation of Jesus not yet manifested God has been Just and the Justifier of all from the beginning who put their trust in Him. St. Paul says that this method, *apart from law,* is yet *witnessed by the law and the prophets:*[Rom. iii. 21.]{.ref} that is, by all Scripture. Faith in the Redeemer, revealed or unrevealed, has been the principle of acceptance from the first.
+Its grounds and nature are fully revealed only in the Gospel; but this righteousness alone has been valid and sufficient in all ages. Through the mediation of Jesus not yet manifested God has been Just and the Justifier of all from the beginning who put their trust in Him. St. Paul says that this method, *apart from law,* is yet *witnessed by the law and the prophets:*[Rom. 3:21.]{.ref} that is, by all Scripture. Faith in the Redeemer, revealed or unrevealed, has been the principle of acceptance from the first.
 
 []{.pb n="229"}[15. What particular proof of this does St. Paul give?]{.q #p229-q15}
 
-His chief illustration is Abraham: *to Abraham his faith was reckoned for righteousness;* who *received the sign of circumcision, a seal of the righteousness of the faith which he had while in uncircumcision:[^p229-1] that he might be the father of all them that believe.*[Rom. iv. 9, 11.]{.ref} St. James uses the same illustration.[Jas. ii. 23.]{.ref}
+His chief illustration is Abraham: *to Abraham his faith was reckoned for righteousness;* who *received the sign of circumcision, a seal of the righteousness of the faith which he had while in uncircumcision:[^p229-1] that he might be the father of all them that believe.*[Rom. 4:9, 11.]{.ref} St. James uses the same illustration.[Jas. 2:23.]{.ref}
 
 [16. Was not the righteousness of faith before Abraham?]{.q #p229-q16}
 
-From the beginning faith was the condition of acceptance and the strength of all obedience. Noah *became heir of the righteousness which is according to faith.*[Heb. xi. 7.]{.ref}
+From the beginning faith was the condition of acceptance and the strength of all obedience. Noah *became heir of the righteousness which is according to faith.*[Heb. 11:7.]{.ref}
 
 [17. What was in early times the specific object of this faith?]{.q #p229-q17}
 
@@ -202,7 +202,7 @@ In the epistle to the Romans chiefly, which is much occupied with the judicial a
 
 [19. Give an analysis of that verse.]{.q #p229-q19}
 
-It speaks (1) of *the righteousness of God;*[Rom. i. 16, 17, 19.]{.ref} as (2) revealed *in the gospel* as a righteousness through Christ; and (3) as a righteousness only to believers, whether Jew or Greek: being a righteousness originating as to God from faith, and as to man operating *by faith unto faith;* attested by the prophet's word, *But the righteous shall live by faith;* and finally a revelation not only of mercy but of *the power of God unto salvation,* unto righteousness internal and external.
+It speaks (1) of *the righteousness of God;*[Rom. 1:16, 17, 19.]{.ref} as (2) revealed *in the gospel* as a righteousness through Christ; and (3) as a righteousness only to believers, whether Jew or Greek: being a righteousness originating as to God from faith, and as to man operating *by faith unto faith;* attested by the prophet's word, *But the righteous shall live by faith;* and finally a revelation not only of mercy but of *the power of God unto salvation,* unto righteousness internal and external.
 
 [20. Is this epistle occupied only with righteousness?]{.q #p229-q20}
 
@@ -214,31 +214,31 @@ That is its leading theme; but as it proceeds it connects Christian righteousnes
 
 [1. In what way is the relation of righteousness to faith expressed?]{.q #p230-q1}
 
-We read of (1) righteousness *through faith* ([διά]{lang=grc});[Rom. iii. 22.]{.ref} (2) righteousness *from faith* ([ἐκ]{lang=grc});[Rom. ix. 30.]{.ref} (3) righteousness *of faith* (the genitive);[Rom. iv. 11.]{.ref} (4) righteousness *according to faith* ([κατά]{lang=grc});[Heb. xi. 7.]{.ref} (5) righteousness of God *on faith* ([ἐπί]{lang=grc}).[Phil. iii. 9.]{.ref} Never, of course, "on account of" ([διά]{lang=grc} with the accusative): as if faith were the ground.
+We read of (1) righteousness *through faith* ([διά]{lang=grc});[Rom. 3:22.]{.ref} (2) righteousness *from faith* ([ἐκ]{lang=grc});[Rom. 9:30.]{.ref} (3) righteousness *of faith* (the genitive);[Rom. 4:11.]{.ref} (4) righteousness *according to faith* ([κατά]{lang=grc});[Heb. 11:7.]{.ref} (5) righteousness of God *on faith* ([ἐπί]{lang=grc}).[Phil. 3:9.]{.ref} Never, of course, "on account of" ([διά]{lang=grc} with the accusative): as if faith were the ground.
 
 [2. These indicate faith as the instrument generally; but what is the more precise relation of faith to righteousness?]{.q #p230-q2}
 
-It is exhibited in two ways. (1) Faith is reckoned for righteousness: *to him that worketh not, but believeth on Him that justifieth the ungodly, his faith is reckoned for righteousness.*[Rom. iv. 5.]{.ref} The ungodly who believes is treated as if he were not ungodly: his faith is the only obedience he can render, and it stands in the stead of all other righteousness at the moment of his acceptance. (2) Righteousness, however, is not reckoned to the faith, but to the man who believes: *Abraham believed God, and it was reckoned to him for righteousness.*[Rom. iv. 3.]{.ref} This latter way of stating the same truth guards the former.
+It is exhibited in two ways. (1) Faith is reckoned for righteousness: *to him that worketh not, but believeth on Him that justifieth the ungodly, his faith is reckoned for righteousness.*[Rom. 4:5.]{.ref} The ungodly who believes is treated as if he were not ungodly: his faith is the only obedience he can render, and it stands in the stead of all other righteousness at the moment of his acceptance. (2) Righteousness, however, is not reckoned to the faith, but to the man who believes: *Abraham believed God, and it was reckoned to him for righteousness.*[Rom. 4:3.]{.ref} This latter way of stating the same truth guards the former.
 
 [3. What terms are used for the application of this blessing?]{.q #p230-q3}
 
-\(1) God is said to justify; that is, to pronounce or declare righteous, [δικαιοῦν]{lang=grc}. *It is God that justifieth, who is he that shall condemn?*[Rom. viii. 33.]{.ref} Here this [δικαιῶν]{lang=grc}[^p230-1] is the exact opposite of [κατακρίνων]{lang=grc}[^p230-2], as it usually is throughout Scripture. (2) God pronounces a sentence of justification, [δικαίωσις]{lang=grc}. *Who was delivered up for our trespasses, and was raised for our justification,*[Rom. iv. 25.]{.ref} [διὰ τὴν δικαίωσιν ἡμῶν]{lang=grc}: not that Christ was raised to justify us; but His resurrection declared that His death was the valid meritorious ground justifying or warranting the act of our justification. (3) God is said to pardon the sinner or remit his penalty or not impute his sin: these meaning the same. *Blessed are they whose iniquities are forgiven. Blessed is the man to whom the Lord will not reckon sin.*[Rom. iv. 7, 8.]{.ref}
+\(1) God is said to justify; that is, to pronounce or declare righteous, [δικαιοῦν]{lang=grc}. *It is God that justifieth, who is he that shall condemn?*[Rom. 8:33.]{.ref} Here this [δικαιῶν]{lang=grc}[^p230-1] is the exact opposite of [κατακρίνων]{lang=grc}[^p230-2], as it usually is throughout Scripture. (2) God pronounces a sentence of justification, [δικαίωσις]{lang=grc}. *Who was delivered up for our trespasses, and was raised for our justification,*[Rom. 4:25.]{.ref} [διὰ τὴν δικαίωσιν ἡμῶν]{lang=grc}: not that Christ was raised to justify us; but His resurrection declared that His death was the valid meritorious ground justifying or warranting the act of our justification. (3) God is said to pardon the sinner or remit his penalty or not impute his sin: these meaning the same. *Blessed are they whose iniquities are forgiven. Blessed is the man to whom the Lord will not reckon sin.*[Rom. 4:7, 8.]{.ref}
 
 []{.pb n="231"}[4. State clearly the distinction between pardon, remission, and justification.]{.q #p231-q4}
 
-\(1) Pardon rests upon the sinner, and is expressed as the free bestowment of grace: [ἐχαρίσατο]{lang=grc}, *He frankly forgave.*[Luke vii. 42.]{.ref} *Grace, which He freely bestowed on us in the Beloved.*[Eph. i. 6.]{.ref} (2) Remission refers to the guilt or debt or penalty of sin not exacted: [ἀφιέναι]{lang=grc}, and [ἄφεσις]{lang=grc}[^p231-1], the most frequent of all. (3) Justification is the regarding that forgiven person, whose debt is remitted, as being also in the position of a righteous person. This is the strict meaning of an imputation of righteousness.
+\(1) Pardon rests upon the sinner, and is expressed as the free bestowment of grace: [ἐχαρίσατο]{lang=grc}, *He frankly forgave.*[Luke 7:42.]{.ref} *Grace, which He freely bestowed on us in the Beloved.*[Eph. 1:6.]{.ref} (2) Remission refers to the guilt or debt or penalty of sin not exacted: [ἀφιέναι]{lang=grc}, and [ἄφεσις]{lang=grc}[^p231-1], the most frequent of all. (3) Justification is the regarding that forgiven person, whose debt is remitted, as being also in the position of a righteous person. This is the strict meaning of an imputation of righteousness.
 
 [5. Who is the dispenser of justification?]{.q #p231-q5}
 
-*It is God that justifieth*[Rom. viii. 33.]{.ref}[^p231-2] as the Judge in the mediatorial court. Our Lord forgave sins; but when the economy of mediation is fully revealed it is [in Him]{.sc} *every one that believeth is justified,*[Acts xiii. 39.]{.ref} not "by Him;" *God also* [in Christ]{.sc} *forgave us,*[Eph. iv. 32.]{.ref} which has been translated and read as "for Christ's sake."
+*It is God that justifieth*[Rom. 8:33.]{.ref}[^p231-2] as the Judge in the mediatorial court. Our Lord forgave sins; but when the economy of mediation is fully revealed it is [in Him]{.sc} *every one that believeth is justified,*[Acts 13:39.]{.ref} not "by Him;" *God also* [in Christ]{.sc} *forgave us,*[Eph. 4:32.]{.ref} which has been translated and read as "for Christ's sake."
 
 [6. What is the specific object on which justifying faith rests?]{.q #p231-q6}
 
-\(1) Formally stated, and according to the theory of the covenant of grace, it rests *on Him that raised Jesus our Lord from the dead, who was delivered up for our trespasses, and was raised for our justification:* the Father accepts His Son's sacrifice for us, proves this by His Son's resurrection, and as the just consequence exercises the judicial act of [δικαίωσις]{lang=grc}. (2) But habitually the object is *Jesus Christ* Himself; and once it is God *that justifieth the ungodly,*[Rom. iii. 22; iv. 5.]{.ref} this "strange act" being His glory in redemption, and the prerogative of the mediatorial court: its most ancient and sacred tradition.
+\(1) Formally stated, and according to the theory of the covenant of grace, it rests *on Him that raised Jesus our Lord from the dead, who was delivered up for our trespasses, and was raised for our justification:* the Father accepts His Son's sacrifice for us, proves this by His Son's resurrection, and as the just consequence exercises the judicial act of [δικαίωσις]{lang=grc}. (2) But habitually the object is *Jesus Christ* Himself; and once it is God *that justifieth the ungodly,*[Rom. 3:22; 4:5.]{.ref} this "strange act" being His glory in redemption, and the prerogative of the mediatorial court: its most ancient and sacred tradition.
 
 [7. Is not the blood of Christ the object of this faith?]{.q #p231-q7}
 
-St. Paul speaks of our *being now justified by,* or *in, His blood*[Rom. v. 9.]{.ref} as the great first deliverance, which is ground of confidence that we shall be saved from future wrath. "Faith in His blood" is a phrase that does not certainly occur; we should rather read: *Whom God set forth a propitiation in His blood, through faith, to shew His righteousness.*[Rom. iii. 25.]{.ref}[^p231-3] Our reliance is on the blood of Christ, but still more directly on Himself: faith passes by every other object and seeks only the Lord.
+St. Paul speaks of our *being now justified by,* or *in, His blood*[Rom. 5:9.]{.ref} as the great first deliverance, which is ground of confidence that we shall be saved from future wrath. "Faith in His blood" is a phrase that does not certainly occur; we should rather read: *Whom God set forth a propitiation in His blood, through faith, to shew His righteousness.*[Rom. 3:25.]{.ref}[^p231-3] Our reliance is on the blood of Christ, but still more directly on Himself: faith passes by every other object and seeks only the Lord.
 
 []{.pb n="232"}
 
@@ -254,7 +254,7 @@ It may be said that the imputation of righteousness or non-imputation of sin mus
 
 [3. What is the strict meaning of imparted righteousness?]{.q #p232-q3}
 
-It is given in the terms of the new covenant: *I will put My laws into their mind, and on their heart also I will write them.*[Heb. viii. 10.]{.ref}[^p232-1] Again, the new nature *hath been created in righteousness.*[Eph. iv. 24.]{.ref}
+It is given in the terms of the new covenant: *I will put My laws into their mind, and on their heart also I will write them.*[Heb. 8:10.]{.ref}[^p232-1] Again, the new nature *hath been created in righteousness.*[Eph. 4:24.]{.ref}
 
 [4. Does not this connect righteousness with regeneration?]{.q #p232-q4}
 
@@ -262,7 +262,7 @@ Yes: it has already been seen that it is the regenerate soul which is both made 
 
 [5. What terms are used for the pursuit of this righteousness?]{.q #p232-q5}
 
-It is called obedience in principle: * And hereby we know that we know Him, if we keep His commandments.*[1 John ii. 3.]{.ref} The sum and strength of this obedience is love: *Love therefore is the fulfilment of law.*[Rom. xiii. 10.]{.ref} And the result is practical righteousness: *He that doeth righteousness is righteous.*[1 John iii. 7.]{.ref}
+It is called obedience in principle: * And hereby we know that we know Him, if we keep His commandments.*[1 John 2:3.]{.ref} The sum and strength of this obedience is love: *Love therefore is the fulfilment of law.*[Rom. 13:10.]{.ref} And the result is practical righteousness: *He that doeth righteousness is righteous.*[1 John 3:7.]{.ref}
 
 []{.pb n="233"}[6. But is not this anticipating Christian ethics?]{.q #p233-q6}
 
@@ -270,23 +270,23 @@ Yes, in some measure: doctrine and morality go together. This righteousness, how
 
 [7. How is this seen?]{.q #p233-q7}
 
-\(1) Faith embraces the promise of the virtue of the blood of Jesus *to cleanse us from all unrighteousness;*[1 John i. 9.]{.ref} and (2) *faith working through love*[Gal. v. 6.]{.ref} is reckoned for a perfect fulfilment of all law. Together these passages show that the internal righteousness is given or administered by the Spirit to faith.
+\(1) Faith embraces the promise of the virtue of the blood of Jesus *to cleanse us from all unrighteousness;*[1 John 1:9.]{.ref} and (2) *faith working through love*[Gal. 5:6.]{.ref} is reckoned for a perfect fulfilment of all law. Together these passages show that the internal righteousness is given or administered by the Spirit to faith.
 
 [8. What is the extent of attainment permitted to the hope and desire of faith?]{.q #p233-q8}
 
-*That the righteousness* (or *requirement*) *of the law might be fulfilled in us.*[Rom. viii. 4.]{.ref}[^p233-1] The standard is *even as He is righteous.*[1 John iii. 7.]{.ref} These classical passages also shew that the righteousness of the inner man is a gift that must come from above.
+*That the righteousness* (or *requirement*) *of the law might be fulfilled in us.*[Rom. 8:4.]{.ref}[^p233-1] The standard is *even as He is righteous.*[1 John 3:7.]{.ref} These classical passages also shew that the righteousness of the inner man is a gift that must come from above.
 
 #### § 5. Faith and Works
 
 [1. How is the relation of faith and works exhibited?]{.q #p233-q1}
 
-\(1) Faith is opposed to works as meritorious, and the formula is: *A man is not justified by works of law, but only through faith in Jesus Christ.*[Gal. ii. 16.]{.ref}[^p233-2]
+\(1) Faith is opposed to works as meritorious, and the formula is: *A man is not justified by works of law, but only through faith in Jesus Christ.*[Gal. 2:16.]{.ref}[^p233-2]
 
-\(2) Faith lives only in its works, and the formula is: *Faith without works is dead.*[Jas. ii. 26.]{.ref}
+\(2) Faith lives only in its works, and the formula is: *Faith without works is dead.*[Jas. 2:26.]{.ref}
 
-\(3) Faith is justified and approved by works, and the formula is: *I will shew thee my faith by my works.*[Jas. ii. 18.]{.ref}[^p233-3]
+\(3) Faith is justified and approved by works, and the formula is: *I will shew thee my faith by my works.*[Jas. 2:18.]{.ref}[^p233-3]
 
-\(4) Faith is perfected in works, and the formula is: *By works was faith made perfect.*[Jas. ii. 22.]{.ref}
+\(4) Faith is perfected in works, and the formula is: *By works was faith made perfect.*[Jas. 2:22.]{.ref}
 
 [2. How may this be otherwise stated?]{.q #p233-q2}
 
@@ -294,15 +294,15 @@ The texts given above justify us in saying that works are (1) the result of fait
 
 [3. What works are excluded from justification and in what sense?]{.q #p233-q3}
 
-\(1) All that flows from the sinner and is his *own righteousness*[Phil. iii. 9.]{.ref} []{.pb n="234"}must be below the requirement of the law, and therefore be rejected as a ground of justification.
+\(1) All that flows from the sinner and is his *own righteousness*[Phil. 3:9.]{.ref} []{.pb n="234"}must be below the requirement of the law, and therefore be rejected as a ground of justification.
 
-\(2) Any righteousness *of the law,*[Phil. iii. 9.]{.ref} of any law whatever, must be insufficient ground of justification, on account of past transgression which law never forgets.
+\(2) Any righteousness *of the law,*[Phil. 3:9.]{.ref} of any law whatever, must be insufficient ground of justification, on account of past transgression which law never forgets.
 
 [4. What works are necessary for justification and in what sense are they necessary?]{.q #p234-q4}
 
-\(1) All those which spring from Christ and *the power of His resurrection,*[Phil. iii. 10.]{.ref} or the virtue of His life within the believer.
+\(1) All those which spring from Christ and *the power of His resurrection,*[Phil. 3:10.]{.ref} or the virtue of His life within the believer.
 
-\(2) All those that show the special kind of obedience which is the condition of present and future and final acceptance.[Heb. v. 9.]{.ref}
+\(2) All those that show the special kind of obedience which is the condition of present and future and final acceptance.[Heb. 5:9.]{.ref}
 
 [5. What then do we mean in saying that justification is by faith only?]{.q #p234-q5}
 
@@ -310,7 +310,7 @@ That (1) faith excludes the righteousness of our own works; (2) it simply approp
 
 [6. How do works show the life of faith?]{.q #p234-q6}
 
-In two ways: (1) living faith is the faith of a living or regenerate soul and *worketh through love;*[Gal. v. 6.]{.ref} (2) living faith unites with Christ and must produce the fruits which declare His indwelling. *He that abideth in Me and I in him, the same beareth much fruit.*[John xv. 5.]{.ref}
+In two ways: (1) living faith is the faith of a living or regenerate soul and *worketh through love;*[Gal. 5:6.]{.ref} (2) living faith unites with Christ and must produce the fruits which declare His indwelling. *He that abideth in Me and I in him, the same beareth much fruit.*[John 15:5.]{.ref}
 
 [7. Does not this discountenance the thought of a distinct imputation of Christ's active righteousness?]{.q #p234-q7}
 
@@ -318,7 +318,7 @@ Most certainly. Before union with Him we must think of no other obedience than H
 
 [8. How is all this illustrated in Abraham the Father and Pattern of believers?]{.q #p234-q8}
 
-By St. Paul and St. James respectively, and independently of each other. (1) Both represent the justification of Abraham as a declaration or reckoning of righteousness, quoting the same phrase, [ἐλογίσθη αὐτῷ εἰς δικαιοσύνην]{lang=grc}[^p234-1]:[Rom. iv. 22.]{.ref} St. James indeed quoting it more fully.[Jas. ii. 23.]{.ref} (2) St. Paul refers to the time when []{.pb n="235"}Abraham's faith was only *looking unto the promise of God;*[Rom. iv. 20.]{.ref} St. James's to a time when *faith wrought with his works.* (3) St. James gives the solution: *By works was faith made perfect,*[Jas. ii. 22.]{.ref} [ἐτελειώθη]{lang=grc}. The principle of faith in Gen. xv.[Gen. xv. 6.]{.ref} was developed into its issues in Gen. xxii.[Gen. xxii. 9.]{.ref} But it was the same faith and the same righteousness of faith.
+By St. Paul and St. James respectively, and independently of each other. (1) Both represent the justification of Abraham as a declaration or reckoning of righteousness, quoting the same phrase, [ἐλογίσθη αὐτῷ εἰς δικαιοσύνην]{lang=grc}[^p234-1]:[Rom. 4:22.]{.ref} St. James indeed quoting it more fully.[Jas. 2:23.]{.ref} (2) St. Paul refers to the time when []{.pb n="235"}Abraham's faith was only *looking unto the promise of God;*[Rom. 4:20.]{.ref} St. James's to a time when *faith wrought with his works.* (3) St. James gives the solution: *By works was faith made perfect,*[Jas. 2:22.]{.ref} [ἐτελειώθη]{lang=grc}. The principle of faith in Gen. 15[Gen. 15:6.]{.ref} was developed into its issues in Gen. 22.[Gen. 22:9.]{.ref} But it was the same faith and the same righteousness of faith.
 
 [9. What is the difference between the two apostles as to living faith?]{.q #p235-q9}
 
@@ -326,7 +326,7 @@ St. Paul makes living faith the soul which quickens works otherwise dead; St. Ja
 
 [10. How does St. John harmonise the two views?]{.q #p235-q10}
 
-By this warning: *Little children, let no man deceive you: he that doeth righteousness is righteous, even as He is righteous.*[1 John iii. 7.]{.ref}
+By this warning: *Little children, let no man deceive you: he that doeth righteousness is righteous, even as He is righteous.*[1 John 3:7.]{.ref}
 
 ### § 6. Historical
 
@@ -452,15 +452,15 @@ No: for the common sonship is defined sometimes by the word sons ([υἱοί]{la
 
 [3. Where is it then to be observed?]{.q #p240-q3b}
 
-St. Paul alone combines the two ideas: *Ye received the spirit of adoption, whereby we cry, Abba, Father. The Spirit Himself beareth witness with our spirit, that we are children of God: and if children, then heirs.*[Rom. viii. 15, 16.]{.ref} Without the term adoption, we find the distinction in St. John: *To them gave He the* [right]{.sc} []{.pb n="241"}*to become children of God, ... which were born* [or begotten]{.sc} *... of God.*[John i. 12, 13.]{.ref} And again: *that we should be* [called]{.sc} *children of God: and such* [we are]{.sc}.[1 John iii. 1.]{.ref} St. Peter speaks of the Father as having *begotten us again*[1 Peter i. 3, 4.]{.ref} in our regeneration *to an inheritance,* which is the privilege of adoption. Our Lord gave the two thoughts when He said, speaking of sonship, *If therefore the Son shall make you free, ye shall be free indeed.* This was the future adoption; and when He afterwards added, *If God were your Father, ye would love Me,*[John viii. 36, 42.]{.ref} He referred to the future regeneration. He had before given an indirect note of the distinction: *Except a man be born anew, he cannot see the kingdom of God.*[John iii. 3.]{.ref}
+St. Paul alone combines the two ideas: *Ye received the spirit of adoption, whereby we cry, Abba, Father. The Spirit Himself beareth witness with our spirit, that we are children of God: and if children, then heirs.*[Rom. 8:15, 16.]{.ref} Without the term adoption, we find the distinction in St. John: *To them gave He the* [right]{.sc} []{.pb n="241"}*to become children of God, ... which were born* [or begotten]{.sc} *... of God.*[John 1:12, 13.]{.ref} And again: *that we should be* [called]{.sc} *children of God: and such* [we are]{.sc}.[1 John 3:1.]{.ref} St. Peter speaks of the Father as having *begotten us again*[1 Peter 1:3, 4.]{.ref} in our regeneration *to an inheritance,* which is the privilege of adoption. Our Lord gave the two thoughts when He said, speaking of sonship, *If therefore the Son shall make you free, ye shall be free indeed.* This was the future adoption; and when He afterwards added, *If God were your Father, ye would love Me,*[John 8:36, 42.]{.ref} He referred to the future regeneration. He had before given an indirect note of the distinction: *Except a man be born anew, he cannot see the kingdom of God.*[John 3:3.]{.ref}
 
 [4. But does not the Spirit Who imparts the spirit of adoption, shedding abroad a sense of the Father's love in the heart, thereby produce the new life?]{.q #p241-q4}
 
-St. Paul does not establish this order: he rather inverts it.[Rom. viii. 15.]{.ref} The spirit of adoption is given to the regenerate.
+St. Paul does not establish this order: he rather inverts it.[Rom. 8:15.]{.ref} The spirit of adoption is given to the regenerate.
 
 [5. What is the highest tribute paid to this twofold privilege?]{.q #p241-q5}
 
-Believers are said to be of God *foreordained to be conformed to the image of His Son, that He might be the Firstborn among many brethren;*[Rom. viii. 29.]{.ref} and *unto adoption as sons through Jesus Christ unto Himself.*[Eph. i. 5.]{.ref} We are said to be foreordained only to this fellowship with the Eternal Son and with the Only-Begotten: there is no higher, no other, predestination.
+Believers are said to be of God *foreordained to be conformed to the image of His Son, that He might be the Firstborn among many brethren;*[Rom. 8:29.]{.ref} and *unto adoption as sons through Jesus Christ unto Himself.*[Eph. 1:5.]{.ref} We are said to be foreordained only to this fellowship with the Eternal Son and with the Only-Begotten: there is no higher, no other, predestination.
 
 #### § 3. Regeneration
 
@@ -474,11 +474,11 @@ In a large variety of ways, which require to be classified and studied. The seve
 
 [3. Who is the Divine Agent in regeneration?]{.q #p241-q3}
 
-Specially the Holy Spirit: *that which is born of the Spirit* []{.pb n="242"}*is spirit.*[John iii. 6.]{.ref} But each Person of the Trinity, and God generally, is said to be the author of the new life.[Jas. i. 18.]{.ref}[Eph. ii. 1.]{.ref}[John v. 21.]{.ref}
+Specially the Holy Spirit: *that which is born of the Spirit* []{.pb n="242"}*is spirit.*[John 3:6.]{.ref} But each Person of the Trinity, and God generally, is said to be the author of the new life.[Jas. 1:18.]{.ref}[Eph. 2:1.]{.ref}[John 5:21.]{.ref}
 
 [4. What analogy does this suggest between the incarnation and our regeneration?]{.q #p242-q4}
 
-The Incarnate Jesus is *the Son of God;*[Luke i. 35.]{.ref} yet *the Word became flesh*[John i. 14.]{.ref} and *taketh hold of the seed of Abraham;*[Heb. ii. 16.]{.ref} while it was said of the mother of our Lord, *That which is conceived in her is of the Holy Ghost.*[Matt. i. 20.]{.ref} The Three Persons are here also.
+The Incarnate Jesus is *the Son of God;*[Luke 1:35.]{.ref} yet *the Word became flesh*[John 1:14.]{.ref} and *taketh hold of the seed of Abraham;*[Heb. 2:16.]{.ref} while it was said of the mother of our Lord, *That which is conceived in her is of the Holy Ghost.*[Matt. 1:20.]{.ref} The Three Persons are here also.
 
 [5. In what way is the Divine act most frequently described?]{.q #p242-q5}
 
@@ -486,9 +486,9 @@ Chiefly by terms expressing the generation of a new life; which is sometimes als
 
 [6. How may the terms of generation be classified?]{.q #p242-q6}
 
-\(1) God is *He that begat;*[1 John v. 1.]{.ref} in the regenerate *His seed abideth;*[1 John iii. 9.]{.ref} and, in one remarkable passage, we read, *Of His own will He brought us forth,* or *gave us birth*[Jas. i. 18.]{.ref} ([ἀπεκύησεν]{lang=grc}).
+\(1) God is *He that begat;*[1 John 5:1.]{.ref} in the regenerate *His seed abideth;*[1 John 3:9.]{.ref} and, in one remarkable passage, we read, *Of His own will He brought us forth,* or *gave us birth*[Jas. 1:18.]{.ref} ([ἀπεκύησεν]{lang=grc}).
 
-\(2) Conversely, the believer *has been* or *is begotten of God,*[1 John v. 1.]{.ref} and *is born of the Spirit*[John iii. 8.]{.ref} ([ἐκ]{lang=grc}[^p242-1] emphatically in both) and *born anew*[John iii. 7.]{.ref} (or, as it may be translated, *from above*).
+\(2) Conversely, the believer *has been* or *is begotten of God,*[1 John 5:1.]{.ref} and *is born of the Spirit*[John 3:8.]{.ref} ([ἐκ]{lang=grc}[^p242-1] emphatically in both) and *born anew*[John 3:7.]{.ref} (or, as it may be translated, *from above*).
 
 \(3) But these passages do not indicate any distinction of time between the begetting and the being born; they give us generally the doctrine of the New Birth.
 
@@ -496,39 +496,39 @@ Chiefly by terms expressing the generation of a new life; which is sometimes als
 
 They establish the following points:
 
-\(1) That, whatever man may do through prevenient grace to prepare himself, the new birth is the act of Divine omnipotence: *Of His own will,*[Jas. i. 18.]{.ref} and by *the word of truth.*
+\(1) That, whatever man may do through prevenient grace to prepare himself, the new birth is the act of Divine omnipotence: *Of His own will,*[Jas. 1:18.]{.ref} and by *the word of truth.*
 
-\(2) That the new birth, being of God, and making us *partakers of the Divine nature,*[2 Pet. i. 4.]{.ref} is the highest dignity, indeed the only peculiarity, of the Christian covenant.
+\(2) That the new birth, being of God, and making us *partakers of the Divine nature,*[2 Pet. 1:4.]{.ref} is the highest dignity, indeed the only peculiarity, of the Christian covenant.
 
-\(3) That it is indispensably necessary, as distinguished from the birth of nature: *Not of blood, nor of the will of the flesh, but of God;*[John i. 13.]{.ref} and of sinful nature: *That which is born of the flesh is flesh, and that which is born of the Spirit is spirit.*[John iii. 6.]{.ref}
+\(3) That it is indispensably necessary, as distinguished from the birth of nature: *Not of blood, nor of the will of the flesh, but of God;*[John 1:13.]{.ref} and of sinful nature: *That which is born of the flesh is flesh, and that which is born of the Spirit is spirit.*[John 3:6.]{.ref}
 
-\(4) That, therefore, it is the necessity of every man. Our []{.pb n="243"}Saviour's first testimonies, and St. John's last,[1 John v. 12.]{.ref} alike lay the stress on the individual. *So is every one that is born of the Spirit,* and *Ye must be born anew:*[John iii. 8, 7.]{.ref} [δεῖ ὑμᾶς]{lang=grc}[^p243-1], an expression of deep solemnity in every instance of the Redeemer's use of it.
+\(4) That, therefore, it is the necessity of every man. Our []{.pb n="243"}Saviour's first testimonies, and St. John's last,[1 John 5:12.]{.ref} alike lay the stress on the individual. *So is every one that is born of the Spirit,* and *Ye must be born anew:*[John 3:8, 7.]{.ref} [δεῖ ὑμᾶς]{lang=grc}[^p243-1], an expression of deep solemnity in every instance of the Redeemer's use of it.
 
 [8. But none of these passages connect regeneration directly with Christ: how is this life related to Him?]{.q #p243-q8}
 
-Everywhere and at all points, as New-Testament revelation advances. Our Lord called Himself *the Life* generally[John xiv. 6.]{.ref} and specifically with reference to the resurrection.[John xi. 25.]{.ref} Both He and His Apostles, however, connect the life of regeneration with His Person in various ways, as follows:
+Everywhere and at all points, as New-Testament revelation advances. Our Lord called Himself *the Life* generally[John 14:6.]{.ref} and specifically with reference to the resurrection.[John 11:25.]{.ref} Both He and His Apostles, however, connect the life of regeneration with His Person in various ways, as follows:
 
-\(1) The new life is begun, nourished, made permanent, and consummated through union with Christ by faith. *I am the Vine, ye are the branches.*[John xv. 5.]{.ref} *Except ye eat the flesh of the Son of man and drink His blood, ye have no life in you.*[John vi. 53.]{.ref} *He that hath the Son, hath the life.*[1 John v. 12.]{.ref} The mystical union of the Incarnate Son with his spirit is the consummate life of the believer: *Christ liveth in me,*[Gal. ii. 20.]{.ref} this being the life of justification also.
+\(1) The new life is begun, nourished, made permanent, and consummated through union with Christ by faith. *I am the Vine, ye are the branches.*[John 15:5.]{.ref} *Except ye eat the flesh of the Son of man and drink His blood, ye have no life in you.*[John 6:53.]{.ref} *He that hath the Son, hath the life.*[1 John 5:12.]{.ref} The mystical union of the Incarnate Son with his spirit is the consummate life of the believer: *Christ liveth in me,*[Gal. 2:20.]{.ref} this being the life of justification also.
 
-\(2) The term quickening connects the new life with our Saviour's resurrection, and that in two senses: (1) as our Lord had power to raise Himself from death, He in that power *quickeneth whom He will;*[John v. 21.]{.ref} (2) as believers are united generally with Christ, their union is with His death and life: *If we died with Him, we believe that we shall also live with Him;*[Rom. vi. 8.]{.ref} (3) but in this quickening, the life of regeneration is hardly to be separated in any passage from the life of justification: *And you did He quicken, when ye were dead through your trespasses and sins.*[Eph. ii. 1.]{.ref} Therefore they are subordinate as definitions.
+\(2) The term quickening connects the new life with our Saviour's resurrection, and that in two senses: (1) as our Lord had power to raise Himself from death, He in that power *quickeneth whom He will;*[John 5:21.]{.ref} (2) as believers are united generally with Christ, their union is with His death and life: *If we died with Him, we believe that we shall also live with Him;*[Rom. 6:8.]{.ref} (3) but in this quickening, the life of regeneration is hardly to be separated in any passage from the life of justification: *And you did He quicken, when ye were dead through your trespasses and sins.*[Eph. 2:1.]{.ref} Therefore they are subordinate as definitions.
 
-\(3) The terms of new creation vary the idea: *If any man is in Christ, he is a new creature.*[2 Cor. v. 17.]{.ref} Christians *are God's workmanship, created in Christ Jesus for good works.*[Eph. ii. 10.]{.ref}[^p243-2] Thus the individual is created as one member of a new humanity.
+\(3) The terms of new creation vary the idea: *If any man is in Christ, he is a new creature.*[2 Cor. 5:17.]{.ref} Christians *are God's workmanship, created in Christ Jesus for good works.*[Eph. 2:10.]{.ref}[^p243-2] Thus the individual is created as one member of a new humanity.
 
-\(4) The agency of the Holy Spirit is conformed to this truth. He is never said to be the author of the new life save as *in Christ Jesus,*[Rom. viii. 1.]{.ref} or as revealing Christ within the soul, *the Lord* Who *is the Spirit*[2 Cor. iii. 17.]{.ref} and *the life-giving Spirit.*[1 Cor. xv. 45.]{.ref}
+\(4) The agency of the Holy Spirit is conformed to this truth. He is never said to be the author of the new life save as *in Christ Jesus,*[Rom. 8:1.]{.ref} or as revealing Christ within the soul, *the Lord* Who *is the Spirit*[2 Cor. 3:17.]{.ref} and *the life-giving Spirit.*[1 Cor. 15:45.]{.ref}
 
-\(5) Lastly, the indwelling of the Son, through the Holy []{.pb n="244"}Spirit, is the indwelling of God; and this is therefore the greatest word on regeneration, uniting in one all that has been said. *I in them and Thou in Me;*[John xvii. 23.]{.ref} after which *God abideth in him, and he in God:*[1 John iv. 15.]{.ref} God in the Son by the Holy Spirit.
+\(5) Lastly, the indwelling of the Son, through the Holy []{.pb n="244"}Spirit, is the indwelling of God; and this is therefore the greatest word on regeneration, uniting in one all that has been said. *I in them and Thou in Me;*[John 17:23.]{.ref} after which *God abideth in him, and he in God:*[1 John 4:15.]{.ref} God in the Son by the Holy Spirit.
 
 [9. Are there not other ways of defining regeneration?]{.q #p244-q9}
 
-\(1) There are many which serve rather to illustrate than to define the new life, or which refer rather to the effects of regeneration than to regeneration itself. Such are the illumination of the soul,[2 Cor. iv. 6.]{.ref} the circumcision of Christ,[Col. ii. 11.]{.ref} and in a certain sense the new creation.[2 Cor. v. 17.]{.ref} The one and only real definition is the new life in Christ Jesus, or Christ the new life of the spirit: all others lead up to this and demand it.
+\(1) There are many which serve rather to illustrate than to define the new life, or which refer rather to the effects of regeneration than to regeneration itself. Such are the illumination of the soul,[2 Cor. 4:6.]{.ref} the circumcision of Christ,[Col. 2:11.]{.ref} and in a certain sense the new creation.[2 Cor. 5:17.]{.ref} The one and only real definition is the new life in Christ Jesus, or Christ the new life of the spirit: all others lead up to this and demand it.
 
-\(2) There are some which refer rather to the growth of the new nature than to that beginning of it which is regeneration proper. The *inward man is renewed day by day,*[2 Cor. iv. 16.]{.ref} into the lost image of God; *the new man which is being renewed.*[Col. iii. 10.]{.ref} Regeneration and Renewal must be thus distinguished.
+\(2) There are some which refer rather to the growth of the new nature than to that beginning of it which is regeneration proper. The *inward man is renewed day by day,*[2 Cor. 4:16.]{.ref} into the lost image of God; *the new man which is being renewed.*[Col. 3:10.]{.ref} Regeneration and Renewal must be thus distinguished.
 
 [10. What is the relation of the inward man to the new man in regeneration?]{.q #p244-q10}
 
-\(1) The former is man in his spiritual relations as distinguished from his physical. St. Paul once speaks of it as unregenerate: *I delight in the law of God after the inward man.*[Rom. vii. 22.]{.ref} Again he speaks of the same as renewed gradually or habitually: *strengthened with power through His Spirit in the inward man.*[Eph. iii. 16.]{.ref} Thus the inward man is the permanent subject.
+\(1) The former is man in his spiritual relations as distinguished from his physical. St. Paul once speaks of it as unregenerate: *I delight in the law of God after the inward man.*[Rom. 7:22.]{.ref} Again he speaks of the same as renewed gradually or habitually: *strengthened with power through His Spirit in the inward man.*[Eph. 3:16.]{.ref} Thus the inward man is the permanent subject.
 
-\(2) *The new man* ([καινός]{lang=grc}[^p244-1]) is the regenerate nature, as such, once *put on*[Eph. iv. 24.]{.ref} after putting off the old man; chiefly, however, as gradually *being renewed* ([νέος]{lang=grc}[^p244-2]) *after the image of Him that created him.*[Col. iii. 10.]{.ref} The former marks the [change]{.sc}, the latter the [newness]{.sc}.
+\(2) *The new man* ([καινός]{lang=grc}[^p244-1]) is the regenerate nature, as such, once *put on*[Eph. 4:24.]{.ref} after putting off the old man; chiefly, however, as gradually *being renewed* ([νέος]{lang=grc}[^p244-2]) *after the image of Him that created him.*[Col. 3:10.]{.ref} The former marks the [change]{.sc}, the latter the [newness]{.sc}.
 
 [11. What are the relations of regeneration to the order of grace and other privileges?]{.q #p244-q11}
 
@@ -538,7 +538,7 @@ These have been already alluded to; but a few things may be added the importance
 
 []{.pb n="245"}\(2) As to preliminary grace, regeneration is not merely its full development, but a new gift of life in Christ, for which that grace only prepares: the preparation may be mistaken for the gift, inasmuch as it shows many signs of a life of its own.
 
-\(3) As to original sin, regeneration brings entire freedom from its power: *For the law of the Spirit of life in Christ Jesus made me free from the law of sin and death.*[Rom. viii. 2.]{.ref}
+\(3) As to original sin, regeneration brings entire freedom from its power: *For the law of the Spirit of life in Christ Jesus made me free from the law of sin and death.*[Rom. 8:2.]{.ref}
 
 \(4) To justification and sanctification it is related as new life is related to the righteousness and holiness of that life.
 
@@ -562,21 +562,21 @@ It is used by St. Paul to express the privileges to which regeneration under the
 
 [2. Does it not indicate the manner in which they become children?]{.q #p245-q2}
 
-The term [υἱοθεσία]{lang=grc}[^p245-1], or adoptio, meant in ordinary usage a man's taking into the household children not born of him. But this meaning seems to be lost in that of the filial privilege. Those whom God adopts are really *born of God,*[1 John v. 1.]{.ref} not merely supposed to be; and in fact our Father in Christ is never said to adopt; there is no verb "adopt" corresponding to "beget."
+The term [υἱοθεσία]{lang=grc}[^p245-1], or adoptio, meant in ordinary usage a man's taking into the household children not born of him. But this meaning seems to be lost in that of the filial privilege. Those whom God adopts are really *born of God,*[1 John 5:1.]{.ref} not merely supposed to be; and in fact our Father in Christ is never said to adopt; there is no verb "adopt" corresponding to "beget."
 
 []{.pb n="246"}[3. What are the special privileges of the adoption?]{.q #p246-q3}
 
 The prerogatives which distinguish those who are children of God through faith in Jesus Christ from the world generally and from the members of the old covenant. These are:
 
-\(1) Membership in *the kingdom of God,* which none but the regenerate can *see* or *enter into.*[John iii. 3---5.]{.ref} This is the *household of God.*[Eph. ii. 19.]{.ref} The Israel of the ancient theocracy were elected into it as a nation; and of them St. Paul says *Whose is the adoption,*[Rom. ix. 4.]{.ref} as Jehovah had said *Israel is My son, even My first-born.*[Ex. iv. 22.]{.ref} But the election from the world is now individual: *Ye are all*---in the sense of each---*sons of God, through faith in Jesus Christ.*[Gal. iii. 26.]{.ref} The elect are no other than these.
+\(1) Membership in *the kingdom of God,* which none but the regenerate can *see* or *enter into.*[John 3:3---5.]{.ref} This is the *household of God.*[Eph. 2:19.]{.ref} The Israel of the ancient theocracy were elected into it as a nation; and of them St. Paul says *Whose is the adoption,*[Rom. 9:4.]{.ref} as Jehovah had said *Israel is My son, even My first-born.*[Ex. 4:22.]{.ref} But the election from the world is now individual: *Ye are all*---in the sense of each---*sons of God, through faith in Jesus Christ.*[Gal. 3:26.]{.ref} The elect are no other than these.
 
-\(2) The blessing of filial confidence towards God: *Ye received the spirit of adoption, whereby we cry, Abba, Father. The Spirit Himself beareth witness with our spirit that we are children of God.*[Rom. viii. 15, 16.]{.ref} The regenerate has a spirit of adoption that always holds communion with a Father; and the Holy Spirit confirms this ordinarily by His secret witness.
+\(2) The blessing of filial confidence towards God: *Ye received the spirit of adoption, whereby we cry, Abba, Father. The Spirit Himself beareth witness with our spirit that we are children of God.*[Rom. 8:15, 16.]{.ref} The regenerate has a spirit of adoption that always holds communion with a Father; and the Holy Spirit confirms this ordinarily by His secret witness.
 
-\(3) Freedom from the bondage of the law. It is the privilege of *the fulness of the time* that the Son was sent forth *that He might redeem them which were under the law, that we might receive the adoption of sons.*[Gal. iv. 4, 5.]{.ref} The application is wider than to the old economy. There is liberty from the condemnation of any law, and liberty from the bondage of our own impotence. This freedom is deliverance from being *under the law*[Gal. v. 18.]{.ref} as written without. Christians are under *the perfect law, the law of liberty,*[Jas. i. 25.]{.ref} which is put *on their heart* and written *upon their mind also.*[Heb. x. 16.]{.ref} There is no limit to this freedom.
+\(3) Freedom from the bondage of the law. It is the privilege of *the fulness of the time* that the Son was sent forth *that He might redeem them which were under the law, that we might receive the adoption of sons.*[Gal. 4:4, 5.]{.ref} The application is wider than to the old economy. There is liberty from the condemnation of any law, and liberty from the bondage of our own impotence. This freedom is deliverance from being *under the law*[Gal. 5:18.]{.ref} as written without. Christians are under *the perfect law, the law of liberty,*[Jas. 1:25.]{.ref} which is put *on their heart* and written *upon their mind also.*[Heb. 10:16.]{.ref} There is no limit to this freedom.
 
-\(4) The sons of God have a special relation to the Incarnate Son, which is the glory of their estate. As children of His Father *He is not ashamed to call them brethren.*[Heb. ii. 11.]{.ref} Their regeneration links them with the Only-Begotten; their adoption with the Eternal Son. The privilege is the possession of Christ's Spirit in this life, the pledge and means of deliverance from all sin; and in the life to come the transformation of their bodies *conformed to the body of His glory:*[Phil. iii. 21.]{.ref} that is, *the adoption, to wit, the redemption of our body.*[Rom. viii. 23.]{.ref}
+\(4) The sons of God have a special relation to the Incarnate Son, which is the glory of their estate. As children of His Father *He is not ashamed to call them brethren.*[Heb. 2:11.]{.ref} Their regeneration links them with the Only-Begotten; their adoption with the Eternal Son. The privilege is the possession of Christ's Spirit in this life, the pledge and means of deliverance from all sin; and in the life to come the transformation of their bodies *conformed to the body of His glory:*[Phil. 3:21.]{.ref} that is, *the adoption, to wit, the redemption of our body.*[Rom. 8:23.]{.ref}
 
-[]{.pb n="247"}\(5) Their sonship gives them a title to the Inheritance,[1 Peter i. 4.]{.ref} which is finally and supremely God Himself,---they are *heirs of God*[Rom. viii. 17.]{.ref}---and subordinately the manifold privileges of the Christian covenant consummated in heaven.
+[]{.pb n="247"}\(5) Their sonship gives them a title to the Inheritance,[1 Peter 1:4.]{.ref} which is finally and supremely God Himself,---they are *heirs of God*[Rom. 8:17.]{.ref}---and subordinately the manifold privileges of the Christian covenant consummated in heaven.
 
 #### § 5. Historical
 
@@ -602,7 +602,7 @@ In Predestinarianism, from Augustine downward, which has maintained that regener
 
 [6. Where is the Scriptural medium between these?]{.q #p247-q6}
 
-Sought darkly in semi-Pelagianism, it was found in the Synergism of Lutheran theology, but still more clearly in the []{.pb n="248"}doctrine of a prevenient grace of the Holy Spirit that prepares for perfect life in Christ Jesus. This life is then given through the same Spirit to the faith which is at once wrought by and rests on *the working of God.*[Col. ii. 12.]{.ref}
+Sought darkly in semi-Pelagianism, it was found in the Synergism of Lutheran theology, but still more clearly in the []{.pb n="248"}doctrine of a prevenient grace of the Holy Spirit that prepares for perfect life in Christ Jesus. This life is then given through the same Spirit to the faith which is at once wrought by and rests on *the working of God.*[Col. 2:12.]{.ref}
 
 [7. What less prevalent errors may be mentioned?]{.q #p248-q7}
 
@@ -620,11 +620,11 @@ That of those who suppose the Holy Spirit to give such an ascendency to the rene
 
 [10. How is this condemned?]{.q #p248-q10}
 
-By the Apostle's testimony that *the flesh lusteth against the Spirit, and the Spirit* (the Holy Spirit in our spirit, or our spirit under the Holy Spirit) \[*lusteth*\] *against the flesh.*[Gal. v. 17.]{.ref}
+By the Apostle's testimony that *the flesh lusteth against the Spirit, and the Spirit* (the Holy Spirit in our spirit, or our spirit under the Holy Spirit) \[*lusteth*\] *against the flesh.*[Gal. 5:17.]{.ref}
 
 [11. But does not this answer do away with the difference between the state of conviction or conversion and that of regeneration?]{.q #p248-q11}
 
-No: in the state of preliminary grace the conflict is between the flesh and *the law of my mind*[Rom. vii. 23.]{.ref} still in bondage; in the state of regeneration it is between the flesh and *the Spirit* who makes *free from the law of sin and of death.*[Rom. viii. 2.]{.ref}
+No: in the state of preliminary grace the conflict is between the flesh and *the law of my mind*[Rom. 7:23.]{.ref} still in bondage; in the state of regeneration it is between the flesh and *the Spirit* who makes *free from the law of sin and of death.*[Rom. 8:2.]{.ref}
 
 [12. What two mistakes must be guarded against?]{.q #p248-q12}
 
@@ -634,11 +634,11 @@ Setting the standard of regeneration too high or too low.
 
 \(1) By remembering that in the regenerate life the old []{.pb n="249"}man has yet to be mortified, and the new man to grow up to perfection; that this life like all life has its stages.
 
-\(2) By remembering that the regenerate estate is described in a number of definitions which all have their unity in the indwelling of Christ. The begetting, the seed, the quickening, the birth, must all be explained of the one blessing, the *newness of life*[Rom. vi. 4.]{.ref} in the fellowship of the Holy Trinity through the Son. *It pleased God ... to reveal His Son in me.*[Gal. i. 15, 17.]{.ref}
+\(2) By remembering that the regenerate estate is described in a number of definitions which all have their unity in the indwelling of Christ. The begetting, the seed, the quickening, the birth, must all be explained of the one blessing, the *newness of life*[Rom. 6:4.]{.ref} in the fellowship of the Holy Trinity through the Son. *It pleased God ... to reveal His Son in me.*[Gal. 1:15, 17.]{.ref}
 
 [14. What errors have been held as to the means or instrumentalities of regeneration?]{.q #p249-q14}
 
-First of all that which makes the incarnation as such the means: it is not the doctrine of Scripture that the descendants of the first Adam are either justified or regenerate or sanctified through the virtue of the Second Adam. *If any man be in Christ he is a new creature.*[2 Cor. v. 17.]{.ref} The free gift abounds unto the many as a race, but it must be individually applied.
+First of all that which makes the incarnation as such the means: it is not the doctrine of Scripture that the descendants of the first Adam are either justified or regenerate or sanctified through the virtue of the Second Adam. *If any man be in Christ he is a new creature.*[2 Cor. 5:17.]{.ref} The free gift abounds unto the many as a race, but it must be individually applied.
 
 [15. And what errors have been prevalent as to its connection with baptism?]{.q #p249-q15}
 
@@ -648,7 +648,7 @@ Too much stress has been laid upon this sacrament as the ordained and only means
 
 \(1) It should be remembered that baptism is the seal of all the blessings of the covenant, and not of the new birth apart and alone; the term baptismal may as well be applied to justification and sanctification as to regeneration.
 
-\(2) Scripture connects the new birth with baptism, which is its ordained seal and pledge;[Acts x. 47.]{.ref} but the covenant seal may assure the believer of a past fact,[Acts xxii. 16.]{.ref} of a present gift, or of a blessing yet to come.[Acts ii. 38.]{.ref} Union with Christ is symbolised in this sacrament, which however is, like circumcision, of no avail apart from faith. In Christianity there is no grace "ex opere operato,"[^p249-1] or dependent on official acts.
+\(2) Scripture connects the new birth with baptism, which is its ordained seal and pledge;[Acts 10:47.]{.ref} but the covenant seal may assure the believer of a past fact,[Acts 22:16.]{.ref} of a present gift, or of a blessing yet to come.[Acts 2:38.]{.ref} Union with Christ is symbolised in this sacrament, which however is, like circumcision, of no avail apart from faith. In Christianity there is no grace "ex opere operato,"[^p249-1] or dependent on official acts.
 
 []{.pb n="250"}[17. How are the Lutheran, Anglican and Presbyterian formularies, which assert the regeneration of infants in baptism, evangelically explained?]{.q #p250-q17}
 
@@ -678,7 +678,7 @@ Righteousness regards the regenerate as conformed to the law of God and sanctifi
 
 [3. Is sanctification, then, only a distinct branch of the common Christian privilege?]{.q #p251-q3}
 
-In one sense it must be[^p251-1] studied as such. But in another it covers the whole ground, and all religion may be expressed in terms of sanctification. For the regenerate life is the Spirit of holiness in the nature, making regeneration and sanctification really one; while our sanctification is *the will of God*[1 Thess. iv. 3.]{.ref} as expressed in law, and our being cleansed *from all unrighteousness*[1 John i. 9.]{.ref} and kept blameless. The three are profoundly one.
+In one sense it must be[^p251-1] studied as such. But in another it covers the whole ground, and all religion may be expressed in terms of sanctification. For the regenerate life is the Spirit of holiness in the nature, making regeneration and sanctification really one; while our sanctification is *the will of God*[1 Thess. 4:3.]{.ref} as expressed in law, and our being cleansed *from all unrighteousness*[1 John 1:9.]{.ref} and kept blameless. The three are profoundly one.
 
 [4. How is this further illustrated by the terminology?]{.q #p251-q4}
 
@@ -686,7 +686,7 @@ All the terms of sanctification---such as consecration to God, purification from
 
 [5. How with a deeper meaning?]{.q #p251-q5}
 
-\(1) Sanctification---whether as washing or laying on the altar---was in the Levitical economy chiefly, though not wholly, external for the purifying of the flesh and keeping the people as such dedicated to God. In the New Testament *Ye shall be holy!* never rests short of interior union with God: *As He which called you is holy, be ye yourselves also holy in all manner of living.*[1 Peter i. 15, 16.]{.ref} Holiness is impressed on the entire nature,
+\(1) Sanctification---whether as washing or laying on the altar---was in the Levitical economy chiefly, though not wholly, external for the purifying of the flesh and keeping the people as such dedicated to God. In the New Testament *Ye shall be holy!* never rests short of interior union with God: *As He which called you is holy, be ye yourselves also holy in all manner of living.*[1 Peter 1:15, 16.]{.ref} Holiness is impressed on the entire nature,
 
 \(2) Moreover, in the new covenant, righteousness and the new life in Christ throw their deep meaning on sanctification.
 
@@ -712,7 +712,7 @@ We must remember that the estate of the Christian, in the inmost sanctuary of th
 
 [11. It follows then that all who are regenerate and justified are sanctified also?]{.q #p252-q11}
 
-Most assuredly. They have, through that common grace, acceptance as pardon at the bar, acceptance as the adoption of sons, and acceptance on the altar as the consecrated property and servants of God: in all these senses they have the *grace which He freely bestowed on us in the Beloved.*[Eph. i. 6.]{.ref}
+Most assuredly. They have, through that common grace, acceptance as pardon at the bar, acceptance as the adoption of sons, and acceptance on the altar as the consecrated property and servants of God: in all these senses they have the *grace which He freely bestowed on us in the Beloved.*[Eph. 1:6.]{.ref}
 
 []{.pb n="253"}
 
@@ -720,7 +720,7 @@ Most assuredly. They have, through that common grace, acceptance as pardon at th
 
 [1. Have we any instances of the external or objective application in Scripture?]{.q #p253-q1}
 
-\(1) Whatever is set apart from common to sacred use is said to be sanctified: as time in the Sabbath; place in the temple and city of Zion; and everything laid on the altar *that sanctifieth the gift.*[Matt. xxiii. 19.]{.ref} (2) The holy [Name]{.sc},[Matt. vi. 9.]{.ref} or *Christ as Lord,*[1 Peter iii. 15.]{.ref} is to be hallowed, as already holy, in the human heart. (3) The persons of believers are holy as separated from the world.[1 Peter ii. 9.]{.ref}
+\(1) Whatever is set apart from common to sacred use is said to be sanctified: as time in the Sabbath; place in the temple and city of Zion; and everything laid on the altar *that sanctifieth the gift.*[Matt. 23:19.]{.ref} (2) The holy [Name]{.sc},[Matt. 6:9.]{.ref} or *Christ as Lord,*[1 Peter 3:15.]{.ref} is to be hallowed, as already holy, in the human heart. (3) The persons of believers are holy as separated from the world.[1 Peter 2:9.]{.ref}
 
 [2. Does this last illustration hold good?]{.q #p253-q2}
 
@@ -748,11 +748,11 @@ Terms derived from the old economy: sprinkling the blood, cleansing the conscien
 
 [8. Sprinkling and washing may be external: can cleansing and purifying be so too?]{.q #p254-q8}
 
-In such passages as *Purifying their heart by faith;*[Acts xv. 9.]{.ref} *The blood of Jesus His Son cleanseth us from all sin;*[1 John i. 7.]{.ref} *Cleanse your hands, ye sinners*[Jas. iv. 8.]{.ref}---the same word [καθαρίζειν]{lang=grc} is used, and must have an external rather than an internal meaning. But purging and purifying are commonly used rather of the internal work.
+In such passages as *Purifying their heart by faith;*[Acts 15:9.]{.ref} *The blood of Jesus His Son cleanseth us from all sin;*[1 John 1:7.]{.ref} *Cleanse your hands, ye sinners*[Jas. 4:8.]{.ref}---the same word [καθαρίζειν]{lang=grc} is used, and must have an external rather than an internal meaning. But purging and purifying are commonly used rather of the internal work.
 
 [9. In what sense is the conscience said to be purged?]{.q #p254-q9}
 
-The conscience of guilt is also the conscience of defilement. When the offering of Christ is said to *purge* (or *cleanse*) *our conscience from dead works,* the meaning is that the believer's heart is delivered from the sense of both guilt and of defilement from which *dead works* could not deliver, *to serve the living God.*[Heb. ix. 14.]{.ref} It may be added that the old judicial term---expurgation from guilt---helps us to understand this external purging of the conscience. Another and stronger word is used by the Apostle when the more internal cleansing is meant: *Purge out the old leaven*[1 Cor. v. 7.]{.ref} ([ἐκκαθάρατε]{lang=grc}) from the church.
+The conscience of guilt is also the conscience of defilement. When the offering of Christ is said to *purge* (or *cleanse*) *our conscience from dead works,* the meaning is that the believer's heart is delivered from the sense of both guilt and of defilement from which *dead works* could not deliver, *to serve the living God.*[Heb. 9:14.]{.ref} It may be added that the old judicial term---expurgation from guilt---helps us to understand this external purging of the conscience. Another and stronger word is used by the Apostle when the more internal cleansing is meant: *Purge out the old leaven*[1 Cor. 5:7.]{.ref} ([ἐκκαθάρατε]{lang=grc}) from the church.
 
 [10. Then we are sanctified to the service of God?]{.q #p254-q10}
 
@@ -770,7 +770,7 @@ Those passages which represent it as progressive and perfected: and some words w
 
 [2. Is outward consecration spoken of otherwise?]{.q #p255-q2}
 
-Throughout the Old Testament and the New, things and persons dedicated to God are regarded as His through one act of giving and receiving on the altar, *the altar that sanctifieth the gift.*[Matt. xxiii. 19.]{.ref} It is an acceptance once for all.
+Throughout the Old Testament and the New, things and persons dedicated to God are regarded as His through one act of giving and receiving on the altar, *the altar that sanctifieth the gift.*[Matt. 23:19.]{.ref} It is an acceptance once for all.
 
 [3. Is there a change of phrase to denote the distinction between external and internal sanctification?]{.q #p255-q3}
 
@@ -778,13 +778,13 @@ Generally, there is not; but the construction of the words and the context show 
 
 [4. Give some illustrations of this.]{.q #p255-q4}
 
-\(1) Our Lord is said to have once *made purification of sins,*[Heb. i. 3.]{.ref} and to have *put away sin by the sacrifice of Himself:*[Heb. ix. 26.]{.ref} both these terms include the provision for the outward and inward application of His sacrifice.
+\(1) Our Lord is said to have once *made purification of sins,*[Heb. 1:3.]{.ref} and to have *put away sin by the sacrifice of Himself:*[Heb. 9:26.]{.ref} both these terms include the provision for the outward and inward application of His sacrifice.
 
-\(2) Hence cleansing and washing and purifying are used of both; but *Wash away my sins*[Acts xxii. 16.]{.ref} refers rather to the external putting away of sin, while *Wash me throughly from mine iniquity*[Ps. li. 2.]{.ref} and *Cleanse us from all unrighteousness,*[1 John i. 9.]{.ref} seem also to carry the process into the inner man.
+\(2) Hence cleansing and washing and purifying are used of both; but *Wash away my sins*[Acts 22:16.]{.ref} refers rather to the external putting away of sin, while *Wash me throughly from mine iniquity*[Ps. 51:2.]{.ref} and *Cleanse us from all unrighteousness,*[1 John 1:9.]{.ref} seem also to carry the process into the inner man.
 
 [5. Where have we the process and the end of sanctification combined?]{.q #p255-q5}
 
-*Let us cleanse ourselves from all defilement of flesh and spirit, perfecting holiness in the fear of God:*[2 Cor. vii. 1.]{.ref} here holiness is the end or [τέλος]{lang=grc}[^p255-1], and cleansing the process which, though not precisely as gradual here, aims at it. And the saints are spoken of as [ἁγιαζόμενοι]{lang=grc}[^p255-2], *those who are in course of sanctification.*[Heb. x. 14.]{.ref}
+*Let us cleanse ourselves from all defilement of flesh and spirit, perfecting holiness in the fear of God:*[2 Cor. 7:1.]{.ref} here holiness is the end or [τέλος]{lang=grc}[^p255-1], and cleansing the process which, though not precisely as gradual here, aims at it. And the saints are spoken of as [ἁγιαζόμενοι]{lang=grc}[^p255-2], *those who are in course of sanctification.*[Heb. 10:14.]{.ref}
 
 []{.pb n="256"}[6. Do not these passages connect sanctification with ethical duty and personal discipline?]{.q #p256-q6}
 
@@ -792,7 +792,7 @@ Yes: it is remarkable that the word cleanse or purify, strictly appropriate only
 
 [7. But are there no words which belong only to internal or subjective sanctification?]{.q #p256-q7}
 
-\(1) The adjective pure or clean has an interior meaning: *Blessed are the pure in heart.*[Matt. v. 8.]{.ref} (2) Another verb is also used, [ἁγνίζειν]{lang=grc}[^p256-1], which goes to the inmost nature: *Every one that hath this hope set on Him, purifieth himself even as He is pure.*[1 John iii. 3.]{.ref} Observe that to the Lord Himself the words that denote internal purification are never applied. [Ἁγνός]{lang=grc}[^p256-2] here is a peculiarity.
+\(1) The adjective pure or clean has an interior meaning: *Blessed are the pure in heart.*[Matt. 5:8.]{.ref} (2) Another verb is also used, [ἁγνίζειν]{lang=grc}[^p256-1], which goes to the inmost nature: *Every one that hath this hope set on Him, purifieth himself even as He is pure.*[1 John 3:3.]{.ref} Observe that to the Lord Himself the words that denote internal purification are never applied. [Ἁγνός]{lang=grc}[^p256-2] here is a peculiarity.
 
 [8. What is meant by entire sanctification?]{.q #p256-q8}
 
@@ -800,15 +800,15 @@ This is the work of the Holy Spirit alone, applying the virtue of the atonement 
 
 [9. Where is this promised?]{.q #p256-q9}
 
-Generally by all the assurances of salvation or redemption from sin; but, in reference to sanctification itself, especially by the Apostle's prayer, *The God of peace Himself sanctify you wholly:*[1 Thess. v. 23, 24.]{.ref} with its pledge of Divine fidelity for full assurance.
+Generally by all the assurances of salvation or redemption from sin; but, in reference to sanctification itself, especially by the Apostle's prayer, *The God of peace Himself sanctify you wholly:*[1 Thess. 5:23, 24.]{.ref} with its pledge of Divine fidelity for full assurance.
 
 [10. What is the force of this passage?]{.q #p256-q10}
 
-Two words are used in it that express completeness: [ὁλοτελεῖς]{lang=grc}[^p256-3], meaning that the subjects of this sanctification are perfectly sanctified; and another [ὁλόκληρον]{lang=grc}[^p256-4], which shows that the former referred to the individual as composed of body and soul and spirit, *preserved entire, without blame.*[1 Thess. v. 23.]{.ref}
+Two words are used in it that express completeness: [ὁλοτελεῖς]{lang=grc}[^p256-3], meaning that the subjects of this sanctification are perfectly sanctified; and another [ὁλόκληρον]{lang=grc}[^p256-4], which shows that the former referred to the individual as composed of body and soul and spirit, *preserved entire, without blame.*[1 Thess. 5:23.]{.ref}
 
 [11. What preeminence is here observable in sanctification?]{.q #p256-q11}
 
-It is a hallowing of the whole nature of man. Our righteousness before God is in the spirit: *the spirit is life* []{.pb n="257"}*because of righteousness.*[Rom. viii. 10.]{.ref} Our sonship leaves the body *dead because of sin;* but our sanctification views even the perishing physical frame as entirely the Lord's: *Know ye not that your body is a temple of the Holy Ghost which is in you?*[1 Cor. vi. 19.]{.ref}
+It is a hallowing of the whole nature of man. Our righteousness before God is in the spirit: *the spirit is life* []{.pb n="257"}*because of righteousness.*[Rom. 8:10.]{.ref} Our sonship leaves the body *dead because of sin;* but our sanctification views even the perishing physical frame as entirely the Lord's: *Know ye not that your body is a temple of the Holy Ghost which is in you?*[1 Cor. 6:19.]{.ref}
 
 [12. Do not some other passages teach the entireness of sanctification?]{.q #p257-q12}
 
@@ -824,17 +824,17 @@ The virtue or efficacy of the atonement is direct or indirect: direct in the abo
 
 [14. Is the gift of the Spirit, as the virtue of the atonement, more than purification from inward sin?]{.q #p257-q14}
 
-Yes, it is the secret of communion or fellowship with God, of which purification is the condition. We are made, through the *communion of the Holy Ghost,*[2 Cor. xiii. 14.]{.ref} gradually to *become partakers of the Divine nature,*[2 Pet. i. 4.]{.ref} and *partakers of His holiness.*[Heb. xii. 10.]{.ref}
+Yes, it is the secret of communion or fellowship with God, of which purification is the condition. We are made, through the *communion of the Holy Ghost,*[2 Cor. 13:14.]{.ref} gradually to *become partakers of the Divine nature,*[2 Pet. 1:4.]{.ref} and *partakers of His holiness.*[Heb. 12:10.]{.ref}
 
 [15. What means or instrumentalities are generally connected with internal sanctification?]{.q #p257-q15}
 
-\(1) The word of truth: *Sanctify them in the truth; Thy word is truth.*[John xvii. 17.]{.ref} But the truth is the instrument of salvation under every aspect of the estate of grace.
+\(1) The word of truth: *Sanctify them in the truth; Thy word is truth.*[John 17:17.]{.ref} But the truth is the instrument of salvation under every aspect of the estate of grace.
 
 \(2) Sacramental means seal the covenant of sanctification: these are still the word as expressed in act, and as such convey []{.pb n="258"}the grace of which they are signs. Here also we must remember that every blessing of the new covenant is included.
 
-\(3) If such language may be used, the sacred presence of the Holy Trinity in Christ is the means of sanctification, and necessarily of entire sanctification. The prayer for the indwelling of Christ has this object, *that ye may be filled unto all the fulness of God.*[Eph. iii. 19.]{.ref}
+\(3) If such language may be used, the sacred presence of the Holy Trinity in Christ is the means of sanctification, and necessarily of entire sanctification. The prayer for the indwelling of Christ has this object, *that ye may be filled unto all the fulness of God.*[Eph. 3:19.]{.ref}
 
-\(4) In a very important sense, the might of Divine love is the instrument of this as of every effect of Divine grace: *His love is perfected in us.*[1 John iv. 12.]{.ref}
+\(4) In a very important sense, the might of Divine love is the instrument of this as of every effect of Divine grace: *His love is perfected in us.*[1 John 4:12.]{.ref}
 
 [16. What is the relation of repentance and faith to entire sanctification?]{.q #p258-q16}
 
@@ -842,11 +842,11 @@ Repentance is in the consecrated soul an habitual loathing of sin as remaining d
 
 [17. Does any promise encourage this faith?]{.q #p258-q17}
 
-\(1) When, under the influence of the Spirit, faith beholds Christ as having in Himself *no sin,* and as *manifested to take away sins,*[1 John iii. 5.]{.ref} it has promise enough for its encouragement.
+\(1) When, under the influence of the Spirit, faith beholds Christ as having in Himself *no sin,* and as *manifested to take away sins,*[1 John 3:5.]{.ref} it has promise enough for its encouragement.
 
-\(2) *By grace are ye saved through faith:*[Eph. ii. 8.]{.ref} salvation is redemption from all sin in this world, since there is no purgatorial purification after death.
+\(2) *By grace are ye saved through faith:*[Eph. 2:8.]{.ref} salvation is redemption from all sin in this world, since there is no purgatorial purification after death.
 
-\(3) Faith therefore, *working through love*[Gal. v. 6.]{.ref} as a condition, is the final and only instrument in man for the attainment of the Spirit's grace in the utter destruction of evil as defilement and all that is called sin.
+\(3) Faith therefore, *working through love*[Gal. 5:6.]{.ref} as a condition, is the final and only instrument in man for the attainment of the Spirit's grace in the utter destruction of evil as defilement and all that is called sin.
 
 #### § 4. Historical
 
@@ -884,7 +884,7 @@ From all alike by remembering that the Three Estates of covenanted salvation are
 
 [6. But does not the New Testament invariably go on from justification through the new life to the good works of holiness?]{.q #p260-q6}
 
-Much theology travels in that course; but the New Testament never does. The idea of law is predominant in the Epistle to the Romans; that of holiness in the Epistle to the Hebrews; but good works in the newness of life belong to both. Good works are *the fruits of righteousness;*[Phil. i. 11.]{.ref} we are *created in Christ Jesus for good works;*[Eph. ii. 10.]{.ref} and these righteous evidences of the Spirit of life are *fruit unto sanctification:*[Rom. vi. 22.]{.ref} not so much fruits of sanctification as themselves to be sanctified, [εἰς]{lang=grc} [ἁγιασμόν]{lang=grc}[^p260-1]. Mark how the three estates are united: We are enjoined to *put on the new man, which after God hath been created in righteousness and holiness of truth.*[Eph. iv. 24.]{.ref}
+Much theology travels in that course; but the New Testament never does. The idea of law is predominant in the Epistle to the Romans; that of holiness in the Epistle to the Hebrews; but good works in the newness of life belong to both. Good works are *the fruits of righteousness;*[Phil. 1:11.]{.ref} we are *created in Christ Jesus for good works;*[Eph. 2:10.]{.ref} and these righteous evidences of the Spirit of life are *fruit unto sanctification:*[Rom. 6:22.]{.ref} not so much fruits of sanctification as themselves to be sanctified, [εἰς]{lang=grc} [ἁγιασμόν]{lang=grc}[^p260-1]. Mark how the three estates are united: We are enjoined to *put on the new man, which after God hath been created in righteousness and holiness of truth.*[Eph. 4:24.]{.ref}
 
 [7. What was the early doctrine of the Arminians on this subject?]{.q #p260-q7}
 
@@ -892,11 +892,11 @@ Arminius was among the first to distinguish clearly between sanctification and j
 
 [8. Where else is the same confusion to be seen?]{.q #p260-q8}
 
-In both Lutheran and Reformed theology, which regard death as the sanctifier, and hold that *the flesh lusteth against the Spirit*[Gal. v. 17.]{.ref} to the end: a subtile relic of Gnosticism.
+In both Lutheran and Reformed theology, which regard death as the sanctifier, and hold that *the flesh lusteth against the Spirit*[Gal. 5:17.]{.ref} to the end: a subtile relic of Gnosticism.
 
 []{.pb n="261"}[9. But is not St. Paul's teaching in the same strain?]{.q #p261-q9}
 
-He introduces the conflict only to show its effect in this, *that ye may not do the things that ye would.* Meanwhile, *they that are of Christ Jesus have crucified the flesh;*[Gal. v. 17, 24.]{.ref} and crucifixion is unto death. But this has to do directly with regeneration, and with sanctification indirectly: so far that is as the flesh cannot as tainted with sin enter into heaven, any more than flesh and blood.
+He introduces the conflict only to show its effect in this, *that ye may not do the things that ye would.* Meanwhile, *they that are of Christ Jesus have crucified the flesh;*[Gal. 5:17, 24.]{.ref} and crucifixion is unto death. But this has to do directly with regeneration, and with sanctification indirectly: so far that is as the flesh cannot as tainted with sin enter into heaven, any more than flesh and blood.
 
 [10. Has the present privilege of deliverance from the last taint or spot of sin been ever taught in the Christian Church?]{.q #p261-q10}
 
@@ -918,9 +918,9 @@ That the Christian covenant makes provision for the completeness of the estate o
 
 \(1) Entire consecration to God is sometimes held to be the whole of sanctification, whereas it is the external act of the []{.pb n="262"}Spirit, which, however blessed in itself, is to be followed by an internal purification from the last remains of the carnal mind.
 
-\(2) This internal purification, though in its completeness an instant and decisive act of the same Spirit, is the crown of penitent faith. The believer's repentance must bring forth its own fruits in the mortification of indwelling sin, *fruit unto sanctification.*[Rom. vi. 22.]{.ref} There is danger of neglecting this condition of the supreme gift.
+\(2) This internal purification, though in its completeness an instant and decisive act of the same Spirit, is the crown of penitent faith. The believer's repentance must bring forth its own fruits in the mortification of indwelling sin, *fruit unto sanctification.*[Rom. 6:22.]{.ref} There is danger of neglecting this condition of the supreme gift.
 
-\(3) It may be added that there is danger also of forgetting the distinction between sanctification and entire sanctification: as if holiness or consecration to God were a second blessing bestowed at some interval after believing. Its entireness may be called a second blessing, but holiness itself begins the life of acceptance. The Holy Spirit as a sanctifier is given, not after an interval, but when we believe. *In Whom, having also believed, ye were sealed with the Holy Spirit of promise, which is an earnest of our inheritance,* as we are children, and, as we are sanctified, *unto the redemption of God's own possession.*[Eph. i. 13, 14.]{.ref}
+\(3) It may be added that there is danger also of forgetting the distinction between sanctification and entire sanctification: as if holiness or consecration to God were a second blessing bestowed at some interval after believing. Its entireness may be called a second blessing, but holiness itself begins the life of acceptance. The Holy Spirit as a sanctifier is given, not after an interval, but when we believe. *In Whom, having also believed, ye were sealed with the Holy Spirit of promise, which is an earnest of our inheritance,* as we are children, and, as we are sanctified, *unto the redemption of God's own possession.*[Eph. 1:13, 14.]{.ref}
 
 \(4) A distinct assurance, connected with the moment of final deliverance from sin, and as it were apart from the silent seal of the indwelling Spirit, is sometimes looked for without any express warrant of Scripture.
 
@@ -936,7 +936,7 @@ That the Christian covenant makes provision for the completeness of the estate o
 
 [2. How is it applied to the Supreme Being?]{.q #p262-q2}
 
-To God this definition cannot apply. He absolutely is []{.pb n="263"}perfect, without end or attainment. But perfection is attributed to Him in relation to the creature, as the final moral standard. *Ye therefore shall be perfect, as your heavenly Father is perfect.*[Matt. v. 48.]{.ref}
+To God this definition cannot apply. He absolutely is []{.pb n="263"}perfect, without end or attainment. But perfection is attributed to Him in relation to the creature, as the final moral standard. *Ye therefore shall be perfect, as your heavenly Father is perfect.*[Matt. 5:48.]{.ref}
 
 [3. How is it applicable to creatures?]{.q #p263-q3}
 
@@ -960,11 +960,11 @@ Under several most important aspects:
 
 \(1) He was in the incarnation perfect man: perfect, that is, in spiritual union or rather unity with God, but for the sake of redemption sharing the infirmities of fallen man.
 
-\(2) He was as *the Author of their salvation*[Heb. ii. 10.]{.ref} made *perfect through sufferings:* that is, perfected in all that was required to fill up the idea of an atoning Saviour.
+\(2) He was as *the Author of their salvation*[Heb. 2:10.]{.ref} made *perfect through sufferings:* that is, perfected in all that was required to fill up the idea of an atoning Saviour.
 
-\(3) His atonement introduced a perfect method of recovery in relation to the legal economy which *made nothing perfect.*[Heb. vii. 19.]{.ref}
+\(3) His atonement introduced a perfect method of recovery in relation to the legal economy which *made nothing perfect.*[Heb. 7:19.]{.ref}
 
-\(4) Being Himself perfected, *By one offering He hath perfected for ever them that are sanctified:*[Heb. x. 14.]{.ref} that is, He has made eternal provision for their complete restoration.
+\(4) Being Himself perfected, *By one offering He hath perfected for ever them that are sanctified:*[Heb. 10:14.]{.ref} that is, He has made eternal provision for their complete restoration.
 
 []{.pb n="264"}\(5) He Himself is the model to which their perfection is to be conformed.
 
@@ -972,17 +972,17 @@ Under several most important aspects:
 
 These again are various and should be studied in order:
 
-\(1) There is a relative perfection in conversion or the beginning of the Christian discipleship: *If thou wouldest be perfect!*[Matt. xix. 21.]{.ref} referred to a preparatory and perfect readiness for the discipline of a further perfection.
+\(1) There is a relative perfection in conversion or the beginning of the Christian discipleship: *If thou wouldest be perfect!*[Matt. 19:21.]{.ref} referred to a preparatory and perfect readiness for the discipline of a further perfection.
 
 \(2) The believer receives a perfect salvation as it is the enjoyment of outward privilege. In all respects he is placed in a perfect relation to God through grace.
 
-\(3) It is perfect maturity in the Faith as opposed to the childhood of the Law. We *speak wisdom among the perfect.*[1 Cor. ii. 6.]{.ref}
+\(3) It is perfect maturity in the Faith as opposed to the childhood of the Law. We *speak wisdom among the perfect.*[1 Cor. 2:6.]{.ref}
 
 \(4) There is presented to faith an internal perfection of salvation from sin and conformity with the righteousness and holiness of God: of which more hereafter.
 
 \(5) There is a standard of ethical perfection which runs parallel with this at all points.
 
-\(6) Then comes the perfect consummation in another state, both of body and soul: meanwhile, *the spirits of just men* are *made perfect*[Heb. xii. 23.]{.ref} in death.
+\(6) Then comes the perfect consummation in another state, both of body and soul: meanwhile, *the spirits of just men* are *made perfect*[Heb. 12:23.]{.ref} in death.
 
 \(7) Final perfection is the progressive realisation by man throughout eternity of the original purpose of the Creator.
 
@@ -992,27 +992,27 @@ That the Holy Spirit so applies the atoning work to believers united to Christ t
 
 [10. What is the relation of this to union with Christ?]{.q #p264-q10}
 
-In Him alone, through union with Him by faith, we have in time and eternity our acceptance: *perfect in Christ,*[Col. i. 28.]{.ref} and *in Him complete* or *made full;*[Col. ii. 10.]{.ref} *Who was made unto us wisdom from God, and righteousness, and sanctification, and redemption.*[1 Cor. i. 30.]{.ref}
+In Him alone, through union with Him by faith, we have in time and eternity our acceptance: *perfect in Christ,*[Col. 1:28.]{.ref} and *in Him complete* or *made full;*[Col. 2:10.]{.ref} *Who was made unto us wisdom from God, and righteousness, and sanctification, and redemption.*[1 Cor. 1:30.]{.ref}
 
-\(1) Hence believers have *become the righteousness of God in Him;*[2 Cor. v. 21.]{.ref} (2) in Him they are sons of God: *ye are all sons of God in Christ Jesus, through faith;*[Gal. iii. 26.]{.ref} and (3) they are at once *sanctified in Jesus Christ:*[1 Cor. i. 2.]{.ref} sanctified *once for all.*[Heb. x. 10.]{.ref}
+\(1) Hence believers have *become the righteousness of God in Him;*[2 Cor. 5:21.]{.ref} (2) in Him they are sons of God: *ye are all sons of God in Christ Jesus, through faith;*[Gal. 3:26.]{.ref} and (3) they are at once *sanctified in Jesus Christ:*[1 Cor. 1:2.]{.ref} sanctified *once for all.*[Heb. 10:10.]{.ref}
 
 []{.pb n="265"}[11. What is the testimony of Scripture as to internal perfection?]{.q #p265-q11}
 
 In all descriptions of the estate of grace we are taught to expect a finished work in this world: in other words Christian moral perfection: that is, a state in which nothing is wanting.
 
-\(1) As to our righteousness: the grace of the Spirit is given for our moral conformity to the will and nature of God: *that the ordinance* or *requirement of the law might be fulfilled in us;*[Rom. viii. 4.]{.ref} *He that doeth righteousness is righteous, even as He is righteous.*[1 John iii. 7.]{.ref} These passages must not be limited.
+\(1) As to our righteousness: the grace of the Spirit is given for our moral conformity to the will and nature of God: *that the ordinance* or *requirement of the law might be fulfilled in us;*[Rom. 8:4.]{.ref} *He that doeth righteousness is righteous, even as He is righteous.*[1 John 3:7.]{.ref} These passages must not be limited.
 
-\(2) As to our sonship: being *foreordained to be conformed to the image of His Son,*[Rom. viii. 29.]{.ref} our *old man was crucified with Him, that the body of sin might be done away,*[Rom. vi. 6.]{.ref} that *we may grow up in all things into Him;*[Eph. iv. 15.]{.ref} whence *as He is, even so are we in this world.*[1 John iv. 17.]{.ref} Nor should these be limited.
+\(2) As to our sonship: being *foreordained to be conformed to the image of His Son,*[Rom. 8:29.]{.ref} our *old man was crucified with Him, that the body of sin might be done away,*[Rom. 6:6.]{.ref} that *we may grow up in all things into Him;*[Eph. 4:15.]{.ref} whence *as He is, even so are we in this world.*[1 John 4:17.]{.ref} Nor should these be limited.
 
-\(3) As to our sanctification: the provision of grace is sufficient for the removal of all unholiness: *Ye shall be holy for I am holy,*[1 Peter i. 16.]{.ref} and *preserved entire, without blame.*[1 Thess. v. 23.]{.ref}
+\(3) As to our sanctification: the provision of grace is sufficient for the removal of all unholiness: *Ye shall be holy for I am holy,*[1 Peter 1:16.]{.ref} and *preserved entire, without blame.*[1 Thess. 5:23.]{.ref}
 
 [12. How is the love of God connected with this?]{.q #p265-q12}
 
-\(1) That love in Christ is pledged to our salvation. As it is the source so it is the agent and finisher of all: *His love is perfected in us.*[1 John iv. 12.]{.ref}
+\(1) That love in Christ is pledged to our salvation. As it is the source so it is the agent and finisher of all: *His love is perfected in us.*[1 John 4:12.]{.ref}
 
-\(2) It is the might that vanquishes and expels sin, as the instrument of the *Spirit of life.*[Rom. viii. 2.]{.ref}
+\(2) It is the might that vanquishes and expels sin, as the instrument of the *Spirit of life.*[Rom. 8:2.]{.ref}
 
-\(3) In its return to God is the *bond of perfectness*[Col. iii. 14.]{.ref} in us.
+\(3) In its return to God is the *bond of perfectness*[Col. 3:14.]{.ref} in us.
 
 [13. Then love is the bond that unites the Spirit's work and our own?]{.q #p265-q13}
 
@@ -1024,15 +1024,15 @@ We must regard the ethical perfection of character as (1) the condition on which
 
 [15. How is ethical perfection generally described?]{.q #p266-q15}
 
-\(1) As the completeness of a moral character, formed under the influence of Divine grace. *The God of peace ... make you perfect in every good thing to do His will.*[Heb. xiii. 20, 21.]{.ref} (2) As the growth to perfection of individual grace: for instance, *And let patience have its perfect work, that ye may be perfect and entire, lacking in nothing.*[Jas. i. 4.]{.ref} *Perfect love casteth out fear.*[1 John iv. 18.]{.ref}[^p266-1]
+\(1) As the completeness of a moral character, formed under the influence of Divine grace. *The God of peace ... make you perfect in every good thing to do His will.*[Heb. 13:20, 21.]{.ref} (2) As the growth to perfection of individual grace: for instance, *And let patience have its perfect work, that ye may be perfect and entire, lacking in nothing.*[Jas. 1:4.]{.ref} *Perfect love casteth out fear.*[1 John 4:18.]{.ref}[^p266-1]
 
 [16. Still, perfection is the administration of the Spirit?]{.q #p266-q16}
 
-Yes; for *every good giving and every perfect gift is from above.*[Jas. i. 17.]{.ref} The discipline of a holy life belongs to Christian ethics, but its perfection belongs to our present section.
+Yes; for *every good giving and every perfect gift is from above.*[Jas. 1:17.]{.ref} The discipline of a holy life belongs to Christian ethics, but its perfection belongs to our present section.
 
 [17. How may we reconcile it with human imperfection?]{.q #p266-q17}
 
-By remembering that (1) it is the perfection of the redeemed amidst all the limitations of sense and infirmity; and (2) that it is Christian or Evangelical perfection, that is, perfection as so reckoned in the economy of grace, preserved in us, as it is imparted, only through our faith in the atonement; and (3) that there is a future of unlimited progress, *when that which is perfect is come.*[1 Cor. xiii. 10.]{.ref}
+By remembering that (1) it is the perfection of the redeemed amidst all the limitations of sense and infirmity; and (2) that it is Christian or Evangelical perfection, that is, perfection as so reckoned in the economy of grace, preserved in us, as it is imparted, only through our faith in the atonement; and (3) that there is a future of unlimited progress, *when that which is perfect is come.*[1 Cor. 13:10.]{.ref}
 
 #### § 2. Historical
 
@@ -1074,11 +1074,11 @@ It has made Christian perfection a discipline of asceticism with the grace of th
 
 []{.pb n="268"}[9. What is asceticism?]{.q #p268-q9}
 
-Its Scriptural expression is *Exercise thyself unto godliness.*[1 Tim. iv. 7.]{.ref} St. Paul gave the word, and illustrated it by his example: *I keep under my body and bring it into bondage,*[1 Cor. ix. 27.]{.ref} and *Herein do I also exercise* ([ἀσκῶ]{lang=grc}) *myself to have a conscience void of offence toward God and toward men alway.*[Acts xxiv. 16.]{.ref} Thus the Apostle recommends asceticism, but guards it: in his teaching it is the constant care of self, in order to godliness and the discharge of every duty to man.
+Its Scriptural expression is *Exercise thyself unto godliness.*[1 Tim. 4:7.]{.ref} St. Paul gave the word, and illustrated it by his example: *I keep under my body and bring it into bondage,*[1 Cor. 9:27.]{.ref} and *Herein do I also exercise* ([ἀσκῶ]{lang=grc}) *myself to have a conscience void of offence toward God and toward men alway.*[Acts 24:16.]{.ref} Thus the Apostle recommends asceticism, but guards it: in his teaching it is the constant care of self, in order to godliness and the discharge of every duty to man.
 
 [10. Into what error has asceticism fallen in the pursuit of Christian perfection?]{.q #p268-q10}
 
-\(1) Its aim has been right: the entire victory of the spirit over the flesh, to be attained by fasting, mortification of the appetites; total abstraction from the world; the absolute suppression of the will, or its annihilation in the will of God; and in all things the walking *not uncertainly.*[1 Cor. ix. 26.]{.ref}
+\(1) Its aim has been right: the entire victory of the spirit over the flesh, to be attained by fasting, mortification of the appetites; total abstraction from the world; the absolute suppression of the will, or its annihilation in the will of God; and in all things the walking *not uncertainly.*[1 Cor. 9:26.]{.ref}
 
 \(2) But its means have been often devices of undue severity, weakening and dishonouring the body as the instrument of God's service.
 
@@ -1110,7 +1110,7 @@ Almost from the Apostles' days there has been a stream of tendency to regard the
 
 [14. What is the common refutation of all these errors?]{.q #p269-q14}
 
-The descent of the Holy Ghost on the Church and every individual of it on the day of Pentecost. *In Whom, having also believed, ye were sealed with the Holy Spirit of promise.*[Eph. i. 13.]{.ref} *Having begun in the Spirit, are ye now perfected in the flesh?*[Gal. iii. 3.]{.ref}
+The descent of the Holy Ghost on the Church and every individual of it on the day of Pentecost. *In Whom, having also believed, ye were sealed with the Holy Spirit of promise.*[Eph. 1:13.]{.ref} *Having begun in the Spirit, are ye now perfected in the flesh?*[Gal. 3:3.]{.ref}
 
 [15. How does this last passage bear on our present review?]{.q #p269-q15}
 
@@ -1176,7 +1176,7 @@ Agreeing with them that Christ is the one and only ground of our acceptance and 
 
 []{.pb n="273"}[29. What modifications of Arminian doctrine on this particular subject have appeared in later times?]{.q #p273-q29}
 
-These have had reference mainly to the sense in which the law, as the standard of perfection, is supposed to be graciously modified. (1) The Arminians held that the original moral law is displaced by *the law of Christ*[Gal. vi. 2.]{.ref} or the *law of faith:*[Rom. iii. 27.]{.ref} being no longer the condition of either present or future acceptance; though, as summed up in love, it is still the rule of duty. (2) But it has been laid down by many, especially the theologians of the Oberlin school in America, that there is no moral law incumbent on man but that which is within the power of the fallen subject of it: the law is not mercifully transfigured in Christ, but in sheer justice accommodated to human weakness. (3) The Methodist doctrine has avoided this latter error by teaching, not the lowering of the law, but a special kind of obedience which is counted perfection: Christian perfection is the perfect performance of the conditions of the Gospel.
+These have had reference mainly to the sense in which the law, as the standard of perfection, is supposed to be graciously modified. (1) The Arminians held that the original moral law is displaced by *the law of Christ*[Gal. 6:2.]{.ref} or the *law of faith:*[Rom. 3:27.]{.ref} being no longer the condition of either present or future acceptance; though, as summed up in love, it is still the rule of duty. (2) But it has been laid down by many, especially the theologians of the Oberlin school in America, that there is no moral law incumbent on man but that which is within the power of the fallen subject of it: the law is not mercifully transfigured in Christ, but in sheer justice accommodated to human weakness. (3) The Methodist doctrine has avoided this latter error by teaching, not the lowering of the law, but a special kind of obedience which is counted perfection: Christian perfection is the perfect performance of the conditions of the Gospel.
 
 [30. In what relation to this do the views of the Friends as to the perfection of the work of grace stand?]{.q #p273-q30}
 
@@ -1200,7 +1200,7 @@ They may be best stated in the words of John Wesley:[^p273-1] []{.pb n="274"}whi
 
 [33. On a review of the entire subject, what do we learn?]{.q #p274-q33}
 
-That there is no consistent doctrine of Christian perfection []{.pb n="275"}which does not so honour the virtue of the atonement and the Spirit's application of it as to teach the possibility of a full salvation from the indwelling of sin and the perfect restoration of the image of God: in a word, the full accomplishment in human life *in the flesh*[Gal. ii. 20.]{.ref} of all those designs for which the *mystery of godliness* was *manifest in the flesh.*[1 Tim. iii. 16.]{.ref}
+That there is no consistent doctrine of Christian perfection []{.pb n="275"}which does not so honour the virtue of the atonement and the Spirit's application of it as to teach the possibility of a full salvation from the indwelling of sin and the perfect restoration of the image of God: in a word, the full accomplishment in human life *in the flesh*[Gal. 2:20.]{.ref} of all those designs for which the *mystery of godliness* was *manifest in the flesh.*[1 Tim. 3:16.]{.ref}
 
 [34. From such a state as this can there be a fall?]{.q #p275-q34}
 
@@ -1208,7 +1208,7 @@ Yes: since it is not a deliverance from infirmity and temptation and many of the
 
 [35. What answer may be given to every argument against this doctrine?]{.q #p275-q35}
 
-That of St. Peter: *Sanctify in your hearts Christ as Lord.*[1 Peter iii. 15, 16.]{.ref} If He be perfectly hallowed in the spirit within, He will perfectly hallow our *good manner of life in Christ* in the world without. Those who oppose this doctrine as [perfectionism]{.sc} dishonour a word that pervades the New Testament.
+That of St. Peter: *Sanctify in your hearts Christ as Lord.*[1 Peter 3:15, 16.]{.ref} If He be perfectly hallowed in the spirit within, He will perfectly hallow our *good manner of life in Christ* in the world without. Those who oppose this doctrine as [perfectionism]{.sc} dishonour a word that pervades the New Testament.
 
 [36. But is there no caution necessary as to the employment of the word by those who hold the true doctrine?]{.q #p275-q36}
 
@@ -1218,21 +1218,21 @@ That of St. Peter: *Sanctify in your hearts Christ as Lord.*[1 Peter iii. 15, 16
 
 \(3) But this by no means throws doubt upon the possibility of that attainment.
 
-[^p222-1]: Ed.: Both printings have in the margin "1 Cor. xiii. 14," a misprint; the words are at 2 Cor. xiii. 14.
+[^p222-1]: Ed.: Both printings have in the margin "1 Cor. xiii. 14," a misprint; the words are at 2 Cor. 13:14.
 [^p223-1]: Tr.: "Grace," "favour."
-[^p223-2]: Ed.: Both printings have in the margin "2 Cor. v. 7," a misprint; the words are at 2 Cor. v. 17.
+[^p223-2]: Ed.: Both printings have in the margin "2 Cor. v. 7," a misprint; the words are at 2 Cor. 5:17.
 [^p226-1]: Tr.: "Righteousness."
-[^p228-1]: Ed.: Both printings have in the margin "Jer. xxiii. 16," a misprint; the words are at Jer. xxiii. 6.
-[^p229-1]: Ed.: Both printings read "while in circumcision," a misprint; the verse reads "while he was in uncircumcision" ([Rom. iv. 11]{.iref}, R.V.).
+[^p228-1]: Ed.: Both printings have in the margin "Jer. xxiii. 16," a misprint; the words are at Jer. 23:6.
+[^p229-1]: Ed.: Both printings read "while in circumcision," a misprint; the verse reads "while he was in uncircumcision" ([Rom. 4:11]{.iref}, R.V.).
 [^p230-1]: Tr.: "He that justifieth."
 [^p230-2]: Tr.: "He that condemneth."
 [^p231-1]: Tr.: "To let go," "to remit," and "remission."
 [^p231-2]: Ed.: Both printings have "Rom. viii. 34"; the words quoted are from verse 33.
 [^p231-3]: NY: London's margin has "Rom. ii. 25," a misprint.
 [^p232-1]: NY: New York's margin has "Heb. vii. 10," a misprint.
-[^p233-1]: Ed.: Both printings have in the margin "Rom. viii. 3;" the words are at Rom. viii. 4.
-[^p233-2]: Ed.: Both printings have in the margin "Gal. iii. 16," a misprint; the words are at Gal. ii. 16.
-[^p233-3]: Ed.: Both printings have in the margin "Jas. ii. 8," a misprint; the words are at Jas. ii. 18.
+[^p233-1]: Ed.: Both printings have in the margin "Rom. viii. 3;" the words are at Rom. 8:4.
+[^p233-2]: Ed.: Both printings have in the margin "Gal. iii. 16," a misprint; the words are at Gal. 2:16.
+[^p233-3]: Ed.: Both printings have in the margin "Jas. ii. 8," a misprint; the words are at Jas. 2:18.
 [^p234-1]: Tr.: "It was reckoned unto him for righteousness."
 [^p235-1]: Tr.: "Merit from worthiness."
 [^p235-2]: Tr.: "Merit from fitness."
@@ -1240,7 +1240,7 @@ That of St. Peter: *Sanctify in your hearts Christ as Lord.*[1 Peter iii. 15, 16
 [^p237-2]: Tr.: "On behalf of."
 [^p242-1]: Tr.: "Out of."
 [^p243-1]: Tr.: "Ye must"; literally, "it is necessary for you."
-[^p243-2]: Ed.: Both printings have in the margin "Eph. ii. 13;" the words are at Eph. ii. 10.
+[^p243-2]: Ed.: Both printings have in the margin "Eph. ii. 13;" the words are at Eph. 2:10.
 [^p244-1]: Tr.: "New" in kind.
 [^p244-2]: Tr.: "New" in time, "fresh."
 [^p245-1]: Tr.: "Placing as a son," "adoption."
@@ -1255,5 +1255,5 @@ That of St. Peter: *Sanctify in your hearts Christ as Lord.*[1 Peter iii. 15, 16
 [^p256-3]: Tr.: "Complete to the end," "wholly."
 [^p256-4]: Tr.: "Entire in every part."
 [^p260-1]: Tr.: "Unto sanctification."
-[^p266-1]: Ed.: Both printings have in the margin "1 John iv. 15," a misprint; the words are at 1 John iv. 18.
+[^p266-1]: Ed.: Both printings have in the margin "1 John iv. 15," a misprint; the words are at 1 John 4:18.
 [^p273-1]: NY: New York has a full stop.

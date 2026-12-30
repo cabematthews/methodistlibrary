@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # X. The Assumption
 
-> *Then the eleven disciples went away into Galilee, into a mountain where Jesus had appointed them. And when they saw him, they worshipped him; but some doubted. And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth.*—[[Matt]{.sc}. xxviii. 16-18.]{.epi}
+> *Then the eleven disciples went away into Galilee, into a mountain where Jesus had appointed them. And when they saw him, they worshipped him; but some doubted. And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth.*—[[Matt]{.sc}. 28:16-18.]{.epi}
 
 [The]{.sc} first evangelist here closes his record with the most glorious scene in the history of our Lord's life upon earth. It takes us into the mysterious interval between the Redeemer's return from the kingdom of the dead and His entrance into heaven. The passion is past for ever, and has been interpreted by the resurrection. The ascension, belonging rather to heaven than earth, has not yet come. Though the heavens wait to receive Him, and the everlasting gates lift up their heads to admit the King of glory, and the angels are ready with their []{.pb n="179"}ancient song, He is not in haste to leave the scenes of His humiliation. His throne is still vacant for forty days, while in shadowy midway existence between earth and heaven, released from the conditions of life in the flesh but not yet glorified into His heavenly life, He still holds occasional fellowship with the companions of His humbled estate, with those who had been *with Him in His temptation.*
 
@@ -86,7 +86,7 @@ To those who reject this authority there is no hope. As great as His mercy is, s
 Brethren, the presence of Christ with His church on the mountain in Galilee was the pledge of His presence with us now. Although we see Him not, and hear not His voice, with the eye and ear of sense, let us dismiss our doubts, and fall down before the majesty of His person and of His grace. Let us unite in paying Him our homage, and receiving from Him the benediction of His Spirit. So shall we, thus evermore renewing our consecration from Him, prepare to ascend that hill of the Lord, where we shall be transfigured together with Him, and know for ever all the secrets of His power.
 
 [^p180-1]: Ed.: printed "cammand", a misprint.
-[^p181-1]: Ed.: so printed. The words that follow come from St Matthew ([Matt. xxviii. 9, 10]{.iref}), not St Mark. Left as printed.
+[^p181-1]: Ed.: so printed. The words that follow come from St Matthew ([Matt. 28:9, 10]{.iref}), not St Mark. Left as printed.
 [^p187-1]: Ed.: printed "as cended", without a hyphen, at the turn of the line.
-[^p188-1]: Ed.: printed "is give", a misprint; compare [Matt. xxviii. 18]{.iref}.
+[^p188-1]: Ed.: printed "is give", a misprint; compare [Matt. 28:18]{.iref}.
 [^p192-1]: Ed.: the numbers begin again here, and are left as printed.

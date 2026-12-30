@@ -8,7 +8,7 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 # The Inward Revelation of the Son[^p32-0]
 
-> "When it pleased God, who separated me from my mother's womb, and called me by His grace, to reveal His Son in me."—[[Gal]{.sc}. i. 15, 16.]{.epi}
+> "When it pleased God, who separated me from my mother's womb, and called me by His grace, to reveal His Son in me."—[[Gal]{.sc}. 1:15, 16.]{.epi}
 
 Whatever may be the precise meaning of these words, it is obvious that the apostle uses them to mark that great change in his life which was to him a new creation. Though the thought of Christ within the soul is familiar to him, and indeed fundamental, the interior revelation of the Son by the Father's good pleasure occurs only once in his writings, and arrests our deep attention. It is a striking point of union between St. Paul and St. John: the Pauline form of "He that hath the Son hath the life."
 

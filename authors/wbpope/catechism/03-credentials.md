@@ -36,7 +36,7 @@ That the evidences are regarded as necessary and sufficient to make unbelief ine
 
 [6. And what are we taught as to the true though secret character of unbelief itself?]{.q #p27-q6}
 
-That *the god of this world hath blinded the minds of the unbelieving:*[2 Cor. iv. 4.]{.ref} they have an *evil heart of unbelief,*[Heb. iii. 12.]{.ref} and are *reprobate concerning the faith.*[2 Tim. iii. 8.]{.ref}[^p27-1] Unbelief is usually connected with moral depravity.
+That *the god of this world hath blinded the minds of the unbelieving:*[2 Cor. 4:4.]{.ref} they have an *evil heart of unbelief,*[Heb. 3:12.]{.ref} and are *reprobate concerning the faith.*[2 Tim. 3:8.]{.ref}[^p27-1] Unbelief is usually connected with moral depravity.
 
 [7. How does this affect the value of the evidences?]{.q #p27-q7}
 
@@ -176,7 +176,7 @@ That they are, like other events, matter of testimony. The Biblical miracles wer
 
 [7. Has the third objection any force?]{.q #p32-q7}
 
-No: for the few miracles which seem unworthy of the Divine intervention really convey important lessons as to the power and special providence of God: indeed, not a miracle recorded fails itself to teach as well as to vindicate the teacher. This applies both to the wonder which is thought to be too great[Josh. x. 13.]{.ref} and to that which is thought to be too little.[2 Kings vi. 6.]{.ref}
+No: for the few miracles which seem unworthy of the Divine intervention really convey important lessons as to the power and special providence of God: indeed, not a miracle recorded fails itself to teach as well as to vindicate the teacher. This applies both to the wonder which is thought to be too great[Josh. 10:13.]{.ref} and to that which is thought to be too little.[2 Kings 6:6.]{.ref}
 
 []{.pb n="33"}[8. But does not the Bible in some sense disparage miracles?]{.q #p33-q8}
 
@@ -184,7 +184,7 @@ There are two errors to be avoided here:
 
 \(1) It is true that the signs are disparaged in comparison of the thing signified. Hence the phenomenal miracles comparatively ceased after the permanent miracle of the resurrection of Christ and the Holy Spirit's abiding presence.
 
-\(2) Undue dependence on miracles is deprecated: *Except ye see signs and wonders, ye will in no wise believe!*[John iv. 48; xx. 29; ii. 23, 24.]{.ref}
+\(2) Undue dependence on miracles is deprecated: *Except ye see signs and wonders, ye will in no wise believe!*[John 4:48; 20:29; 2:23, 24.]{.ref}
 
 \(3) But, while revelation in Christ was in process, every great crisis was attended by miracles: the patriarchal times, the Mosaic institute, the restoration under Elijah, the captivity, the advent and life and resurrection of Jesus, the Pentecostal establishment of the church, the minor pentecosts, the heralding of the Gospel by the apostles, all illustrate and exalt the special design of miraculous interventions.
 
@@ -202,15 +202,15 @@ There are two errors to be avoided here:
 
 [2. In what sense pervasive as to the former?]{.q #p33-q2}
 
-God has never spoken from heaven to man but through men of whom it is said that He *put His Spirit upon them:*[Numb. xi. 29.]{.ref} this is true of all from Moses to our Lord. Here the word prophet means one who announces or speaks before others.
+God has never spoken from heaven to man but through men of whom it is said that He *put His Spirit upon them:*[Numb. 11:29.]{.ref} this is true of all from Moses to our Lord. Here the word prophet means one who announces or speaks before others.
 
 []{.pb n="34"}[3. What then were the prophet's own credentials?]{.q #p34-q3}
 
-Such tokens of the Divine Spirit with him and of the divinity of his message as were sufficient for those who heard:[Deut. xviii. 22.]{.ref}[^p34-1][John vii. 18.]{.ref} as in the case of the workers of miracles we must judge of both by the records of their ministry.
+Such tokens of the Divine Spirit with him and of the divinity of his message as were sufficient for those who heard:[Deut. 18:22.]{.ref}[^p34-1][John 7:18.]{.ref} as in the case of the workers of miracles we must judge of both by the records of their ministry.
 
 [4. In what sense pervasive as to the latter?]{.q #p34-q4}
 
-From the first prediction It *shall bruise thy head*[Gen. iii. 15.]{.ref} down to the last *I come quickly,*[Rev. xxii. 20.]{.ref} it has pleased God to predict the coming future; and through the events of immediately coming times to predict the events of times more distant.
+From the first prediction It *shall bruise thy head*[Gen. 3:15.]{.ref} down to the last *I come quickly,*[Rev. 22:20.]{.ref} it has pleased God to predict the coming future; and through the events of immediately coming times to predict the events of times more distant.
 
 [5. What are the main laws of prophetic prediction?]{.q #p34-q5}
 
@@ -342,7 +342,7 @@ Only by degrees did either He or His apostles blend them; but in the final gospe
 
 [4. Is it not wiser to take lower ground?]{.q #p38-q4}
 
-Under certain circumstances it might be expedient: it was so, and it may still be so, in the first approaches to the heathen; and, if we are pleading for the Lord's highest place in the science of religion, His supremacy among human teachers []{.pb n="39"}may be insisted on. But the defence of Christianity is the defence of the perfect Christ: [Immanuel]{.sc}, [God with us]{.sc}.[Matt. i. 23.]{.ref}
+Under certain circumstances it might be expedient: it was so, and it may still be so, in the first approaches to the heathen; and, if we are pleading for the Lord's highest place in the science of religion, His supremacy among human teachers []{.pb n="39"}may be insisted on. But the defence of Christianity is the defence of the perfect Christ: [Immanuel]{.sc}, [God with us]{.sc}.[Matt. 1:23.]{.ref}
 
 [5. This implies that the advocacy of many theistic and unitarian friends of the Christian faith is declined?]{.q #p39-q5}
 
@@ -372,7 +372,7 @@ That this claim is consistently made by One whose faultless sanctity and perfect
 
 []{.pb n="40"}[11. But can that perfect character be proved?]{.q #p40-q11}
 
-It is undoubted that the Lord claims to be exempt from sin. We see Him before us in the lustre of all devotion to God and man. And we are bound to accept His own solution and His evangelist's: beholding in Him the *glory as of the only-begotten from the Father.*[John i. 14.]{.ref}
+It is undoubted that the Lord claims to be exempt from sin. We see Him before us in the lustre of all devotion to God and man. And we are bound to accept His own solution and His evangelist's: beholding in Him the *glory as of the only-begotten from the Father.*[John 1:14.]{.ref}
 
 [12. Is the credential then the incarnation or the sinlessness?]{.q #p40-q12}
 
@@ -380,7 +380,7 @@ These are indissolubly united: the one confirms the other.
 
 [13. But supposing both denied?]{.q #p40-q13}
 
-Then we fall back upon the human excellence, and ask: Could one with the high measure of goodness which all concede to Christ have been capable of such an awful and unparalleled assertion as that the Father was in him,[John xiv. 10; x. 30; xiv. 9.]{.ref} one with him and seen in him as in no other?
+Then we fall back upon the human excellence, and ask: Could one with the high measure of goodness which all concede to Christ have been capable of such an awful and unparalleled assertion as that the Father was in him,[John 14:10; 10:30; 14:9.]{.ref} one with him and seen in him as in no other?
 
 [14. What is the force of the credential to those who accept it?]{.q #p40-q14}
 
@@ -410,7 +410,7 @@ It was certainly that of His Jewish enemies in the Gospels, and of the malignant
 
 [6. What is its sufficient refutation?]{.q #p41-q6}
 
-Our Lord's two words gave it once for all: *How can Satan cast out Satan? and He that speaketh of himself seeketh his own glory.*[Mark iii. 23.]{.ref}[John vii. 18.]{.ref} By these two tests, well weighed before application, both Jesus and His disciples are vindicated for ever. The effect He gave in a third word: *Ye both know Me and ye know whence I am!*[John vii. 28.]{.ref}
+Our Lord's two words gave it once for all: *How can Satan cast out Satan? and He that speaketh of himself seeketh his own glory.*[Mark 3:23.]{.ref}[John 7:18.]{.ref} By these two tests, well weighed before application, both Jesus and His disciples are vindicated for ever. The effect He gave in a third word: *Ye both know Me and ye know whence I am!*[John 7:28.]{.ref}
 
 [7. Where lies the force of this vindication?]{.q #p41-q7}
 
@@ -552,7 +552,7 @@ Its plea amounts to that. It comes with the promise of a Divine power; and is co
 
 [4. But surely the external evidences of Christianity are sufficient to command assent?]{.q #p47-q4}
 
-They have their force; but the Gospel itself does not appeal to them alone, We *are witnesses of these things; and so is the Holy Ghost, Whom God hath given to them that obey Him.*[Acts v. 32.]{.ref} The testimonies of God and man meet.
+They have their force; but the Gospel itself does not appeal to them alone, We *are witnesses of these things; and so is the Holy Ghost, Whom God hath given to them that obey Him.*[Acts 5:32.]{.ref} The testimonies of God and man meet.
 
 [5. What external witness of man is here meant?]{.q #p47-q5}
 
@@ -560,7 +560,7 @@ The testimony borne to the resurrection of Jesus, as following the atoning death
 
 [6. How does the Holy Spirit attest this?]{.q #p47-q6}
 
-\(1) By for ever enshrining in the record and protecting []{.pb n="48"}and commending to acceptance the *many proofs*[Acts i. 3.]{.ref} of the resurrection which were given to a great number of honest and trustworthy witnesses: whose testimonies, calmly considered, are consistent and unimpeachable.
+\(1) By for ever enshrining in the record and protecting []{.pb n="48"}and commending to acceptance the *many proofs*[Acts 1:3.]{.ref} of the resurrection which were given to a great number of honest and trustworthy witnesses: whose testimonies, calmly considered, are consistent and unimpeachable.
 
 \(2) By confirming the evidence of the Lord's risen life experimentally in the fulfilment of His promise of an abiding spiritual influence as its result.
 
@@ -568,17 +568,17 @@ The testimony borne to the resurrection of Jesus, as following the atoning death
 
 [7. How is it then that self-evidencing light has failed to convince very many sincere doubters?]{.q #p48-q7}
 
-The process by which conviction of truth passes through assent into confident trust is tracked only by omniscience. If the soul is sincere before God, the inquiry must lead to Christ: if it do not, there must be some fatal flaw, though undiscernible by man. For He Himself has said: *Every one that is of the truth heareth My voice.*[John xviii. 37.]{.ref} And again: *If any man willeth to do His will, he shall know of the teaching, whether *[it]{.sc}*be of God, or I speak from Myself.*[John vii. 17.]{.ref}
+The process by which conviction of truth passes through assent into confident trust is tracked only by omniscience. If the soul is sincere before God, the inquiry must lead to Christ: if it do not, there must be some fatal flaw, though undiscernible by man. For He Himself has said: *Every one that is of the truth heareth My voice.*[John 18:37.]{.ref} And again: *If any man willeth to do His will, he shall know of the teaching, whether *[it]{.sc}*be of God, or I speak from Myself.*[John 7:17.]{.ref}
 
 [8. Is not the objection of the Pharisees to this an irresistible instinct of the logical understanding?]{.q #p48-q8}
 
-In reference to every other claim but Christ's it is. But when they said, *Thou bearest witness of thyself: thy witness is not true,*[John viii. 13, 12, 18.]{.ref} it was while His words were in their ears, *I am the light of the world: he that followeth Me shall not walk in the darkness.* Still He cries: I am [He that beareth witness of Myself]{.sc}.
+In reference to every other claim but Christ's it is. But when they said, *Thou bearest witness of thyself: thy witness is not true,*[John 8:13, 12, 18.]{.ref} it was while His words were in their ears, *I am the light of the world: he that followeth Me shall not walk in the darkness.* Still He cries: I am [He that beareth witness of Myself]{.sc}.
 
 [9. What is our Lord's special testimony as to the Spirit?]{.q #p48-q9}
 
-After having said above, *Every one that hath heard from the Father, and hath learned, cometh unto Me,*[John vi. 45.]{.ref} He closed by saying that the Advocate, the Spirit, *when He is come, will convict the world in respect of sin, and of righteousness, and of judgment; of sin because they believe not on Me!*[John xvi. 8, 9.]{.ref} Christianity never appeals to any man and leaves him unconvicted, though it may leave him seemingly unconvinced.
+After having said above, *Every one that hath heard from the Father, and hath learned, cometh unto Me,*[John 6:45.]{.ref} He closed by saying that the Advocate, the Spirit, *when He is come, will convict the world in respect of sin, and of righteousness, and of judgment; of sin because they believe not on Me!*[John 16:8, 9.]{.ref} Christianity never appeals to any man and leaves him unconvicted, though it may leave him seemingly unconvinced.
 
-[^p27-1]: Ed.: Both printings have "1 Tim. iii. 8"; the words quoted are from 2 Tim. iii. 8.
+[^p27-1]: Ed.: Both printings have "1 Tim. iii. 8"; the words quoted are from 2 Tim. 3:8.
 [^p31-1]: Ed.: The word is so accented in both printings; the usual form is [δυνάμεις]{lang=grc}.
 [^p31-2]: Tr.: "Signs."
 [^p34-1]: Ed.: Both printings have "Deut. xviii. 23", but the chapter has only 22 verses; verse 22 gives the test of a true prophet.

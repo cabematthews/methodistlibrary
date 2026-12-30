@@ -11,7 +11,7 @@ scan_leaf: "-1066"
 
 # The Presence of Christ in His Church[^p1067-0]
 
-> "Where two or three are gathered together in My name, there am I in the midst of them."—[[Matt]{.sc}. xviii. 20.]{.epi}
+> "Where two or three are gathered together in My name, there am I in the midst of them."—[[Matt]{.sc}. 18:20.]{.epi}
 
 The building which we now dedicate to the service of God owes its origin to this word of Christ; it is one of innumerable houses of prayer that are overspreading the world in virtue of this original charter of Christian assembly and worship. For the promise here uttered by the Redeemer in the midst of His apostles assumes, when interpreted by the light of the future, the force of an absolute decree, enjoining the new worship of the church which He was about to found, and pronouncing upon it prospectively an endless benediction.
 

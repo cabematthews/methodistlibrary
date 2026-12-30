@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # XI. The Witness of the Word and of the Spirit
 
-> *And we are His witnesses of these things; and so is also the Holy Ghost, whom God hath given to them that obey Him.*—[[Acts]{.sc} v. 32.]{.epi}
+> *And we are His witnesses of these things; and so is also the Holy Ghost, whom God hath given to them that obey Him.*—[[Acts]{.sc} 5:32.]{.epi}
 
 [The]{.sc} book of the Acts of the Apostles is one continuous testimony to the ascension of Christ. As the gospels contain the record of what Jesus *began* to do and teach until He was taken up, so the Acts contain the record of what He *continued* to do and teach from the hour that the heavens received Him. The day of the ascension is common to both the narratives of St Luke, who was the writer selected to continue the memorial of our Lord's life. The evangelist ends with the hour in which the Lord left the earth, closing His ministry, as He began it, with a benediction. The historian commences his new testimony with the same hour; []{.pb n="198"}but it is an hour that begins and not ends, which looks forward and not backward; he does not now dwell upon the parting *from them* so much as upon His *going into heaven.* Our Lord prolongs His days; and the history of some of the earliest of the new days of the Son of man is contained in this book. These things were written that we might believe in the continued government of Christ; *the same Jesus,* administering in heaven the dominion which He came down to the earth to secure.
 

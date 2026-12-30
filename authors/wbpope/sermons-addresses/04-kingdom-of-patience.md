@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # IV. The Fellowship of the Kingdom of Patience[^p64-0]
 
-> *"I, John, who also am your brother, and companion in tribulation, and in the kingdom[^p64-1] and patience of Jesus Christ."*—[[Rev]{.sc}. i. 9.]{.epi}
+> *"I, John, who also am your brother, and companion in tribulation, and in the kingdom[^p64-1] and patience of Jesus Christ."*—[[Rev]{.sc}. 1:9.]{.epi}
 
 Thrice in these introductory words does St. John mention his own name, which he had never mentioned before, and with all the tokens of farewell solemnity. The first time he speaks as the servant of Christ, honoured to be the prophet of the great apocalyptic visions. The second time it is as the surviving apostle, with his formal benediction to the seven churches of Asia. Now at last he speaks as a man: as John, the brother and companion of the universal fellowship of the kingdom of Christ's tribulation and patience. Here he descends, as it were, from his high apostolic prerogative to the level of the common brotherhood, and sends out his greeting to the Church of all future ages. Let us receive his salutation this day as addressed to ourselves; and, by the help of the Holy Ghost, who speaks to us through him, consider his testimony as reminding us of our individual relationship to the united confederacy of the kingdom which has its ground in Jesus, its sphere []{.pb n="65"}in the visible Church, its spread in the work of tribulation, its development in the test of patience, and its consummation at the coming of the Lord: the keynote being the personal relation of every "I" to this glorious company.
 

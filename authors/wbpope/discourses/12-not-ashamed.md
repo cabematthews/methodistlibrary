@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # XII. Christ Not Ashamed of His Brethren
 
-> *For both he that sanctifieth and they who are sanctified are all of one: for which cause he is not ashamed to call them brethren.*—[[Hebrews]{.sc} ii. 11.]{.epi}
+> *For both he that sanctifieth and they who are sanctified are all of one: for which cause he is not ashamed to call them brethren.*—[[Hebrews]{.sc} 2:11.]{.epi}
 
 [The]{.sc} two opening chapters of this epistle are dedicated to the mystery of the incarnation. The first bears its witness to the divinity of the eternal Son. We hear the voice of the Father calling Him God; and that sublime psalm is appealed to which declares of Christ that, as the creator of all things, He survives in His unchangeable eternity the changing phenomena of created nature. The second dwells, with exhaustive fulness, on the human nature of our Lord, showing the necessity for its assumption, its reality in the possession of all human attributes, and the perfection to which it was raised through death. When the apostle has united the two natures in the incarnate Re[]{.pb n="217"}deemer, he turns the adoring contemplation of his *holy brethren* to the one Person in whom those two natures unite, and bids them *consider,* through the remainder of the epistle, the work accomplished by the mediatorial Godman.
 

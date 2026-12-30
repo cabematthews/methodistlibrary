@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # XIII. Be Filled with the Spirit
 
-> *"Wherefore be ye not unwise, but understanding what the will of the Lord is. And be not drunk with wine, wherein is excess; but be filled with the Spirit."*—[[Eph]{.sc}. v. 17, 18.]{.epi}
+> *"Wherefore be ye not unwise, but understanding what the will of the Lord is. And be not drunk with wine, wherein is excess; but be filled with the Spirit."*—[[Eph]{.sc}. 5:17, 18.]{.epi}
 
 This wonderful exhortation, found here alone, gathers up into one clear full utterance the teaching of Scripture as to the inhabitation of the Christian by the Holy Ghost. It is the final practical issue of every doctrine and every promise concerning His influence. Especially it may be viewed as the direct application of all that is said in this epistle to the Ephesians. The epistle is itself "filled with the Spirit;" and in this injunction the sap and pith of its testimony bursts into flower and fruit. No one portion of the New Testament bears so rich and clear a witness to the Spirit's operations, influences, and indwelling. But every testimony finds in the words of my text its finish and consummation. It is—to borrow the words of the next chapter—a "commandment with promise;" a commandment following upon every promise or privilege the document has set forth. I shall, therefore, connect it with the leading declarations which precede, as they refer to the believer's consecration for God, his interior renewal, and his union with the holy fellowship of God's people; invoking the light and aid of the Holy Spirit Himself.
 

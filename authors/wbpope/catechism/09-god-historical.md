@@ -38,15 +38,15 @@ Rightly understood, it is innate. As man surely comes to consciousness of self a
 
 [5. What is the testimony of revelation to this?]{.q #p86-q5}
 
-It never proves that God is: the atheism it rebukes is always and everywhere moral.[Ps. xiv. 1.]{.ref}[Eph. ii. 12.]{.ref}
+It never proves that God is: the atheism it rebukes is always and everywhere moral.[Ps. 14:1.]{.ref}[Eph. 2:12.]{.ref}
 
 [6. Does not revelation use arguments in that appeal?]{.q #p86-q6}
 
-Only to encourage or confirm the belief it assumes, and the obscuration of which it attributes to sin.[Rom. i. 28.]{.ref}
+Only to encourage or confirm the belief it assumes, and the obscuration of which it attributes to sin.[Rom. 1:28.]{.ref}
 
 [7. What is the line of scriptural argument?]{.q #p86-q7}
 
-It makes its constant appeal as follows:---(1) To the sense of God in every human spirit;[Acts xvii. 27, 28.]{.ref} (2) to the logic of every mind, arguing from the creation to an adequate cause of it;[Isa. xl. 21.]{.ref} (3) to the universal marks of design;[Ps. xix. 1---3; xciv. 9.]{.ref} (4) to the conscience of man as a sinner;[Rom. i. 18.]{.ref}[Rom. ii. 15.]{.ref} (5) to the agreement of all nations, taught by God Himself to *feel after Him and find Him.*[Acts xvii. 26---29.]{.ref}
+It makes its constant appeal as follows:---(1) To the sense of God in every human spirit;[Acts 17:27, 28.]{.ref} (2) to the logic of every mind, arguing from the creation to an adequate cause of it;[Isa. 40:21.]{.ref} (3) to the universal marks of design;[Ps. 19:1---3; 94:9.]{.ref} (4) to the conscience of man as a sinner;[Rom. 1:18.]{.ref}[Rom. 2:15.]{.ref} (5) to the agreement of all nations, taught by God Himself to *feel after Him and find Him.*[Acts 17:26---29.]{.ref}
 
 [8. But this seems like the line of theological argument?]{.q #p86-q8}
 
@@ -110,9 +110,9 @@ No: they admit the second and third of these terms, but []{.pb n="89"}refuse the
 
 [8. What is the testimony of scripture on this subject?]{.q #p89-q8}
 
-\(1) That God is both unknown and revealed. *No man hath seen God at any time; the only begotten Son, Who is in the bosom of the Father, He hath declared Him.*[John i. 18.]{.ref} *Whom ye worship not knowing, Him set I forth unto you:*[Acts xvii. 23.]{.ref} this saying of St.Paul, studied in its context, bears out our application.
+\(1) That God is both unknown and revealed. *No man hath seen God at any time; the only begotten Son, Who is in the bosom of the Father, He hath declared Him.*[John 1:18.]{.ref} *Whom ye worship not knowing, Him set I forth unto you:*[Acts 17:23.]{.ref} this saying of St.Paul, studied in its context, bears out our application.
 
-\(2) That there is a knowledge of God which is not only real, but synonymous with the soul's highest life: *And this is life eternal that they should know Thee.*[John xvii. 3.]{.ref}
+\(2) That there is a knowledge of God which is not only real, but synonymous with the soul's highest life: *And this is life eternal that they should know Thee.*[John 17:3.]{.ref}
 
 ### § 3. The Trinity
 
@@ -138,7 +138,7 @@ By the expansion of the Baptismal Formula; by the triune classification of the d
 
 [6. What was the earliest development in the doctrine as such?]{.q #p90-q6}
 
-That which has been called in later times Subordinationism: the logical expression of the revealed truth that the Son was the only begotten God and that the Spirit proceeded from the Father.[John i. 18.]{.ref}[John xv. 26.]{.ref} The or per of the Trinity, and the relation of this to the Generation of the Son and the Procession of the Spirit.
+That which has been called in later times Subordinationism: the logical expression of the revealed truth that the Son was the only begotten God and that the Spirit proceeded from the Father.[John 1:18.]{.ref}[John 15:26.]{.ref} The or per of the Trinity, and the relation of this to the Generation of the Son and the Procession of the Spirit.
 
 [7. What was the Sabellian heresy?]{.q #p90-q7}
 

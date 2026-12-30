@@ -11,7 +11,7 @@ scan_leaf: "-1072"
 
 # Afterward[^p1073-0]
 
-[[Matt]{.sc}. xxi. 29, 32.]{.epi}
+[[Matt]{.sc}. 21:29, 32.]{.epi}
 
 *What think ye?* This question is the preface, not of one only, but of all the Lord's discourses: it is the expression of a law that has always governed His dealings with mankind. He is evermore a calm and earnest Reasoner with the children of men; enlightening and convincing their judgments, that their judgments may constrain their hearts, and their hearts direct their lives. We hear in this appeal that one and the same Voice which sometime pleaded with rebellious Israel, *Come and let us reason together;* which throughout His incarnate ministry contended with the Jews in every variety of argument and expostulation; and which now speaks from heaven, by the Holy Spirit, to those who hear the Gospel, in the language of searching reproof and conviction. His cry of compassionate appeal is heard amidst the crowds of those who surround Him now as it was in the days of His flesh. But now, as then, His still small voice seeks the solitude of the individual soul: *I have somewhat to say unto thee.* His argument singles out every one who hath ears to hear; and He never fails to win Himself the victory in this personal contest, where He finds an honest and sincere heart to listen to His plea.
 

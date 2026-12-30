@@ -68,7 +68,7 @@ The relation between man and his Creator is disturbed by sin; and the atonement 
 
 [2. Must this necessarily be by atonement?]{.q #p183-q2}
 
-Why it must be thus is an inquiry beyond our faculties. Nor are human analogies sufficient to solve it. Enough that the voice of conscience is heard asking, *How should man be just with God?*[Job ix. 2.]{.ref}[^p183-1] and revelation gives one only answer.
+Why it must be thus is an inquiry beyond our faculties. Nor are human analogies sufficient to solve it. Enough that the voice of conscience is heard asking, *How should man be just with God?*[Job 9:2.]{.ref}[^p183-1] and revelation gives one only answer.
 
 [3. But does not the heart of sinful man rely upon the sovereign compassion of God towards his misery?]{.q #p183-q3}
 
@@ -76,7 +76,7 @@ Never in its uncorrupted impulses. Deep in the human spirit is lodged a dread of
 
 [4. Then revelation does not declare this necessity?]{.q #p183-q4}
 
-It does not formally state or prove this; but everywhere assumes it, as the being of God and the strength of sin are assumed. *If it be possible*[Matt. xxvi. 39.]{.ref} is followed by the cross.
+It does not formally state or prove this; but everywhere assumes it, as the being of God and the strength of sin are assumed. *If it be possible*[Matt. 26:39.]{.ref} is followed by the cross.
 
 [5. How is the necessity of atonement more particularly viewed in theological treatment?]{.q #p183-q5}
 
@@ -88,7 +88,7 @@ That is protected by the Divine justice, which demands reparation to the law its
 
 [7. How to His nature?]{.q #p183-q7}
 
-That is protected by the Divine holiness, which demands that sin should be put away in order to the sinner's restoration to fellowship with God. The atonement---*to put away sin*[Heb. ix. 26.]{.ref}[^p183-2] ([εἰς ἀθέτησιν]{lang=grc}[^p183-3])---has effect both as to this and the former.
+That is protected by the Divine holiness, which demands that sin should be put away in order to the sinner's restoration to fellowship with God. The atonement---*to put away sin*[Heb. 9:26.]{.ref}[^p183-2] ([εἰς ἀθέτησιν]{lang=grc}[^p183-3])---has effect both as to this and the former.
 
 []{.pb n="184"}[8. But may not both these ends be met by the forgiveness of sheer omnipotence?]{.q #p184-q8}
 
@@ -116,33 +116,33 @@ With respect to the race, to the church, and to the individual: a distinction, h
 
 [3. How with respect to the race of mankind?]{.q #p184-q3}
 
-Christ is most absolutely the vicarious Redeemer of the world: what we now call human nature He assumed and saved. As to this the vicariousness is express, and [ἀντί]{lang=grc}[^p184-1] is the []{.pb n="185"}preposition: *Himself man, Christ Jesus, Who gave Himself a ransom for all.*[1 Tim. ii. 5, 6.]{.ref} In His own words *a ransom for many* ([ἀντί]{lang=grc}).[Matt. xx. 28.]{.ref}
+Christ is most absolutely the vicarious Redeemer of the world: what we now call human nature He assumed and saved. As to this the vicariousness is express, and [ἀντί]{lang=grc}[^p184-1] is the []{.pb n="185"}preposition: *Himself man, Christ Jesus, Who gave Himself a ransom for all.*[1 Tim. 2:5, 6.]{.ref} In His own words *a ransom for many* ([ἀντί]{lang=grc}).[Matt. 20:28.]{.ref}
 
 [4. How as to His body, the church?]{.q #p185-q4}
 
-Here the representative character almost excludes the substitutionary. *One died for all, therefore all died,*[2 Cor. v. 14.]{.ref} and the preposition is [ὑπέρ]{lang=grc}, on behalf of. And in this sense He is gone *to appear before the face of God for us.*[Heb. ix. 24.]{.ref}
+Here the representative character almost excludes the substitutionary. *One died for all, therefore all died,*[2 Cor. 5:14.]{.ref} and the preposition is [ὑπέρ]{lang=grc}, on behalf of. And in this sense He is gone *to appear before the face of God for us.*[Heb. 9:24.]{.ref}
 
 [5. And as to the individual?]{.q #p185-q5}
 
-There is more than either the vicarious or the representative character: the believer is one with Christ by a mystical union. As in St. Paul's *I have been crucified with Christ,*[Gal. ii. 20.]{.ref} and *that I may know Him, and the power of His resurrection, and the fellowship of His sufferings.*[Phil. iii. 10.]{.ref}
+There is more than either the vicarious or the representative character: the believer is one with Christ by a mystical union. As in St. Paul's *I have been crucified with Christ,*[Gal. 2:20.]{.ref} and *that I may know Him, and the power of His resurrection, and the fellowship of His sufferings.*[Phil. 3:10.]{.ref}
 
 #### § 3. God in Christ
 
 [1. What does this imply?]{.q #p185-q1}
 
-That the Divinity of our Lord's Person gave an infinite value to the offering which as perfect Man He presented for men. His blood is, reverently speaking, called by God indirectly through the apostle *His own blood,*[Acts xx. 28.]{.ref}
+That the Divinity of our Lord's Person gave an infinite value to the offering which as perfect Man He presented for men. His blood is, reverently speaking, called by God indirectly through the apostle *His own blood,*[Acts 20:28.]{.ref}
 
 [2. How does scripture express this?]{.q #p185-q2}
 
-During the process the Father's word is: *This is My beloved Son, in Whom I am well pleased.*[Matt. xvii. 5.]{.ref} And after the accomplishment it is said that *God was in Christ reconciling the world unto Himself.*[2 Cor. v. 19.]{.ref} But generally the fact that He who died for us is the Son of God is supposed to speak enough: He *gave Himself!*[1 Tim. ii. 6.]{.ref} The blood and the life rise into [Himself]{.sc}.
+During the process the Father's word is: *This is My beloved Son, in Whom I am well pleased.*[Matt. 17:5.]{.ref} And after the accomplishment it is said that *God was in Christ reconciling the world unto Himself.*[2 Cor. 5:19.]{.ref} But generally the fact that He who died for us is the Son of God is supposed to speak enough: He *gave Himself!*[1 Tim. 2:6.]{.ref} The blood and the life rise into [Himself]{.sc}.
 
 [3. How does the distinction of the two natures in Christ affect the doctrine?]{.q #p185-q3}
 
-He accomplished a perfect obedience in our fallen nature, and so *condemned sin in the flesh:*[Rom. viii. 3.]{.ref} not only as *an offering for sin,* but also as showing perfect love to God and man in retrieved human nature. This, however, He did not for Himself, but as God in the flesh. For whose benefit but man's?
+He accomplished a perfect obedience in our fallen nature, and so *condemned sin in the flesh:*[Rom. 8:3.]{.ref} not only as *an offering for sin,* but also as showing perfect love to God and man in retrieved human nature. This, however, He did not for Himself, but as God in the flesh. For whose benefit but man's?
 
 [4. How is the term Merit to be understood?]{.q #p185-q4b}
 
-\(1) It is the term by which theology expresses the value []{.pb n="186"}laid upon the offering of the Incarnate Son by the Father: that value being set against human sin.[1 Pet. i. 19.]{.ref} (2) Similarly it speaks of the [virtue]{.sc} of the atonement, corresponding with the personal merit of Him who offered it.[Eph. v. 2.]{.ref} (3) And both it sometimes expresses by [for the sake of]{.sc} Christ,[Eph. iv. 32.]{.ref} a phrase which literally is not found, any more than the other two, in the New Testament.
+\(1) It is the term by which theology expresses the value []{.pb n="186"}laid upon the offering of the Incarnate Son by the Father: that value being set against human sin.[1 Pet. 1:19.]{.ref} (2) Similarly it speaks of the [virtue]{.sc} of the atonement, corresponding with the personal merit of Him who offered it.[Eph. 5:2.]{.ref} (3) And both it sometimes expresses by [for the sake of]{.sc} Christ,[Eph. 4:32.]{.ref} a phrase which literally is not found, any more than the other two, in the New Testament.
 
 ### II. The Atonement Viewed as in its Result
 
@@ -164,13 +164,13 @@ The one Greek word [ἱλασκέσθαι]{lang=grc}[^p186-1] divides into two i
 
 Always in close relation with the Highpriestly sacrifice.
 
-\(1) Christ is *a merciful and faithful high priest in things pertaining to God, to make propitiation for the sins of the people*[Heb. ii. 17.]{.ref} ([ἱλασκέσθαι]{lang=grc}, wrongly translated reconciliation).
+\(1) Christ is *a merciful and faithful high priest in things pertaining to God, to make propitiation for the sins of the people*[Heb. 2:17.]{.ref} ([ἱλασκέσθαι]{lang=grc}, wrongly translated reconciliation).
 
-\(2) He was *set forth to be a propitiation, through faith, by His blood*[Rom. iii. 25.]{.ref} ([ἱλαστηρίον]{lang=grc}[^p186-3], the propitiatory covering, or mercy-seat).
+\(2) He was *set forth to be a propitiation, through faith, by His blood*[Rom. 3:25.]{.ref} ([ἱλαστηρίον]{lang=grc}[^p186-3], the propitiatory covering, or mercy-seat).
 
-\(3) And He is now in His own person *the propitiation for our sins*[1 John ii. 2.]{.ref} in heaven ([ἱλασμός]{lang=grc}).
+\(3) And He is now in His own person *the propitiation for our sins*[1 John 2:2.]{.ref} in heaven ([ἱλασμός]{lang=grc}).
 
-\(4) What is perhaps the last word on the subject repeats []{.pb n="187"}this of His whole mission. *And sent His Son to be the propitiation for our sins.*[1 John iv. 10.]{.ref} In all His work He is the [ἱλασμός]{lang=grc}.
+\(4) What is perhaps the last word on the subject repeats []{.pb n="187"}this of His whole mission. *And sent His Son to be the propitiation for our sins.*[1 John 4:10.]{.ref} In all His work He is the [ἱλασμός]{lang=grc}.
 
 [3. Are sinners said to propitiate the justice or wrath of God?]{.q #p187-q3}
 
@@ -186,19 +186,19 @@ Always in close relation with the Highpriestly sacrifice.
 
 Strictly speaking only by St. Paul, who uses it in three relations, which must be carefully collated.
 
-\(1) *God was in Christ reconciling the world unto Himself.*[2 Cor. v. 19.]{.ref} *We were reconciled to God through the death of His Son.* Here it is a past transaction; and the reconciliation was once for all effected through the cross.
+\(1) *God was in Christ reconciling the world unto Himself.*[2 Cor. 5:19.]{.ref} *We were reconciled to God through the death of His Son.* Here it is a past transaction; and the reconciliation was once for all effected through the cross.
 
-\(2) The gospel is the *ministry of reconciliation,*[2 Cor. v. 18.]{.ref} and to receive it is to have *received the reconciliation.*[Rom. v. 11.]{.ref}
+\(2) The gospel is the *ministry of reconciliation,*[2 Cor. 5:18.]{.ref} and to receive it is to have *received the reconciliation.*[Rom. 5:11.]{.ref}
 
-\(3) This reconciliation as preached is distinguished from the peace and salvation and life which follow its reception. It is the ground of the appeal:[Rom. v.]{.ref} *Be ye reconciled to God.*[2 Cor. v. 20.]{.ref}
+\(3) This reconciliation as preached is distinguished from the peace and salvation and life which follow its reception. It is the ground of the appeal:[Rom. 5.]{.ref} *Be ye reconciled to God.*[2 Cor. 5:20.]{.ref}
 
 [2. Is not God always the Reconciler and not the Reconciled?]{.q #p187-q2}
 
-He is said to *reconcile all things unto Himself*[Col. i. 20.]{.ref}---to be interpreted by *the world unto Himself,*[2 Cor. v. 19.]{.ref}---because the way of restoration in Christ *Our Peace*[Eph. ii. 14.]{.ref} is from Him. *It pleased the Father.*[Col. i. 19.]{.ref}
+He is said to *reconcile all things unto Himself*[Col. 1:20.]{.ref}---to be interpreted by *the world unto Himself,*[2 Cor. 5:19.]{.ref}---because the way of restoration in Christ *Our Peace*[Eph. 2:14.]{.ref} is from Him. *It pleased the Father.*[Col. 1:19.]{.ref}
 
 [3. Then what definition of the atonement arises here?]{.q #p187-q3b}
 
-It is the restoration of fellowship between God and mankind through the mediation of Christ who was *made to be sin on our behalf,*[2 Cor. v. 21.]{.ref} and who suffered *that He might bring us to God.*[1 Pet. iii. 18.]{.ref}
+It is the restoration of fellowship between God and mankind through the mediation of Christ who was *made to be sin on our behalf,*[2 Cor. 5:21.]{.ref} and who suffered *that He might bring us to God.*[1 Pet. 3:18.]{.ref}
 
 [4. But this seems to make God alone the reconciled?]{.q #p187-q4}
 
@@ -206,7 +206,7 @@ And that is the truth in the objective atonement: our personal reconciliation be
 
 []{.pb n="188"}[5. Will the scriptural use of the term sanction this?]{.q #p188-q5}
 
-It is not used concerning the atonement in the Old Testament. But in the Apocrypha we find it: *They besought the merciful Lord to be reconciled with His servants.*[2 Macc. viii. 29.]{.ref} A kindred word is used of David: *Wherewith should he reconcile himself unto his master?*[1 Sam. xxix. 4.]{.ref} And by our Lord, *First be reconciled to thy brother.*[Matt. v. 24.]{.ref}[^p188-1] St. Paul uses the very same word, *Or else be reconciled to her husband.*[1 Cor. vii. 11.]{.ref} Now in all these cases the reconciliation must be mutual, at least: if not specially of the party with whom the reconciliation is to take place.
+It is not used concerning the atonement in the Old Testament. But in the Apocrypha we find it: *They besought the merciful Lord to be reconciled with His servants.*[2 Macc. 8:29.]{.ref} A kindred word is used of David: *Wherewith should he reconcile himself unto his master?*[1 Sam. 29:4.]{.ref} And by our Lord, *First be reconciled to thy brother.*[Matt. 5:24.]{.ref}[^p188-1] St. Paul uses the very same word, *Or else be reconciled to her husband.*[1 Cor. 7:11.]{.ref} Now in all these cases the reconciliation must be mutual, at least: if not specially of the party with whom the reconciliation is to take place.
 
 #### § 3. Redemption
 
@@ -220,7 +220,7 @@ It regards sin as bondage, Christ as a deliverer, and His atonement as the payin
 
 [3. Has this word price an allusion to sin as debt?]{.q #p188-q3}
 
-Not precisely: wherever the value of our Lord's oblation is mentioned[1 Pet. i. 18, 19.]{.ref} it is not as set against an amount due from us, but as the price at which we ourselves have been bought.
+Not precisely: wherever the value of our Lord's oblation is mentioned[1 Pet. 1:18, 19.]{.ref} it is not as set against an amount due from us, but as the price at which we ourselves have been bought.
 
 [4. Bought out or released that is from bondage?]{.q #p188-q4}
 
@@ -228,19 +228,19 @@ From the bondage of sin: first as a penalty and then asa power. Satan and death 
 
 [5. How is the Lord's sacrifice related to the former?]{.q #p188-q5b}
 
-\(1) He gave His life *a ransom for many;*[Matt. xx. 28.]{.ref} and *We have our redemption through His blood;*[Eph. i. 7.]{.ref} and *He gave Himself a ransom for all;*[1 Tim. ii. 6.]{.ref} He entered in *having obtained eternal redemption.*[Heb. ix. 12.]{.ref}
+\(1) He gave His life *a ransom for many;*[Matt. 20:28.]{.ref} and *We have our redemption through His blood;*[Eph. 1:7.]{.ref} and *He gave Himself a ransom for all;*[1 Tim. 2:6.]{.ref} He entered in *having obtained eternal redemption.*[Heb. 9:12.]{.ref}
 
-\(2) But all these are shown[^p188-2] to be synonymous with the atonement or propitiation: *Through the redemption that is in Christ Jesus, Whom God set forth to be a propitiation.*[Rom. iii. 24, 25.]{.ref} In this and other passages the ideas of sacrifice and redemption blend.
+\(2) But all these are shown[^p188-2] to be synonymous with the atonement or propitiation: *Through the redemption that is in Christ Jesus, Whom God set forth to be a propitiation.*[Rom. 3:24, 25.]{.ref} In this and other passages the ideas of sacrifice and redemption blend.
 
 []{.pb n="189"}\(3) But always the redemption contains a ransom-price or [λύτρον]{lang=grc} for persons or the world viewed as all men.
 
 [6. And how is it related to the latter, or the power of sin?]{.q #p189-q6}
 
-\(1) In the Old Testament we have the idea of a [goel]{.sc}, or kinsman, who is obliged *to redeem that which his brother sold.*[Lev. xxv. 25.]{.ref}[^p189-1]
+\(1) In the Old Testament we have the idea of a [goel]{.sc}, or kinsman, who is obliged *to redeem that which his brother sold.*[Lev. 25:25.]{.ref}[^p189-1]
 
-\(2) In the New Testament our Redeemer not only releases from bondage, or *the curse of the law,*[Gal. iii. 13, 14.]{.ref} but also purchases back our lost inheritance of the Holy Spirit or the *blessing of Abraham.* The two aspects of our redemption are inseparable.
+\(2) In the New Testament our Redeemer not only releases from bondage, or *the curse of the law,*[Gal. 3:13, 14.]{.ref} but also purchases back our lost inheritance of the Holy Spirit or the *blessing of Abraham.* The two aspects of our redemption are inseparable.
 
-\(3) And by the power of His Spirit Christ purposes to *redeem us from all iniquity, and purify unto Himself.*[Titus ii. 14.]{.ref}
+\(3) And by the power of His Spirit Christ purposes to *redeem us from all iniquity, and purify unto Himself.*[Titus 2:14.]{.ref}
 
 [7. Is this redemption, as objective, for all?]{.q #p189-q7}
 
@@ -248,7 +248,7 @@ It is absolutely a universal redemption.
 
 \(1) Like every word belonging to the atonement, this one is as wide as sin or the sinning race: sin and redemption are correlative, and throughout the doctrine have the same extent.
 
-\(2) The first and the last passages in the New Testament are very clear. *The Son of man came to give His life a ransom for many*[Matt. xx. 28.]{.ref} is quoted, as it were, and strengthened by St. Paul in a unique saying, *Who gave Himself a ransom for all:*[1 Tim. ii. 6.]{.ref} here the [πολλῶν]{lang=grc} becomes [πάντων]{lang=grc}, the [ψυχήν]{lang=grc} becomes [ἑαυτόν]{lang=grc}, and the [λύτρον]{lang=grc} becomes [ἀντίλυτρον]{lang=grc}[^p189-2].
+\(2) The first and the last passages in the New Testament are very clear. *The Son of man came to give His life a ransom for many*[Matt. 20:28.]{.ref} is quoted, as it were, and strengthened by St. Paul in a unique saying, *Who gave Himself a ransom for all:*[1 Tim. 2:6.]{.ref} here the [πολλῶν]{lang=grc} becomes [πάντων]{lang=grc}, the [ψυχήν]{lang=grc} becomes [ἑαυτόν]{lang=grc}, and the [λύτρον]{lang=grc} becomes [ἀντίλυτρον]{lang=grc}[^p189-2].
 
 [8. But the term is often used in a more limited sense?]{.q #p189-q8}
 
@@ -256,11 +256,11 @@ Yes; like reconciliation in this. But unlike it in that another class of words i
 
 [9. Which are they?]{.q #p189-q9}
 
-Terms which have not the central idea of [price]{.sc} or [λύτρον]{lang=grc} in them: such as deliver, purchase, release, rescue, all applied to the saving effect of redemption.[Gal. i. 4.]{.ref}[Heb. ii. 15.]{.ref}[1 Thess. i. 10.]{.ref}
+Terms which have not the central idea of [price]{.sc} or [λύτρον]{lang=grc} in them: such as deliver, purchase, release, rescue, all applied to the saving effect of redemption.[Gal. 1:4.]{.ref}[Heb. 2:15.]{.ref}[1 Thess. 1:10.]{.ref}
 
 [10. Then, after all, is not redemption both universal and particular?]{.q #p189-q10}
 
-There is, as it used to be said, redemption by price and by power. The living God is *the Saviour of all men, specially*[1 Tim. iv. 10.]{.ref} []{.pb n="190"}*of them that believe.* The names Saviour and Redeemer are really the same: the former for His people, the latter for the world.
+There is, as it used to be said, redemption by price and by power. The living God is *the Saviour of all men, specially*[1 Tim. 4:10.]{.ref} []{.pb n="190"}*of them that believe.* The names Saviour and Redeemer are really the same: the former for His people, the latter for the world.
 
 ### III. Historical
 
@@ -276,7 +276,7 @@ No formal definition was laid down; and the beginnings of error appear. But the 
 
 \(1) Some held that the sacrifice offered to God was also a ransom-price paid down to Satan: either as righteously discharging his claim or Divinely rescuing the race from his lawful power. This notion was long and widely diffused,
 
-\(2) The sacrifice began to be regarded, by Augustine first, as only for the saved; that is, really, for elected individuals: not for the race. As a pendant and opposite, Origen had early made its benefit overflow to all evil in the universe. He read the text, not *by the grace of God,* but *outside of God* ([χώρις]{lang=grc}[^p190-1]), *He should taste death for all,* not *for every man.*[Heb. ii. 9.]{.ref}
+\(2) The sacrifice began to be regarded, by Augustine first, as only for the saved; that is, really, for elected individuals: not for the race. As a pendant and opposite, Origen had early made its benefit overflow to all evil in the universe. He read the text, not *by the grace of God,* but *outside of God* ([χώρις]{lang=grc}[^p190-1]), *He should taste death for all,* not *for every man.*[Heb. 2:9.]{.ref}
 
 \(3) The Gnostic conceptions of the atonement as rescue from the evil principle in matter are beyond our subject.
 
@@ -330,21 +330,21 @@ Not precisely: these went much further. They denied the Divinity of Christ and r
 
 \(3) The precise connection between Christ's offering and the expiation of sin is beyond the limits of human reason: reserved for the trust of faith.
 
-\(4) The provision of the atonement is finally the test of every man's probation.[2 Cor. ii. 16.]{.ref}[Heb. x. 30.]{.ref}
+\(4) The provision of the atonement is finally the test of every man's probation.[2 Cor. 2:16.]{.ref}[Heb. 10:30.]{.ref}
 
 [^p181-1]: Ed.: "The Atonement" in the list on the half-title of Book V.
 [^p181-2]: Tr.: "Reconciliation."
 [^p182-1]: NY: New York spells "shewn."
-[^p183-1]: Ed.: Both printings have in the margin "Job x. 2;" the words are at Job ix. 2.
+[^p183-1]: Ed.: Both printings have in the margin "Job x. 2;" the words are at Job 9:2.
 [^p183-2]: NY: London's margin is defective here: "Heb. x." with the verse number lost.
 [^p183-3]: Tr.: "For the putting away."
 [^p184-1]: Tr.: "Instead of."
 [^p186-1]: Tr.: "To propitiate," "to make propitiation for." The word is so accented here; the usual form is [ἱλάσκεσθαι]{lang=grc}.
 [^p186-2]: Tr.: Latin: "near."
 [^p186-3]: Tr.: "Propitiatory," "mercy-seat." The word is so accented here; the usual form is [ἱλαστήριον]{lang=grc}.
-[^p188-1]: Ed.: Both printings have in the margin "Matt. v. 15," a misprint; the words are at Matt. v. 24.
+[^p188-1]: Ed.: Both printings have in the margin "Matt. v. 15," a misprint; the words are at Matt. 5:24.
 [^p188-2]: NY: New York spells "shewn."
-[^p189-1]: Ed.: Both printings have in the margin "Lev. xxv. 5," a misprint; the kinsman's redemption is at Lev. xxv. 25.
+[^p189-1]: Ed.: Both printings have in the margin "Lev. xxv. 5," a misprint; the kinsman's redemption is at Lev. 25:25.
 [^p189-2]: Tr.: In order: "of many" becomes "of all," "life" (or "soul") becomes "himself," and "ransom" becomes "ransom in exchange."
 [^p190-1]: Tr.: "Apart from." The word is so accented here; the usual form is [χωρίς]{lang=grc}.
 [^p191-1]: Tr.: "Why God became Man."

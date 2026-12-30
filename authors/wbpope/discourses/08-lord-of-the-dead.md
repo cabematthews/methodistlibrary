@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # VIII. The Lord of the Dead and the Living
 
-> *For none of us liveth to himself, and no man dieth to himself. For whether we live, we live unto the Lord; and whether we die, we die unto the Lord: whether we live therefore, or die, we are the Lord's. For to this end Christ both died, and rose, and revived, that He might be Lord both of the dead and living.*—[[Romans]{.sc} xiv. 7-9.]{.epi}
+> *For none of us liveth to himself, and no man dieth to himself. For whether we live, we live unto the Lord; and whether we die, we die unto the Lord: whether we live therefore, or die, we are the Lord's. For to this end Christ both died, and rose, and revived, that He might be Lord both of the dead and living.*—[[Romans]{.sc} 14:7-9.]{.epi}
 
 [When]{.sc} our Lord had reached the end of His redeeming work, He gathered His church around Him to hear the great announcement that He had reserved for the end: *All power is given unto me in heaven and in earth.* The word spoken upon the mountain in Galilee explained the whole mystery of His life upon earth, and connected it with His future reign in heaven. When He uttered that word the Lord declared that He had reached the end of His career in time, supreme dominion []{.pb n="133"}over man; and that He was about to enter upon the exercise of that dominion, its seat being transferred to heaven. Thus *All power given unto me* is the final truth of His history, the central word of scripture, and the foundation of christian truth.
 

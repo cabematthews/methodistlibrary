@@ -8,7 +8,7 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 # The Inward Witness of Life in the Son[^p1-0]
 
-> "He that believeth on the Son of God hath the witness in himself: he that believeth not God hath made Him a liar; because he believeth not the record that God gave of His Son."—[1 [John]{.sc} v. 10.]{.epi}
+> "He that believeth on the Son of God hath the witness in himself: he that believeth not God hath made Him a liar; because he believeth not the record that God gave of His Son."—[1 [John]{.sc} 5:10.]{.epi}
 
 In these words, found at the close of the last book of the New Testament, revelation takes its farewell in a final tribute to its own evidences. A few terse, vivid, antithetical statements sum up all that has been said or need be said concerning the relations of the testimony of God, external and internal, to man's faith or unbelief.
 
@@ -70,4 +70,4 @@ The application of this to the ungodly who have not the Son is not suggested; an
 
 [^p1-0]: A Charge delivered to sixteen newly-ordained Ministers, in Brunswick Chapel, Macclesfield, on Thursday, July 31, 1884.
 
-[^p14-1]: Tr.: Latin, "Behold," the first word of John the Baptist's testimony in the Vulgate (*Ecce agnus Dei*, John i. 29).
+[^p14-1]: Tr.: Latin, "Behold," the first word of John the Baptist's testimony in the Vulgate (*Ecce agnus Dei*, John 1:29).

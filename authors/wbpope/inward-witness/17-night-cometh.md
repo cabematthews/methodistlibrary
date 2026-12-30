@@ -8,9 +8,9 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 # The Night Cometh: The Day Is at Hand[^p281-0]
 
-> "The night cometh, when no man can work."—[[John]{.sc} ix. 4.]{.epi}
+> "The night cometh, when no man can work."—[[John]{.sc} 9:4.]{.epi}
 >
-> "The night is far spent, and the day is at hand."—[[Rom]{.sc}. xiii. 12.]{.epi}
+> "The night is far spent, and the day is at hand."—[[Rom]{.sc}. 13:12.]{.epi}
 
 We may take it for granted that there is no contradiction here; though the two texts seem to affirm the exact opposite of each other. The Lord on one side of the day of Pentecost, and the apostles on the other side of it, always agree, though very often their language differs. To harmonize them, and in doing so to mark the reasons of the apparent discrepancy, is one of the most profitable exercises of our devout meditation: let the subject be what it may. The instance we have now before us is one of the most striking in itself and of the most profoundly interesting in its application. Our Saviour tells us that our day is passing and our night is coming; St. Paul tells us that our night is passing and our day is coming. We must now aim to reconcile these two; to show how they are one in our personal religion; and to derive salutary lessons from their unity. This would be of the deepest importance at any time; but it is specially commended to []{.pb n="282"}us at the present season, and by the solemn memorial of this evening's service. May the Holy Spirit, the interpreter alike of our Lord and His apostle, direct our thoughts aright and seal them to our hearts.
 

@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # II. The Keys of Hell and of Death[^p19-0]
 
-> *"And when I saw Him, I fell at His feet as dead. And He laid His right hand upon me, saying unto me, Fear not; I am the first and the last: I am He that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death."*[^p19-1]—[[Rev]{.sc}. i. 17, 18.]{.epi}
+> *"And when I saw Him, I fell at His feet as dead. And He laid His right hand upon me, saying unto me, Fear not; I am the first and the last: I am He that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death."*[^p19-1]—[[Rev]{.sc}. 1:17, 18.]{.epi}
 
 This last and most glorious of all our Saviour's manifestations upon earth is seen by the apostle as the representative of the suffering church, and on its behalf. It was reserved for the hour of deepest trial, as always the brightest revelations are vouchsafed in times of heaviest distress. The kingdom of the tribulation and patience of Jesus was in sore need of the utmost consolation of its Head. And it was granted in express fulfilment of His own word: "I will not leave you comfortless; I will come unto you."
 

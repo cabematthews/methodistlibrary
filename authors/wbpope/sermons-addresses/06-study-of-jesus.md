@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # VI. The Study of Jesus[^p101-0]
 
-> *"Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus."*—[[Heb]{.sc}. iii. 1.]{.epi}
+> *"Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus."*—[[Heb]{.sc}. 3:1.]{.epi}
 
 The Holy Ghost invites us in these words to a specific duty which is our highest privilege, that of applying our earnest, fixed, and profound study to Him who is the Supreme Head and Only Centre of the Christian Faith. The strength of the appeal is in the chosen word "consider," which in its present application is found here alone. It does not exhort us to "look" to Jesus for personal salvation: that, indeed, is included, and we are supposed to be among those who are saved through having beheld the Lamb of God. It does not bid us "behold" the glory of the Lord with the contemplation that transforms; though that also is latent in the word. It does not refer to the "seeing Him as He is," which, being yet to come, is the goal of the vision of faith. But it calls upon us simply to fix our mind's fervent and habitual meditation upon the Person and the work and the administration of one Lord and Master.
 

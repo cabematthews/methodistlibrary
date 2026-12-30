@@ -8,7 +8,7 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 # We Have an Altar[^p100-0]
 
-> "We have an altar, whereof they have no right to eat which serve the tabernacle."—[[Heb]{.sc}. xiii. 10.]{.epi}
+> "We have an altar, whereof they have no right to eat which serve the tabernacle."—[[Heb]{.sc}. 13:10.]{.epi}
 
 To take such a text as this for the dedication service of a place of worship is like challenging controversy. The little sentence standing here first is itself a touchstone by which to test the various theories and forms of public worship which are current. They all stand or fall, are tenable or untenable, are evangelical or unevangelical, according to the interpretation they put on this verse. But it is impossible to use this remarkable phrase to advantage if it is taken alone. Like many of the pithy sentences which have been made the watchwords of opposing factions, it loses much of its controversial interest if examined in its context. Let us receive it with the light that it gives and receives in the paragraph to which it belongs. We shall find that, whatever others may say, and however they may err by a too literal or a too spiritual interpretation, we can find in it much to direct and encourage us in the public worship which we this day begin in this place.
 

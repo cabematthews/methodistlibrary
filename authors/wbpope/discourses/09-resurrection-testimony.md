@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # IX. The Resurrection-Testimony
 
-> *And we declare unto you glad tidings, how that the promise which was made unto the fathers, God hath fulfilled the same unto us their children, in that he hath raised up Jesus again: as it is also written in the second psalm, Thou art my Son, this day have I begotten thee. And as concerning that he raised him up from the dead, now no more to return to corruption, he said on this wise, I will give you the sure mercies of David.*—[[Acts]{.sc} xiii. 32-34.]{.epi}
+> *And we declare unto you glad tidings, how that the promise which was made unto the fathers, God hath fulfilled the same unto us their children, in that he hath raised up Jesus again: as it is also written in the second psalm, Thou art my Son, this day have I begotten thee. And as concerning that he raised him up from the dead, now no more to return to corruption, he said on this wise, I will give you the sure mercies of David.*—[[Acts]{.sc} 13:32-34.]{.epi}
 
 [On]{.sc} any other occasion than this it would be becoming to pay our tribute to the first sermon—at least the first recorded sermon—of the apostle Paul. But on easter sunday we must forget the preacher, and dwell solely on his theme. And that is *Jesus and the resurrection.* Here we have the germ, or rather the full statement, of the apostle's doctrine—whether as a preacher in the Acts, or []{.pb n="153"}as a teacher in the epistles—touching the relation of the resurrection to the christian scheme. Listening to this, his first discourse, we can estimate the deep emphasis of his later words: *If Christ be not risen, then is our preaching vain.*
 
@@ -89,5 +89,5 @@ And we have the assurance that the designs of Christ shall be accomplished. The 
 
 Thus, brethren, we have heard the resurrection-testimony of God himself to the world through the church. He gives unto us, in His incarnate Son, the perfected Messiah, the sure mercies promised through all ages, and now fulfilled. This is His gift to the world, which is a gift for all eternity. Let us, in conclusion, bow down before the throne of our incarnate King, adoring Him as the eternal Son made man, while we trust in Him as the man made God, our everlasting Representative in heaven. Let us respond to the blessed testimony we this day hear by pouring out our souls in fervent gratitude: *Thanks be unto God for His unspeakable gift.*
 
-[^p162-1]: Ed.: so printed. The words are from [Psalm ii. 7]{.iref}, and the text of this discourse calls it the second psalm (p. 152). Some ancient witnesses to [Acts xiii. 33]{.iref} read "the first psalm", so Pope may have written this deliberately; it is left as printed.
+[^p162-1]: Ed.: so printed. The words are from [Psalm 2:7]{.iref}, and the text of this discourse calls it the second psalm (p. 152). Some ancient witnesses to [Acts 13:33]{.iref} read "the first psalm", so Pope may have written this deliberately; it is left as printed.
 [^p163-1]: Ed.: printed "begottten", a misprint.

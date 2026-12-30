@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # XIII. Not Unto the World
 
-> *Judas saith unto him, not Iscariot, Lord, how is it that Thou wilt manifest Thyself unto us, and not unto the world? Jesus answered and said unto him, If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him. If ye shall ask any thing in my name, I will do it.*—[[John]{.sc} xiv. 22, 23, 14.]{.epi}
+> *Judas saith unto him, not Iscariot, Lord, how is it that Thou wilt manifest Thyself unto us, and not unto the world? Jesus answered and said unto him, If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him. If ye shall ask any thing in my name, I will do it.*—[[John]{.sc} 14:22, 23, 14.]{.epi}
 
 [Nothing]{.sc} is more impressive in the Gospels than the record they give of the gradual lifting of the veil from our Saviour's person and work. He, and His words concerning Himself, were throughout a mystery to His disciples. From Mary, the depositary of the first secret, down to the humblest of His companions, all alike pondered deeply, *Who art Thou?* and mused *what His words should mean.* Sometimes they asked, sometimes they feared to []{.pb n="235"}ask Him; but always and to the end, or almost the end, the veil remained untaken *away.* Only removed by the Holy Ghost after His departure, it was most graciously uplifted by Himself to some extent as He approached His cross, and especially on the eve of His passion.
 

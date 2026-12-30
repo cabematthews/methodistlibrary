@@ -30,7 +30,7 @@ We have prevenient grace and its relation to free will; and then the conditions 
 
 [1. What name connects the Holy Ghost with this subject?]{.q #p207-q1b}
 
-He is called *the Spirit of grace,*[Heb. x. 29.]{.ref} even as He is *the Spirit of the truth.*[John xvi. 13.]{.ref} These two appellations strictly harmonise.
+He is called *the Spirit of grace,*[Heb. 10:29.]{.ref} even as He is *the Spirit of the truth.*[John 16:13.]{.ref} These two appellations strictly harmonise.
 
 []{.pb n="208"}[2. What is grace prevenient?]{.q #p208-q2}
 
@@ -42,7 +42,7 @@ In the virtue of the universal atonement securing a measure of the Spirit's infl
 
 [4. How may this be said to operate?]{.q #p208-q4}
 
-\(1) As to the object on whom it is exerted, it is restraint upon inherited bias to evil and secret prompting towards good. (2) As to the operation itself, it is the drawing of the obedient[John vi. 44.]{.ref} and the striving with the disobedient.[Acts vii. 51.]{.ref} (3) As to the means used, it is generally the effectual working of the truth through *the demonstration of the Spirit.*[1 Cor. ii. 4.]{.ref}
+\(1) As to the object on whom it is exerted, it is restraint upon inherited bias to evil and secret prompting towards good. (2) As to the operation itself, it is the drawing of the obedient[John 6:44.]{.ref} and the striving with the disobedient.[Acts 7:51.]{.ref} (3) As to the means used, it is generally the effectual working of the truth through *the demonstration of the Spirit.*[1 Cor. 2:4.]{.ref}
 
 [5. Are these influences to be regarded as directing the several faculties of man?]{.q #p208-q5}
 
@@ -72,11 +72,11 @@ His mourning shows the effect of prevenient grace; and has in it the anticipatio
 
 [5. How does Holy Scripture solve the difficulty of reconciling Divine grace and human freedom?]{.q #p209-q5}
 
-By always regarding *the inward man,* [τὸν ἔσω ἄνθρωπον]{lang=grc},[Rom. vii. 22.]{.ref} as under grace, and by appealing to a certain secret influence of the Spirit already present. Thus the voice without penetrates to the ear of that inner man to which a preliminary Ephphatha has been already spoken.
+By always regarding *the inward man,* [τὸν ἔσω ἄνθρωπον]{lang=grc},[Rom. 7:22.]{.ref} as under grace, and by appealing to a certain secret influence of the Spirit already present. Thus the voice without penetrates to the ear of that inner man to which a preliminary Ephphatha has been already spoken.
 
 [6. Is any difficulty acknowledged in Scripture?]{.q #p209-q6}
 
-No: its watchword is, both after and before regeneration, *It is God which worketh in you, both to will and to work.*[Phil. ii. 13.]{.ref}
+No: its watchword is, both after and before regeneration, *It is God which worketh in you, both to will and to work.*[Phil. 2:13.]{.ref}
 
 ### § 3. The Conditions of Salvation
 
@@ -90,7 +90,7 @@ By remembering: (1) that nothing brought or done by man can have any merit; (2) 
 
 []{.pb n="210"}[3. What, then, are these necessary conditions?]{.q #p210-q3}
 
-They are laid down in many ways; but are all briefly comprehended in one saying: *Repentance toward God, and faith toward our Lord Jesus Christ.*[Acts xx. 21.]{.ref}
+They are laid down in many ways; but are all briefly comprehended in one saying: *Repentance toward God, and faith toward our Lord Jesus Christ.*[Acts 20:21.]{.ref}
 
 [4. Are repentance and faith equally necessary?]{.q #p210-q4}
 
@@ -110,7 +110,7 @@ Yes; but it always implies trust in the promises of Divine mercy; which promises
 
 [8. Was not the publican accepted when he said "God be merciful to me a sinner"? and the prodigal when he returned to his father?]{.q #p210-q8}
 
-It must be remembered that, in the same Gospel which records these parables, our Lord says, *This cup is the new covenant in My blood, which is shed for you.*[Luke xxii. 20.]{.ref} The publican, moreover, cried: *God be propitiated to me* ([ἱλάσθητί μοι]{lang=grc}) *a sinner:*[Luke xviii. 13.]{.ref}[^p210-1] using, near the altar, the language of atoning sacrifice. The Gospels, and the entire Scripture, must be read in the presence of the cross: the one atonement underlies all.
+It must be remembered that, in the same Gospel which records these parables, our Lord says, *This cup is the new covenant in My blood, which is shed for you.*[Luke 22:20.]{.ref} The publican, moreover, cried: *God be propitiated to me* ([ἱλάσθητί μοι]{lang=grc}) *a sinner:*[Luke 18:13.]{.ref}[^p210-1] using, near the altar, the language of atoning sacrifice. The Gospels, and the entire Scripture, must be read in the presence of the cross: the one atonement underlies all.
 
 [9. How is faith the special means or instrument of salvation?]{.q #p210-q9}
 
@@ -122,7 +122,7 @@ Only the penitent feels the need of a Saviour and desires the salvation of his s
 
 [11. But does not the Saviour speak of other conditions?]{.q #p211-q11}
 
-Yes: *Except ye be converted, and become as little children, ye shall not enter into the kingdom of heaven. If any man would come after Me, let him deny himself, and take up his cross, and follow Me.*[Matt. xviii. 3; xvi. 24.]{.ref} *He that believeth and is baptised shall be saved.*[Mark xvi. 16.]{.ref} All these are our Lord's terms of discipleship.
+Yes: *Except ye be converted, and become as little children, ye shall not enter into the kingdom of heaven. If any man would come after Me, let him deny himself, and take up his cross, and follow Me.*[Matt. 18:3; 16:24.]{.ref} *He that believeth and is baptised shall be saved.*[Mark 16:16.]{.ref} All these are our Lord's terms of discipleship.
 
 [12. How, then, are repentance and faith the sole conditions?]{.q #p211-q12}
 
@@ -130,7 +130,7 @@ Those others are really variations of the same two. Conversion is turning from s
 
 [13. What errors have we here to avoid?]{.q #p211-q13}
 
-Two, in opposite directions. (1) We must be careful not to import the thought of merit into the sacrifice of repentance which God absolutely demands. The mediæval divines invented a lower kind of merit---not a "merit of worthiness," but a "merit of congruity"---which was supposed to recommend the works of contrition to God. But the supreme condition is that we come to receive unmerited grace. (2) We must be equally on our guard against tampering with the strict idea of condition: there is no absolutely unconditional freeness in the Gospel; and the faith which sinners are sometimes called to exercise without a true and deep repentance is not that which the Spirit acknowledges. *Faith apart from works is dead:*[Jas. ii. 26.]{.ref} whether in the outer court of preliminary grace or in the sanctuary of the regenerate life. Accordingly, it should be impressed upon all seekers of salvation that God always requires the act or the deep purpose of amendment before He confers the benefit of Christ's atonement.
+Two, in opposite directions. (1) We must be careful not to import the thought of merit into the sacrifice of repentance which God absolutely demands. The mediæval divines invented a lower kind of merit---not a "merit of worthiness," but a "merit of congruity"---which was supposed to recommend the works of contrition to God. But the supreme condition is that we come to receive unmerited grace. (2) We must be equally on our guard against tampering with the strict idea of condition: there is no absolutely unconditional freeness in the Gospel; and the faith which sinners are sometimes called to exercise without a true and deep repentance is not that which the Spirit acknowledges. *Faith apart from works is dead:*[Jas. 2:26.]{.ref} whether in the outer court of preliminary grace or in the sanctuary of the regenerate life. Accordingly, it should be impressed upon all seekers of salvation that God always requires the act or the deep purpose of amendment before He confers the benefit of Christ's atonement.
 
 []{.pb n="212"}
 
@@ -142,15 +142,15 @@ It runs through both Testaments as denoting the critical period of a sinner's re
 
 [2. But does it not sometimes signify a return from backsliding?]{.q #p212-q2}
 
-In the old economy it was so used; since all sin was in some sense apostasy from God already known. It is so used also in respect to Peter's recovery from his fall, *When once thou hast turned again;*[Luke xxii. 32.]{.ref} and in the encouragement given to him *which converteth a sinner from the error of his way.*[Jas. v. 20.]{.ref} But after the Pentecost it is generally employed to signify the first abandonment of heathenism and the service of Satan.
+In the old economy it was so used; since all sin was in some sense apostasy from God already known. It is so used also in respect to Peter's recovery from his fall, *When once thou hast turned again;*[Luke 22:32.]{.ref} and in the encouragement given to him *which converteth a sinner from the error of his way.*[Jas. 5:20.]{.ref} But after the Pentecost it is generally employed to signify the first abandonment of heathenism and the service of Satan.
 
 [3. What does the term teach as to man's co-operation?]{.q #p212-q3}
 
-The two notes always are: *Turn Thou me, and I shall be turned;*[Jer. xxxi. 18.]{.ref} and *Turn ye, turn ye, from your evil ways.*[Ezek. xxxiii. 11.]{.ref} No word in Scripture so consistently represents both the Divine and the human work in the preliminaries of salvation.
+The two notes always are: *Turn Thou me, and I shall be turned;*[Jer. 31:18.]{.ref} and *Turn ye, turn ye, from your evil ways.*[Ezek. 33:11.]{.ref} No word in Scripture so consistently represents both the Divine and the human work in the preliminaries of salvation.
 
 [4. How is conversion related to repentance and faith?]{.q #p212-q4}
 
-The term stands occasionally for either or for both, as in the following passages: *Repent ye therefore and be converted.*[Acts iii. 19.]{.ref} *A great number that believed turned unto the Lord.*[Acts xi. 21.]{.ref} *But are now returned unto the Shepherd and Bishop of your souls.*[1 Peter ii. 25.]{.ref}
+The term stands occasionally for either or for both, as in the following passages: *Repent ye therefore and be converted.*[Acts 3:19.]{.ref} *A great number that believed turned unto the Lord.*[Acts 11:21.]{.ref} *But are now returned unto the Shepherd and Bishop of your souls.*[1 Peter 2:25.]{.ref}
 
 [5. What inexact uses of the word are current?]{.q #p212-q5}
 
@@ -174,9 +174,9 @@ There are three leading ones: the first and most frequently used signifies the c
 
 Inverting the order, we have a systematic view of the process from conviction through sorrow to amendment.
 
-\(1) *And He, when He is come, will convict the world in respect of sin.*[John xvi. 8.]{.ref} Here is the deep secret of true repentance. *Through law is the knowledge of sin.*[Rom. iii. 20.]{.ref}
+\(1) *And He, when He is come, will convict the world in respect of sin.*[John 16:8.]{.ref} Here is the deep secret of true repentance. *Through law is the knowledge of sin.*[Rom. 3:20.]{.ref}
 
-\(2) The *broken and contrite heart*[Ps. li. 17.]{.ref} of the Old Testament becomes *godly sorrow,* [κατὰ θεὸν λύπη]{lang=grc}.[2 Cor. vii. 10.]{.ref} This stands for all its internal emotions through their entire range.
+\(2) The *broken and contrite heart*[Ps. 51:17.]{.ref} of the Old Testament becomes *godly sorrow,* [κατὰ θεὸν λύπη]{lang=grc}.[2 Cor. 7:10.]{.ref} This stands for all its internal emotions through their entire range.
 
 \(3) The Baptist enjoins *fruits worthy of repentance.* These include all the outward expressions of repentance: this is the [μεταμέλεσθαι]{lang=grc}[^p213-1] and the [μετανοεῖν]{lang=grc}[^p213-2], which together mean change of mind and purpose and act.
 
@@ -200,7 +200,7 @@ The strictest endeavours to keep the commandment, to renounce all sin, before Go
 
 In the preaching and ministry of John the Baptist.
 
-[9. In what sense is repentance the effect of grace?[Luke iii. 8.]{.ref}]{.q #p214-q9}
+[9. In what sense is repentance the effect of grace?[Luke 3:8.]{.ref}]{.q #p214-q9}
 
 It is the result of prevenient grace: (1) applying the law, whether preached or read, to the conscience; (2) blessing the thoughtful consideration induced by affliction or calamity; (3) strengthening the endeavour to turn from sin.
 
@@ -208,9 +208,9 @@ It is the result of prevenient grace: (1) applying the law, whether preached or 
 
 In the seventh chapter of the epistle to the Romans, where St. Paul describes his former experience as having been brought to the knowledge of sin; his state of inward distress; and his unavailing efforts to keep the perfect commandment: the three elements of repentance in its relation to the law of God.
 
-[11. But does not the same apostle, in Galatians v., describe the same conflict as existing in the regenerate?]{.q #p214-q11}
+[11. But does not the same apostle, in Galatians 5, describe the same conflict as existing in the regenerate?]{.q #p214-q11}
 
-Not the same conflict: it is between *the flesh* and *the Spirit*[Gal. v. 17.]{.ref} in the Galatians, but between *my flesh* and *my mind* in []{.pb n="215"}the Romans. Moreover, in the former he describes the flesh as crucified, Christian men, *led by the Spirit,*[Gal. v. 18.]{.ref} as not fulfilling its lusts. It is quite otherwise in the latter, where the convinced sinner is a *wretched man* and still *sold under sin.*[Rom. vii. 14, 24.]{.ref}
+Not the same conflict: it is between *the flesh* and *the Spirit*[Gal. 5:17.]{.ref} in the Galatians, but between *my flesh* and *my mind* in []{.pb n="215"}the Romans. Moreover, in the former he describes the flesh as crucified, Christian men, *led by the Spirit,*[Gal. 5:18.]{.ref} as not fulfilling its lusts. It is quite otherwise in the latter, where the convinced sinner is a *wretched man* and still *sold under sin.*[Rom. 7:14, 24.]{.ref}
 
 ### § 6. Faith as the Instrument of Salvation
 
@@ -240,7 +240,7 @@ Saving faith is exercised under the influence of that general prevenient grace w
 
 [7. But is not faith said to be of the operation of God?]{.q #p216-q7}
 
-No, faith is said to be *in the working*[Col. ii. 12.]{.ref} and operation of the God who raised Christ from the dead: it is nowhere declared to be wrought in us directly and independently.
+No, faith is said to be *in the working*[Col. 2:12.]{.ref} and operation of the God who raised Christ from the dead: it is nowhere declared to be wrought in us directly and independently.
 
 [8. Is not faith one of the fruits of regeneration, and a gift of the Spirit?]{.q #p216-q8}
 
@@ -248,11 +248,11 @@ The former is a special grace of the new life, and the latter one of the extraor
 
 [9. Does saving faith make Christ its only object?]{.q #p216-q9}
 
-Christ is certainly the first and nearest object where the Gospel is preached. God is however always and most necessarily the ultimate object of all saving faith: *for he that cometh to God must believe that He is, and that He is a rewarder of them that seek after Him.*[Heb. xi. 6.]{.ref} But the revelation of Christ is the revelation of God; and thus where God is the object---as in justifying faith---Christ is implied: and, where Christ is the object, God is implied.
+Christ is certainly the first and nearest object where the Gospel is preached. God is however always and most necessarily the ultimate object of all saving faith: *for he that cometh to God must believe that He is, and that He is a rewarder of them that seek after Him.*[Heb. 11:6.]{.ref} But the revelation of Christ is the revelation of God; and thus where God is the object---as in justifying faith---Christ is implied: and, where Christ is the object, God is implied.
 
 [10. What measure of knowledge must precede this faith?]{.q #p216-q10}
 
-*Belief cometh of hearing:*[Rom. x. 17.]{.ref} it is therefore not a vague trust in the mere name of Jesus. But, as the sole condition of our being saved, faith requires no more than a knowledge of Christ as the appointed mediator between God and men.
+*Belief cometh of hearing:*[Rom. 10:17.]{.ref} it is therefore not a vague trust in the mere name of Jesus. But, as the sole condition of our being saved, faith requires no more than a knowledge of Christ as the appointed mediator between God and men.
 
 [11. Why is the trust of faith made so emphatic?]{.q #p216-q11}
 
@@ -260,7 +260,7 @@ Because, first, it is the person of a living God and Saviour that is behind all 
 
 []{.pb n="217"}[12. Does the idea of trust inhere in every description of saving faith?]{.q #p217-q12}
 
-That it does so may be seen by examination. The word [πιστεύειν]{lang=grc}[^p217-1] is used in certain varieties of phraseology: (1) followed by the dative, it means belief of the words of God or of His Son, and this is reliance on Divine authority; (2) followed by [ἐπί]{lang=grc} or [εἰς]{lang=grc}[^p217-2], it strongly marks repose on a sure foundation; (3) indirectly connected with [ἐν]{lang=grc}[^p217-3] it expresses the trust which is really one with its object. Take these in their order: *Abraham believed God.*[Gal. iii. 6.]{.ref} *He that believeth in the Son hath everlasting life.*[John iii. 36.]{.ref} *Ye are all sons of God in Jesus Christ, through faith.*[Gal. iii. 26.]{.ref}
+That it does so may be seen by examination. The word [πιστεύειν]{lang=grc}[^p217-1] is used in certain varieties of phraseology: (1) followed by the dative, it means belief of the words of God or of His Son, and this is reliance on Divine authority; (2) followed by [ἐπί]{lang=grc} or [εἰς]{lang=grc}[^p217-2], it strongly marks repose on a sure foundation; (3) indirectly connected with [ἐν]{lang=grc}[^p217-3] it expresses the trust which is really one with its object. Take these in their order: *Abraham believed God.*[Gal. 3:6.]{.ref} *He that believeth in the Son hath everlasting life.*[John 3:36.]{.ref} *Ye are all sons of God in Jesus Christ, through faith.*[Gal. 3:26.]{.ref}
 
 [13. How is this seen in the figures used to describe faith?]{.q #p217-q13}
 
@@ -270,7 +270,7 @@ Seeking refuge in Him, coming to Him, beholding Him, eating His flesh and drinki
 
 It is an assured trust; but the assurance of having its object does not belong to the essence of faith as a condition of salvation. To trust without this assurance is the strength of faith; to be followed by assurance is its privilege and glory.
 
-[15. How does this agree with the definition of Heb. xi. 1?]{.q #p217-q15}
+[15. How does this agree with the definition of Heb. 11:1?]{.q #p217-q15}
 
 That definition, which precedes a catalogue of the triumphs of faith, includes, and indeed makes pre-eminent, the assurance that animates the work of faith. Moreover, it is not the specific faith that precedes salvation, but the general principle of faith in God, which is there intended.
 

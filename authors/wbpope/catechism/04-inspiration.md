@@ -14,13 +14,13 @@ witnesses: "London (highercatechismo00pope_0); New York, Phillips & Hunt, 1884 (
 
 [1. What is the meaning of the term inspiration?]{.q #p49-q1}
 
-The inbreathing of God ([θεός]{lang=grc}, [πνέω]{lang=grc}[^p49-1]), and the result of it. In the classics it is used of wisdom and dreams as given to man. In our sacred writings it is only once found: [πᾶσα γραφὴ θεόπνευστος]{lang=grc}[^p49-2],[2 Tim. iii. 16.]{.ref} giving a great truth its final expression.
+The inbreathing of God ([θεός]{lang=grc}, [πνέω]{lang=grc}[^p49-1]), and the result of it. In the classics it is used of wisdom and dreams as given to man. In our sacred writings it is only once found: [πᾶσα γραφὴ θεόπνευστος]{lang=grc}[^p49-2],[2 Tim. 3:16.]{.ref} giving a great truth its final expression.
 
 [2. Do we find there any definition of it?]{.q #p49-q2}
 
 \(1) Its nature, method of operation and limits are nowhere defined: a fact of considerable importance in our inquiry.
 
-\(2) But there are many expressions which help us to understand it. For instance, as to influence on the mind, the prophets *spake as they were moved by the Holy Ghost;*[2 Peter i. 21.]{.ref} *The hand* or *The word* or *the Spirit of the Lord*[Numb. xxiv. 2.]{.ref}[2 Chron. xv. 1.]{.ref} is said to *come upon* men;[1 Sam. x. 6.]{.ref} and David *in the Spirit* called the Son his Lord.[Matt. xxii. 43.]{.ref}
+\(2) But there are many expressions which help us to understand it. For instance, as to influence on the mind, the prophets *spake as they were moved by the Holy Ghost;*[2 Peter 1:21.]{.ref} *The hand* or *The word* or *the Spirit of the Lord*[Numb. 24:2.]{.ref}[2 Chron. 15:1.]{.ref} is said to *come upon* men;[1 Sam. 10:6.]{.ref} and David *in the Spirit* called the Son his Lord.[Matt. 22:43.]{.ref}
 
 [3. Do these passages limit inspiration to official utterances?]{.q #p49-q3}
 
@@ -28,7 +28,7 @@ Not entirely; but we gather that the influence of the Spirit on speakers and wri
 
 [4. May we then refer inspiration to both speaking and writing?]{.q #p49-q4}
 
-The two are very strictly connected. Our Lord illustrates this when in one sentence He speaks of *Your law,* and says that *The word of God came,* and *The scripture cannot be broken.*[John x. 34, 35.]{.ref} So do the two later cardinal texts. St. Paul speaks of *all scripture* or *every scripture* as *inspired of God,*[2 Tim. iii. 16.]{.ref} referring to the *sacred writings* of the previous verse, and thus showing []{.pb n="50"}that [all]{.sc} and [every]{.sc} really must mean the same thing. St. Peter makes *no prophecy of scripture* and *no prophecy*[2 Peter i. 20, 21.]{.ref} the same: the predictions and the books containing them were alike a result of the powerful impulse of the Spirit.
+The two are very strictly connected. Our Lord illustrates this when in one sentence He speaks of *Your law,* and says that *The word of God came,* and *The scripture cannot be broken.*[John 10:34, 35.]{.ref} So do the two later cardinal texts. St. Paul speaks of *all scripture* or *every scripture* as *inspired of God,*[2 Tim. 3:16.]{.ref} referring to the *sacred writings* of the previous verse, and thus showing []{.pb n="50"}that [all]{.sc} and [every]{.sc} really must mean the same thing. St. Peter makes *no prophecy of scripture* and *no prophecy*[2 Peter 1:20, 21.]{.ref} the same: the predictions and the books containing them were alike a result of the powerful impulse of the Spirit.
 
 [5. Are we justified then in connecting inspiration specifically with scripture?]{.q #p50-q5}
 
@@ -38,9 +38,9 @@ The final testimony of St. Paul has led to the conventional use of the word acco
 
 [1. What is here the specific office of the Holy Spirit?]{.q #p50-q1}
 
-\(1) In the unity and intercommunion of the Holy Trinity God is the inspirer: *Every scripture inspired of God.[2 Tim. iii. 16.]{.ref} Men spake from God,* though being *moved by the Holy Ghost.*[2 Peter i. 21.]{.ref} All the acts and offices of the Three Persons severally are the acts and offices of the one God.
+\(1) In the unity and intercommunion of the Holy Trinity God is the inspirer: *Every scripture inspired of God.[2 Tim. 3:16.]{.ref} Men spake from God,* though being *moved by the Holy Ghost.*[2 Peter 1:21.]{.ref} All the acts and offices of the Three Persons severally are the acts and offices of the one God.
 
-\(2) The Son is the source and sphere of all revelation; and still *the Spirit of Christ*[1 Peter i. 11.]{.ref} was in the ancient prophets and is *the Spirit of truth*[John xvi. 13.]{.ref} in the apostles.
+\(2) The Son is the source and sphere of all revelation; and still *the Spirit of Christ*[1 Peter 1:11.]{.ref} was in the ancient prophets and is *the Spirit of truth*[John 16:13.]{.ref} in the apostles.
 
 \(3) Hence, as the administrator of redemption in all ages, the Holy Spirit is the organ of Divine communications and the inspirer of the writers or the writings that record them.
 
@@ -48,13 +48,13 @@ The final testimony of St. Paul has led to the conventional use of the word acco
 
 In a style which assumes that He both speaks and writes in the ancient oracles:
 
-\(1) Our Lord's solitary testimony to the speaking is, *How then doth David in the Spirit call Him Lord?*[Matt. xxii. 43.]{.ref} but we must connect with this, *The scripture cannot be broken:*[John x. 35.]{.ref} every voice and every scripture shares the prerogative of inviolability with this voice and this particular scripture.
+\(1) Our Lord's solitary testimony to the speaking is, *How then doth David in the Spirit call Him Lord?*[Matt. 22:43.]{.ref} but we must connect with this, *The scripture cannot be broken:*[John 10:35.]{.ref} every voice and every scripture shares the prerogative of inviolability with this voice and this particular scripture.
 
-\(2) The later New Testament is still plainer. After Pentecost the first quotation runs: *That the scripture should be fulfilled which the Holy Ghost spake before.*[Acts i. 16.]{.ref} The epistle to []{.pb n="51"}the Hebrews is most copious: *The Holy Ghost also beareth witness to us.*[Heb. x. 15.]{.ref} St. Paul says that *the Spirit speaketh expressly:*[1 Tim. iv. 1.]{.ref} which last words however lead naturally to another question.
+\(2) The later New Testament is still plainer. After Pentecost the first quotation runs: *That the scripture should be fulfilled which the Holy Ghost spake before.*[Acts 1:16.]{.ref} The epistle to []{.pb n="51"}the Hebrews is most copious: *The Holy Ghost also beareth witness to us.*[Heb. 10:15.]{.ref} St. Paul says that *the Spirit speaketh expressly:*[1 Tim. 4:1.]{.ref} which last words however lead naturally to another question.
 
 [3. What is the evidence of the continued inspiration of the Spirit as found still in the New Testament?]{.q #p51-q3}
 
-It mainly rests upon our Lord's official promise spoken to the apostles as witnesses: the Holy Spirit shall *teach you all things, and bring to your remembrance all that I said unto you;[John xiv. 26.]{.ref} He shall guide you into all the truth; shall declare unto you the things that are to come.*[John xvi. 13.]{.ref} First for the past, then for the continuous present, and lastly for all the future.
+It mainly rests upon our Lord's official promise spoken to the apostles as witnesses: the Holy Spirit shall *teach you all things, and bring to your remembrance all that I said unto you;[John 14:26.]{.ref} He shall guide you into all the truth; shall declare unto you the things that are to come.*[John 16:13.]{.ref} First for the past, then for the continuous present, and lastly for all the future.
 
 [4. Do these sayings without violence sustain the inspiration of the New-Testament Scriptures?]{.q #p51-q4}
 
@@ -64,13 +64,13 @@ When we take into account the deep importance of the occasion, that our Lord is 
 
 \(1) The remembrance of the past is found in the Gospels.
 
-\(2) The guidance into truth is the leading them onward ([ὁδηγήσει]{lang=grc}[^p51-1]) in Christ [the way]{.sc}[John xiv. 6.]{.ref} ([ὁδός]{lang=grc}) to all developments of that truth as it *is in Jesus:*[Eph. iv. 21.]{.ref} this is strictly exhibited in the oral and written teaching of the apostles.
+\(2) The guidance into truth is the leading them onward ([ὁδηγήσει]{lang=grc}[^p51-1]) in Christ [the way]{.sc}[John 14:6.]{.ref} ([ὁδός]{lang=grc}) to all developments of that truth as it *is in Jesus:*[Eph. 4:21.]{.ref} this is strictly exhibited in the oral and written teaching of the apostles.
 
-\(3) The coming things are recorded in the prophetic parts of the New Testament, which are interwoven with the whole: the mystery is said to be made known *by the scriptures of the prophets.*[Rom. xvi. 26.]{.ref} In the last days also *the testimony of Jesus is the spirit* (as it were from *the Spirit) of prophecy.*[Rev. xix. 10.]{.ref}
+\(3) The coming things are recorded in the prophetic parts of the New Testament, which are interwoven with the whole: the mystery is said to be made known *by the scriptures of the prophets.*[Rom. 16:26.]{.ref} In the last days also *the testimony of Jesus is the spirit* (as it were from *the Spirit) of prophecy.*[Rev. 19:10.]{.ref}
 
 [6. What analogy is there between the methods of inspiration in the Old and in the New economies?]{.q #p51-q6}
 
-The direct communications from the Word, the suggestions of the Spirit, the dreams and visions, the commandment to [write]{.sc},[Ex. xvii. 14.]{.ref}[Rev. i. 19.]{.ref} are as a whole and severally the same in both.
+The direct communications from the Word, the suggestions of the Spirit, the dreams and visions, the commandment to [write]{.sc},[Ex. 17:14.]{.ref}[Rev. 1:19.]{.ref} are as a whole and severally the same in both.
 
 []{.pb n="52"}[7. Do all these testimonies help towards a theory?]{.q #p52-q7}
 
@@ -82,17 +82,17 @@ They show it precisely as the ancient writers showed it: by the assertion of an 
 
 [9. Give instances in illustration of this.]{.q #p52-q9}
 
-St. Luke records the promise of oral inspiration: *The Holy Spirit shall teach you in that very hour what ye ought to say:*[Luke xii. 12.]{.ref} compare this with his discourses of St. Peter, St. Stephen, and St. Paul in the Acts. St. Peter speaks of the new revelation as making the old *more sure;* as containing *the commandment of the Lord and Saviour through your apostles;* one of whom, St. Paul, approved the wisdom given him *in all his epistles,* which are classed with *the other scriptures.*[2 Peter i. 19, iii. 2, 16.]{.ref} St. John closes the New Testament by two notes: *I was in the Spirit,* the same John *who bare witness,* and was commanded, *Write therefore;*[Rev. i. 10, 2, 19.]{.ref} and, remembering the Lord's promise fulfilled in himself, gave the important testimony, *It is the Spirit that beareth witness, because the Spirit is the truth.*[1 John v. 7.]{.ref}
+St. Luke records the promise of oral inspiration: *The Holy Spirit shall teach you in that very hour what ye ought to say:*[Luke 12:12.]{.ref} compare this with his discourses of St. Peter, St. Stephen, and St. Paul in the Acts. St. Peter speaks of the new revelation as making the old *more sure;* as containing *the commandment of the Lord and Saviour through your apostles;* one of whom, St. Paul, approved the wisdom given him *in all his epistles,* which are classed with *the other scriptures.*[2 Peter 1:19, 3:2, 16.]{.ref} St. John closes the New Testament by two notes: *I was in the Spirit,* the same John *who bare witness,* and was commanded, *Write therefore;*[Rev. 1:10, 2, 19.]{.ref} and, remembering the Lord's promise fulfilled in himself, gave the important testimony, *It is the Spirit that beareth witness, because the Spirit is the truth.*[1 John 5:7.]{.ref}
 
 [10. What is to be said of the inspiration of St. Paul, who so largely contributed to the New Testament?]{.q #p52-q10}
 
-Without applying to his own writings the word he applies to the ancient scriptures, he writes with precisely []{.pb n="53"}the same authority as theirs. He stood in a special relation to both the Revealer and the Inspirer. He delivered to the churches that which also he *received of the Lord;*[1 Cor. xv. 3.]{.ref} and when he spoke of that concerning which he had *no commandment of the Lord* he could still say, *I think that I also have the Spirit of God.*[1 Cor. vii. 40.]{.ref} If any writer was God-inbreathed, he more.
+Without applying to his own writings the word he applies to the ancient scriptures, he writes with precisely []{.pb n="53"}the same authority as theirs. He stood in a special relation to both the Revealer and the Inspirer. He delivered to the churches that which also he *received of the Lord;*[1 Cor. 15:3.]{.ref} and when he spoke of that concerning which he had *no commandment of the Lord* he could still say, *I think that I also have the Spirit of God.*[1 Cor. 7:40.]{.ref} If any writer was God-inbreathed, he more.
 
 [11. Does St. Paul give any help towards a theory?]{.q #p53-q11}
 
-He illustrates everywhere the principles already laid down. We perceive that he had special and repeated communications of direct suggestion, in which revelation and inspiration are one; that he uses not *words which man's wisdom teacheth, but which the Spirit teacheth,*[1 Cor. ii. 13, 6, 10.]{.ref} when unfolding the hidden mystery that *God revealed through the Spirit;* and that he always retained his individuality of thought, diction and style.
+He illustrates everywhere the principles already laid down. We perceive that he had special and repeated communications of direct suggestion, in which revelation and inspiration are one; that he uses not *words which man's wisdom teacheth, but which the Spirit teacheth,*[1 Cor. 2:13, 6, 10.]{.ref} when unfolding the hidden mystery that *God revealed through the Spirit;* and that he always retained his individuality of thought, diction and style.
 
-[12. Why is not the gift or charism of inspiration mentioned where the dispensations of the Spirit are enumerated?[1 Cor. xii.]{.ref}]{.q #p53-q12}
+[12. Why is not the gift or charism of inspiration mentioned where the dispensations of the Spirit are enumerated?[1 Cor. 12.]{.ref}]{.q #p53-q12}
 
 Because it was not peculiar to the Christian economy.
 
@@ -104,9 +104,9 @@ Undoubtedly we do. But its [petitio principii]{.sc}[^p53-1] is abundantly justif
 
 [1. What names are given to the documents to express the idea of their inspiration?]{.q #p53-q1}
 
-\(1) Such as refer to them as oral or spoken: generally, *the oracles of God,*[Rom. iii. 2.]{.ref} which, as being intrusted to the ancient people, must mean the Old Testament; particularly, as used of individual passages, *living oracles,*[Acts vii. 38.]{.ref} or *the word of God.*[2 Cor. ii. 17.]{.ref}
+\(1) Such as refer to them as oral or spoken: generally, *the oracles of God,*[Rom. 3:2.]{.ref} which, as being intrusted to the ancient people, must mean the Old Testament; particularly, as used of individual passages, *living oracles,*[Acts 7:38.]{.ref} or *the word of God.*[2 Cor. 2:17.]{.ref}
 
-\(2) As written, they are *the scripture, the sacred writings.*[2 Tim. iii. 15, 16.]{.ref} This is St. Paul's last term; but he had spoken of the *old* []{.pb n="54"}*covenant*[2 Cor. iii. 14.]{.ref} as read, and from that sprang the modern distinction of the two testaments: the words being the same in the Greek.
+\(2) As written, they are *the scripture, the sacred writings.*[2 Tim. 3:15, 16.]{.ref} This is St. Paul's last term; but he had spoken of the *old* []{.pb n="54"}*covenant*[2 Cor. 3:14.]{.ref} as read, and from that sprang the modern distinction of the two testaments: the words being the same in the Greek.
 
 [2. How is the term inspired applied to them?]{.q #p54-q2}
 
@@ -174,7 +174,7 @@ Much in all its history; though the theory itself like its application is indete
 
 \(3) But, inasmuch as the result of all the Spirit's methods is incorporated in one volume, it is evidently His mind that no such distinction should be capable of verification.
 
-\(4) Meanwhile, He who said that *It is the* [Spirit]{.sc} *that quickeneth,* said also *The* [words]{.sc} *that I have spoken unto you are spirit and are life.*[John vi. 63.]{.ref} Neither can truth be given nor can it be received altogether and literally without words.
+\(4) Meanwhile, He who said that *It is the* [Spirit]{.sc} *that quickeneth,* said also *The* [words]{.sc} *that I have spoken unto you are spirit and are life.*[John 6:63.]{.ref} Neither can truth be given nor can it be received altogether and literally without words.
 
 [8. How does the modern critical spirit treat the question?]{.q #p56-q8}
 
@@ -208,7 +208,7 @@ The answer is that it never does contradict science either intellectual or physi
 
 \(3) Undoubtedly the Lord and His apostles sometimes cite the Septuagint as the current and as it were authorised version: to Whose authority we must bow without question.
 
-\(4) But there are many quotations which show such intention in the change as confirms the true doctrine. For instance, the prophet said, *Sanctify the Lord of hosts Himself;*[Isa. viii. 13.]{.ref} the apostle says, *Sanctify in your hearts Christ as Lord.*[1 Peter iii. 15.]{.ref}
+\(4) But there are many quotations which show such intention in the change as confirms the true doctrine. For instance, the prophet said, *Sanctify the Lord of hosts Himself;*[Isa. 8:13.]{.ref} the apostle says, *Sanctify in your hearts Christ as Lord.*[1 Peter 3:15.]{.ref}
 
 []{.pb n="58"}\(5) If we affirm that the Spirit may have been pleased to transmit different versions of the same sentences, or that He may have given words by inspiration which were then left to the custody of time and of various transcription: even this cannot be charged with absurdity.
 

@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # XI. The Love of God in the Atonement[^p195-0]
 
-> *"And we have known and believed the love that God hath to us. God is love; and he that dwelleth in love dwelleth in God, and God in him."*—[1 [John]{.sc} iv. 16.]{.epi}
+> *"And we have known and believed the love that God hath to us. God is love; and he that dwelleth in love dwelleth in God, and God in him."*—[1 [John]{.sc} 4:16.]{.epi}
 
 Here we have the last touch of the apostolical hand, sealing perfection on the New-Testament exhibition of the atonement. We find running through this epistle—the final document of revelation—a series of most exquisite allusions to the redeeming work of Christ, every one of which is marked by a certain novelty, while all present only the old truth that was given from the beginning. The present passage takes its farewell, so to speak, of the sacrifice of our redemption, by bringing it more emphatically than it is anywhere else brought under the supremacy of the love of God. The Divine charity is the one thought that rules the whole, giving the doctrine its final bond of perfectness. Taking a large view of the paragraph in its connection we perceive two lines of thought: one dwelling upon the manifestation of this high attribute in the finished work of Christ for us, and the other upon its power as a principle ruling within our nature. Let us, accordingly, by the aid of the Holy Spirit, consider the love of God in the atonement as first revealed to us, and then perfected in us.
 
@@ -67,10 +67,10 @@ Finally, and there is nothing more suitable for our conclusion, I must impress t
 
 [^p202-1]: Ed.: The printer set a needless quotation mark before "He was".
 
-[^p207-1]: Ed.: Printed "God in Him". Corrected from the text of the discourse (p. 195), [1 John iv. 16]{.iref}.
+[^p207-1]: Ed.: Printed "God in Him". Corrected from the text of the discourse (p. 195), [1 John 4:16]{.iref}.
 
 [^p208-1]: Ed.: The printer set "our" twice, at the end of one line and the beginning of the next ("not our our own").
 
-[^p210-1]: Ed.: Printed "God in Him", as on p. 207. Corrected from the text of the discourse, [1 John iv. 16]{.iref}.
+[^p210-1]: Ed.: Printed "God in Him", as on p. 207. Corrected from the text of the discourse, [1 John 4:16]{.iref}.
 
 [^p211-1]: Ed.: So printed. A noun seems to have dropped out, probably "work" or "operation".

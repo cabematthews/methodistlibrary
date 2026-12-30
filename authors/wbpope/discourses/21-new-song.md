@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # XXI. The New Song
 
-> *And they sung a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation.*—[[Rev]{.sc}. v. 9.]{.epi}
+> *And they sung a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation.*—[[Rev]{.sc}. 5:9.]{.epi}
 
 [St John]{.sc} closes the new testament with a revelation of the Lord on His throne in the heavens. Like St Luke, he is inspired to carry on his narrative of what Jesus began to do and teach, but with a different scope. While the evangelist describes the reign of the risen Jesus in the church below, the apostle beholds Him upon His throne, and limits his continuation of the Redeemer's life to the scene behind the veil. He had waited long until the Lord, according to His promise, came to him; all his apostolic companions, witnesses with him of the holy life, had gone; and now before he []{.pb n="379"}departs in peace he sees the Lord Christ in His glory. And what he sees he is commanded and empowered to write. St Paul, sharer of his rapture into the heavens, saw and heard unutterable things, but durst not leave the record of his vision. St John, the last apostle, and to the last the most favoured, beheld a revelation which he saw for us as well as for himself.
 
@@ -64,4 +64,4 @@ Finally, there is a new song for which both saints on earth and saints in heaven
 [^p379-1]: Ed.: printed "up on", in two words.
 [^p386-1]: Ed.: so printed. The sense seems to require "break the seal upon the roll". Left as printed.
 [^p387-1]: Ed.: printed "son"; the last letter is missing at the end of the line.
-[^p393-1]: Ed.: printed "to them be glory", a slip; [Rev. i. 6]{.iref} has "to him be glory".
+[^p393-1]: Ed.: printed "to them be glory", a slip; [Rev. 1:6]{.iref} has "to him be glory".

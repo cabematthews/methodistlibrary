@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # VII. The Face of God[^p122-0]
 
-> *"Seek the Lord, and His strength, seek His Face continually."*—[1 [Chron]{.sc}. xvi. 11.]{.epi}
+> *"Seek the Lord, and His strength, seek His Face continually."*—[1 [Chron]{.sc}. 16:11.]{.epi}
 
 This hymn is the first recorded strain of the psalmody of public worship. On the day when the ark was brought to its tent in the city of David, "David delivered first this psalm to thank the Lord." It was sung in the presence of this sacred object, which was the ancient symbol, or sign, or token of the Presence of God. To those who heard it that day our text explained what the ark meant. "Seek the manifestation of your God, Who shines upon you from over its mercy seat. Magnify and seek His awful power, of which you are reminded by this ark of His strength. And constantly meet Him around this central depository of the covenant between your God and His congregation."
 

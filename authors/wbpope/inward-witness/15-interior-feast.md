@@ -12,7 +12,7 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 >
 > "To him that overcometh will I grant to sit with Me in my throne, even as I also overcame, and am set down with my Father in His throne.
 >
-> "He that hath an ear, let him hear what the Spirit saith unto the churches."—[[Rev]{.sc}. iii. 20, 21, 22.]{.epi}
+> "He that hath an ear, let him hear what the Spirit saith unto the churches."—[[Rev]{.sc}. 3:20, 21, 22.]{.epi}
 
 These are the last words of our Saviour's new communications from heaven: wherein He speaks, not as formerly in His visible person, but by the Holy Ghost. It is His voice that we hear, and not another's: "I stand and knock." And yet it is said, "He that hath an ear let him hear what the Spirit saith to the churches." In fact these epistles are really a continuation of the four Gospels, adapted to the change that took place with Pentecost. It is the same Jesus; the tone and accent are the same; the style and address unchanged throughout. And, if we did not know what has taken place in the interval, we might suppose that the Lord was visiting His churches in person; and that He was addressing to them warnings and promises just as He used to administer to the old church in the temple or His new church as represented by the apostles and disciples. That almost perfect identity we must keep in mind throughout.
 

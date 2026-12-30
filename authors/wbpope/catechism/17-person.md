@@ -60,11 +60,11 @@ In two ways: (1) Sometimes that one and the same person is described formally as
 
 [2. Give instances of the former.]{.q #p156-q2}
 
-In sundry passages our Lord's human nature is called His []{.pb n="157"}flesh, and His Divine nature is expressly set over against it. He was *of the seed of David according to the flesh, Who was declared to be the Son of God with power, according to the Spirit of holiness.*[Rom. i. 3, 4.]{.ref} Again: *Of whom is Christ as concerning the flesh, Who is over all, God blessed for ever.*[Rom. ix. 5.]{.ref} The [only]{.sc} antithesis of flesh and spirit in Christ is that of His two natures. *The Word became flesh and dwelt among us,*[John i. 14.]{.ref} or *is come in the flesh,*[1 John iv. 2.]{.ref} or *in the likeness of sinful flesh.*[Rom. viii. 3.]{.ref}
+In sundry passages our Lord's human nature is called His []{.pb n="157"}flesh, and His Divine nature is expressly set over against it. He was *of the seed of David according to the flesh, Who was declared to be the Son of God with power, according to the Spirit of holiness.*[Rom. 1:3, 4.]{.ref} Again: *Of whom is Christ as concerning the flesh, Who is over all, God blessed for ever.*[Rom. 9:5.]{.ref} The [only]{.sc} antithesis of flesh and spirit in Christ is that of His two natures. *The Word became flesh and dwelt among us,*[John 1:14.]{.ref} or *is come in the flesh,*[1 John 4:2.]{.ref} or *in the likeness of sinful flesh.*[Rom. 8:3.]{.ref}
 
 [3. Is this antithesis really without exception?]{.q #p157-q3}
 
-It is hard to dispute it. One passage might seem to speak of the Lord's flesh as the flesh of mere infirmity: *Who in the days of His flesh having offered up ...!*[Heb. v. 7, 8.]{.ref} But, as earlier in the epistle the incarnation was seen to be His partaking with the *sharers in flesh and blood,*[Heb. ii. 14.]{.ref} so here *Though He was a Son* follows. The Flesh is the one formula for His human nature; and the Divine corresponds in a variety of terms: the Word, the Son, the Spirit of holiness, or the Spirit,[1 Tim. iii. 16.]{.ref}[1 Pet. iii. 19.]{.ref} or the Eternal Spirit,[Heb. ix. 14.]{.ref} God over all, are set over against it.
+It is hard to dispute it. One passage might seem to speak of the Lord's flesh as the flesh of mere infirmity: *Who in the days of His flesh having offered up ...!*[Heb. 5:7, 8.]{.ref} But, as earlier in the epistle the incarnation was seen to be His partaking with the *sharers in flesh and blood,*[Heb. 2:14.]{.ref} so here *Though He was a Son* follows. The Flesh is the one formula for His human nature; and the Divine corresponds in a variety of terms: the Word, the Son, the Spirit of holiness, or the Spirit,[1 Tim. 3:16.]{.ref}[1 Pet. 3:19.]{.ref} or the Eternal Spirit,[Heb. 9:14.]{.ref} God over all, are set over against it.
 
 [4. Can "Spirit of holiness" and "God over all" be applied to the Divine nature of Christ?]{.q #p157-q4}
 
@@ -72,9 +72,9 @@ Spirit is the common name of God, and belongs to each of the Three Persons. And 
 
 [5. Give instances of the second law mentioned above.]{.q #p157-q5}
 
-\(1) The one eternal I or [Me]{.sc} reigns throughout the Gospels; a Subject with attributes taken from heaven and earth, eternity and time, Divinity and humanity. *Hast thou seen Abraham? Before Abraham was, I am!*[John viii. 57, 58.]{.ref} *Glorify Thou Me with Thine own self with the glory which I had with Thee before the world was.*[John xvii. 5.]{.ref}
+\(1) The one eternal I or [Me]{.sc} reigns throughout the Gospels; a Subject with attributes taken from heaven and earth, eternity and time, Divinity and humanity. *Hast thou seen Abraham? Before Abraham was, I am!*[John 8:57, 58.]{.ref} *Glorify Thou Me with Thine own self with the glory which I had with Thee before the world was.*[John 17:5.]{.ref}
 
-\(2) This one subject, the Person of Christ, has many names; and is referred to in many ways throughout the New Testament: God, the Son, the Son of man, Jesus, Jesus Christ, []{.pb n="158"}the Lord, the Saviour, and some others. But the predicates are taken from both natures, or from either: for instance, *The Son of man, Which is in heaven;*[John iii. 13.]{.ref} *The church of God, which He purchased with His own blood;*[Acts xx. 28.]{.ref} *They would not have crucified the Lord of glory.*[1 Cor. ii. 8.]{.ref}
+\(2) This one subject, the Person of Christ, has many names; and is referred to in many ways throughout the New Testament: God, the Son, the Son of man, Jesus, Jesus Christ, []{.pb n="158"}the Lord, the Saviour, and some others. But the predicates are taken from both natures, or from either: for instance, *The Son of man, Which is in heaven;*[John 3:13.]{.ref} *The church of God, which He purchased with His own blood;*[Acts 20:28.]{.ref} *They would not have crucified the Lord of glory.*[1 Cor. 2:8.]{.ref}
 
 [6. State more particularly the force of these testimonies.]{.q #p158-q6}
 
@@ -104,7 +104,7 @@ Yes: it may be well to remember that in the Godhead there are three Persons in o
 
 []{.pb n="159"}[3. But is the Redeemer's Divinity always that of the Eternal Son?]{.q #p159-q3}
 
-Not precisely always: He is the *Word,*[John i. 14.]{.ref} and He is *God,*[Heb. i. 8.]{.ref} and He is *the Lord,*[Jas. ii. 1.]{.ref} in His incarnation. But generally and as the rule He is [the Son]{.sc}.
+Not precisely always: He is the *Word,*[John 1:14.]{.ref} and He is *God,*[Heb. 1:8.]{.ref} and He is *the Lord,*[Jas. 2:1.]{.ref} in His incarnation. But generally and as the rule He is [the Son]{.sc}.
 
 [4. How and by what ways is the term Son qualified?]{.q #p159-q4}
 
@@ -130,7 +130,7 @@ It perpetually suggests thoughts like these: especially, as we shall hereafter s
 
 [1. What does this involve as to the Person of Christ?]{.q #p159-q1}
 
-That the Divine personality of the Eternal Son appeared in a perfect human nature: in it living and acting and suffering as *Immanuel, which is, being interpreted, God with us.*[Matt. i. 23.]{.ref}
+That the Divine personality of the Eternal Son appeared in a perfect human nature: in it living and acting and suffering as *Immanuel, which is, being interpreted, God with us.*[Matt. 1:23.]{.ref}
 
 []{.pb n="160"}[2. What is the force of the adjective Perfect?]{.q #p160-q2}
 
@@ -154,9 +154,9 @@ His human nature was conceived of the virgin by the Holy Ghost, and thus saved f
 
 [7. How does the New Testament explain and protect this?]{.q #p160-q7}
 
-\(1) By the terms of incarnation. Our Lord is *Man, Christ Jesus;*[1 Tim. ii. 5.]{.ref} *The Word became flesh;*[John i. 14.]{.ref} He *partook of the same flesh and blood*[Heb. ii. 14.]{.ref} which the children shared; but was sent []{.pb n="161"}only *in the likeness of sinful flesh;*[Rom. viii. 3.]{.ref} the final testimony being that Jesus Christ *is come in the flesh.*[1 John iv. 2.]{.ref}
+\(1) By the terms of incarnation. Our Lord is *Man, Christ Jesus;*[1 Tim. 2:5.]{.ref} *The Word became flesh;*[John 1:14.]{.ref} He *partook of the same flesh and blood*[Heb. 2:14.]{.ref} which the children shared; but was sent []{.pb n="161"}only *in the likeness of sinful flesh;*[Rom. 8:3.]{.ref} the final testimony being that Jesus Christ *is come in the flesh.*[1 John 4:2.]{.ref}
 
-\(2) By representing the Son of God as having and developing and using every element of human nature throughout His career. Before the resurrection Jesus *increased in wisdom,*[Luke ii. 52.]{.ref} and He *perceived in His spirit,*[Mark ii. 8.]{.ref} cried *My soul is exceeding sorrowful,* and *Not as I will, but as Thou wilt.*[Matt. xxvi. 38, 39.]{.ref} After the resurrection He said, *A spirit hath not flesh and bones, as ye see Me have,*[Luke xxiv. 39.]{.ref} thus asserting the verity of the lower part of His humanity, which then most needed assertion and evidence.
+\(2) By representing the Son of God as having and developing and using every element of human nature throughout His career. Before the resurrection Jesus *increased in wisdom,*[Luke 2:52.]{.ref} and He *perceived in His spirit,*[Mark 2:8.]{.ref} cried *My soul is exceeding sorrowful,* and *Not as I will, but as Thou wilt.*[Matt. 26:38, 39.]{.ref} After the resurrection He said, *A spirit hath not flesh and bones, as ye see Me have,*[Luke 24:39.]{.ref} thus asserting the verity of the lower part of His humanity, which then most needed assertion and evidence.
 
 ### § 5. Historical
 

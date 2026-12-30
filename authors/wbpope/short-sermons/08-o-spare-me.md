@@ -11,7 +11,7 @@ scan_leaf: "-9"
 
 # O Spare Me![^p10-0]
 
-> "O spare me, that I may recover strength, before I go hence, and be no more."—[[Psalm]{.sc} xxxix. 13.]{.epi}
+> "O spare me, that I may recover strength, before I go hence, and be no more."—[[Psalm]{.sc} 39:13.]{.epi}
 
 With this prayer David closes a most affecting meditation upon the mystery of human life. Chastened for his sins, and not yet assured of the Divine favour, he muses upon the misery of his own condition, and upon the wretchedness of man generally, under the displeasure of God. To his thought the race is groaning hopelessly and helplessly under a burden too heavy for it to bear. His meditation on God, as the Ruler of his life, is not this time *sweet:* it begins in a tone of inexpressible sadness, which it scarcely loses to the end; and his appeal to his Maker is almost entirely desponding. Though he restrained his lips before men, before God he is under no restraint. "Lord, Thou hast smitten me for my sins, and Thine anger darkens my life. O make me to know my end, and tell me when this time of discipline shall cease, that I may hasten to my rest." But here, as always, the Psalmist recovers at the last; and his dirge expires in a supplication that strikes a different note, and goes straight to the heart of all men everywhere. "O spare me! Bring me not to my end: turn from me Thine angry glance, and let me yet see good days under the light of Thy countenance before I go hence!"
 

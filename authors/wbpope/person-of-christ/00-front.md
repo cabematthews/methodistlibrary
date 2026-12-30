@@ -204,9 +204,9 @@ I\. [The Old Testament]{.sc}:\
 
 *III.* Divine-human in Later Old Testament . . . 99\
  1. Psalms:\
-  (1.) Psalm ii. . . . 100\
-  (2.) Psalm cx. . . . 101\
-  (3.) Psalm xlv. . . . 102\
+  (1.) Psalm 2 . . . 100\
+  (2.) Psalm 110 . . . 101\
+  (3.) Psalm 45 . . . 102\
  2. The Prophets . . . 103\
   (1.) Isaiah and Micah . . . 103\
   (2.) Jeremiah . . . 104\

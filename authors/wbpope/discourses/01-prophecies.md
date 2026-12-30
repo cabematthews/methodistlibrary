@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # I. The Prophecies at the Incarnation
 
-> *He shall be great, and shall be called the Son of the Highest; and the Lord God shall give unto him the throne of his father David.*—[[Luke]{.sc} i. 32.]{.epi}
+> *He shall be great, and shall be called the Son of the Highest; and the Lord God shall give unto him the throne of his father David.*—[[Luke]{.sc} 1:32.]{.epi}
 
 *The testimony of Jesus is the Spirit of prophecy.* After long silence in heaven and expectation on earth, the set time at length arrived, and the Holy Ghost returned in the fulness of His power to the covenant people, to proclaim and bring in the *last days.* Himself the supreme forerunner of the Hope of Israel, He came to end the ages of promise by beginning the great fulfilment.
 

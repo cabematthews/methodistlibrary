@@ -10,7 +10,7 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 > "If therefore ye have not been faithful in the unrighteous mammon who will commit to your trust the true *riches.*
 >
-> "And if ye have not been faithful in that which is another man's who shall give you that which is your own?"—[[Luke]{.sc} xvi. 11-12.]{.epi}
+> "And if ye have not been faithful in that which is another man's who shall give you that which is your own?"—[[Luke]{.sc} 16:11-12.]{.epi}
 
 Hitherto we have been thinking only of our stewardship: not forgetting altogether our own advantage subserved by fidelity, we have dwelt mainly on the fidelity itself. It might seem as if our Lord dwells on this almost exclusively; but a closer examination of the scope of the chapter will show that His lesson wonderfully combines the two ideas, our duty to our Master in the care of what is His, and our prudent investment of it for our own interest as if it were our own. In fact, we can hardly fail to see that this latter point is really uppermost: from the first word, "Make to yourselves friends out of this unrighteous Mammon," down to the last, "How shall I give you that which is your own?"—for that is what it means—there is a quiet undertone of reference to the true wisdom of life, of probationary life, that of extracting as much good as possible from all the elements of its evil, especially from what we call its riches or possessions.
 
@@ -36,4 +36,4 @@ Let us, brethren, in conclusion, mark the one final end of our Saviour's teachin
 
 [^p149-1]: Ed.: So in the print, for "makes."
 
-[^p151-1]: Ed.: So in the print; [1 Cor. vi. 17]{.iref} has "one spirit."
+[^p151-1]: Ed.: So in the print; [1 Cor. 6:17]{.iref} has "one spirit."

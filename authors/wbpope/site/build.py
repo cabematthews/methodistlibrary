@@ -260,8 +260,8 @@ def index_chapter(soup, cid, cite, records):
 
 INDEX_REF = re.compile(r"\b(?P<vol>i{1,3})\.\s?(?=\d)|\b(?P<a>\d+)(?!\w)(?:–(?P<b>\d+))?")
 # Numbers that are not pages of the Compendium: dates and Scripture references.
-NOT_PAGES = re.compile(r"A\.D\.\s?\d+(?:–\d+)?|\b(?:[12] )?(?:Rom|John|Acts|Eph|Tim)\. [ivxl]+\. ?\d+(?:–\d+)?|\bJohn [ivxl]+\. \d+|"
-                       r"(?<=\(Rom\. viii\. 3), 32")
+NOT_PAGES = re.compile(r"A\.D\.\s?\d+(?:–\d+)?|\b(?:[12] )?(?:Rom\.|John|Acts|Eph\.|Tim\.) \d+:\d+(?:–\d+)?|\bRom\. \d+(?=,)|"
+                       r"(?<=\(Rom\. 8:3), 32")
 
 
 def link_index(soup):

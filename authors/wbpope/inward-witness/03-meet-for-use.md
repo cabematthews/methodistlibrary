@@ -8,7 +8,7 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 # Meet for the Master's Use[^p47-0]
 
-> "If a man, therefore, purge himself from these, he shall be a vessel unto honour, sanctified, and meet for the Master's use, and prepared unto every good work."—[2 [Tim]{.sc}. ii. 21.]{.epi}
+> "If a man, therefore, purge himself from these, he shall be a vessel unto honour, sanctified, and meet for the Master's use, and prepared unto every good work."—[2 [Tim]{.sc}. 2:21.]{.epi}
 
 After all the solemnities of this day, during which you have received much divine instruction, and given your final pledges, you are invited, brethren, to hear from the apostle Paul how honourable is that service to which you are called. The dignity of the Christian ministry is nowhere more impressively set forth than in these words. They cannot be better introduced than by connecting them for a moment with the writer. St. Paul is now at the close of his career. He had known personally all the gradations of the world's dishonour and all the honours that belong to the service of Christ. Every indignity that man might inflict he had received, and no secret token of his Master's favour had been denied him. But his service on earth, with its shadows and its lights, was now all but over. He was in prison, and knew that this second imprisonment was unto death. But he is still in the house of God, on the altar of which he has his own final sacrifice to offer. Before he goes he leaves his legacy. Looking round upon []{.pb n="48"}his fellow-servants and fellow-labourers, he inspirits them by words that are new and deeply impressive in relation to the ministry of the Gospel. The whole epistle, read in this light, is most interesting; and these words in particular have their exceeding value for you.
 
@@ -70,4 +70,4 @@ But there is a wider application of this. The apostle thinks of the doom of the 
 
 [^p55-1]: Ed.: So in the print, for "hears."
 
-[^p64-1]: Ed.: So in the print. [James iv. 8]{.iref} has "ye sinners."
+[^p64-1]: Ed.: So in the print. [James 4:8]{.iref} has "ye sinners."

@@ -9,11 +9,11 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # VII. The Perfect Obedience
 
-> *And he said unto them, How is it that ye sought me? wist ye not that I must be about my Father's business?*—[[Luke]{.sc} ii. 49.]{.epi}
+> *And he said unto them, How is it that ye sought me? wist ye not that I must be about my Father's business?*—[[Luke]{.sc} 2:49.]{.epi}
 >
-> *Jesus saith unto them, My meat is to do the will of Him that sent me, and to finish His work.—I must work the works of Him that sent me, while it is day; the night cometh, when no man can work.*—[[John]{.sc} iv. 34; ix. 4.]{.epi}
+> *Jesus saith unto them, My meat is to do the will of Him that sent me, and to finish His work.—I must work the works of Him that sent me, while it is day; the night cometh, when no man can work.*—[[John]{.sc} 4:34; 9:4.]{.epi}
 >
-> *I have glorified Thee on the earth: I have finished the work which Thou gavest me to do.*—[[John]{.sc} xvii. 4.]{.epi}
+> *I have glorified Thee on the earth: I have finished the work which Thou gavest me to do.*—[[John]{.sc} 17:4.]{.epi}
 
 [In]{.sc} His last sacrificial prayer our Lord presents Himself to the Father with the earnest of His heavenly intercession. Although the cross is still between Him and His glorious future, He speaks of His own person and of His work as if the []{.pb n="113"}heavens had already received Him. He looks forward to the accomplishment of His mediatorial designs with an anticipation that brings the things that shall be into the present; and looks backwards upon the whole part of His course, from eternity into time, and from time into eternity again, as if the things concerning Him had already reached their end. The now which enters with such solemn emphasis into this priestly prayer unites in itself all the past and all the future.
 

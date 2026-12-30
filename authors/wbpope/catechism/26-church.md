@@ -26,15 +26,15 @@ First we must study the foundation of the church, with its notes or attributes, 
 
 The proofs of this take a threefold form.
 
-\(1) He spoke as come to set up *the kingdom of God,* or *the kingdom of heaven,*[Matt. vi. 33; iii. 2.]{.ref}[^p322-1] or *My kingdom.*[John xviii. 36.]{.ref}
+\(1) He spoke as come to set up *the kingdom of God,* or *the kingdom of heaven,*[Matt. 6:33; 3:2.]{.ref}[^p322-1] or *My kingdom.*[John 18:36.]{.ref}
 
-\(2) Twice He called it a church; first, in its universality, *I will build My church,*[Matt. xvi. 18; xviii. 17.]{.ref} and then in its congregational character, *Tell it unto the church.*
+\(2) Twice He called it a church; first, in its universality, *I will build My church,*[Matt. 16:18; 18:17.]{.ref} and then in its congregational character, *Tell it unto the church.*
 
 \(3) At the end of His ministry He ordained institutions which imply and require a permanent organisation.
 
 [2. When was the church actually founded?]{.q #p322-q2b}
 
-On the day of Pentecost. (1) Then the kingdom came with power;[Matt. xvi. 28.]{.ref} (2) the church began as an ingathering upon and []{.pb n="323"}around the name of Jesus; and (3) the ministry and word and sacrament are first seen as united. Organisation commenced under the Holy Ghost, and flows on at once in the narrative.
+On the day of Pentecost. (1) Then the kingdom came with power;[Matt. 16:28.]{.ref} (2) the church began as an ingathering upon and []{.pb n="323"}around the name of Jesus; and (3) the ministry and word and sacrament are first seen as united. Organisation commenced under the Holy Ghost, and flows on at once in the narrative.
 
 [3. What is the relation of kingdom and church?]{.q #p323-q3}
 
@@ -56,11 +56,11 @@ The note of unity: in regard to this, the church is both one and manifold: its s
 
 [4. What is the teaching of scripture as to the unity?]{.q #p323-q4}
 
-\(1) The body of saved mankind *out of every kindred and tongue and people and nation*[Rev. v. 9.]{.ref} is in a broad sense the one church.
+\(1) The body of saved mankind *out of every kindred and tongue and people and nation*[Rev. 5:9.]{.ref} is in a broad sense the one church.
 
 \(2) The church of God is one under the several dispensa-tions: the patriarchal, Jewish, Christian.
 
-\(3) But, more appropriately, the church of Christ is one in the confession of the *one Lord:* this being the *one baptism*[Eph. iv. 3---6.]{.ref} []{.pb n="324"}into the name of the Trinity which makes *one body;* and the possession of the Holy Ghost uniting with the Head, which makes the *one Spirit.*[Eph. iv. 3---6.]{.ref}
+\(3) But, more appropriately, the church of Christ is one in the confession of the *one Lord:* this being the *one baptism*[Eph. 4:3---6.]{.ref} []{.pb n="324"}into the name of the Trinity which makes *one body;* and the possession of the Holy Ghost uniting with the Head, which makes the *one Spirit.*[Eph. 4:3---6.]{.ref}
 
 [5. And what does it teach as to diversity?]{.q #p324-q5}
 
@@ -68,7 +68,7 @@ The note of unity: in regard to this, the church is both one and manifold: its s
 
 \(2) It is silent as to necessary uniformity, and teaches by that silence.
 
-\(3) Especially as the breaches of spirit, or schism,[1 Cor. i. 11.]{.ref} and the breaches of doctrine, or heresy, are sternly condemned.[Gal. v. 19.]{.ref}
+\(3) Especially as the breaches of spirit, or schism,[1 Cor. 1:11.]{.ref} and the breaches of doctrine, or heresy, are sternly condemned.[Gal. 5:19.]{.ref}
 
 [6. How do unity and manifoldness blend?]{.q #p324-q6}
 
@@ -80,35 +80,35 @@ Sanctity, which however has in this world imperfection for its necessary counter
 
 [8. Illustrate this more fully.]{.q #p324-q8}
 
-As to the mystical fellowship of that body which is *the fulness of Him that filleth all in all,*[Eph. i. 23.]{.ref} it is regarded prophetically as separated from the world and presented without spot. But, speaking of the Church of Christ on earth, it is (1) actually holy in a relative sense, as a body separated from the world now and to be separated for ever; and (2) it has as a community a real but partial internal holiness. The relative and the real holiness will not be one and perfectly coincide until *the time of harvest,*[Matt. xiii. 30.]{.ref} when the wheat and the tares are severed.
+As to the mystical fellowship of that body which is *the fulness of Him that filleth all in all,*[Eph. 1:23.]{.ref} it is regarded prophetically as separated from the world and presented without spot. But, speaking of the Church of Christ on earth, it is (1) actually holy in a relative sense, as a body separated from the world now and to be separated for ever; and (2) it has as a community a real but partial internal holiness. The relative and the real holiness will not be one and perfectly coincide until *the time of harvest,*[Matt. 13:30.]{.ref} when the wheat and the tares are severed.
 
 [9. How is this seen in the note of visibility?]{.q #p324-q9}
 
 \(1) The church of the New Testament is a visible organisation: very clearly defined, both from the world and within itself. No corporate body has ever surpassed it in this.
 
-[]{.pb n="325"}\(2) It is at the same time invisible or mystical or spiritual. *The Lord knoweth them that are His* in the *great house.*[2 Tim. ii. 19, 20.]{.ref}
+[]{.pb n="325"}\(2) It is at the same time invisible or mystical or spiritual. *The Lord knoweth them that are His* in the *great house.*[2 Tim. 2:19, 20.]{.ref}
 
 \(3) But we never find the distinction clearly expressed. These two counterparts of visible and invisible are the simplest of all in the scripture, which however always make the former more prominent than the latter. It is, strictly speaking, rather the kingdom than the church which is invisible.
 
 [10. And how in that of catholicity?]{.q #p325-q10}
 
-As a scriptural note catholicity signifies universality: as differing from the church of Judaism, by embracing all nations; and as distinguished from the individual churches of cities and provinces and lands.[Gal. i. 2.]{.ref}[Rev. i. 4.]{.ref}
+As a scriptural note catholicity signifies universality: as differing from the church of Judaism, by embracing all nations; and as distinguished from the individual churches of cities and provinces and lands.[Gal. 1:2.]{.ref}[Rev. 1:4.]{.ref}
 
 [11. How is apostolic a scriptural note?]{.q #p325-q11}
 
-The pentecostal church *continued stedfastly in the apostles' teaching and in fellowship*[Acts ii. 42.]{.ref} and, as *the household of God,*[Eph. ii. 19.]{.ref} it is *built upon the foundation of the apostles and prophets.*
+The pentecostal church *continued stedfastly in the apostles' teaching and in fellowship*[Acts 2:42.]{.ref} and, as *the household of God,*[Eph. 2:19.]{.ref} it is *built upon the foundation of the apostles and prophets.*
 
 [12. What is meant by indefectible and mutable?]{.q #p325-q12}
 
-\(1) The visible church shall abide unto the Lord's coming; *the gates of Hades shall not prevail against it.*[Matt. xvi. 18.]{.ref}
+\(1) The visible church shall abide unto the Lord's coming; *the gates of Hades shall not prevail against it.*[Matt. 16:18.]{.ref}
 
-\(2) But individual churches may be dissolved, or corrupt the faith and be removed.[Rev. ii. 5.]{.ref}
+\(2) But individual churches may be dissolved, or corrupt the faith and be removed.[Rev. 2:5.]{.ref}
 
 \(3) The two counterparts---the church permanent and the churches transitory---are therefore scriptural; and of great importance, both for the rebuke of bigotry and the relief of doubt.
 
 [13. How may the predicates militant and triumphant be asserted of the same one subject?]{.q #p325-q13}
 
-The church militant is always in conflict with the enemies of her Head, both without and within. As triumphant the same church is in Him victorious;[2 Cor. ii. 14.]{.ref} part of it already enjoys the peace of final victory.[Rev. vii. 14---17.]{.ref}
+The church militant is always in conflict with the enemies of her Head, both without and within. As triumphant the same church is in Him victorious;[2 Cor. 2:14.]{.ref} part of it already enjoys the peace of final victory.[Rev. 7:14---17.]{.ref}
 
 #### § 3. Historical
 
@@ -172,7 +172,7 @@ The term schism ([σχίσμα]{lang=grc}[^p328-1]) means division viewed as to 
 
 \(1) It should be remembered that schism is not chargeable on the mere fact of separation: the body departed from may so act as to render the separation necessary; and separated bodies, called sects, have had the seal of Divine approval in their subsequent history.
 
-\(2) The term heresy is indefinite; Christianity was called a Heresy;[Acts xxiv. 14.]{.ref} and the only use of the word now valid is to note those communions which have departed from the essentials of New-Testament doctrine.
+\(2) The term heresy is indefinite; Christianity was called a Heresy;[Acts 24:14.]{.ref} and the only use of the word now valid is to note those communions which have departed from the essentials of New-Testament doctrine.
 
 \(3) Every church is responsible for its maintenance of the catholic doctrine against heresy, and of the catholic spirit against schism.
 
@@ -230,19 +230,19 @@ Yes: but with differences in the several dispensations as to the set times and t
 
 [5. What is the Christian law as to place?]{.q #p330-q5}
 
-Whereas in the old economy there was one place of sacrifice[Deut. xii. 1.]{.ref} where the congregation as such might gather, the []{.pb n="331"}ordinance now is *Where two or three are gathered together in my name, there am I in the midst of them.*[Matt. xviii. 20.]{.ref}
+Whereas in the old economy there was one place of sacrifice[Deut. 12:1.]{.ref} where the congregation as such might gather, the []{.pb n="331"}ordinance now is *Where two or three are gathered together in my name, there am I in the midst of them.*[Matt. 18:20.]{.ref}
 
 [6. And as to time?]{.q #p331-q6}
 
-\(1) The sabbath is still hallowed as the day of rest and worship: as the day set apart by God and *made for man.*[Mark ii. 27.]{.ref}
+\(1) The sabbath is still hallowed as the day of rest and worship: as the day set apart by God and *made for man.*[Mark 2:27.]{.ref}
 
-\(2) But this is now, like the supper and the church itself, appropriated for Christ: *the Lord's day;*[Rev. i. 10.]{.ref} observed as such from the first assembly on the day of His resurrection onwards.
+\(2) But this is now, like the supper and the church itself, appropriated for Christ: *the Lord's day;*[Rev. 1:10.]{.ref} observed as such from the first assembly on the day of His resurrection onwards.
 
 \(3) In former ages other times and seasons were appointed; but these are now left to the discretion of the people themselves.
 
 [7. And as to ceremonial?]{.q #p331-q7}
 
-Little is said of this in the New Testament; *Let all things be done decently and in order*[1 Cor. xiv. 40.]{.ref} is the rule. The ritual of the temple found no place; and the frame of worship was rather conformed to that of the synagogue: prayers, liturgical or other; reading of scripture; and exhortation.
+Little is said of this in the New Testament; *Let all things be done decently and in order*[1 Cor. 14:40.]{.ref} is the rule. The ritual of the temple found no place; and the frame of worship was rather conformed to that of the synagogue: prayers, liturgical or other; reading of scripture; and exhortation.
 
 ##### § 2. Historical
 
@@ -252,7 +252,7 @@ It gradually became conformed to that ritual sacrificial service which, as such,
 
 [2. Are then ritualism and sacrificial worship combined?]{.q #p331-q2}
 
-Almost all the ancient rites were directly or indirectly connected with the service of the visible altar: the Christian altar is invisible. *We have an altar:*[Heb. xiii. 10.]{.ref} but Jesus is its only priest. Ritualism is essential to worship; but ritualism may be said to signify that kind of worship which in its ministers and their vestments, its manifold symbols and their teaching, is based on the continual renewal of a sacrifice which was *once offered: one sacrifice for sins for ever.*[Heb. ix. 28; x. 12.]{.ref}
+Almost all the ancient rites were directly or indirectly connected with the service of the visible altar: the Christian altar is invisible. *We have an altar:*[Heb. 13:10.]{.ref} but Jesus is its only priest. Ritualism is essential to worship; but ritualism may be said to signify that kind of worship which in its ministers and their vestments, its manifold symbols and their teaching, is based on the continual renewal of a sacrifice which was *once offered: one sacrifice for sins for ever.*[Heb. 9:28; 10:12.]{.ref}
 
 [3. What was the effect of this principle?]{.q #p331-q3}
 
@@ -264,7 +264,7 @@ In every part of worship: in the place, in the ministerial garments, in the fest
 
 [5. But have corruptions been all on one side?]{.q #p332-q5}
 
-No: in every age, but in later times especially, simplicity has been carried too far. Distinction of times has been rejected; and the Christian Lord's day has been classed with the Jewish sabbath, of which St. Paul says that *the substance is of Christ.*[Col. ii. 17.]{.ref} The obligation of public assembling has been lightly regarded; the pure element of worship sometimes sacrificed to preaching; and irreverence too often is the opposite extreme of superstitious ceremonialism.
+No: in every age, but in later times especially, simplicity has been carried too far. Distinction of times has been rejected; and the Christian Lord's day has been classed with the Jewish sabbath, of which St. Paul says that *the substance is of Christ.*[Col. 2:17.]{.ref} The obligation of public assembling has been lightly regarded; the pure element of worship sometimes sacrificed to preaching; and irreverence too often is the opposite extreme of superstitious ceremonialism.
 
 #### II. The Means of Grace
 
@@ -368,7 +368,7 @@ As having sprung from the Reformed branch, they also regarded them as means of a
 
 [8. What is the bearing of the sacramental terminology on the question?]{.q #p336-q8}
 
-\(1) The four terms, mystery and sacrament, sign and seal, are not expressly applied to these sacred ordinances. But they have been bound up with the teaching of the church of Christ from the beginning. (2) Mystery imports that the "inward and spiritual hidden grace" behind "the outward and visible sign" is to be traced in its effects, not investigated in its nature. Sacrament keeps its original meaning of a binding pledge which unites the two parties in the covenant. (3) The sign and seal must not be sundered: the Divine sign of the grace is a Divine seal also. The words are derived from the teaching of St. Paul concerning the faith of Abraham, who *received the sign* ([σημεῖον]{lang=grc}) *of circumcision,* as *a seal of* ([σφραγῖδα]{lang=grc}), or assurance of his possessing, *the righteousness of the faith which he had while he was in uncircumcision.*[Rom. iv. 11.]{.ref}
+\(1) The four terms, mystery and sacrament, sign and seal, are not expressly applied to these sacred ordinances. But they have been bound up with the teaching of the church of Christ from the beginning. (2) Mystery imports that the "inward and spiritual hidden grace" behind "the outward and visible sign" is to be traced in its effects, not investigated in its nature. Sacrament keeps its original meaning of a binding pledge which unites the two parties in the covenant. (3) The sign and seal must not be sundered: the Divine sign of the grace is a Divine seal also. The words are derived from the teaching of St. Paul concerning the faith of Abraham, who *received the sign* ([σημεῖον]{lang=grc}) *of circumcision,* as *a seal of* ([σφραγῖδα]{lang=grc}), or assurance of his possessing, *the righteousness of the faith which he had while he was in uncircumcision.*[Rom. 4:11.]{.ref}
 
 []{.pb n="337"}
 
@@ -390,19 +390,19 @@ By no means. It has an Old-Testament history also. Washing with water was part o
 
 [4. What was the baptism of John the Baptist?]{.q #p337-q4}
 
-It was a distinct institution: by which those who received it were pledged to repent and prepare for the coming Christ. It was *John's baptism*[Acts xix. 3.]{.ref} and it was *unto repentance.*[Matt. iii. 11.]{.ref}
+It was a distinct institution: by which those who received it were pledged to repent and prepare for the coming Christ. It was *John's baptism*[Acts 19:3.]{.ref} and it was *unto repentance.*[Matt. 3:11.]{.ref}
 
 [5. Then it was not the first form of Christian baptism?]{.q #p337-q5}
 
 Strictly it was not: the hour for this rite, like that of the Lord's supper, had not come:[^p337-1] (1) because the Lord was instead of all ordinances; and (2) because the Christian church, for which these rites[^p337-2] were intended, had not yet been founded.
 
-[6. But His disciples baptised by the Lord's permission?[John iv. 2.]{.ref}]{.q #p337-q6}
+[6. But His disciples baptised by the Lord's permission?[John 4:2.]{.ref}]{.q #p337-q6}
 
-Only on the principle that Jesus *must increase*[John iii. 30.]{.ref} by humbling Himself to all the preparatory ministrations for His coming and work. Of His own disciples He said: *Now ye are clean through the word which I have spoken unto you.*[John xv. 3.]{.ref}
+Only on the principle that Jesus *must increase*[John 3:30.]{.ref} by humbling Himself to all the preparatory ministrations for His coming and work. Of His own disciples He said: *Now ye are clean through the word which I have spoken unto you.*[John 15:3.]{.ref}
 
 []{.pb n="338"}[7. What significance is in the words of the institution?]{.q #p338-q7}
 
-It was a command to baptise *into the Name of the Father and of the Son and of the Holy Ghost;*[Matt. xxviii. 19, 20.]{.ref} and to *disciple all nations* in the Name of Jesus, the only meaning of discipleship.
+It was a command to baptise *into the Name of the Father and of the Son and of the Holy Ghost;*[Matt. 28:19, 20.]{.ref} and to *disciple all nations* in the Name of Jesus, the only meaning of discipleship.
 
 [8. Does the baptism here precede the discipling?]{.q #p338-q8}
 
@@ -412,7 +412,7 @@ The order is left indefinite. But it is to be inferred:
 
 \(2) That in the case of adults the discipleship must be regarded as preceding baptism, or accompanying it.
 
-\(3) That the teaching to *observe all things whatsoever I commanded you*[Matt. xxviii. 20.]{.ref} would follow as the end of all.
+\(3) That the teaching to *observe all things whatsoever I commanded you*[Matt. 28:20.]{.ref} would follow as the end of all.
 
 [9. What light does the subsequent historical observance throw on it?]{.q #p338-q9}
 
@@ -426,13 +426,13 @@ That is the natural inference, and it is supported by the following important co
 
 \(2) Circumcision and the passover both marked emphatically the family character of the old covenant.
 
-\(3) On the great day of transition we hear that the promise was *to you and to your children.*[Acts ii. 39.]{.ref}
+\(3) On the great day of transition we hear that the promise was *to you and to your children.*[Acts 2:39.]{.ref}
 
-\(4) The children of Christian parents, as such, are said to be *holy;*[1 Cor. vii. 14.]{.ref} that is, as specially consecrated to the Trinity, and therefore to be trained in the discipline of the Lord. The rite was necessarily the seal of this; and we never read that they were trained for subsequent baptism.
+\(4) The children of Christian parents, as such, are said to be *holy;*[1 Cor. 7:14.]{.ref} that is, as specially consecrated to the Trinity, and therefore to be trained in the discipline of the Lord. The rite was necessarily the seal of this; and we never read that they were trained for subsequent baptism.
 
 []{.pb n="339"}[11. How does St. Paul deal with the subject?]{.q #p339-q11}
 
-He was himself baptised, notwithstanding his vision of Jesus; and notwithstanding his special call as an apostle he sometimes administered the rite; and though *sent not to baptise,*[1 Cor. i. 17.]{.ref} he was sent to teach more fully than any other the meaning of baptism.
+He was himself baptised, notwithstanding his vision of Jesus; and notwithstanding his special call as an apostle he sometimes administered the rite; and though *sent not to baptise,*[1 Cor. 1:17.]{.ref} he was sent to teach more fully than any other the meaning of baptism.
 
 [12. How may we show that teaching?]{.q #p339-q12}
 
@@ -440,13 +440,13 @@ Under two heads: first, in the case of believers as parties to the covenant, bap
 
 [13. Give instances of the former.]{.q #p339-q13}
 
-Answering the question, *Shall we continue in sin, that grace may abound?* the apostle asks again, *Are ye ignorant that all we who were baptised into Christ Jesus were baptised into His death?*[Rom. vi. 1, 3.]{.ref} The same kind of appeal he makes to the Galatians,[Gal. iii. 27.]{.ref} and it is silently heard everywhere.
+Answering the question, *Shall we continue in sin, that grace may abound?* the apostle asks again, *Are ye ignorant that all we who were baptised into Christ Jesus were baptised into His death?*[Rom. 6:1, 3.]{.ref} The same kind of appeal he makes to the Galatians,[Gal. 3:27.]{.ref} and it is silently heard everywhere.
 
 [14. And of the latter.]{.q #p339-q14}
 
-It is regarded (1) as having been the seal of union with Christ generally, in His death and life: *Having been buried with Him in baptism, wherein ye were also raised with Him.*[Col. ii. 12.]{.ref}
+It is regarded (1) as having been the seal of union with Christ generally, in His death and life: *Having been buried with Him in baptism, wherein ye were also raised with Him.*[Col. 2:12.]{.ref}
 
-\(2) As the seal of the several blessings of the Christian estate. Of pardon: *Be baptised, and wash away thy sins,* answering to St. Peter's words, *Unto the remission of your sins.*[Acts xxii. 16; ii. 38.]{.ref} Of the new life: *Ye are all sons of God, through faith, in Christ Jesus. For as many of you as were baptised into Christ did put on Christ.*[Gal. iii. 26, 27.]{.ref} Of sanctification: *That He might sanctify it, having cleansed it by the laver of water with the word.*[Eph. v. 26.]{.ref} Baptism is connected with all alike.
+\(2) As the seal of the several blessings of the Christian estate. Of pardon: *Be baptised, and wash away thy sins,* answering to St. Peter's words, *Unto the remission of your sins.*[Acts 22:16; 2:38.]{.ref} Of the new life: *Ye are all sons of God, through faith, in Christ Jesus. For as many of you as were baptised into Christ did put on Christ.*[Gal. 3:26, 27.]{.ref} Of sanctification: *That He might sanctify it, having cleansed it by the laver of water with the word.*[Eph. 5:26.]{.ref} Baptism is connected with all alike.
 
 [15. Is it then regarded as the channel of their bestowment?]{.q #p339-q15}
 
@@ -454,15 +454,15 @@ No, but as the outward and visible pledge that they have been, are now, or will 
 
 []{.pb n="340"}[16. Does not St. Peter speak expressly of the salvation of baptism?]{.q #p340-q16}
 
-He certainly says that baptism is an antitype, or *like figure,* to the water of the flood through which the few were saved. But they were saved in the ark; and the apostle adds his limitation: *Even baptism, not the putting away of the filth of the flesh, but the inquiry of a good conscience toward God.*[1 Peter iii. 20, 21.]{.ref}
+He certainly says that baptism is an antitype, or *like figure,* to the water of the flood through which the few were saved. But they were saved in the ark; and the apostle adds his limitation: *Even baptism, not the putting away of the filth of the flesh, but the inquiry of a good conscience toward God.*[1 Peter 3:20, 21.]{.ref}
 
 [17. But has not our Lord given His own conclusive testimony?]{.q #p340-q17}
 
-*Except a man be born of water and the Spirit, he cannot enter into the kingdom of God.*[John iii. 5.]{.ref} This undoubtedly unites the seal and the grace; but does not define the bond of their union. By adding, *So is everyone that is born of the Spirit,*[John iii. 8.]{.ref} the Saviour shows that the bond is not essential and absolute.
+*Except a man be born of water and the Spirit, he cannot enter into the kingdom of God.*[John 3:5.]{.ref} This undoubtedly unites the seal and the grace; but does not define the bond of their union. By adding, *So is everyone that is born of the Spirit,*[John 3:8.]{.ref} the Saviour shows that the bond is not essential and absolute.
 
 [18. Does He elsewhere allude to this connection?]{.q #p340-q18}
 
-At the end of His ministry: *He that believeth and is baptised shall be saved, but He that disbelieveth shall be condemned.*[Mark xvi. 16.]{.ref}
+At the end of His ministry: *He that believeth and is baptised shall be saved, but He that disbelieveth shall be condemned.*[Mark 16:16.]{.ref}
 
 [19. What do we learn from this?]{.q #p340-q19}
 
@@ -518,11 +518,11 @@ The Anabaptists ([ἀνά]{lang=grc}[^p342-1], repetition) were a fanatical sect
 
 [11. By what arguments are these principles met?]{.q #p342-q11}
 
-\(1) The Christian church is a continuation of the one church which included children from the beginning. Our Lord precluded all misunderstanding by declaring *Of such is the kingdom of heaven;*[Matt. xix. 14.]{.ref} and the apostles accordingly never ordain it, but take it for granted: all nations including all families. Hence they address children, and speak of them, as members of the church.[Eph. vi.]{.ref}
+\(1) The Christian church is a continuation of the one church which included children from the beginning. Our Lord precluded all misunderstanding by declaring *Of such is the kingdom of heaven;*[Matt. 19:14.]{.ref} and the apostles accordingly never ordain it, but take it for granted: all nations including all families. Hence they address children, and speak of them, as members of the church.[Eph. 6.]{.ref}
 
-\(2) Baptism is the final seal of the Abrahamic covenant in particular: of which circumcision was the first seal. Baptism is *the circumcision of Christ.*[Col. ii. 10, 11.]{.ref} The baptised are *heirs according to promise:*[Gal. iii. 29.]{.ref} the promise which is *unto you and to your children.*[Acts ii. 39.]{.ref}
+\(2) Baptism is the final seal of the Abrahamic covenant in particular: of which circumcision was the first seal. Baptism is *the circumcision of Christ.*[Col. 2:10, 11.]{.ref} The baptised are *heirs according to promise:*[Gal. 3:29.]{.ref} the promise which is *unto you and to your children.*[Acts 2:39.]{.ref}
 
-\(3) As to the mode of baptism, nothing can be proved against the validity of immersion: the original word admits this meaning, and it aptly expresses the symbolical idea of []{.pb n="343"}baptism [unto Christ]{.sc}, *buried with him in baptism.*[Col. ii. 12.]{.ref} But it is highly probable that the original practice was pouring or sprinkling: from the analogy of the phrases used to signify the application of the blood of sprinkling and the effusion of the Holy Spirit; and from the fact that multitudes were baptised.
+\(3) As to the mode of baptism, nothing can be proved against the validity of immersion: the original word admits this meaning, and it aptly expresses the symbolical idea of []{.pb n="343"}baptism [unto Christ]{.sc}, *buried with him in baptism.*[Col. 2:12.]{.ref} But it is highly probable that the original practice was pouring or sprinkling: from the analogy of the phrases used to signify the application of the blood of sprinkling and the effusion of the Holy Spirit; and from the fact that multitudes were baptised.
 
 [12. Does the baptism of children imply that the grace sealed in the sacrament is given to them?]{.q #p343-q12}
 
@@ -542,7 +542,7 @@ Let the following considerations be weighed. (1) The blessing of our Christian e
 
 [16. But can unconscious children partake of grace in any way?]{.q #p343-q16}
 
-As certainly as they partake of that sin which needs []{.pb n="344"}grace. The Spirit of *the chastening and admonition of the Lord*[Eph. vi. 4.]{.ref} is pledged to them: that Spirit of prevenient grace which, neither in adults nor[^p344-1] in infants, is full regeneration.
+As certainly as they partake of that sin which needs []{.pb n="344"}grace. The Spirit of *the chastening and admonition of the Lord*[Eph. 6:4.]{.ref} is pledged to them: that Spirit of prevenient grace which, neither in adults nor[^p344-1] in infants, is full regeneration.
 
 #### V. The Lord's Supper
 
@@ -554,23 +554,23 @@ It is an institution ordained for perpetual observance to commemorate the Saviou
 
 [2. How do the names it bears indicate this?]{.q #p344-q2}
 
-\(1) It is the [Eucharist]{.sc}, as a thankful commemoration: from the Lord's act of giving thanks.[1 Cor. xi. 24.]{.ref} It may be observed that of the two words [εὐχαριστήσας ἔκλασε]{lang=grc}[^p344-2] the latter gave the first name in the Acts,[Acts ii. 42.]{.ref} the former we adopt.
+\(1) It is the [Eucharist]{.sc}, as a thankful commemoration: from the Lord's act of giving thanks.[1 Cor. 11:24.]{.ref} It may be observed that of the two words [εὐχαριστήσας ἔκλασε]{lang=grc}[^p344-2] the latter gave the first name in the Acts,[Acts 2:42.]{.ref} the former we adopt.
 
-\(2) It is the Communion: the [κοινωνία]{lang=grc}[^p344-3], *participation in the blood* and in *the body of Christ.*[1 Cor. x. 16.]{.ref}
+\(2) It is the Communion: the [κοινωνία]{lang=grc}[^p344-3], *participation in the blood* and in *the body of Christ.*[1 Cor. 10:16.]{.ref}
 
-\(3) It is [the Lord's Supper]{.sc}: that is, a common feast; *When therefore ye assemble yourselves together.*[1 Cor. xi. 20.]{.ref} There were gatherings without it; but this was the most sacred fellowship in the gathering; hence the Greeks called it the [συνάξις]{lang=grc}[^p344-4].
+\(3) It is [the Lord's Supper]{.sc}: that is, a common feast; *When therefore ye assemble yourselves together.*[1 Cor. 11:20.]{.ref} There were gatherings without it; but this was the most sacred fellowship in the gathering; hence the Greeks called it the [συνάξις]{lang=grc}[^p344-4].
 
 [3. How was the institution related to the passover?]{.q #p344-q3}
 
-*Our passover also hath been sacrificed, even Christ.*[1 Cor. v. 7.]{.ref} He ordained His commemorative feast at the close of the last typical feast; retained its *cup of blessing;*[1 Cor. x. 16.]{.ref} but included more in His eucharist than the ancient rite represented.
+*Our passover also hath been sacrificed, even Christ.*[1 Cor. 5:7.]{.ref} He ordained His commemorative feast at the close of the last typical feast; retained its *cup of blessing;*[1 Cor. 10:16.]{.ref} but included more in His eucharist than the ancient rite represented.
 
 [4. What light does its history in the New Testament shed?]{.q #p344-q4}
 
 We have only a few references; fewer than to the other sacrament; but enough.
 
-\(1) In the Acts the sacred use of the ordinance is referred to as very common, being apparently celebrated on the Lord's []{.pb n="345"}Day; and, with allusion to one marked symbolical act, as *the breaking of bread.*[Acts ii. 42.]{.ref}
+\(1) In the Acts the sacred use of the ordinance is referred to as very common, being apparently celebrated on the Lord's []{.pb n="345"}Day; and, with allusion to one marked symbolical act, as *the breaking of bread.*[Acts 2:42.]{.ref}
 
-\(2) In the first epistle to the Corinthians, the sacred use is referred to, but chiefly the abuse.[1 Cor. x. 11.]{.ref}[^p345-1] There we learn that it was connected with a previous common feast, the Agapæ; that a prayer of invocation, rather than consecration, was offered; that the partaking was the seal of fellowship in the sacrifice of Christ; that the apostle makes an emphatic distinction between the [altar]{.sc} of the Jews and the [table]{.sc} of the Lord;[1 Cor. x. 18, 21.]{.ref} and that individual self-examination was necessary, in order that those who [discerned]{.sc} themselves might [discern]{.sc} the [Lord's]{.sc} body, and not be judged.[1 Cor. xi. 29, 31.]{.ref}
+\(2) In the first epistle to the Corinthians, the sacred use is referred to, but chiefly the abuse.[1 Cor. 10:11.]{.ref}[^p345-1] There we learn that it was connected with a previous common feast, the Agapæ; that a prayer of invocation, rather than consecration, was offered; that the partaking was the seal of fellowship in the sacrifice of Christ; that the apostle makes an emphatic distinction between the [altar]{.sc} of the Jews and the [table]{.sc} of the Lord;[1 Cor. 10:18, 21.]{.ref} and that individual self-examination was necessary, in order that those who [discerned]{.sc} themselves might [discern]{.sc} the [Lord's]{.sc} body, and not be judged.[1 Cor. 11:29, 31.]{.ref}
 
 [5. What is St. John's relation to this sacrament?]{.q #p345-q5}
 
@@ -634,11 +634,11 @@ The character of the institution was totally changed. One tribe had been set apa
 
 [3. How does the term ministry indicate this?]{.q #p347-q3}
 
-Not precisely in itself. But the Lord used it to express His service to mankind;[Matt. xx. 28.]{.ref} and throughout the New Testament it is the most comprehensive word, including all offices to which the Spirit called men and women in the Christian community.
+Not precisely in itself. But the Lord used it to express His service to mankind;[Matt. 20:28.]{.ref} and throughout the New Testament it is the most comprehensive word, including all offices to which the Spirit called men and women in the Christian community.
 
 [4. How may we trace the history of the ministry in the New Testament?]{.q #p347-q4}
 
-As in everything else the events opened the will of God. []{.pb n="348"}Our Lord sent out the seventy, whose ministry terminated on Himself. He chose the Apostles and invested them with plenary authority. They were doubtless instructed by Himself during the forty days; and afterwards the Spirit directed them: first, to organise the diaconate, then to ordain elders, then to gather these elders in what was the germ of future synods.[Acts xv. 2.]{.ref}[Acts xx. 17.]{.ref} St. Paul left three pastoral epistles in which the Christian ministry takes its final form.
+As in everything else the events opened the will of God. []{.pb n="348"}Our Lord sent out the seventy, whose ministry terminated on Himself. He chose the Apostles and invested them with plenary authority. They were doubtless instructed by Himself during the forty days; and afterwards the Spirit directed them: first, to organise the diaconate, then to ordain elders, then to gather these elders in what was the germ of future synods.[Acts 15:2.]{.ref}[Acts 20:17.]{.ref} St. Paul left three pastoral epistles in which the Christian ministry takes its final form.
 
 ##### § 2. The Extraordinary or Transitional Ministry
 
@@ -648,11 +648,11 @@ We have clear testimony that during the period of the first establishment of Chr
 
 [2. Is there any evidence that these were transitory?]{.q #p348-q2}
 
-Only the evidence of fact. Comparing the two passages in which St. Paul treats this subject we find that God [set]{.sc},[1 Cor. xii. 28.]{.ref} and Christ [gave]{.sc},[Eph. iv. 11, 12.]{.ref} and the Spirit [divided]{.sc} to, each, the several offices, from that of the apostles downwards; but in fact some of them were not bestowed everywhere, and in due time ceased.
+Only the evidence of fact. Comparing the two passages in which St. Paul treats this subject we find that God [set]{.sc},[1 Cor. 12:28.]{.ref} and Christ [gave]{.sc},[Eph. 4:11, 12.]{.ref} and the Spirit [divided]{.sc} to, each, the several offices, from that of the apostles downwards; but in fact some of them were not bestowed everywhere, and in due time ceased.
 
 [3. Which of the gifts to the whole church ceased?]{.q #p348-q3}
 
-Those of the apostles and prophets: these two are peculiarly connected, being the only ones common to those passages. Three times they are united in the epistle to the Ephesians: they are together the foundation,[Eph. ii. 20.]{.ref} together receive the revelation of the gospel,[Eph. iii. 5.]{.ref} and together are given to the church.[Eph. iv. 11.]{.ref} A comparison of these passages will show that these offices were not meant for permanence.
+Those of the apostles and prophets: these two are peculiarly connected, being the only ones common to those passages. Three times they are united in the epistle to the Ephesians: they are together the foundation,[Eph. 2:20.]{.ref} together receive the revelation of the gospel,[Eph. 3:5.]{.ref} and together are given to the church.[Eph. 4:11.]{.ref} A comparison of these passages will show that these offices were not meant for permanence.
 
 [4. What were the apostles?]{.q #p348-q4}
 
@@ -660,15 +660,15 @@ The twelve men whom the Lord chose and sent with special authority and endowment
 
 [5. How was their office discharged, and what was its history?]{.q #p348-q5}
 
-The twelve were sent chiefly to the twelve tribes: the []{.pb n="349"}number being preserved by the choice of Matthias instead of Judas.[Acts i. 26.]{.ref} Three of these were chief, and of these three one:[Gal. ii. 9.]{.ref}[^p349-1] the labours of these only are recorded. Saul, afterwards Paul, was chosen by the Lord Himself after the ascension, especially for the Gentile world. They exercised supreme authority, as the direct representatives of their Master;[Gal. i. 8.]{.ref} left no successors; and provided for the permanence of the regular ministry before they departed.[Acts xiv. 23.]{.ref}[2 Tim. ii. 2.]{.ref}
+The twelve were sent chiefly to the twelve tribes: the []{.pb n="349"}number being preserved by the choice of Matthias instead of Judas.[Acts 1:26.]{.ref} Three of these were chief, and of these three one:[Gal. 2:9.]{.ref}[^p349-1] the labours of these only are recorded. Saul, afterwards Paul, was chosen by the Lord Himself after the ascension, especially for the Gentile world. They exercised supreme authority, as the direct representatives of their Master;[Gal. 1:8.]{.ref} left no successors; and provided for the permanence of the regular ministry before they departed.[Acts 14:23.]{.ref}[2 Tim. 2:2.]{.ref}
 
 [6. Did they discharge all their duties alone?]{.q #p349-q6}
 
-They reserved their apostolic authority and responsibility; but delegated some of their functions. More than one wrote holy scripture under their sanction; Barnabas was even termed an apostle;[Acts xiv. 14.]{.ref} Timothy and Titus were sent under the name of evangelists to carry on the work of the apostle Paul.[2 Tim. iv. 5.]{.ref}
+They reserved their apostolic authority and responsibility; but delegated some of their functions. More than one wrote holy scripture under their sanction; Barnabas was even termed an apostle;[Acts 14:14.]{.ref} Timothy and Titus were sent under the name of evangelists to carry on the work of the apostle Paul.[2 Tim. 4:5.]{.ref}
 
 [7. Were not evangelists given to the congregation?]{.q #p349-q7}
 
-They were; but St. Paul does not place them among the officers who were [set]{.sc}.[1 Cor. xii. 28.]{.ref} Their function was irregular; exercised by men who, though not set apart to the ministry, preached the word. The name was later given to the four writers of the gospels, and is now in common use for such as are set apart to mission preaching:[Acts viii. 5.]{.ref} that is, preaching without pastoral function, whether ordained or unordained.
+They were; but St. Paul does not place them among the officers who were [set]{.sc}.[1 Cor. 12:28.]{.ref} Their function was irregular; exercised by men who, though not set apart to the ministry, preached the word. The name was later given to the four writers of the gospels, and is now in common use for such as are set apart to mission preaching:[Acts 8:5.]{.ref} that is, preaching without pastoral function, whether ordained or unordained.
 
 [8. What view may be taken of the transitional ministry?]{.q #p349-q8}
 
@@ -682,13 +682,13 @@ By the ordination of elders to preside over the spiritual affairs of the churche
 
 [2. What was common to these two offices?]{.q #p349-q2}
 
-The qualification for both was a sound faith and an in-[1 Tim. iii. 1---9.]{.ref} []{.pb n="350"}corrupt life; they formed distinct orders with distinct functions; and are alike referred to as representing the church.
+The qualification for both was a sound faith and an in-[1 Tim. 3:1---9.]{.ref} []{.pb n="350"}corrupt life; they formed distinct orders with distinct functions; and are alike referred to as representing the church.
 
 [3. What was the difference between them?]{.q #p350-q3}
 
-\(1) The deacons' office was not clearly defined; it was held by both sexes.[Rom. xvi. 1.]{.ref}
+\(1) The deacons' office was not clearly defined; it was held by both sexes.[Rom. 16:1.]{.ref}
 
-\(2) The elders were set apart by imposition of hands;[1 Tim. v. 9.]{.ref}[^p350-1] their functions are very fully described; and the responsibility of the control of the society seems to have rested only with them.
+\(2) The elders were set apart by imposition of hands;[1 Tim. 5:9.]{.ref}[^p350-1] their functions are very fully described; and the responsibility of the control of the society seems to have rested only with them.
 
 [4. What was the office of the elders?]{.q #p350-q4}
 
@@ -696,27 +696,27 @@ The pastoral oversight of the congregation generally; particularly, presiding ov
 
 [5. Did they constitute one undivided order?]{.q #p350-q5}
 
-They were one order: presbyters and bishops are in the New Testament names, used interchangeably, of the same office.[Phil. i. 1.]{.ref} Similarly, the teachers and rulers were not distinguished from each other; the apostle describes the qualifications of the offices in such a way as to prove this.[1 Tim. iii.]{.ref}
+They were one order: presbyters and bishops are in the New Testament names, used interchangeably, of the same office.[Phil. 1:1.]{.ref} Similarly, the teachers and rulers were not distinguished from each other; the apostle describes the qualifications of the offices in such a way as to prove this.[1 Tim. 3.]{.ref}
 
 [6. How were they set apart?]{.q #p350-q6}
 
-By *laying on of the hands of the presbytery;*[1 Tim. iv. 14.]{.ref} and of the apostles' hands, while they yet lived.[Acts xiv. 23.]{.ref}[Tit. i. 5.]{.ref}
+By *laying on of the hands of the presbytery;*[1 Tim. 4:14.]{.ref} and of the apostles' hands, while they yet lived.[Acts 14:23.]{.ref}[Tit. 1:5.]{.ref}
 
 [7. What limitations were set to their power?]{.q #p350-q7}
 
-\(1) Their responsibility is said to be directly to the Lord Himself: never to any other tribunal.[Heb. xiii. 17.]{.ref}
+\(1) Their responsibility is said to be directly to the Lord Himself: never to any other tribunal.[Heb. 13:17.]{.ref}
 
-\(2) But they used the [helps]{.sc}[1 Cor. xii. 28.]{.ref} raised up by the Spirit: in teaching, preaching, counsel and government.
+\(2) But they used the [helps]{.sc}[1 Cor. 12:28.]{.ref} raised up by the Spirit: in teaching, preaching, counsel and government.
 
 \(3) And their power was restrained by their fellowship, more or less intimate, with other churches.
 
 [8. Have we any evidence as to this last point?]{.q #p350-q8}
 
-It pervades the apostolical history. The apostles and elders decide common questions in Jerusalem.[Acts xv. 2.]{.ref} St. Paul summons the elders or bishops to Miletus.[Acts xx. 17.]{.ref} And there is constant []{.pb n="351"}reference to the customs of the churches.[1 Cor. xi. 16.]{.ref} All these give hints of what was afterwards a union of churches.
+It pervades the apostolical history. The apostles and elders decide common questions in Jerusalem.[Acts 15:2.]{.ref} St. Paul summons the elders or bishops to Miletus.[Acts 20:17.]{.ref} And there is constant []{.pb n="351"}reference to the customs of the churches.[1 Cor. 11:16.]{.ref} All these give hints of what was afterwards a union of churches.
 
 [9. Are there any indications of the gradual rise of a higher order than that of presbyters?]{.q #p351-q9}
 
-In every body of elders one would have the first place. He seems to be called in the book of symbols *the angel of the church.*[Rev. ii. 1.]{.ref} Timothy and Titus evidently had an authority like that of the apostles. But the rise of an order with functions and prerogatives such as were very early appropriated to the bishops has no trace in the New Testament.
+In every body of elders one would have the first place. He seems to be called in the book of symbols *the angel of the church.*[Rev. 2:1.]{.ref} Timothy and Titus evidently had an authority like that of the apostles. But the rise of an order with functions and prerogatives such as were very early appropriated to the bishops has no trace in the New Testament.
 
 ##### § 4. Historical
 
@@ -746,7 +746,7 @@ Not necessarily. The monastic orders were confraternities under special vows: at
 
 [6. How was ministerial power defined and symbolized?]{.q #p352-q6}
 
-As the power of the keys ([potestas clavium]{.sc}), a term of general use taken from our Lord's words to St. Peter.[Matt. xvi. 18.]{.ref}
+As the power of the keys ([potestas clavium]{.sc}), a term of general use taken from our Lord's words to St. Peter.[Matt. 16:18.]{.ref}
 
 [7. How was this understood?]{.q #p352-q7}
 
@@ -758,11 +758,11 @@ The papal or pontifical authority was rejected; the episcopal order, as such, wa
 
 [9. What was Calvin's special innovation?]{.q #p352-q9}
 
-The eldership or presbyterate was established in its relation []{.pb n="353"}as presiding over the churches, in all courts up to the highest: hence the system of Presbyterianism. But Calvin introduced the distinction between teaching elders and ruling elders; founding this demarcation on one passage mainly: *Let the elders that rule well be counted worthy of double honour, especially those who labour in the word and in teaching.*[1 Tim. v. 17.]{.ref} The word especially does not warrant any such distinction.
+The eldership or presbyterate was established in its relation []{.pb n="353"}as presiding over the churches, in all courts up to the highest: hence the system of Presbyterianism. But Calvin introduced the distinction between teaching elders and ruling elders; founding this demarcation on one passage mainly: *Let the elders that rule well be counted worthy of double honour, especially those who labour in the word and in teaching.*[1 Tim. 5:17.]{.ref} The word especially does not warrant any such distinction.
 
 [10. How was this an innovation?]{.q #p353-q10}
 
-From the beginning the ordained elders, who are said to *have the rule,*[Heb. xiii. 17.]{.ref} had been set apart entirely from worldly cares: the modern lay-elders are ordained but not set apart.
+From the beginning the ordained elders, who are said to *have the rule,*[Heb. 13:17.]{.ref} had been set apart entirely from worldly cares: the modern lay-elders are ordained but not set apart.
 
 [11. How has the institution of the ministry been modified?]{.q #p353-q11}
 
@@ -788,7 +788,7 @@ Many of great importance: such as the responsibility of the church as the deposi
 
 [2. How is the church the depository of the truth?]{.q #p354-q2}
 
-As the Jews *were entrusted with the oracles of God,*[Rom. iii. 2.]{.ref} so was *the Faith once for all delivered unto the saints.*[Jude 3.]{.ref} Here the Faith is objective, and signifies the Christian revelation; the saints, also, is an expression that denotes, not the sanctified as such, but the body of professed believers.
+As the Jews *were entrusted with the oracles of God,*[Rom. 3:2.]{.ref} so was *the Faith once for all delivered unto the saints.*[Jude 3.]{.ref} Here the Faith is objective, and signifies the Christian revelation; the saints, also, is an expression that denotes, not the sanctified as such, but the body of professed believers.
 
 [3. And how is that deposit to be kept?]{.q #p354-q3}
 
@@ -796,7 +796,7 @@ Wherever the church of Christ is found, it has the completed scriptures as its b
 
 [4. Is the defence of the faith limited to this?]{.q #p354-q4}
 
-It is the duty of every church, as it is of every individual Christian, to defend the truth against unbelievers: by its literature and pulpit to give a reason of the Christian hope.[1 Peter iii. 15.]{.ref} Against heresies and all heresy it must protest by its creeds and confessions of faith.
+It is the duty of every church, as it is of every individual Christian, to defend the truth against unbelievers: by its literature and pulpit to give a reason of the Christian hope.[1 Peter 3:15.]{.ref} Against heresies and all heresy it must protest by its creeds and confessions of faith.
 
 []{.pb n="355"}[5. How does the history of the church illustrate this function?]{.q #p355-q5}
 
@@ -830,7 +830,7 @@ We must be on our guard against opposite errors.
 
 \(4) In every consideration of this subject, whether as it regards our own position or as teachers of others, we must always remember that the one and only true church is that which is possessed by the Spirit of the Head and one with Him.
 
-[^p322-1]: Ed.: Both printings have in the margin "Matt. vii. 33: iii. 2;" there is no Matt. vii. 33, and "the kingdom of God" is at Matt. vi. 33.
+[^p322-1]: Ed.: Both printings have in the margin "Matt. vii. 33: iii. 2;" there is no Matt. 7:33, and "the kingdom of God" is at Matt. 6:33.
 [^p323-1]: Tr.: "Out of" and "to call," the roots of [ἐκκλησία]{lang=grc}, "church." Both printings read "gathered out of the word"; "out of the world" may be intended.
 [^p328-1]: Tr.: "A rent," "a division."
 [^p328-2]: Tr.: "A choosing," "an opinion chosen."
@@ -841,11 +841,11 @@ We must be on our guard against opposite errors.
 [^p337-2]: NY: London reads "rules."
 [^p342-1]: Tr.: "Again."
 [^p344-1]: NY: London reads "or."
-[^p344-2]: Tr.: "When He had given thanks, He brake it" (1 Cor. xi. 24).
+[^p344-2]: Tr.: "When He had given thanks, He brake it" (1 Cor. 11:24).
 [^p344-3]: Tr.: "Communion," "participation."
 [^p344-4]: Tr.: "A gathering together." The word is so accented here; the usual form is [σύναξις]{lang=grc}.
-[^p345-1]: Ed.: So both printings. The sacred use is spoken of in [1 Cor. x. 16]{.iref} and the abuse in [1 Cor. xi. 20--34]{.iref}, so "1 Cor. xi." may have been intended.
+[^p345-1]: Ed.: So both printings. The sacred use is spoken of in [1 Cor. 10:16]{.iref} and the abuse in [1 Cor. 11:20--34]{.iref}, so "1 Cor. xi." may have been intended.
 [^p347-1]: Tr.: "Real presence."
-[^p349-1]: Ed.: Both printings have in the margin "Gal. i. 9;" the three "who were reputed to be pillars" are at Gal. ii. 9.
-[^p350-1]: Ed.: So both printings. 1 Tim. v. 9 concerns widows; the laying on of hands is at v. 22.
+[^p349-1]: Ed.: Both printings have in the margin "Gal. i. 9;" the three "who were reputed to be pillars" are at Gal. 2:9.
+[^p350-1]: Ed.: So both printings. 1 Tim. 5:9 concerns widows; the laying on of hands is at v. 22.
 [^p351-1]: Tr.: "A priestly order" or "an ecclesiastical order."

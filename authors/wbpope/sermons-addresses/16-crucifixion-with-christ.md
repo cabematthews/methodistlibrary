@@ -9,11 +9,11 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # XVI. Crucifixion with Christ[^p292-0]
 
-> *"For I through the law am dead to the law, that I might live unto God. I am crucified with Christ."*—[[Galatians]{.sc} ii. 19, 20.]{.epi}
+> *"For I through the law am dead to the law, that I might live unto God. I am crucified with Christ."*—[[Galatians]{.sc} 2:19, 20.]{.epi}
 >
-> *"They that are Christ's have crucified the flesh with the affections and lusts."*—[[Galatians]{.sc} v. 24.]{.epi}
+> *"They that are Christ's have crucified the flesh with the affections and lusts."*—[[Galatians]{.sc} 5:24.]{.epi}
 >
-> *"But God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world."*—[[Galatians]{.sc} vi. 14.]{.epi}
+> *"But God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world."*—[[Galatians]{.sc} 6:14.]{.epi}
 
 Such language as this concerning union with Christ on His very cross is peculiar to the Galatian epistle. It gives expression to a thought which nowhere else in the New Testament is put into words. We know that it was ever present to St. Paul's heart; in some passages we feel that he is about to utter it; but it remained unspoken until now, and was never spoken again. To use his own words, the apostle is "very bold;" and the reason is that he is constrained by the enemies of the cross to offer to it the sublimest homage he had ever offered. He binds himself and his theology to the Tree in the language of almost perfect identification. It is as if he would say: "Your false teachers diminish the glory of the Redeemer's crucifixion; they seek to reduce it to an accident of His mission, or to raise to a level with it the rites of the old ceremonial. To me it is all in all, []{.pb n="293"}the alpha and the omega of human hope and destiny. As for my doctrine, and myself who teach it, both are bound up with the crucified for time and for eternity. I am—and that is my last word—crucified with Christ" is the keynote of the whole strain. Wounded in the house of his friends, he flies to the foot of the dishonoured cross, and there, under the inspiration of the Holy Spirit, writes, for his own relief, what may be called the crucifixion-epistle. The cross is "evidently set forth" and stamped upon it from beginning to end. St. Paul expounds it, defends it, clings to it, glories in it with all the fervour of his soul: while its enemies are in his judgment bewitched from it, he, by a heavenly fascination, can think of nothing else. Many times we hear him vindicating the cross: there is nowhere else a vindication like this.
 

@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # II. The Temptation in the Wilderness
 
-> *Then was Jesus led up of the Spirit into the wilderness, to be tempted of the devil.*—[[Matt]{.sc}. iv. 1.]{.epi}
+> *Then was Jesus led up of the Spirit into the wilderness, to be tempted of the devil.*—[[Matt]{.sc}. 4:1.]{.epi}
 
 [The]{.sc} Holy Spirit, who led Jesus up to His temptation, must be the guide of all who approach to study its meaning. To unhallowed speculation it is a wilderness of temptation indeed, where the Lord is tempted anew by presumptuous man; but to those who submit to the divine interpreter it is the scene of the Saviour's first conflict, in which as our Redeemer He won the earnest of His final victory over our foe, and, as our representative, taught us how to vanquish him for ourselves.
 
@@ -63,4 +63,4 @@ Finally, we see in the triumphant issue of our Lord's temptation the pledge and 
 
 But Satan returns to Him again in His members: for in all their temptations He is tempted, and He regards all the assaults of the enemy upon []{.pb n="40"}His disciples as aimed at Himself in them. Therefore His sympathy with them is beyond the power of human words to express. His angels minister to them, not only after, but in, their conflicts; nay, He himself is ever with them, renewing in their fidelity His own triumph over Satan. The throne of His own victory shall be large enough for all who overcome; for it was not of the apostles only, nor of His own tribulations on earth, that He thought, when He said, *Ye are they that have continued with me in my temptations; and I appoint unto you a kingdom.* The same captain of our salvation, who is with us in the wilderness, is also in that paradise which He has regained by His own victory. There He receives all who are faithful unto death; welcoming them first as faithful soldiers of the cross, before He finally rewards them as faithful servants of the gospel. And they who enter there are tempted no more; for the flaming sword, which once kept man from the earthly, keeps Satan for ever from the heavenly paradise,
 
-[^p34-1]: Ed.: printed "month of God", a misprint for "mouth" ([Matt. iv. 4]{.iref}).
+[^p34-1]: Ed.: printed "month of God", a misprint for "mouth" ([Matt. 4:4]{.iref}).

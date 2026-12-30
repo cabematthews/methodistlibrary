@@ -45,7 +45,7 @@ A faculty for the reception of that knowledge of Himself which God imparts; or t
 
 [4. What is religion?]{.q #p4-q4}
 
-\(1) It is strictly the bond (religere)[^p4-1] which, in the very constitution of his nature, unites man to God: faith [that He is]{.sc},[Heb. xi. 6.]{.ref} and consciousness of dependence and obligation. (2) More widely, it is the form in which the religious sentiment finds expression in worship and duty and fellowship.
+\(1) It is strictly the bond (religere)[^p4-1] which, in the very constitution of his nature, unites man to God: faith [that He is]{.sc},[Heb. 11:6.]{.ref} and consciousness of dependence and obligation. (2) More widely, it is the form in which the religious sentiment finds expression in worship and duty and fellowship.
 
 [5. How are the terms religion and theology connected?]{.q #p4-q5}
 
@@ -221,7 +221,7 @@ Certain marked tendencies are discernible in the history of the church.
 
 [15. What may be hoped for the future?]{.q #p11-q15}
 
-That all communions will be brought nearer and nearer to *the unity of the faith:*[Eph. iv. 13.]{.ref} of which there are not wanting many signs. It is the duty of every theologian to help forward this.
+That all communions will be brought nearer and nearer to *the unity of the faith:*[Eph. 4:13.]{.ref} of which there are not wanting many signs. It is the duty of every theologian to help forward this.
 
 [16. Meanwhile what is the duty of the student?]{.q #p11-q16}
 
@@ -293,7 +293,7 @@ It must always be remembered:
 
 \(4) That the unity of the whole is the presence of the Word in the word: the Scriptures being the supreme guide.
 
-\(5) That the Holy Spirit is the Sole Interpreter; and that He will guide those who submit to be led by Him into the [full assurance of understanding]{.sc}.[Col. ii. 2.]{.ref}
+\(5) That the Holy Spirit is the Sole Interpreter; and that He will guide those who submit to be led by Him into the [full assurance of understanding]{.sc}.[Col. 2:2.]{.ref}
 
 [^p4-1]: Tr.: Latin: "to go over again." The sense of a bond, on which Pope's sentence turns, belongs to the other derivation, *religare,* "to bind."
 [^p14-1]: Ed.: Both printings misprint "subjeet."

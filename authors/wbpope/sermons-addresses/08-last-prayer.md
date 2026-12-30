@@ -9,7 +9,7 @@ witnesses: "London (scan published by Fred Sanders at fredfredfred.com), the onl
 
 # VIII. The Lord's Last Prayer for His People[^p140-0]
 
-> *"Father, I will that they also, whom Thou hast given Me, be with Me where I am; that they may behold My glory, which Thou hast given Me, for Thou lovedst Me before the foundation of the world."*—[[John]{.sc} xvii. 24.]{.epi}
+> *"Father, I will that they also, whom Thou hast given Me, be with Me where I am; that they may behold My glory, which Thou hast given Me, for Thou lovedst Me before the foundation of the world."*—[[John]{.sc} 17:24.]{.epi}
 
 At the beginning of our Lord's ministry He taught us how to pray for ourselves. Here at the close He prays for us, and permits us to hear how He prays. We enter with Him into His own most sacred closet, and listen to the words in which He as the High Priest consecrates Himself to our redemption and makes intercession for us all. We hear with reverence the series of petitions for His present disciples, and for His disciples to the end of time, until they reach their close in the words which now linger in our ears. To this last request all others converge. It contains the whole sum of our destiny and of our hope; and on the present occasion our hearts are specially open to receive its fulness of consolation. Its general meaning is sufficiently obvious; but every clause and every accent should be profoundly pondered. And what are the thoughts that rise within []{.pb n="141"}us while we overhear this intercession of our departing Lord?
 

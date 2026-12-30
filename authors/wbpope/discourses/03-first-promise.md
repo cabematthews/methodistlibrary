@@ -9,7 +9,7 @@ witnesses: "Google Books scan 791oAAAAcAAJ (British Museum copy), the only scan 
 
 # III. The First Promise
 
-> *Thou shalt see greater things than these. And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.*—[[John]{.sc} i. 50, 51.]{.epi}
+> *Thou shalt see greater things than these. And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.*—[[John]{.sc} 1:50, 51.]{.epi}
 
 *From this time forward.* These words mark a sublime epoch. Spoken by our Lord to the first circle of disciples that ever gathered around His person, they stamp the present *now* with infinite interest in its relation to the past, and in its relation to the future. In this hour of rejoicing the Saviour receives the first-fruits of His desire in the salvation of men; and men have found the first-fruits of their satisfaction in their Saviour. The past of expectation and waiting has ended, for Him and for them: the fellowship between Christ and His people has begun. But this is only the []{.pb n="42"}earnest of an eternal communion; and the words which welcome the first disciples pass into an unbounded prophecy of greater and still *greater things.*
 

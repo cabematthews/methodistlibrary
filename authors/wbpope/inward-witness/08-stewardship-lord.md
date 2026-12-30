@@ -10,7 +10,7 @@ witnesses: "London (Google scan inwardwitnessan00popegoog), the only scan found"
 
 > "And I say unto you, Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.
 >
-> "He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much."—[[Luke]{.sc} xvi. 9-10.]{.epi}
+> "He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much."—[[Luke]{.sc} 16:9-10.]{.epi}
 
 These two sayings of our Lord place our use of this world's goods under different aspects. One makes us stewards administering what is another's property and responsible for the discharge of a trust. The other makes us masters for a season of what earthly substance we have, to turn it to our own account and reap our own advantage from it. The one recommends to us the wisdom of strict fidelity in stewardship pure and simple; the other recommends to us the wisdom of extracting all the good we can for ourselves from what passes through our hands. In merely human relations it is hard to reconcile these two ideas. A steward, wise for his lord, is[^p133-1] wise also for himself so far as he may win his lord's confidence and attain to higher trust; he cannot, however, at one and the same time seek his master's interest and his own. But, in our relations to Him who is Lord of all, the two ideas are perfectly blended and eternally one. Their combination is the true philosophy of Christian []{.pb n="134"}life. This is the key to the interpretation of this wonderful chapter. It harmonizes the two parables which begin and end; explains the difficulties of both, especially of the first; and is the secret of the solemn sentences of profound truth which are the link between them. Let us make this combination our subject. And may the great Teacher of earthly and heavenly wisdom help us by His Spirit to discern His meaning; giving us grace to determine at all costs to make His lessons the rule of our life, for His sake as well as for our own.
 
@@ -52,6 +52,6 @@ Here an objection may naturally arise. Is it then to be understood that our Teac
 
 [^p133-1]: Ed.: The print has "it," a misprint.
 
-[^p136-1]: Ed.: So in the print; the word refers to the disciple ([Luke xiv. 33]{.iref}, "all that he hath").
+[^p136-1]: Ed.: So in the print; the word refers to the disciple ([Luke 14:33]{.iref}, "all that he hath").
 
-[^p144-1]: Ed.: So in the print; almost certainly for "despising," the word of the verse just quoted ([Luke xvi. 13]{.iref}).
+[^p144-1]: Ed.: So in the print; almost certainly for "despising," the word of the verse just quoted ([Luke 16:13]{.iref}).

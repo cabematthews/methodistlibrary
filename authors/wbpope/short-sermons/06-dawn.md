@@ -11,7 +11,7 @@ scan_leaf: "-13"
 
 # The Dawn[^p14-0]
 
-[[Romans]{.sc} xiii. 11, *seq.*]{.epi}
+[[Romans]{.sc} 13:11, *seq.*]{.epi}
 
 St. Paul is here the watchman of the church. Standing between night and day, he proclaims *the time:* in tones of solemn joy he announces the end of darkness and the approach of light. Our first impression on hearing his cry is, that it summons the sleepers of a guilty world to awake, and join the watching church. But as we listen we find that he speaks to the watching church itself; his words imply that the shadows were already fast departing, and the morning already far advanced. The seeming inconsistency cannot be removed by supposing him first to address the children of the night, and then to encourage the children of the day. The two voices speak to one and the same company; they inextricably blend together exhortations apparently appropriate to both characters; and by this very combination they hint to our reflection the only solution of the ambiguity. This cry of the watchman of the Christian dispensation regards the church as being in a midway state between perfect night and perfect day; as a band of pilgrims awakened from sleep but still surrounded by the slumberous influences of night not yet wholly gone; waiting in the dawn for the revelations of the coming day, towards which they travel in hope, and for which they prepare in holiness.
 
@@ -55,4 +55,4 @@ Beyond this we cannot go. This is the close and the secret of the whole exhortat
 
 W. B. P.
 
-[^p14-0]: Ed.: Headed "The Dawn. Romans xiii. 11, *seq.* An Exposition for the New Year." Signed "W. B. P."
+[^p14-0]: Ed.: Headed "The Dawn. Romans 13:11, *seq.* An Exposition for the New Year." Signed "W. B. P."
