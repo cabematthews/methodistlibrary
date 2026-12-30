@@ -70,6 +70,8 @@ Ids, folder names and file names become part of links that readers cite, so they
 
 `python3 site/build.py` builds the site into `site/_site/` (needs pandoc and Python 3.11 or later with beautifulsoup4). To look at it, run `python3 -m http.server -d site/_site`. `.github/workflows/pages.yml` builds every pull request as a check, and publishes the site each time a change is merged into `main` or arrives from the Pope repository.
 
+In a chapter, every heading below the title can be clicked to fold or open its section (`foldSections` in `site/reader.html`; Pope's `site/template.html` has the same code). Links to a page, note or passage open the section it is in.
+
 The Scripture indexes build themselves: one for each author, and one for all of them at `scripture/`. A new volume or author enters both as soon as its text is here. `EDITORIAL.md` says what has to be marked in the text. An author with his own site code supplies `content/scripture.json`.
 
 Pope's side-by-side comparison of editions, Catechism question links and linked General Index are in his own build, and are not available to other authors yet.

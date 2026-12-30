@@ -63,6 +63,14 @@ details.toc{font-size:17px;border:1px solid var(--rule);border-radius:6px;paddin
 details.toc summary{cursor:pointer;min-height:32px}
 details.toc a{text-decoration:none}
 .toc .l3{padding-left:1.2em}.toc .l4{padding-left:2.4em}
+.fold{cursor:pointer}
+.foldbtn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin:0 2px 0 -26px;vertical-align:middle;color:var(--acc);border-radius:4px}
+.foldbtn::before{content:"";width:8px;height:8px;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.fold.closed .foldbtn::before{transform:translateX(-2px) rotate(-45deg)}
+.foldbtn:focus-visible,.foldbar button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.foldbar{text-align:center}
+.foldbar button{font:500 14px var(--ui);min-height:36px;padding:0 14px;border-radius:4px;border:1px solid var(--rule);background:var(--bg);color:var(--acc);cursor:pointer}
+@media print{.foldbtn,.foldbar{display:none}.secbody[hidden]{display:block!important;content-visibility:visible!important}}
 /* home pages */
 .title{padding:40px 0 8px;text-align:left;font-family:var(--ui);border-bottom:1px solid var(--rule)}
 .title .small{font-size:16px;color:var(--soft)}
