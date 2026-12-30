@@ -74,6 +74,14 @@ details.toc{font-size:17px;border:1px solid var(--rule);border-radius:6px;paddin
 details.toc summary{cursor:pointer;min-height:32px}
 details.toc a{text-decoration:none}
 .toc .l3{padding-left:1.2em}.toc .l4{padding-left:2.4em}
+.fold{cursor:pointer}
+.foldbtn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin:0 2px 0 -26px;vertical-align:middle;color:var(--acc);border-radius:4px}
+.foldbtn::before{content:"";width:8px;height:8px;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.fold.closed .foldbtn::before{transform:translateX(-2px) rotate(-45deg)}
+.foldbtn:focus-visible,.foldbar button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.foldbar{text-align:center}
+.foldbar button{font:500 14px var(--ui);min-height:36px;padding:0 14px;border-radius:4px;border:1px solid var(--rule);background:var(--bg);color:var(--acc);cursor:pointer}
+@media print{.foldbtn,.foldbar{display:none}.secbody[hidden]{display:block!important;content-visibility:visible!important}}
 /* home */
 .title{padding:40px 0 8px;text-align:left;font-family:var(--ui);border-bottom:1px solid var(--rule)}
 .title .small{font-size:16px;color:var(--soft)}
@@ -231,16 +239,64 @@ function wrapChapter(c,html){
   const same=x=>x&&x.ed===c.ed;
   const toc=c.secs.filter(s=>s.l>2).map(s=>`<div class="l${s.l}"><a href="#${s.id}"${s.full?` title="${esc(s.full)}"`:''}>${esc(s.t)}</a></div>`).join('');
   return `<div class="text"><p class="muted" style="text-align:center;margin:0">${esc(c.ed.work)} · <a href="#${c.ed.id}">${esc(c.ed.label)}</a> · ${c.pages[0]==c.pages[1]?'p. '+c.pages[0]:'pp. '+c.pages.join('–')}</p>
-  ${toc?`<details class="toc"><summary>Sections of this chapter</summary>${toc}</details>`:''}${html}
+  ${toc?`<details class="toc"><summary>Sections of this chapter</summary>${toc}</details>`:''}<div class="chapter">${html}</div>
   <nav class="chapnav"><span>${same(pv)?`← <a href="#${pv.id}">${esc(pv.title)}</a>`:''}</span><span>${same(nx)?`<a href="#${nx.id}">${esc(nx.title)}</a> →`:''}</span></nav></div>`;
 }
+/* Sections that fold: each heading below the title shows or hides what stands under it. */
+const HS='h1,h2,h3,h4,h5,h6',level=h=>+h.tagName[1];
+const closedByDefault=()=>{try{return localStorage.getItem('sections')=='closed'}catch(e){return false}};
+function setSection(h,open){
+  h.nextElementSibling.hidden=open?false:'until-found';  // until-found: the browser's own search still looks inside, and opens it
+  h.firstChild.setAttribute('aria-expanded',open);h.classList.toggle('closed',!open);
+}
+const sections=()=>[...main.querySelectorAll('.fold')];
+function labelAll(){const b=$('foldall');if(b)b.textContent=sections().some(h=>!h.classList.contains('closed'))?'Collapse all sections':'Expand all sections'}
+function foldSections(){
+  const root=main.querySelector('.chapter');if(!root)return;
+  const heads=[...root.querySelectorAll(HS)].filter(h=>!h.closest('.footnotes,.half-title'));
+  const text=[...root.querySelectorAll('p,li')].find(p=>!p.closest('.half-title')&&[...p.childNodes].some(n=>!(n.matches&&n.matches('.pb'))&&n.textContent.trim()));
+  const isTitle=(h,i)=>!(text&&text.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)&&!heads.slice(i+1).some(x=>level(x)<=level(h));
+  const todo=heads.filter((h,i)=>!isTitle(h,i));
+  for(const h of todo.reverse()){  // from the end, so that inner sections are wrapped before outer ones
+    const ends=n=>{if(n.nodeType!=1)return false;if(n.matches('.footnotes,.questions'))return true;
+      const x=n.matches(HS)?n:n.matches('div')&&n.firstElementChild;return x&&x.matches(HS)&&level(x)<=level(h)};
+    const body=document.createElement('div');body.className='secbody';
+    while(h.nextSibling&&!ends(h.nextSibling))body.append(h.nextSibling);
+    h.after(body);
+    if(!body.textContent.trim()){body.replaceWith(...body.childNodes);continue}  // a heading with nothing of its own under it
+    body.id=(h.id||h.parentElement.id)+'-text';h.classList.add('fold');
+    const b=document.createElement('button');b.type='button';b.className='foldbtn';b.setAttribute('aria-label','Show section');b.setAttribute('aria-controls',body.id);h.prepend(b);
+    setSection(h,!closedByDefault());
+    body.addEventListener('beforematch',()=>{setSection(h,true);labelAll()});
+  }
+  for(const h of sections()){  // a lone heading over other sections (a book title above its one chapter) stays open: folding it would hide the whole chapter
+    const body=h.nextElementSibling;
+    if(!body.querySelector('.fold')||h.parentElement.querySelectorAll(':scope>.fold').length>1)continue;
+    h.firstChild.remove();h.classList.remove('fold','closed');body.replaceWith(...body.childNodes);
+  }
+  if(sections().length>1){root.insertAdjacentHTML('beforebegin','<p class="foldbar"><button type="button" id="foldall"></button></p>');labelAll()}
+}
+function reveal(t){  // open whatever hides t, and t itself if it is a section's heading
+  for(let b=t.closest('.secbody');b;b=b.parentElement.closest('.secbody'))setSection(b.previousElementSibling,true);
+  if(t.matches('.fold'))setSection(t,true);
+  labelAll();
+}
+main.addEventListener('click',ev=>{
+  if(ev.target.id=='foldall'){
+    const open=sections().every(h=>h.classList.contains('closed'));sections().forEach(h=>setSection(h,open));labelAll();
+    try{localStorage.setItem('sections',open?'open':'closed')}catch(e){}  // the next chapter opens the same way
+    return;
+  }
+  const h=ev.target.closest('.fold');if(!h||ev.target.closest('a')||!getSelection().isCollapsed)return;
+  setSection(h,h.classList.contains('closed'));labelAll();
+});
 async function show(id,body,target){
-  if(cur!==id){main.innerHTML=typeof body=='function'?await body():body;cur=id}
+  if(cur!==id){main.innerHTML=typeof body=='function'?await body():body;cur=id;foldSections()}
   document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
   if(chap[id])document.getElementById('goed').value=chap[id].ed.pieces?id:chap[id].ed.id;
   document.documentElement.style.scrollPaddingTop=document.querySelector('header').offsetHeight+16+'px';  // the header is sticky
   const t=target&&document.getElementById(target);
-  if(t){t.classList.add('hit');t.scrollIntoView({block:'start'})}else if(!target)scrollTo(0,0);
+  if(t){reveal(t);t.classList.add('hit');t.scrollIntoView({block:'start'})}else if(!target)scrollTo(0,0);
 }
 async function route(){
   const h=decodeURIComponent(location.hash.slice(1))||'home';
@@ -289,6 +345,7 @@ main.addEventListener('click',ev=>{
   ev.preventDefault();
   document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
   if(t.matches('a.pb'))t.classList.add('hit');
+  reveal(t);
   t.scrollIntoView({block:'start'});
   try{history.replaceState(null,'','#'+id)}catch(e){}
 });
