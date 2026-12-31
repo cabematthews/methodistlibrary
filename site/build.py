@@ -32,7 +32,7 @@ def icons(root):
     home screen. ?v= makes browsers fetch a changed icon: raise it with each new drawing. root leads back to the front page."""
     return (f'<link rel="icon" href="{root}logo/icon.png?v=3" sizes="96x96" type="image/png">\n'
             f'<link rel="icon" href="{root}logo/icon.svg?v=3" type="image/svg+xml">\n'
-            f'<link rel="apple-touch-icon" href="{root}logo/touch-icon.png?v=5">')
+            f'<link rel="apple-touch-icon" href="{root}logo/touch-icon.png?v=6">')
 
 
 def copy_logo():
