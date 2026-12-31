@@ -215,7 +215,8 @@ def build_author(author):
     out.mkdir(parents=True)
     records, refs, editions, works = [], [], [], []
     for w in author["works"]:
-        works.append({"title": w["title"], "note": w.get("note", ""), "volumes": [v["id"] for v in w["volumes"]]})
+        works.append({"title": w["title"], "note": w.get("note", ""), "volumes": [v["id"] for v in w["volumes"]],
+                      "numbered": w.get("numbered", False)})
         for v in w["volumes"]:
             if v["id"] in [e["id"] for e in editions]:
                 fail(f'{author["id"]}: two volumes have the id {v["id"]}')
