@@ -46,8 +46,7 @@ We have hitherto endeavoured to lay aside all prejudice, and to weigh the matter
 
 []{#s70-2-1}II. 1. And, first, reason cannot produce faith. Although it is always consistent with reason, yet reason cannot produce faith, in the scriptural sense of the word. Faith according to scripture, is “an evidence or conviction of things not seen.”[^p92-2] It is a divine evidence, bringing a full conviction of an invisible, eternal world. It is true, there was a kind of shadowy persuasion of this, even among the wiser Heathens, (probably from tradition, or from some gleams of light, reflected from the Israelites.) Hence many hundred years before our Lord was born, the Greek Poet uttered that great truth,
 
-[]{.pb n="93"}
-| “Millions of spiritual creatures walk the earth
+| []{.pb n="93"}“Millions of spiritual creatures walk the earth
 | Unseen, whether we wake, or if we sleep.”[^p93-1]
 
 But this was little more than faint conjecture. It was far from a firm conviction: which reason in its highest state of improvement could never produce in any child of man.
@@ -58,8 +57,7 @@ But this was little more than faint conjecture. It was far from a firm convictio
 
 | *Post mortem nihil est; ipsaque mors nihil?*[^p93-4]
 
-[]{.pb n="94"}
-| “Death is nothing, and nothing is after Death?”
+| []{.pb n="94"}“Death is nothing, and nothing is after Death?”
 
 How am I sure that this is not the case? That I have not followed cunningly devised fables?[^p94-1] And I have pursued the thought, till there was no spirit in me,[^p94-2] and I was ready to chuse strangling rather than life.[^p94-3]
 
@@ -116,9 +114,9 @@ Pleasures? Shadows? Dreams? fleeting as the wind; unsubstantial as the rainbow? 
 
 None of these will stand the test of reflection: if thought comes, the bubble breaks.
 
-Suffer me now to add a few, plain words, first to you who undervalue reason. Never more declaim in that wild, loose, ranting manner, against this precious gift of God. Acknowledge *the candle of the Lord,*[^p100-3] which he hath fixed in our souls for excellent purposes. You see how many admirable ends it answers, were it only in the things of this life: of what unspeakable use is even a moderate share of reason, in all our worldly employments, from the lowest and meanest offices of life, through all the intermediate branches of business, till we ascend to []{.pb n="101"}those that are of the highest importance and the greatest difficulty. When therefore you despise or depricate[^p101-1] reason, you must not imagine you are doing God service;[^p101-2] least of all, are you promoting the cause of God, when you are endeavouring to exclude reason out of religion. Unless you wilfully shut your eyes, you cannot but see, of what service it is, both in laying the foundation of true religion, under the guidance of the Spirit of God, and in raising the superstructure. You see, it directs us in every point, both of faith and practice: it guides us with regard to every branch both of inward and outward holiness. Do we not glory in this that the whole of our religion is a *reasonable service?*[^p101-3] Yea, and that every part of it, when it is duly performed, is the highest exercise of our understanding.
+Suffer me now to add a few, plain words, first to you who undervalue reason. Never more declaim in that wild, loose, ranting manner, against this precious gift of God. Acknowledge *the candle of the Lord,*[^p100-3] which he hath fixed in our souls for excellent purposes. You see how many admirable ends it answers, were it only in the things of this life: of what unspeakable use is even a moderate share of reason, in all our worldly employments, from the lowest and meanest offices of life, through all the intermediate branches of business, till we ascend to []{.pb n="101"}those that are of the highest importance and the greatest difficulty. When therefore you despise or depricate[^p101-1] reason, you must not imagine you are doing God service;[^p101-2] least of all, are you promoting the cause of God, when you are endeavouring to exclude reason out of religion. Unless you wilfully shut your eyes, you cannot but see, of what service it is, both in laying the foundation of true religion, under the guidance of the Spirit of God, and in raising the[^p101-3] superstructure. You see, it directs us in every point, both of faith and practice: it guides us with regard to every branch both of inward and outward holiness. Do we not glory in this that the whole of our religion is a *reasonable service?*[^p101-4] Yea, and that every part of it, when it is duly performed, is the highest exercise of our understanding.
 
-Permit me to add a few words to you likewise, who over-value reason. Why should you run from one extreme to[^p101-4] the other? Is not the middle way best? Let reason do all that reason can: employ it as far as it will go. But at the same time, acknowledge it is utterly incapable, of giving either faith, or hope, or love: and consequently, of producing either real virtue, or substantial happiness. Expect these from a higher sourse, even from the Father of the spirits of all flesh.[^p101-5] Seek and receive them, not as your []{.pb n="102"}own acquisition, but as the gift of God. Lift up your hearts to him who giveth to all men liberally and upbraideth not.[^p102-1] He alone can give that faith which is the evidence and *conviction of things not seen.*[^p102-2] He alone can *beget you unto a lively hope*[^p102-3] of an inheritance eternal in the heavens. And he alone can *shed his love abroad in your heart, by the Holy Ghost given unto you.*[^p102-4] Ask therefore, and it shall be given you:[^p102-5] cry unto him, and you shall not cry in vain. How can you doubt? *If ye being evil, know how to give good gifts unto your children, how much more shall your Father who is in heaven, give the Holy Ghost unto them that ask him?*[^p102-6] So shall you be living witnesses that wisdom, holiness, and happiness are one, are inseparably united: and are indeed the beginning of that *eternal life, which God hath given us in his Son.*[^p102-7]
+Permit me to add a few words to you likewise, who over-value reason. Why should you run from one extreme to[^p101-5] the other? Is not the middle way best? Let reason do all that reason can: employ it as far as it will go. But at the same time, acknowledge it is utterly incapable, of giving either faith, or hope, or love: and consequently, of producing either real virtue, or substantial happiness. Expect these from a higher sourse, even from the Father of the spirits of all flesh.[^p101-6] Seek and receive them, not as your []{.pb n="102"}own acquisition, but as the gift of God. Lift up your hearts to him who giveth to all men liberally and upbraideth not.[^p102-1] He alone can give that faith which is the evidence and *conviction of things not seen.*[^p102-2] He alone can *beget you unto a lively hope*[^p102-3] of an inheritance eternal in the heavens. And he alone can *shed his love abroad in your heart, by the Holy Ghost given unto you.*[^p102-4] Ask therefore, and it shall be given you:[^p102-5] cry unto him, and you shall not cry in vain. How can you doubt? *If ye being evil, know how to give good gifts unto your children, how much more shall your Father who is in heaven, give the Holy Ghost unto them that ask him?*[^p102-6] So shall you be living witnesses that wisdom, holiness, and happiness are one, are inseparably united: and are indeed the beginning of that *eternal life, which God hath given us in his Son.*[^p102-7]
 
 [^p83-1]: Ed.: The text is that of *Sermons on Several Occasions,* vol. VI (London, 1788), pp. 83-102; the title stands on a page of its own, p. 81. The number is that of Thomas Jackson's edition of the *Works* (1829). The sermon was printed earlier in the *Arminian Magazine,* vol. IV (1781), pp. 574-580 and 630-637, and the text has been compared with that printing. It is dated there at the end, "Langham-Row, July 6, 1781."
 
@@ -244,11 +242,13 @@ Permit me to add a few words to you likewise, who over-value reason. Why should 
 
 [^p101-2]: Ed.: Compare John 16:2.
 
-[^p101-3]: Ed.: Rom. 12:1.
+[^p101-3]: Ed.: 1781 has "the whole."
 
-[^p101-4]: Ed.: 1781 has "into."
+[^p101-4]: Ed.: Rom. 12:1.
 
-[^p101-5]: Ed.: Compare Num. 16:22; Heb. 12:9.
+[^p101-5]: Ed.: 1781 has "into."
+
+[^p101-6]: Ed.: Compare Num. 16:22; Heb. 12:9.
 
 [^p102-1]: Ed.: Compare James 1:5.
 

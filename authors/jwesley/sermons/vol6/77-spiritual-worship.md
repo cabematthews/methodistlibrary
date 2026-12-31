@@ -65,8 +65,7 @@ Secondly, How is he eternal life? I shall then, in the third place, add a few in
 
 []{#s77-2-1}1. The thing directly intended in this expression, is not that he *will be* eternal life: although this is a great and important truth, and never to be forgotten. *He is the author of eternal salvation, to all them that obey him.*[^p249-4] He is the purchaser of that *crown of life,* which will be given to all that are *faithful unto death.*[^p249-5] And he will be the soul of all their joys to all the saints in glory.
 
-[]{.pb n="250"}
-| The flame of angelical love
+| []{.pb n="250"}The flame of angelical love
 | Is kindléd at Jesus's face;
 | And all the enjoyment above
 | Consists in the rapturous gaze![^p250-1]

@@ -70,12 +70,12 @@ Surely *in keeping* this commandment, if no other, *there is great reward. As we
 
 | The pain of life shall then be o'er,
 | The anguish and distracting care;
-| The sighing grief shall weep no more;
-| And sin shall never enter there:[^p98-2]
+| The sighing grief[^p98-2] shall weep no more;
+| And sin shall never enter there:[^p98-3]
 
-Yet the joys occasioned thereby shall never end, but flow at God's right-hand for evermore.[^p98-3]
+Yet the joys occasioned thereby shall never end, but flow at God's right-hand for evermore.[^p98-4]
 
-[]{#s59-0-12}12. There is one advantage more that we reap from Adam's fall, which is not unworthy our attention. Unless in Adam all had died, being in the loins of their first parent, every descendant of Adam, every child of man, must have personally answered for himself to God: it seems to be a necessary consequence of this, that if he had once fallen, once violated any command of God, there would have been no possibility of his rising again; there was no help, but he must have perished without remedy. For that covenant knew not to shew mercy: the word was, *The soul that sinneth, it shall die.*[^p98-4] []{.pb n="99"}Now who would not rather be on the footing he is now? Under a covenant of mercy? Who would wish to hazard a whole eternity upon one stake? Is it not infinitely more desirable, to be in a state wherein, though encompast with infirmities,[^p99-1] yet we do not run such a desperate risk, but if we fall we may rise again? Wherein we may say,
+[]{#s59-0-12}12. There is one advantage more that we reap from Adam's fall, which is not unworthy our attention. Unless in Adam all had died, being in the loins of their first parent, every descendant of Adam, every child of man, must have personally answered for himself to God: it seems to be a necessary consequence of this, that if he had once fallen, once violated any command of God, there would have been no possibility of his rising again; there was no help, but he must have perished without remedy. For that covenant knew not to shew mercy: the word was, *The soul that sinneth, it shall die.*[^p98-5] []{.pb n="99"}Now who would not rather be on the footing he is now? Under a covenant of mercy? Who would wish to hazard a whole eternity upon one stake? Is it not infinitely more desirable, to be in a state wherein, though encompast with infirmities,[^p99-1] yet we do not run such a desperate risk, but if we fall we may rise again? Wherein we may say,
 
 | “My trespass is grown up to heaven!
 | But, far above the skies,
@@ -225,11 +225,13 @@ If God had prevented the fall of man, *The word* had never been *made flesh:* no
 
 [^p98-1]: Ed.: 2 Cor. 4:17.
 
-[^p98-2]: Ed.: From a hymn of the Wesleys. The source is given from memory. 1788 has no quotation marks.
+[^p98-2]: Ed.: 1782 has "There sighing grief."
 
-[^p98-3]: Ed.: Compare Ps. 16:11.
+[^p98-3]: Ed.: From a hymn of the Wesleys. The source is given from memory. 1788 has no quotation marks.
 
-[^p98-4]: Ed.: Ezek. 18:20.
+[^p98-4]: Ed.: Compare Ps. 16:11.
+
+[^p98-5]: Ed.: Ezek. 18:20.
 
 [^p99-1]: Ed.: Compare Heb. 5:2.
 

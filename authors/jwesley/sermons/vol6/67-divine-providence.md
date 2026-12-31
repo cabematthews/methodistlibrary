@@ -54,8 +54,7 @@ He knows all the hearts of the sons of men, and understands all their thoughts.[
 
 []{#s67-0-18}18. Within the third, the innermost circle, are contained only the real Christians: those that worship God, not in form only, but in spirit and in truth.[^p17-2] Herein are comprized all that love God, or at least, truly fear God and work righteousness.[^p17-3] All in whom is the mind which was in Christ,[^p17-4] and who walk as Christ also walked.[^p17-5] The words of our Lord above recited peculiarly refer to these. It is to these in particular that he says, *Even the very hairs of your head are all numbered.* He sees their souls and their bodies: he takes particular notice of all their tempers, desires and thoughts; all their words and actions. He marks all their sufferings, inward and outward, and the source whence they arise: so that we may well say,
 
-[]{.pb n="18"}
-| “Thou knowést the pains thy servants feel,
+| []{.pb n="18"}“Thou knowést the pains thy servants feel,
 | Thou hearést thy children's cry;
 | And their best wishes to fulfil,
 | Thy grace is ever nigh.”[^p18-1]

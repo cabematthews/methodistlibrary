@@ -16,8 +16,7 @@ title: "Sermon 71. Of Good Angels"
 
 []{#s71-0-3}3. An ancient Poet, one who lived several ages before Socrates, speaks more determinately on this subject. Hesiod does not scruple to say,
 
-[]{.pb n="107"}
-| “Millions of spiritual creatures walk the earth
+| []{.pb n="107"}“Millions of spiritual creatures walk the earth
 | unseen.”[^p107-1]
 
 Hence, it is probable, arose the numerous tales about the exploits of their demigods[^p107-2] *minorum Gentium.*[^p107-3] Hence their Satyrs, Fauns, Nymphs of every kind, wherewith they supposed both the sea and land to be filled. But how empty, childish, unsatisfactory, are all the accounts they give of them! as indeed accounts that depend upon broken, uncertain tradition can hardly fail to be.
@@ -73,11 +72,11 @@ III.[^p114-4] So perfectly are the angels of God qualified for their high office
 
 Although the manner of this we shall not be able to explain, while we dwell in the body.
 
-[]{#s71-1-3b}3. May they not minister also to us, with respect to our bodies, in a thousand ways, which we do not now understand? They may prevent our falling into many dangers, which we are not sensible of; and may deliver us out of many others, though we know not whence our deliverance comes. How many times have we been strangely, and unaccountably preserved, in sudden and dangerous falls? And it is well if we did not impute that preservation to chance, or to our own wisdom or strength. Not so: it was []{.pb n="117"}God gave his angels charge over us, and in their hands they bore us up.[^p117-1] Indeed men of the world will always impute such deliverances, to accident or[^p117-2] second causes. To these possibly some of them might have imputed Daniel's preservation in the lion's den. But himself ascribes it to the true cause, *My God has sent his angel, and shut the mouths of the lions,* Daniel 6:22.
+[]{#s71-1-3b}3. May they not minister also to us, with respect to our bodies, in a thousand ways, which we do not now understand? They may prevent our falling into many dangers, which we are not sensible of; and may deliver us out of many others, though we know not whence our deliverance comes. How many times have we been strangely, and unaccountably preserved, in sudden and dangerous falls? And it is well if we did not impute that preservation to chance, or to our own wisdom or strength. Not so: it was []{.pb n="117"}God gave his angels charge over us, and in their hands they bore us up.[^p117-1] Indeed men of the world will always impute such deliverances, to accident or[^p117-2] second causes. To these possibly some of them might have imputed Daniel's preservation in the lion's den. But himself ascribes it to the true cause, *My God has sent his angel, and shut the mouths[^p117-3] of the lions,* Daniel 6:22.
 
-[]{#s71-1-4b}4. When a violent disease, supposed[^p117-3] incurable, is totally and suddenly removed, it is by no means improbable, that this is effected by the ministry of an angel. And perhaps it is owing to the same cause, that a remedy is unaccountably suggested, either to the sick person, or some attending upon him, by which he is entirely cured.
+[]{#s71-1-4b}4. When a violent disease, supposed[^p117-4] incurable, is totally and suddenly removed, it is by no means improbable, that this is effected by the ministry of an angel. And perhaps it is owing to the same cause, that a remedy is unaccountably suggested, either to the sick person, or some attending upon him, by which he is entirely cured.
 
-[]{#s71-1-5b}5. It seems, what are usually called divine dreams, may be frequently ascribed to angels. We have a remarkable instance of this kind related, by one that will hardly be thought an Enthusiast; for he was a Heathen, a Philosopher, and an Emperor: I mean Marcus Antonius.[^p117-4] “In his Meditations, he solemnly thanks God for revealing to him, when he was at Cajeta, in a dream, what totally cured the bloody Flux, which none of his Physicians were able to heal.” And why may we not suppose, that []{.pb n="118"}God gave him this notice, by the ministry of an angel?
+[]{#s71-1-5b}5. It seems, what are usually called divine dreams, may be frequently ascribed to angels. We have a remarkable instance of this kind related, by one that will hardly be thought an Enthusiast; for he was a Heathen, a Philosopher, and an Emperor: I mean Marcus Antonius.[^p117-5] “In his Meditations, he solemnly thanks God for revealing to him, when he was at Cajeta, in a dream, what totally cured the bloody Flux, which none of his Physicians were able to heal.” And why may we not suppose, that []{.pb n="118"}God gave him this notice, by the ministry of an angel?
 
 []{#s71-1-6b}6. And how often does God deliver us from evil men by the ministry of his angels? Overturning whatever their rage, or malice, or subtilty had plotted against us. These are about their bed, and about their path,[^p118-1] and privy to all their dark designs: and many of them undoubtedly they brought to nought, by means that we think not of. Sometimes they blast their favourite schemes in the beginning: sometimes when they are just ripe for execution. And this they can do by a thousand means, that we are not aware of. They can check them in their mid-career, by bereaving them of courage or strength; by striking faintness through their loins, or turning their wisdom into foolishness. Sometimes they bring to light the hidden things of darkness,[^p118-2] and shew us the traps that are laid for our feet. In these and various other ways, they hew the snares of the ungodly in pieces.[^p118-3]
 
@@ -190,9 +189,11 @@ O everlasting God, who hast ordained and constituted the services of angels and 
 
 [^p117-2]: Ed.: 1783 has "or to."
 
-[^p117-3]: Ed.: 1783 has "supposed to be."
+[^p117-3]: Ed.: 1783 has "mouth."
 
-[^p117-4]: Ed.: So 1788, for Marcus Antoninus, the Emperor Marcus Aurelius. Compare his *Meditations* i. 17.
+[^p117-4]: Ed.: 1783 has "supposed to be."
+
+[^p117-5]: Ed.: So 1788, for Marcus Antoninus, the Emperor Marcus Aurelius. Compare his *Meditations* i. 17.
 
 [^p118-1]: Ed.: Compare Ps. 139:2, in the *Book of Common Prayer.*
 

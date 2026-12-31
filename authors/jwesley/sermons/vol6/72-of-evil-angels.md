@@ -47,8 +47,7 @@ If we suppose their outward form was not entirely changed, (though it must have 
 
 []{#s72-2-3}3. But whether or no particular men are attended by particular evil spirits, we know that Satan and all his angels, are continually warring against us, and watching over every child of man. They are ever watching to see whose outward or inward circumstances, whose prosperity or adversity, whose health or sickness, whose friends, or enemies, whose youth or age, whose knowledge or ignorance, whose blindness or idleness, whose joy or sorrow, may lay them open to temptation. And they are perpetually ready to make the utmost advantage of every circumstance. These skilful wrestlers espy the smallest slip we make, and avail themselves of it immediately: as they also are *about our bed, and about our path, and spy out all our ways.*[^p134-1] Indeed each of them *walketh about as a roaring lion, seeking whom he may devour;*[^p134-2] or whom he may *beguile through his subtilty, as the serpent beguiled Eve.*[^p134-3] Yea, and in order to do this the more effectually, they transform themselves into angels of light.[^p134-4] Thus
 
-[]{.pb n="135"}
-| “With rage that never ends,
+| []{.pb n="135"}“With rage that never ends,
 | Their hellish arts they try:
 | Legions of dire, malicious fiends,
 | And spirits enthronéd on high.”[^p135-1]

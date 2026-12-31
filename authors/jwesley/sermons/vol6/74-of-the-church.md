@@ -41,8 +41,7 @@ title: "Sermon 74. Of the Church"
 
 *And in you all*—in a peculiar manner living in you, that are one body, by one spirit:
 
-[]{.pb n="180"}
-| Making your souls his lovéd abode
+| []{.pb n="180"}Making your souls his lovéd abode
 | The temples of indwelling God.[^p180-1]
 
 []{#s74-0-14}14. Here then is a clear unexceptionable answer to that question, What is the Church? The Catholic or Universal Church is, All the persons in the universe, whom God hath so called out of the world, as to entitle them to the preceding character; as to be *one body,* united by *one spirit,* having *one faith, one hope, one baptism: one God and Father of all, who is above all, and through all, and in them all.*[^p180-2]
