@@ -25,7 +25,8 @@ OWN_PAGE = 120   # a person named on more pages than this has a page to himself
 
 
 def read_table(path):
-    """[(Person or None, regular expression, {chapter: [(first page, last page)]} or None)]"""
+    """[(Person or None, regular expression, {chapter: [(first page, last page)]} or None)], and for a
+    cross-reference (Person, None, heading it points to)."""
     group, rules = None, []
     for line in path.read_text().splitlines():
         if not line.strip() or line.startswith("#"):
@@ -35,6 +36,9 @@ def read_table(path):
             continue
         name, who, spellings = [x.strip() for x in line.split(" | " if line.count(" | ") == 2 else "|", 2)]
         person = Person(group, name, who) if name != "-" else None
+        if spellings.startswith("see "):
+            rules.append((person, None, spellings[4:]))
+            continue
         for spelling in re.split(r";\s+(?![^(]*\))", spellings):
             rx, at, where = spelling.partition(" @")
             places = None
@@ -69,6 +73,8 @@ def found(records, rules, spans=None):
                        [m.span() for m in INLINE.finditer(r[3])] if "[" in r[3] else [])
     hits = []
     for person, rx, places in rules:
+        if rx is None:
+            continue
         for m in rx.finditer(whole):
             a, z = m.span()
             if a and (whole[a - 1].isalnum() or whole[a - 1] == "_"):
@@ -134,40 +140,49 @@ def _head(person):
     return html.escape(person.name) + (f' <i>{html.escape(person.who)}</i>' if person.who else "")
 
 
-def write_author_index(places, out_dir, scope):
+def write_author_index(places, out_dir, scope, rules=()):
     """The index of one author, as fragments for the reader: names.html lists the persons, names-<letter>.html
     gives the pages for one letter, and the persons named most often have pages of their own.
     places: [(Place, name by which the text is cited, name of the work, title of the chapter, address)].
+    rules: the table, for its cross-references and the order of the Persons of the Trinity.
     Returns the number of persons."""
     people = _by(lambda x: x[0].person, places)
-    order = sorted(people, key=lambda p: (_plain(p.name), p.who))
+    order = sorted(people, key=lambda p: (_plain(p.name.removeprefix("The ")), p.who))
     own = {p for p in order if p.group == TRINITY or _count(people[p]) > OWN_PAGE}
     slugs = {}
     for p in order:
         s = _slug(p.name)
         slugs[p] = s if s not in slugs.values() and len(s) > 1 else s + "-" + _slug(p.who)
-    letter = lambda p: _plain(p.name)[0]
-    letters = sorted({letter(p) for p in order if p.group != TRINITY})
+    letter = lambda p: _plain(p.name.removeprefix("The "))[0]
+    letters = sorted({letter(p) for p in order})
     link = lambda p: f"#names-{slugs[p]}" if p in own else f"#names-{letter(p)}-{slugs[p]}"
     jump = '<p class="jump">' + " ".join(f'<a href="#names-{x}">{x.upper()}</a>' for x in letters) + "</p>"
     up = f'<p class="muted up"><a href="#names">Index of names</a> · {html.escape(scope)}</p>'
 
+    headings, see = [p.name for p, _, _ in rules if p], {}   # {Person: the Person to see}
+    for p, rx, name in rules:
+        if rx is None:
+            see[p] = next(q for q in people if q.name == name)
     groups = []
     for g in (TRINITY, BIBLE, OTHERS):
         who = [p for p in order if p.group == g]
         if g == TRINITY:   # in the order of the table
-            who = sorted(who, key=lambda p: ["Father", "Jesus", "Christ", "Holy Spirit"].index(p.name))
+            who.sort(key=lambda p: headings.index(p.name))
         if who:
             groups.append(f'<h2>{g}</h2><ul class="books">' + "".join(
-                f'<li><a href="{link(p)}">{html.escape(p.name)}</a> <span>{_count(people[p]):,}</span></li>' for p in who) + "</ul>")
+                f'<li><a href="{link(p)}">{html.escape(p.name)}</a> <span>{_count(people[p]):,}</span></li>' for p in who) + "".join(
+                f'<li>{html.escape(p.name)} <span>see <a href="{link(q)}">{html.escape(q.name)}</a></span></li>' for p, q in see.items() if p.group == g) + "</ul>")
     (out_dir / "names.html").write_text(
         f'<div class="text sidx"><h1>Index of names</h1><p class="lede">{html.escape(scope)}</p>'
         f'<p class="muted">{len(people):,} persons. The number is the number of pages.</p>{jump}{"".join(groups)}</div>')
 
     for i, x in enumerate(letters):
         rows = []
-        for p in order:
-            if p.group == TRINITY or letter(p) != x:
+        for p in sorted([*order, *see], key=lambda p: (_plain(p.name.removeprefix("The ")), p.who)):
+            if letter(p) != x:
+                continue
+            if p in see:
+                rows.append(f'<li><span class="sref">{_head(p)}</span><span class="at">See <a href="{link(see[p])}">{html.escape(see[p].name)}</a></span></li>')
                 continue
             if p in own:
                 text = f'<a href="{link(p)}">{_count(people[p]):,} pages</a>'

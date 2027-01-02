@@ -6,13 +6,16 @@
 # "Gregory of Nyssa" is found before "Gregory". A spelling that means this person only in some
 # places is followed by "@" and those places: a chapter, or a chapter and its pages
 # ("@v2-work:205-208 200, dk-prophecies"). A heading "-" holds words that are no person's name there,
-# or not the person they seem; they are passed over. Under [Persons of the Trinity] and
+# or not the person they seem; they are passed over. "see" and another heading makes a cross-reference. Under [Persons of the Trinity] and
 # [Persons in Scripture] the editor's notes are not counted.
 
 [Persons of the Trinity]
 Father | The First Person | Father
-Jesus | The Second Person | Jesus; JESUS
-Christ | The Second Person | Christ; CHRIST
+The Son | The Second Person; with “Jesus”, “Christ”, “Jesus Christ” and “Christ Jesus” | Son; SON; Jesus; JESUS; Christ; CHRIST; Jesus Christ; JESUS CHRIST; Christ Jesus
+Jesus | | see The Son
+Christ | | see The Son
+Jesus Christ | | see The Son
+Christ Jesus | | see The Son
 Holy Spirit | The Third Person; also “Holy Ghost” and “the Spirit” | Holy Spirit; HOLY SPIRIT; Holy Ghost; HOLY GHOST; Spirit
 
 [Persons in Scripture]
@@ -626,4 +629,5 @@ Zwingli, Ulrich | | Zwingli; Zwingle; Zwinglius; Zuingli; Zuinglius
 [-]
 - | not a person, or another person | (?:[Ss]econd|[Ll]ast|[Nn]ew|[Hh]eavenly) Adam; St\. Simonian\w*; Epistles? to (?:St\. )?(?:Timothy|Titus|Philemon)(?:(?:,| and|, and) (?:to )?(?:Timothy|Titus|Philemon))*; (?:First|Second|first|second) (?:Epistle )?to Timothy; [Bb]ooks? of (?:the Prophet )?(?:Job|Ezra|Nehemiah|Esther|Daniel|Ruth|Joshua|Jonah|Enoch|Isaiah|Jeremiah)(?:(?:,| and) (?:Ezra|Nehemiah|Esther))*; Mor\. in Job; Song of Solomon; Baptist (?:theory|Communities); Adam Kadmon; Fernley Lectures?; Wesley Chapel; half a Baptist; St\. (?:John|Paul|Peter|James|Mary|Luke|Matthew|Thomas|Stephen|Saviour|George)’s (?:Church|Chapel|Gram\w*|School|Cathedral|College|Wood); John Mason; Parrs Wood; Jupiter Optimus Maximus; Maximus @v1-creation; St\. Simonianism
 - | the Father used of others | Father and Pattern; Father of gods; Father of the faithful; Father of lies; Everlasting Father; A Father’s Prayer; (?:[Ee]arliest|[Ee]arly|Alexandrian|[Cc]hristian|[Aa]postolical|[Mm]odern|[Pp]redestinarian|[Ll]ast|Greek|Latin|Church|Nicene|[Pp]ost-Nicene) Father; new Father and Head; spiritual Father and Head
+- | “Son” of others | Prodigal Son; Son of Joseph; Son, remember; collective Son; created Son of God
 - | “spirit” of other things | God is (?:a )?Spirit; God a Spirit; (?:[Aa] |[Pp]ersonal |[Ii]nfinite |[Aa]bsolute |[Pp]ure |[Hh]ighest |[Uu]niversal |[Ee]ssential |[Ff]inite |[Qq]uickening |[Gg]reat |[Ee]xcellent |[Ff]ree |[Oo]ur own |[Hh]uman |impatient |patient |and a )Spirit; Spirit of (?:bondage|Prayer|Devotion|the far West|Discipline|Missions); term Spirit; name Spirit; termed “?Spirit; is Spirit; called ‘Spirit; by which Spirit; which Spirit; are Spirit; Our Own Spirit; individual Spirit; self-determining Spirit; Godhead Spirit; invisible as Spirit; only Spirit; to Spirit @v1-attributes, e75-attributes; incorruptibility of Spirit; Immutable Spirit; universal directing Spirit; Spirit of holiness @hc-person, poc-notes

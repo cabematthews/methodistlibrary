@@ -40,7 +40,7 @@ Quotations that carry no reference, in the text or in a note, are not in the ind
 
 `site/names.py` finds the persons named in the text, and the table `site/names.txt` says who is who: one line for each person, with every spelling that means that person. Nothing is marked in the text itself. `site/names.py` holds nothing about one author, so that it can serve the Methodist Library too.
 
-- Persons of the Trinity are entered under "Father", "Jesus", "Christ" and "Holy Spirit" (with "Holy Ghost" and "the Spirit"). "God" is left out, and so are titles such as "the Son", "Messiah" and "Immanuel". Other uses of these words (the church Fathers, a human spirit, "God is a Spirit") are not counted.
+- Persons of the Trinity are entered under "Father", "The Son" (with "Jesus", "Christ" and both together, which have cross-references to it) and "Holy Spirit" (with "Holy Ghost" and "the Spirit"). "God" is left out, and so are titles such as "Messiah" and "Immanuel". Other uses of these words (the church Fathers, a human spirit, "God is a Spirit", the Prodigal Son) are not counted.
 - Where one name belongs to several persons, the table gives the chapters or pages for each: "John" is the Apostle, except on the pages where he is the Baptist.
 - A Scripture reference ("John 4:24") and a book ("the Epistle to Titus", "the Book of Job") do not count as naming the person. Schools and adjectives ("Arian", "Calvinism", "Wesleyan"), the gods of other religions, and publishers and printers are left out, as are some names in Ezra and Nehemiah that occur only in lists.
 - Names that stand only in an editor's note are in square brackets in the index. For persons in Scripture the editor's notes are not counted.

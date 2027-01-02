@@ -751,8 +751,9 @@ def index_names(records, manifest):
     """The index of names. Bennetts's own index at the end of Volume III is not searched for names."""
     where = {c["id"]: (ed.get("index", c["title"] if ed.get("pieces") else ed["cite"]), ed.get("index", ed["cite"]), c["title"])
              for ed, m in zip(EDITIONS, manifest) for c in m["chapters"]}
-    found = names.found([r for r in records if r[0] != "v3-index"], names.read_table(ROOT / "site" / "names.txt"))
-    return names.write_author_index([(p, *where[p.chapter], "#" + p.anchor) for p in found], OUT / "content", "All of Pope’s works")
+    table = names.read_table(ROOT / "site" / "names.txt")
+    found = names.found([r for r in records if r[0] != "v3-index"], table)
+    return names.write_author_index([(p, *where[p.chapter], "#" + p.anchor) for p in found], OUT / "content", "All of Pope’s works", table)
 
 
 def main():
