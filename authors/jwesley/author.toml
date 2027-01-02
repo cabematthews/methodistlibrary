@@ -68,3 +68,12 @@ title = "Volume VI (London, 1788)"
 ref = "in Sermons on Several Occasions (London, 1788), 6:"
 folder = "sermons/vol6"
 scan = "bim_eighteenth-century_sermons-on-several-occas_wesley-john_1788_6"
+
+[[works.volumes]]
+id = "serm7"
+label = "Vol. VII"
+cite = "Sermons, Vol. VII"
+title = "Volume VII (London, 1788)"
+ref = "in Sermons on Several Occasions (London, 1788), 7:"
+folder = "sermons/vol7"
+scan = "sermonsonseveral07wesliala"
