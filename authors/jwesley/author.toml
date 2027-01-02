@@ -13,7 +13,7 @@ source = "https://archive.org/details/cyclopaediaofmet00simp/page/n8/mode/1up"
 title = "Sermons"
 unit = "sermon"
 numbered = true
-note = "Wesley's own last revisions, 1771 and 1788, and the volume of 1800"
+note = "Wesley's own last revisions, 1771 and 1788, the volume of 1800, and sermons printed separately"
 
 [[works.volumes]]
 id = "serm1"
@@ -95,3 +95,66 @@ title = "Volume IX (London, 1800)"
 ref = "in Sermons on Several Occasions (London, 1800), 9:"
 folder = "sermons/vol9"
 scan = "sermonsonseveral09wesliala"
+
+[[works.volumes]]
+id = "pam1735"
+label = "Pamphlet, 1735"
+cite = "Sermons, Pamphlet, 1735"
+title = "A Sermon Preached at St. Mary's in Oxford (London, 1735)"
+ref = "in A Sermon Preached at St. Mary's in Oxford (London: C. Rivington, 1735), "
+folder = "sermons/pam1735"
+scan = "bim_eighteenth-century_a-sermon-preached-at-st_wesley-john_1735"
+
+[[works.volumes]]
+id = "pam1739"
+label = "Pamphlet, 1739"
+cite = "Sermons, Pamphlet, 1739"
+title = "Free Grace (Bristol, 1739)"
+ref = "in Free Grace (Bristol: S. and F. Farley, 1739), "
+folder = "sermons/pam1739"
+scan = "freegracesermonp00wesl"
+
+[[works.volumes]]
+id = "pam1775"
+label = "Pamphlet, 1775"
+cite = "Sermons, Pamphlet, 1775"
+title = "A Sermon Preached at St. Matthew's, Bethnal-Green (London, 1775)"
+ref = "in A Sermon Preached at St. Matthew's, Bethnal-Green (London: R. Hawes, 1775), "
+folder = "sermons/pam1775"
+scan = "bim_eighteenth-century_a-sermon-preached-at-st_wesley-john_1775"
+
+[[works.volumes]]
+id = "pam1778"
+label = "Pamphlet, 1778"
+cite = "Sermons, Pamphlet, 1778"
+title = "Some Account of the Late Work of God in North-America (London, 1778)"
+ref = "in Some Account of the Late Work of God in North-America (London: R. Hawes, 1778), "
+folder = "sermons/pam1778"
+scan = "bim_eighteenth-century_some-account-of-the-late_wesley-john_1778"
+
+[[works.volumes]]
+id = "pam1777"
+label = "Pamphlet, 1777"
+cite = "Sermons, Pamphlet, 1777"
+title = "A Sermon on Numbers 23:23 (London, 1777)"
+ref = "in A Sermon on Numbers 23:23 (London: R. Hawes, 1777), "
+folder = "sermons/pam1777"
+scan = "bim_eighteenth-century_a-sermon-on-numbers-xxii_wesley-john_1777"
+
+[[works.volumes]]
+id = "pam1785"
+label = "Pamphlet, 1785"
+cite = "Sermons, Pamphlet, 1785"
+title = "A Sermon Preached on Occasion of the Death of the Rev. Mr. John Fletcher (London, 1785)"
+ref = "in A Sermon Preached on Occasion of the Death of the Rev. Mr. John Fletcher (London: J. Paramore, 1785), "
+folder = "sermons/pam1785"
+scan = "bim_eighteenth-century_a-sermon-preached-on-occ_wesley-john_1785"
+
+[[works.volumes]]
+id = "works1812"
+label = "Works, 1812"
+cite = "Sermons, Works, 1812"
+title = "Works, Volume XI, edited by Joseph Benson (London, 1812)"
+ref = "in Works, ed. Joseph Benson (London, 1812), 11:"
+folder = "sermons/works1812"
+scan = "worksrevjohnwes02weslgoog"
