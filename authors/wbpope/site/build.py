@@ -10,6 +10,7 @@ folder: index.html (the reader, with its contents built in) and content/*.html
 import difflib, html, json, re, shutil, subprocess, sys
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString
+import names
 from scripture import references, roman, write_author_index
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -128,7 +129,7 @@ for old, new, title, op, np_ in (
     ("15-vocation", "07-vocation", "The Gospel Vocation", "430–447", "335–357"),
     ("16-preliminaries", "08-preliminaries", "The Preliminaries of Salvation", "447–471", "358–390"),
 ):
-    COMPARE.append({"id": "compare-" + old[3:], "title": title,
+    COMPARE.append({"id": "compare-" + ("redemption-" if old == "16-preliminaries" else "") + old[3:], "title": title,
                     "old": f"ed1875/{old}.md", "old_pages": "pp. " + op,
                     "new": f"vol2/{new}.md", "new_pages": "Vol. II, pp. " + np_})
 # The 1875 chapter on the State of Salvation runs over the end of Volume II.
@@ -191,8 +192,12 @@ def front(md):
     return meta
 
 
+# Two chapters of 1875 have the same name: this one gets another, so that it does not replace the first.
+SAME_NAME = {"ed1875/16-preliminaries": "redemption-preliminaries"}
+
+
 def slug(path):
-    return re.sub(r"^\d+-", "", path.stem)
+    return SAME_NAME.get(f"{path.parent.name}/{path.stem}") or re.sub(r"^\d+-", "", path.stem)
 
 
 def page_markers(frag, key, cite):
@@ -742,6 +747,14 @@ def build_about():
     (OUT / "content" / "about.html").write_text(pandoc(md, "about-"))
 
 
+def index_names(records, manifest):
+    """The index of names. Bennetts's own index at the end of Volume III is not searched for names."""
+    where = {c["id"]: (ed.get("index", c["title"] if ed.get("pieces") else ed["cite"]), ed.get("index", ed["cite"]), c["title"])
+             for ed, m in zip(EDITIONS, manifest) for c in m["chapters"]}
+    found = names.found([r for r in records if r[0] != "v3-index"], names.read_table(ROOT / "site" / "names.txt"))
+    return names.write_author_index([(p, *where[p.chapter], "#" + p.anchor) for p in found], OUT / "content", "All of Pope’s works")
+
+
 def main():
     (OUT / "content").mkdir(parents=True, exist_ok=True)
     records, scripture = [], []
@@ -749,10 +762,11 @@ def main():
     (OUT / "content" / "search.json").write_text(json.dumps(records, ensure_ascii=False, separators=(",", ":")))
     comps = [build_compare(c) for c in COMPARE]
     write_author_index(scripture, OUT / "content", "All of Pope’s works")
+    persons = index_names(records, manifest)
     # for the general index of the Methodist Library
     (OUT / "content" / "scripture.json").write_text(json.dumps([[*r, cite] for r, cite in scripture], ensure_ascii=False, separators=(",", ":")))
     build_about()
-    data = json.dumps({"editions": manifest, "compare": comps, "scripture": len(scripture)}, ensure_ascii=False)
+    data = json.dumps({"editions": manifest, "compare": comps, "scripture": len(scripture), "names": persons}, ensure_ascii=False)
     tpl = (ROOT / "site" / "template.html").read_text()
     (OUT / "index.html").write_text(tpl.replace("/*MANIFEST*/null", data))
     shutil.copytree(ROOT / "site" / "img", OUT / "img", dirs_exist_ok=True)

@@ -1,0 +1,629 @@
+# The table behind the index of names (site/names.py reads it).
+#
+#   Heading | who | spellings
+#
+# Spellings are separated by ";". Each is a regular expression matched as whole words, so that
+# "Gregory of Nyssa" is found before "Gregory". A spelling that means this person only in some
+# places is followed by "@" and those places: a chapter, or a chapter and its pages
+# ("@v2-work:205-208 200, dk-prophecies"). A heading "-" holds words that are no person's name there,
+# or not the person they seem; they are passed over. Under [Persons of the Trinity] and
+# [Persons in Scripture] the editor's notes are not counted.
+
+[Persons of the Trinity]
+Father | The First Person | Father
+Jesus | The Second Person | Jesus; JESUS
+Christ | The Second Person | Christ; CHRIST
+Holy Spirit | The Third Person; also “Holy Ghost” and “the Spirit” | Holy Spirit; HOLY SPIRIT; Holy Ghost; HOLY GHOST; Spirit
+
+[Persons in Scripture]
+Aaron | | Aaron
+Abel | | Abel
+Abraham | and Abram | Abraham; Abram; Father Abraham
+Adam | | Adam
+Ahab | | Ahab
+Ahasuerus | king of Persia; see also Cambyses and Xerxes | Ahasuerus
+Ahaz | king of Judah | Ahaz
+Amos | | Amos
+Ananias of Damascus | | Ananias @v3-church:315, e75-church:663, pr-spirit-of-prayer, iw-inward-revelation
+Ananias, husband of Sapphira | | Ananias @pr-restoration
+Andrew | the Apostle | Andrew
+Apollos | | Apollos
+Aquila | | Aquila
+Artaxerxes | king of Persia | Artaxerxes
+Asaph | | Asaph
+Asnapper | | Asnapper
+Azariah | | Azariah
+Balaam | | Balaam
+Barnabas | | Barnabas
+Baruch | | Baruch
+Belshazzar | | Belshazzar
+Benjamin | | Benjamin
+Bezaleel | | Bezaleel
+Bildad | | Bildad
+Caiaphas | | Caiaphas
+Cain | | Cain
+Cambyses | king of Persia | Cambyses
+Candace | | Candace
+Cornelius | the centurion | Cornelius
+Crispus | | Crispus
+Cyrus | king of Persia | Cyrus
+Daniel | | Daniel
+Darius | king of Persia | Darius
+Darius the Mede | | Darius the Mede
+David | | David
+Demetrius | of 3 John | Demetrius
+Diotrephes | | Diotrephes
+Eldad | | Eldad
+Eleazar | son of Aaron | Eleazar
+Eli | | Eli
+Eliashib | | Eliashib
+Elihu | | Elihu
+Elijah | and Elias | Elijah; Elias
+Elisha | | Elisha
+Elymas | | Elymas
+Enoch | | Enoch
+Epaphras | | Epaphras
+Esar-haddon | | Esar-haddon
+Esau | | Esau
+Esther | | Esther
+Eve | | Eve
+Ezekiel | | Ezekiel
+Ezra | | Ezra
+Felix | the governor | Felix @v3-eschatology, e75-eschatology
+Gabriel | the angel | Gabriel
+Gaius | | Gaius; Caius @jn-third-epistle
+Gamaliel | | Gamaliel
+Geshem | and Gashmu | Geshem; Gashmu
+Gideon | | Gideon
+Goliath | | Goliath
+Hagar | | Hagar
+Haggai | | Haggai
+Hanani | brother of Nehemiah | Hanani
+Hannah | mother of Samuel | Hannah @sac-seeking-and-waiting
+Hazael | king of Syria | Hazael
+Heli | | Heli
+Herod the Great | | Herod @dk-prophecies
+Herod Agrippa I | | Herod @v1-canon, e75-canon
+Herod Antipas | | Herod @v2-purpose, e75-purpose
+Hezekiah | | Hezekiah
+Hilkiah | | Hilkiah
+Hosea | | Hosea
+Hystaspes | father of Darius | Hystaspes
+Iddo | | Iddo
+Isaac | | Isaac
+Isaiah | | Isaiah; Esaias
+Jacob | the patriarch | Jacob
+Jaddua | the high priest | Jaddua
+Jairus | | Jairus
+James | the Lord’s brother, and the Epistle of St. James | James
+Jehoiachin | | Jehoiachin
+Jehoshaphat | | Jehoshaphat
+Jeremiah | | Jeremiah; Jeremy @v1-revelation
+Jeshua | the high priest; also Joshua | Jeshua; Joshua @en-introduction, en-nehemiah, poc-notes:286, dk-not-ashamed
+Jesse | | Jesse
+Jethro | | Jethro
+Job | | Job
+Joel | | Joel
+Johanan | | Johanan
+John the Apostle | | John; Johns
+John the Baptist | | John the Baptist; Baptist; John @v2-front:v, v2-work:205-208, v2-preliminaries:375-376, v3-church:307 313, e75-work:343-346, e75-redemption-preliminaries:460, e75-church:657 661, hc-church:337, poc-notes:289-290, dk-prophecies:8, dk-first-promise:42 45-46, sac-pentecostal-test, sac-exercise-unto-godliness:315, dk-resurrection-testimony:176, lir-last-days:370 374, ss-afterward:1074, jn-first-epistle:37-38
+Jonah | and Jonas | Jonah; Jonas
+Joseph | the patriarch | Joseph @v1-god:264, v3-eschatology, e75-eschatology, iw-generations, dk-not-ashamed
+Joseph, husband of Mary | | Joseph
+Joshua | | Joshua; Jehoshua
+Josiah | | Josiah
+Judas Iscariot | | Judas; Judas Iscariot; Judases
+Judas, not Iscariot | the Apostle | Judas @dk-not-unto-the-world
+Jude | | Jude
+Kyria | of 2 John | Kyria
+Lazarus of Bethany | | Lazarus
+Lazarus, in the parable | | Lazarus @v3-eschatology:378 445, e75-eschatology:716 745, hc-intermediate-state
+Lot | | Lot @v2-sin:52, ss-love-of-the-commandment
+Luke | | Luke
+Lydia | | Lydia
+Lysias | Claudius Lysias | Claudius Lysias; Lysias
+Manoah | | Manoah
+Mark | | (?:St\.?|S\.) Mark; (?<=Matthew and )Mark; Mark @iw-meet-for-use:56
+Martha | | Martha
+Mary Magdalene | | Mary Magdalene; Magdalene; Mary @dk-lord-of-the-dead:143
+Mary of Bethany | | Mary @sac-study-of-jesus, iw-inward-revelation
+Mary, mother of Jesus | and the Virgin | Mary; the Virgin Mary; Virgin Mary; Virgin; Blessed Virgin
+Matthew | | Matthew
+Matthias | | Matthias
+Medad | | Medad
+Melchizedek | | Melchizedek; Melchisedec; Melchisedek
+Meshullam | | Meshullam
+Micah | | Micah
+Micaiah | | Micaiah
+Michael | the archangel | Michael
+Miriam | | Miriam
+Malachi | | Malachi
+Moses | | Moses
+Nathanael | | Nathanael
+Nebuchadnezzar | | Nebuchadnezzar
+Nehemiah | | Nehemiah
+Noadiah | | Noadiah
+Nicodemus | | Nicodemus
+Noah | | Noah
+Onesimus | | Onesimus
+Paul | and Saul of Tarsus | Paul; Saul
+Peter | and Simon, Cephas | Peter; Simon Peter; Simon; Simon Bar-?[Jj]ona; Cephas; son of Jonas
+Pharaoh | | Pharaoh
+Philemon | | Philemon
+Philip | the Apostle | Philip
+Philip the Evangelist | | Philip @poc-notes:290
+Pilate | | Pilate; Pontius Pilate
+Priscilla | | Priscilla
+Pul | king of Assyria | Pul
+Rachel | | Rachel
+Rehum | | Rehum
+Rufus | | Rufus
+Samson | | Samson
+Samuel | | Samuel
+Sanballat | | Sanballat
+Sapphira | | Sapphira
+Sarah | | Sarah
+Sargon | king of Assyria | Sargon
+Satan | | Satan
+Saul | king of Israel | Saul @v1-attributes:329, v2-work:198, e75-work:337
+Sennacherib | king of Assyria | Sennacherib
+Seraiah | father of Ezra | Seraiah
+Seth | | Seth
+Shealtiel | and Salathiel | Shealtiel; Salathiel
+Shalmaneser | king of Assyria | Shalmaneser
+Shem | | Shem
+Shemaiah | | Shemaiah
+Shimshai | | Shimshai
+Simeon | of Luke 2 | Simeon
+Simon Magus | | Simon Magus
+Smerdis | and Gomates, the false Smerdis | Smerdis; pseudo-Smerdis; Gomates
+Solomon | | Solomon
+Stephen | | Stephen
+Tatnai | | Tatnai
+Theophilus | of Luke 1 and Acts 1 | Theophilus @v1-revelation, e75-revelation
+Tiglath-pileser | king of Assyria | Tiglath-pileser
+Thomas | the Apostle | Thomas
+Timothy | | Timothy
+Titus | | Titus
+Tobiah | | Tobiah
+Uriah | | Uriah
+Xerxes | king of Persia | Xerxes
+Zacharias | father of the Baptist | Zacharias; Zechariah @e75-work:339
+Zadok | | Zadok
+Zechariah | the prophet | Zechariah
+Zephaniah | | Zephaniah
+Zerubbabel | and Sheshbazzar | Zerubbabel; Sheshbazzar
+
+[Other persons]
+Abelard, Peter | | Abelard; Abælard
+Adams, John Couch | astronomer | Adams @sac-probation
+Agricola, Johann | | Agricola
+Alcuin | | Alcuin
+Alexander of Alexandria | | Alexander of Alexandria
+Alexander of Hales | | Alexander of Hales
+Alexander the Coppersmith | | Alexander the Coppersmith
+Alexander the Great | | Alexander the Great
+Allen, John | of Ivybridge and Plymouth | John Allen
+Ambrose | | Ambrose
+Ammonius Saccas | | Ammonius Saccas; Saccas
+Amphilochius | | Amphilochius
+Amyraut, Moïse | | Amyraut; Amyraldus
+Anselm | | Anselm
+Antiochus Epiphanes | | Antiochus Epiphanes; Antiochus
+Apollinaris | of Laodicea | Apollinaris; Apollinarius
+Aquinas, Thomas | | Aquinas; Thomas Aquinas; Thomas @e75-redemption-preliminaries:469
+Aristotle | | Aristotle
+Arius | | Arius
+Arminius, James | | Arminius; James Arminius; James Harmen, Arminius; James Harmen
+Arndt, Johann | | Arndt
+Arnobius | | Arnobius
+Artemon | | Artemon
+Astyages | king of the Medes | Astyages
+Athanasius | | Athanasius
+Athenagoras | | Athenagoras
+Atmore, Charles | | Atmore
+Attila | | Attilas; Attila
+Augustine | | Augustine; Augustin; Austin; Augustinus; Aug\. @v2-sin, v2-salvation, v2-vocation
+Bacon, Francis | | Bacon
+Barclay, Robert | the Quaker | Barclay
+Basil the Great | | Basil
+Basnage, Jacques | | Basnage
+Baur, Ferdinand Christian | | Baur
+Baxter, Richard | | Baxter
+Bedford, Mr. | of Didsbury; his funeral sermon | Mr\. Bedford
+Behmen, Jacob | Jakob Böhme | Jacob Behmen; Behmen; Böhme
+Bellarmine, Robert | | Bellarmine
+Belsham, Thomas | | Belsham
+Bengel, Johann Albrecht | | Bengel
+Bentham, Jeremy | | Bentham
+Berengarius | of Tours | Berengarius
+Berkeley, George | | Berkeley
+Bernard of Clairvaux | | Bernard
+Berry, Hannah | of Holmfirth | Hannah Berry
+Blunt, John Henry | | Blunt
+Bonaventura | | Bonaventura
+Borrowman, Alexander | | Alexander Borrowman; Borrowman
+Bowers, John | Governor at Didsbury | Bowers
+Bradwardine, Thomas | | Thomas of Bradwardine; Bradwardine
+Braune, Karl | | Braune
+Buddha | | Buddha
+Bull, George | | Bp\. Bull; Bishop Bull
+Bunting, Jabez | | Bunting; Buntings; Jabez Bunting
+Bunting, Percival | | Percival Bunting
+Bunting, William M. | | William Bunting; W\. M\. Bunting; William M\. Bunting; William Maclardie Bunting
+Burton, Dr. | of whom James Heald was a pupil | Dr\. Burton
+Burton, J. Daniel | | J\. Daniel Burton
+Butler, Joseph | | Butler
+Buxtorf, Johann | | Buxtorf
+Cælestius | | Cælestius; Celestius
+Caius of Rome | | Caius of Rome
+Calixtus I | bishop of Rome | Calixtus @poc-history
+Calixtus, Georg | | Calixtus
+Calvin, John | | Calvin; John Calvin
+Campbell, Dr. | on the Atonement; probably John McLeod Campbell | Dr\. Campbell
+Caparn, Jane | wife of John Hannah | Jane Caparn; Mrs\. Hannah
+Cassian, John | | Cassian
+Cassius | so printed; probably Cassiodorus | Cassius
+Celsus | | Celsus
+Cerinthus | | Cerinthus
+Channing, William Ellery | | Channing
+Chemnitz, Martin | Chemnitius | Chemnitius; Chemnitz
+Chope | of a hymn-book | Chope
+Chrysostom, John | | Chrysostom; Chrysostomus; John Chrysostom
+Cicero | | Cicero
+Clarke, Adam | | Adam Clarke; Dr\. Clarke; A\. Clarke
+Clarke, Samuel | | Samuel Clarke
+Clement of Alexandria | | Clement of Alexandria; Clement; Clemens Alexandrinus
+Clement of Rome | | Clement of Rome; Clemens Romanus; Clement @pr-salutations, poc-history, v2-salvation:419; Second Epistle of Clement; Clemens
+Cobden, Richard | | Cobden
+Coke, Thomas | | Coke
+Coleridge, Samuel Taylor | | Coleridge
+Comte, Auguste | | Comte; Auguste Comte
+Confucius | | Confucius
+Constantine | | Constantine
+Crawford, Thomas J. | | Dr\. Crawford
+Cremer, Hermann | | Cremer
+Crompton | uncle of James Heald | Crompton
+Crowther, Jonathan | | Crowther; Jonathan Crowther
+Cyprian | | Cyprian
+Cyril of Alexandria | | Cyril; Cyril of Alexandria
+Cyril of Jerusalem | | Cyril of Jerusalem
+Damian of Alexandria | | Damian
+Dante | | Dante
+Delitzsch, Franz | | Delitzsch
+Democritus | | Democritus
+Descartes, René | | Descartes; Des Cartes
+Dickson, Dr. | who drew up a Code of Rules with John Fernley | Dr\. Dickson
+Diocletian | | Diocletian
+Didymus of Alexandria | | Didymus
+Diodorus of Tarsus | | Diodorus of Tarsus; Diodorus
+Diodorus Siculus | | Diodorus Siculus
+Dionysius of Alexandria | | Dionysius; Dionysius of Alexandria
+Dionysius the Areopagite | and the Pseudo-Dionysius | pseudo-Dionysius; Pseudo-Dionysius; Dionysius Areopagita; Dionysius the Areopagite
+Dixon, James | “the Dixons” | Dixons
+Dobson, Mr. | of Oxford-Road Chapel, Manchester | Mr\. Dobson
+Dorner, Isaak August | | Dorner
+Dositheus | patriarch of Jerusalem | Dositheus
+Drew, Samuel | | Drew
+Duns Scotus, John | | Duns Scotus; Scotus
+Düsterdieck, Friedrich | | Düsterdieck
+Ebion | | Ebion
+Ebrard, Johannes H. A. | | Ebrard
+Edward VI | king of England | Edward VI
+Elipandus of Toledo | | Elipandus
+Ellicott, Charles John | | Ellicott
+Entwisle, Joseph | | Entwisle
+Epicurus | | Epicurus
+Epiphanius | | Epiphanius
+Episcopius, Simon | | Episcopius
+Erasmus | | Erasmus
+Erigena, John Scotus | | Erigena; Scotus Erigena; John Scotus Erigena; Scotus Erig\.; John Scotus
+Etherius | of Osma | Etherius
+Euripides | | Euripides
+Eusebius of Cæsarea | | Eusebius; Eusebius of Cæsarea
+Eutyches | | Eutyches
+Ewald, Heinrich | | Ewald
+Fairbairn, Patrick | | Fairbairn
+Felix of Urgella | | Felix; Felix of Urgella
+Fernley, John | | Fernley; John Fernley; Fernleys
+Fernley, Mrs. | Eliza, daughter of James Wood | Mrs\. Fernley
+Fernley, Mary | mother of John Fernley | Mary Fernley
+Fernley, Thomas | brother of John Fernley; also their father | Thomas Fernley; Thomas(?= and Mary Fernley)
+Finney, Charles G. | | Finney
+Firth, Mr. | Wesleyan minister at Holmfirth | Messrs\. Firth
+Flacius, Matthias | | Flacius; Flacius Illyricus; Matthias Flacius
+Flavian | patriarch of Constantinople | Flavian; Flavianum
+Fletcher, John | of Madeley | Fletcher; John Fletcher
+Fredegisus of Tours | | Fredegisus
+Fulgentius | | Fulgentius
+Garbutt, Mr. | Wesleyan minister at Holmfirth | Garbutt
+Gardiner, William | of “Sacred Melodies” | Gardiner’s
+Geden, J. Dury | | Geden; J\. Dury Geden
+Gellius, Aulus | | Gellius; Aulus Gellius
+Gentilis, Valentine | | Gentilis
+Gerhard, Johann | | Gerhard; J\. Gerhard
+Gerson, Jean | | Gerson
+Gibbon, Edward | | Gibbon
+Godet, Frédéric | | Godet
+Goodwin, Thomas | | Thomas Goodwin; Goodwin @poc-notes
+Goodwin, John | | John Goodwin; Goodwin @v2-salvation, e75-salvation
+Göschel, Karl Friedrich | | Göschel
+Gottschalk | | Gottschalk
+Gray, Mr. | John Hannah’s schoolmaster | Mr\. Gray
+Gregory of Ariminum | | Gregory of Ariminum
+Gregory of Nazianzum | | Gregory of Nazianzum; Gregory Nazianzen; Gregory of Nazianzus
+Gregory of Nyssa | | Gregory of Nyssa; Gregory @v2-atonement:300
+Gregory the Great | | Gregory; Gregory the Great; Gregory I\.; Greg\. Mag\.
+Gregory VII | | Gregory VII
+Grotius, Hugo | | Grotius; Hugo Grotius
+Hannah, John | the elder | Hannah; John Hannah; John @jh-hannah:4; J\. Hannah
+Haupt, Erich | | Haupt
+Haworth, Richard | of Manchester | Richard Haworth; Haworth
+Haydn, Joseph | | Haydn; Joseph @jf-fernley:21
+Haydn, Michael | | Michael Haydn; M\. Haydn
+Heald, George | | George Heald
+Heald, James | | Heald; James Heald; James @he-heald:34
+Heald, Miss | | Miss Heald
+Heald, W. Norris | | W\. Norris Heald; William Norris Heald
+Hegel, G. W. F. | | Hegel
+Hengstenberg, E. W. | | Hengstenberg
+Heraclius | emperor | Heraclius
+Hermas | | Hermas
+Herodotus | | Herodotus
+Herschel, William | | Herschel; William Herschel
+Hesiod | | Hesiod
+Hesychius | | Hesychius
+Hilary of Poitiers | | Hilary
+Hildebert | | Hildebert
+Hilgenfeld, Adolf | | Hilgenfeld
+Hincmar of Rheims | | Hincmar; Hinckmar
+Hippolytus | | Hippolytus
+Hofmann, J. C. K. von | | Hofmann
+Hollaz, David | | Hollaz
+Holy, Mrs. | | Mrs\. Holy
+Homer | | Homer
+Hooker, Richard | | Hooker
+Horace | | Horace
+Houbigant, Charles François | | Houbigant
+Hurt, Mrs. | of Digley, Holmfirth | Mrs\. Hurt
+Ignatius of Antioch | | Ignatius
+Innocent III | | Innocent III
+Irenæus | | Irenæus; Irenaeus
+Irving, Edward | | Irving; Edward Irving
+Jackson, Thomas | 1579–1640, dean of Peterborough | Jackson @poc-notes; Thomas Jackson @poc-notes
+Jackson, Thomas | 1783–1873, Wesleyan minister | Thomas Jackson; Mr\. Jackson
+Jackson, William | Governor at Didsbury | William Jackson
+Jamblichus | | Jamblichus
+Jansen, Cornelius | | Jansen; Jansenius; Cornelius Jansen
+Jenkins, E. E. | | E\. E\. Jenkins; Jenkins
+Jerome | | Jerome; Hierome; Hieronymus
+Jobson, Frederick J. | | Jobson
+Jobson, Mrs. | | Mrs\. Jobson
+John of Damascus | | John of Damascus; John Damascenus; John Damascene; Damascene
+John the Presbyter | | John the Presbyter; Presbyter John
+Josephus | | Josephus; Flavius Josephus
+Jowett, Joseph | composer of “Musæ Solitariæ” | Jowett @jf-fernley
+Julian of Eclanum | | Julian
+Julian the Apostate | | Julian the Apostate
+Justin Martyr | | Justin Martyr; Justin
+Justinian | | Justinian
+Kahnis, K. F. A. | | Kahnis
+Kant, Immanuel | | Kant; Immanuel Kant
+Kempis, Thomas à | | Thomas à Kempis; à Kempis; A Kempis; Kempis
+Kennicott, Benjamin | | Kennicott
+Kimchi, David | | Kimchi
+Knox, Alexander | | Alexander Knox; Knox
+König, Johann Ludwig | | König
+Köstlin, Julius | | Köstlin
+La Trobe, Christian Ignatius | of the “Selections” | La Trobe
+Lactantius | | Lactantius
+Lange, Johann Peter | | Lange
+Lao-tse | | Lao-tse
+Laplace, Pierre-Simon | | Laplace
+Leibnitz, G. W. | | Leibnitz; Leibniz
+Leighton, Robert | | Leighton
+Leo the Great | | Leo; Leo the Great; Leo I\.
+Lessey, Theophilus | “the Lesseys” | Lesseys; Lessey
+Lessing, G. E. | | Lessing
+Leucippus | | Leucippus
+Leverrier, Urbain | astronomer | Leverrier
+Liddon, Henry Parry | | Liddon
+Liebner, Karl Theodor Albert | | Liebner
+Lightfoot, Joseph Barber | | Lightfoot
+Limborch, Philip van | | Limborch
+Lindsey, Theophilus | | Lindsey
+Locke, John | | Locke
+Lomas, John | | Lomas; John Lomas
+Lombard, Peter | | Lombard; Peter Lombard
+Lucretius | | Lucretius
+Luther, Martin | | Luther; Martin Luther
+Macarius of Egypt | | Macarius
+Macedonius | | Macedonius
+Maimonides | | Maimonides
+Maldonatus, Juan | | Maldonate; Maldonatus
+Manes | | Manes
+Manning, Henry Edward | | Manning
+Marcion | | Marcion
+Marcus Aurelius Antoninus | | Marcus Antoninus; Antoninus; Marcus Aurelius
+Marcus Eremita | | Marcus Eremita
+Martensen, Hans Lassen | | Martensen
+Martineau, James | | Martineau
+Maurice, Frederick Denison | | Maurice
+Maximus the Confessor | | Maximus; Maximus the Confessor
+Mede, Joseph | | Mede
+Melanchthon, Philip | | Melanchthon; Melancthon; Melanthon; Philip Melanchthon
+Menander | | Menander
+Mercer | of a hymn-book | Mercer
+Meyer, H. A. W. | | Meyer
+Milton, John | | Milton
+M’Nicoll, David | | M’Nicoll
+Moberly, George | | Moberly
+Möhler, Johann Adam | | Möhler; Moehler
+Mogila, Peter | | Mogila; Peter Mogila
+Mohammed | | Mohammed; Mahomet; Muhammad
+Monk | of a hymn-book | Monk @jf-fernley
+Montanus | | Montanus
+Moody, Captain | | Captain Moody
+Morell, J. D. | | Morell
+Moss, R. W. | Pope’s biographer | R\. W\. Moss; Moss
+Moulton, W. F. | | Moulton
+Mounsey, Mr. | of the Heald family | Mounsey
+Mozart | | Mozart
+Müller, Max | | Max Müller
+Neander, August | | Neander
+Nestorius | | Nestorius
+Newman, John Henry | | Newman
+Newton, Isaac | | Newton
+Nilus | | Nilus
+Nitzsch, Karl Immanuel | | Nitzsch
+Noetus | | Noetus
+Norris, John | Methodist preacher | John Norris
+Novatian | | Novatian
+Novello, Vincent | | Novello
+Numa | | Numa
+Oehler, G. F. | | Oehler
+Œtinger, F. C. | | Œtinger; Oetinger
+Olshausen, Hermann | | Olshausen
+Origen | | Origen
+Osborn, George | | Osborn
+Osiander, Andreas | | Osiander
+Otto of Bamberg | | Otto of Bamberg
+Ovid | | Ovid
+Owen, John | | Owen; John Owen
+Paley, William | | Paley
+Papias | | Papias
+Parker, Margaret | | Margaret Parker
+Parker, Mr. | brother-in-law of James Heald | Parker @he-heald
+Parker, Mr. | Unitarian minister | Parker @jf-fernley
+Parker, Theodore | | Theodore Parker
+Parmenides | | Parmenides
+Paschasius Radbertus | | Paschasius Radbert; Paschasius Radbertus; Paschasius
+Paul of Samosata | | Paul of Samosata
+Pearson, John | | Pearson
+Pelagius | | Pelagius
+Perks, George T. | | Perks
+Perrone, Giovanni | | Perrone
+Persius | | Persius
+Petersen, Johann Wilhelm | | Petersen
+Petit | of a tune-book | Petit
+Pfaff, C. M. | | Pfaff
+Philaret | metropolitan of Moscow | Philaret
+Philo | | Philo
+Piscator, Johannes | | Piscator
+Pius V | | Pius V
+Placæus, Josua | Josué de la Place | Placæus
+Plato | | Plato
+Plotinus | | Plotinus
+Plumptre, E. H. | | Plumptre
+Poiret, Pierre | | Poiret
+Polycarp | | Polycarp
+Porphyry | | Porphyry
+Praxeas | | Praxeas
+Priestley, Joseph | | Priestley
+Proclus | | Proclus
+Purcell, Henry | | Purcell
+Pusey, E. B. | | Pusey
+Quenstedt, J. A. | | Quenstedt
+Ratramnus | | Ratramnus; Ratram
+Reece, Richard | | Reece
+Reimarus, H. S. | | Reimarus
+Richmond, Legh | | Legh Richmond
+Rigg, James H. | | Rigg
+Robertson, F. W. | | Robertson
+Robinson, W. | of Cambridge | W\. Robinson
+Roscellinus | | Roscellinus
+Rothe, Richard | | Rothe
+Rouch, W. W. | of Bristol | Rouch
+Rufinus | | Rufinus
+Rupert of Deutz | | Rupert
+Sabellius | | Sabellius
+Sandford, Jonathan | of Holmfirth | Jonathan Sandford; Sandford
+Schaff, Philip | | Schaff
+Schelling, F. W. J. | | Schelling
+Schleiermacher, Friedrich | | Schleiermacher
+Schmid, Christian Friedrich | | Schmid
+Schmidt, Woldemar | | Woldemar Schmidt; Schmidt
+Schmieder, H. E. | | Schmieder
+Seneca | | Seneca
+Servetus, Michael | | Servetus; Michael Servetus
+Severus | patriarch of Antioch | Severus
+Seyffarth, Gustav | | Seyffarth
+Sharpe, Lancelot | | Sharpe
+Shore, Mr. | of the “Adaptations” | Mr\. Shore
+Simon the Just | | Simon the Just
+Sinclair, Mr. | on the First Epistle of John; probably W. M. Sinclair | Mr\. Sinclair
+Sixtus V | | Sixtus V
+Smeaton, George | | Smeaton
+Smith, Thomas | a class-leader | Thomas Smith
+Smith, William | of the Dictionary of the Bible | Smith’s Dictionary; William Smith
+Socinus, Faustus | | Socinus; Faustus Socinus
+Socinus, Lælius | | Lælius Socinus; Lælius
+Socrates | | Socrates
+Sophocles | | Sophocles
+Spener, Philipp Jakob | | Spener
+Spinoza | | Spinoza
+Stancarus, Francesco | | Stancarus
+Stäudlin, C. F. | | Stæudlin; Stäudlin; Staudlin
+Staupitz, Johann von | | Staupitz
+Stead, James Fishwick | | James Fishwick Stead; Fishwick Stead; James Fishwick
+Stead, T. Walton | | T\. Walton Stead; Walton Stead
+Steward, George | | George Steward; Mr\. Steward
+Stier, Rudolf | | Stier
+Stuart, Moses | | Moses Stuart; Stuart
+Suetonius | | Suetonius
+Swedenborg, Emmanuel | | Swedenborg; Emmanuel Swedenborg
+Swindells, Martin | | Martin Swindells; Swindells
+Tacitus | | Tacitus
+Tauler, Johannes | | Tauler
+Taylor, Jeremy | | Jeremy Taylor; Taylor
+Tertullian | | Tertullian
+Thales | | Thales
+Theodore of Mopsuestia | | Theodore; Theodore of Mopsuestia
+Theodoret | | Theodoret
+Theodotus | | Theodotus
+Theophilus of Antioch | | Theophilus; Theophilus of Antioch
+Theophylact | | Theophylact
+Thomasius, Gottfried | | Thomasius
+Thornton, William L. | tutor at Didsbury | Mr\. Thornton
+Thucydides | | Thucydides
+Tindal, Matthew | | Matthew Tindal; Tindal
+Tischendorf, Constantin von | | Tischendorf
+Townley, Dr. | | Townley
+Treffry, Richard | | Treffry
+Trommius, Abraham | | Trommius
+Trypho | | Trypho
+Turle | of a hymn-book | Turle
+Ullmann, Carl | | Ullmann
+Ursacius | | Ursacius
+Valens | the Arian bishop | Valens
+Vaughan, C. J. | | Vaughan
+Vigilius | of Thapsus | Vigilius
+Viguerius, Joannes | | Viguerius
+Wardlaw, Ralph | | Wardlaw
+Warren, Samuel | | Warren
+Watson, Richard | | Watson; Watsons; Richard Watson
+Watts, Isaac | | Watts; Isaac Watts
+Wegscheider, J. A. L. | | Wegscheider
+Wesley, Charles | | Charles Wesley; C\. Wesley; the Wesleys
+Wesley, John | | Wesley; John Wesley; J\. Wesley; John(?= and Charles Wesley)
+Wessel, Johann | | Wessel
+Westcott, B. F. | | Westcott
+Wetstein, J. J. | | Wetstein
+Whitefield, George | | Whitefield
+Wilberforce, Samuel | | Wilberforce
+Wilson, William | | Wilson
+Winer, G. B. | | Winer
+Witsius, Herman | | Witsius
+Wood, James | | James Wood
+Wood, Dr. Peter | of Southport | Peter Wood; Dr\. Wood
+Woodcock, Mr. and Mrs. | of Holmfirth | Woodcock; Mrs\. Woodcock
+Wordsworth, Christopher | | Wordsworth
+Wyclif, John | | Wyclif; Wycliffe
+Zeno | | Zeno
+Zoroaster | and Zarathustra | Zoroaster; Zarathustra
+Zwingli, Ulrich | | Zwingli; Zwingle; Zwinglius; Zuingli; Zuinglius
+
+[-]
+- | not a person, or another person | (?:[Ss]econd|[Ll]ast|[Nn]ew|[Hh]eavenly) Adam; St\. Simonian\w*; Epistles? to (?:St\. )?(?:Timothy|Titus|Philemon)(?:(?:,| and|, and) (?:to )?(?:Timothy|Titus|Philemon))*; (?:First|Second|first|second) (?:Epistle )?to Timothy; [Bb]ooks? of (?:the Prophet )?(?:Job|Ezra|Nehemiah|Esther|Daniel|Ruth|Joshua|Jonah|Enoch|Isaiah|Jeremiah)(?:(?:,| and) (?:Ezra|Nehemiah|Esther))*; Mor\. in Job; Song of Solomon; Baptist (?:theory|Communities); Adam Kadmon; Fernley Lectures?; Wesley Chapel; half a Baptist; St\. (?:John|Paul|Peter|James|Mary|Luke|Matthew|Thomas|Stephen|Saviour|George)’s (?:Church|Chapel|Gram\w*|School|Cathedral|College|Wood); John Mason; Parrs Wood; Jupiter Optimus Maximus; Maximus @v1-creation; St\. Simonianism
+- | the Father used of others | Father and Pattern; Father of gods; Father of the faithful; Father of lies; Everlasting Father; A Father’s Prayer; (?:[Ee]arliest|[Ee]arly|Alexandrian|[Cc]hristian|[Aa]postolical|[Mm]odern|[Pp]redestinarian|[Ll]ast|Greek|Latin|Church|Nicene|[Pp]ost-Nicene) Father; new Father and Head; spiritual Father and Head
+- | “spirit” of other things | God is (?:a )?Spirit; God a Spirit; (?:[Aa] |[Pp]ersonal |[Ii]nfinite |[Aa]bsolute |[Pp]ure |[Hh]ighest |[Uu]niversal |[Ee]ssential |[Ff]inite |[Qq]uickening |[Gg]reat |[Ee]xcellent |[Ff]ree |[Oo]ur own |[Hh]uman |impatient |patient |and a )Spirit; Spirit of (?:bondage|Prayer|Devotion|the far West|Discipline|Missions); term Spirit; name Spirit; termed “?Spirit; is Spirit; called ‘Spirit; by which Spirit; which Spirit; are Spirit; Our Own Spirit; individual Spirit; self-determining Spirit; Godhead Spirit; invisible as Spirit; only Spirit; to Spirit @v1-attributes, e75-attributes; incorruptibility of Spirit; Immutable Spirit; universal directing Spirit; Spirit of holiness @hc-person, poc-notes
