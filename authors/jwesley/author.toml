@@ -13,7 +13,7 @@ source = "https://archive.org/details/cyclopaediaofmet00simp/page/n8/mode/1up"
 title = "Sermons"
 unit = "sermon"
 numbered = true
-note = "Wesley's own last revisions, 1771 and 1788"
+note = "Wesley's own last revisions, 1771 and 1788, and the volume of 1800"
 
 [[works.volumes]]
 id = "serm1"
@@ -86,3 +86,12 @@ title = "Volume VIII (London, 1788)"
 ref = "in Sermons on Several Occasions (London, 1788), 8:"
 folder = "sermons/vol8"
 scan = "bim_eighteenth-century_sermons-on-several-occas_wesley-john_1788_8"
+
+[[works.volumes]]
+id = "serm9"
+label = "Vol. IX"
+cite = "Sermons, Vol. IX"
+title = "Volume IX (London, 1800)"
+ref = "in Sermons on Several Occasions (London, 1800), 9:"
+folder = "sermons/vol9"
+scan = "sermonsonseveral09wesliala"
