@@ -12,6 +12,7 @@ source = "https://archive.org/details/cyclopaediaofmet00simp/page/n8/mode/1up"
 [[works]]
 title = "Sermons"
 unit = "sermon"
+numbered = true
 note = "Wesley's own last revisions, 1771 and 1788"
 
 [[works.volumes]]

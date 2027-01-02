@@ -33,10 +33,29 @@ const get=async id=>cache[id]??=await fetch('content/'+id+'.html').then(r=>{if(!
 const live=e=>e.chapters.length>0;
 $('goed').innerHTML=M.editions.filter(live).map(e=>`<option value="${e.id}">${esc(e.cite)}</option>`).join('');
 
+/* A work's volumes; and, for a work marked "numbered" in author.toml, its chapters by number and by title. */
+const vols=w=>w.volumes.map(id=>M.editions.find(e=>e.id==id));
+const volumes=w=>`<ul>${vols(w).map(e=>`<li>${live(e)?`<a href="#${e.id}">${esc(e.label)}</a>`:esc(e.label)}<span>${live(e)?`${e.count} ${esc(e.unit)}${e.count>1?'s':''}, pp. ${e.chapters[0].pages[0]}–${e.chapters.at(-1).pages[1]}`:'In preparation'}</span></li>`).join('')}</ul>`;
+const num=c=>+/^\w+ (\d+)\. /.exec(c.title)?.[1];  // "Sermon 55. On the Trinity"
+const name=c=>c.title.replace(/^\w+ \d+\. /,'');
+const sortKey=c=>fold(name(c)).replace(/^(the|an|a) /,'').replace(/[^a-z0-9 ]/g,'').replace(/ [ivxl]+$/,'');  // "Discourse IX" goes by its number
+const numbered=w=>vols(w).flatMap(e=>e.chapters).filter(num).sort((a,b)=>num(a)-num(b));
+const row=(c,t)=>`<li><a href="#${c.id}">${t}</a><span>${esc(c.ed.label)}, pp. ${c.pages.join('–')}</span></li>`;
+const LISTS={
+  number:w=>`<ul class="cols">${numbered(w).map(c=>row(c,num(c)+'. '+esc(name(c)))).join('')}</ul>`,
+  title:w=>`<ul class="cols">${numbered(w).map(c=>[sortKey(c),c]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:num(a[1])-num(b[1])).map(([,c])=>row(c,`${esc(name(c))} (${num(c)})`)).join('')}</ul>`,
+  volume:volumes};
+const listBy={};  // kept while the page is open, so that Back returns to the same list
+main.addEventListener('click',ev=>{
+  const b=ev.target.closest('.listby button');if(!b)return;
+  const i=b.dataset.work;listBy[i]=b.dataset.by;
+  b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));
+  b.parentNode.nextElementSibling.innerHTML=LISTS[listBy[i]](M.works[i]);
+});
 function home(){
   const [first,last]=M.author.name,{tagline,dates,portrait:p}=M.author;
   return `<div class="title"><div class="tx"><div class="small"><a href="../">Methodist Library</a></div><h1><b>${esc(first)}</b> ${esc(last)}</h1><div class="by">${tagline?esc(tagline)+', ':''}${esc(dates)}. Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div>${p?`<figure class="portrait"><img src="${esc(p.src)}" alt="${esc(p.alt)}" width="720" height="800">${p.caption?`<figcaption>${p.caption} (<a href="${esc(p.source)}">scan</a>)</figcaption>`:''}</figure>`:''}</div>
-  <div class="works">${M.works.map(w=>`<div class="work vol"><h2>${esc(w.title)}</h2>${w.note?`<p class="muted">${esc(w.note)}</p>`:''}<ul>${w.volumes.map(id=>M.editions.find(e=>e.id==id)).map(e=>`<li>${live(e)?`<a href="#${e.id}">${esc(e.label)}</a>`:esc(e.label)}<span>${live(e)?`${e.count} ${esc(e.unit)}${e.count>1?'s':''}, pp. ${e.chapters[0].pages[0]}–${e.chapters.at(-1).pages[1]}`:'In preparation'}</span></li>`).join('')}</ul></div>`).join('')}${M.scripture?`<div class="work wide"><h2>Index of Scripture</h2><ul><li><a href="#scripture">Open the index</a><span>${M.scripture.toLocaleString('en')} references, by book, chapter and verse</span></li></ul></div>`:''}</div>`;
+  <div class="works">${M.works.map((w,i)=>`<div class="work vol${w.numbered?' wide':''}"><h2>${esc(w.title)}</h2>${w.note?`<p class="muted">${esc(w.note)}</p>`:''}${w.numbered?`<div class="listby" role="group" aria-label="List by">${Object.keys(LISTS).map(k=>`<button data-by="${k}" data-work="${i}" aria-pressed="${k==(listBy[i]||'number')}">By ${k}</button>`).join('')}</div>`:''}<div class="list">${w.numbered?LISTS[listBy[i]||'number'](w):volumes(w)}</div></div>`).join('')}${M.scripture?`<div class="work wide"><h2>Index of Scripture</h2><ul><li><a href="#scripture">Open the index</a><span>${M.scripture.toLocaleString('en')} references, by book, chapter and verse</span></li></ul></div>`:''}</div>`;
 }
 function contents(e){
   return `<div class="text"><h1>${esc(e.work)}</h1><p class="lede">${esc(e.title)}${M.scripture?' · <a href="#scripture">Index of Scripture references</a>':''}</p><div class="work vol"><ul>${e.chapters.map((c,i)=>(c.book&&c.book!==e.chapters[i-1]?.book?`</ul><h3 class="bk">${esc(c.book)}</h3><ul>`:'')+`<li><a href="#${c.id}">${c.chapter?esc(c.chapter)+'. ':''}${esc(c.title)}</a><span>pp. ${c.pages.join('–')}</span></li>`).join('')}</ul></div></div>`;
